@@ -12,13 +12,41 @@ It is the only PDF of the repository (D-014). T1.3 accepts it by its fingerprint
 
 ## Records of tenders
 
-`months/` has a small part of the monthly files of September and October 2026, downloaded on 22 December 2026. `months/make.py` cuts it from the originals. The records are copied letter by letter, except for the contact persons of each buyer, which are taken out: they are personal data and no test needs them.
+`months/` has a small part of five monthly files of 2026, downloaded on 22 December 2026. `months/make.py` cuts it from the originals. The records are copied letter by letter, except for the contact persons of each buyer, which are taken out: they are personal data and no test needs them.
 
 | Tender | Why it is here |
 |---|---|
 | 20139733, a padel court in Yebes | It came twice with the same time and different content (E-013) |
 | 19994393, Christmas lights in the ports of Palma and Alcudia | It has two lots, and a company won both. T2.5 compares its values with the ones read by hand |
-| 20593407, fresh fish for a hotel in El Hierro | The same entry is in the files of both months |
+| 20593407, fresh fish for a hotel in El Hierro | The same entry is in the files of two months. It is a contract under a framework agreement that the platform calls open, and its budget is zero |
 | 20305387, 20496667 and 20570866 | Taken off the platform. The last one is in both months |
+
+These ones have a strange value, and T2.8 checks that each one gets its mark and no other:
+
+| Tender | What is strange |
+|---|---|
+| 20877030, a bar in Albatera | The budget is zero |
+| 20836596, a lease | The estimated value is zero, under the budget |
+| 20779925, the electricity of an auditorium | The weights add up to 35 |
+| 18848840, the plenary room of a town hall | The deadline is in the year 2206 |
+| 20897341, a contract under a dynamic system | The budgets of the lots do not add up to the one of the tender |
+| 20934721, chairs | The price is zero |
+| 20877496, nuts | The price is over the budget |
+| 20611690, Christmas events | The price is under the budget of the tender and over the one of its lot |
+| 18570993, an insurance | The price is 0.01 € |
+| 18670405, the bar of a school of engineering | The price is 49,920 €, with bids from 99.80 to 143.88 € and a budget of 0.01 € |
+| 19994393, the Christmas lights | The prices are over the highest bid |
+| 19058758, a service for a hospital in Almería | The lowest bid is over the highest one |
+| 19763494, trucks in Burgos | It was awarded in the year 26 |
+
+And these look strange but are right, so they have no mark:
+
+| Tender | Why it is right |
+|---|---|
+| 20877184, a public service run with a private partner | A contract of 2011 that still has news |
+| 20827688, machining services | A list of suppliers that is open until 2040 |
+| 20050284, the supervision of a construction site | The price is zero because nobody won it |
+
+`months/history.json` is a summary of the 214 months from 2018 to 2026, made by `months/history.py`: how many records each one has and which share of them has each field, each strange value and each unknown code. It also has 13 ways of breaking a real month. There are only numbers, no tender can be told from them.
 
 Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público. The Ministry does not take part in this project or endorse it.

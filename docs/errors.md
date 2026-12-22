@@ -17,8 +17,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
 | [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Open, for phase F4 |
 | [E-013](#e-013-the-time-of-a-record-can-hide-later-content) | 2026-12-22 | The time of a record can hide later content | Cause found. The rule of dates is decided in step 2.3 |
-| [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Solved. The key is kept, on purpose, for one copy |
+| [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Solved. The key was used for one copy and deleted |
 | [E-015](#e-015-a-damaged-file-could-lose-tenders-in-silence) | 2026-12-22 | A damaged file could lose tenders in silence | Solved, no file was affected |
+| [E-016](#e-016-the-number-of-some-companies-was-thrown-away) | 2026-12-22 | The number of some companies was thrown away | Solved, all the months were loaded again |
+| [E-017](#e-017-the-audit-said-that-competition-fell-twice-as-much-as-it-did) | 2026-12-22 | The audit said that competition fell twice as much as it did | Solved, the audit is corrected |
 
 ## E-001. Old document links are refused
 
@@ -117,7 +119,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What happened.** The program that creates the bucket of the originals (D-023) ended by showing its key, and its whole output was copied to the chat of the project. The key was never in the repository, and nothing was uploaded with it.
 - **Why.** The program printed the key together with messages that are normal to share, so copying everything was the natural thing to do.
 - **What it could have caused.** Little: the key can only upload to that bucket, which was empty, and it stops after 7 days. Somebody could have filled it with files that cost money, and the warning of 1 $ would have told.
-- **What was done.** The risk was explained, and Juan decided to keep that key for this one copy, because of how little it can do. It is read only from the environment, and it is deleted when the copy is finished. Running the program again would also delete it.
+- **What was done.** The risk was explained, and Juan decided to keep that key for this one copy, because of how little it can do. It is read only from the environment, and Juan deleted it when the copy was finished. In any case it cannot be used after 29 December 2026.
 - **What changed.** The program waits until the key is saved, clears the screen and ends with a line that is safe to share.
 
 ## E-015. A damaged file could lose tenders in silence
@@ -127,3 +129,19 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** A month with fewer tenders and no warning. The 214 files that we have were checked, and none is affected.
 - **What was done.** The number of files found is compared with the number that the ZIP says it has, every file inside is read, and any failure becomes the same error, which refuses the month.
 - **What changed.** T2.3 damages about 800 bytes, every one of the index among them. The same tests found two smaller defects of the draft: a tender withdrawn by the platform counted twice if two months had it, and files were left open after a failure.
+
+## E-016. The number of some companies was thrown away
+
+- **What happened.** The reader of step 2.1 kept the tax number of a winner only when the platform labelled it as a tax number. Some companies come with the label "others", and their number was lost.
+- **Why.** The rule was made to protect people, and it looked at the label instead of the number itself.
+- **What it could have caused.** 58,097 awards without the number of the company that won, 47,970 of them in the national platform. The history of those companies would have been incomplete, and the price model uses it.
+- **What was done.** The number is kept when it has the form of a company number, whatever its label says. The numbers of people are still thrown away, also with that label. The 214 months were loaded again.
+- **What changed.** T2.6 tries both labels, with a person and with a company.
+
+## E-017. The audit said that competition fell twice as much as it did
+
+- **What happened.** The audit of step 0.3 said that, in open procedures, the results with only one bid grew from 26 % in 2021 to 38 % in 2026, and that the median discount fell from 12 % to 5 %. The right figures are 33 % and 8 %.
+- **Why.** Contracts under a framework agreement had their own procedure code until January 2024. Since February 2024 the platform gives them the code of open procedures, and only another field, `ContractingSystemCode`, tells them apart. The audit did not read that field. Most of them have a single bid and no discount, because the price was fixed in the agreement.
+- **What it could have caused.** A price model that learns from contracts without competition as if they had it, and the belief that the market had changed more than it did.
+- **What was done.** The reader keeps the field. [`audit/frameworks.py`](../audit/frameworks.py) computes the figures again, and it gives the old ones when the contracts are not taken out. Sections 1, 5, 7 and 10 of the [audit](data_audit.md) are corrected. The notebook stays as it was run.
+- **What changed.** T2.5 checks that field with a real contract. Whether the price model learns from these contracts is decided in phase F3 with numbers.

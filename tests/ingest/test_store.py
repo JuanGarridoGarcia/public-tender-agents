@@ -1,5 +1,6 @@
 """What is loaded, what is not, and what survives a failure."""
 
+import re
 import shutil
 import subprocess
 import sys
@@ -210,7 +211,8 @@ def test_the_values_are_the_ones_of_the_record(make_month: MakeMonth, tmp_path: 
     assert ask(
         store,
         "SELECT state, file_number, budget, estimated_value, cpv, duration, duration_unit,"
-        f' buyer_name, buyer_nif, "procedure", deadline_date FROM versions {where}',
+        ' buyer_name, buyer_nif, "procedure", deadline_date, contract_subtype, system,'
+        f" over_threshold, legislation, funding FROM versions {where}",
     ) == [
         (
             "ADJ",
@@ -224,6 +226,11 @@ def test_the_values_are_the_ones_of_the_record(make_month: MakeMonth, tmp_path: 
             "Q0767004E",
             "1",
             "2026-08-10",
+            "2",
+            "0",
+            True,
+            "3",
+            "NO-EU",
         )
     ]
     assert ask(store, f"SELECT lot, budget FROM lots {where} ORDER BY lot") == [
@@ -246,6 +253,9 @@ def test_the_values_are_the_ones_of_the_record(make_month: MakeMonth, tmp_path: 
         ("administrative", "GST260064 Pliego de Condiciones y CC.pdf"),
         ("technical", "GST260064 Pliego de Prescripciones Tecnicas.pdf"),
     ]
+    # Its procedure says "open", but it is a contract under a framework agreement.
+    framework = f'SELECT "procedure", system FROM versions WHERE tender = {FISH}'
+    assert ask(store, framework) == [("1", "3")]
     weights = "SELECT criteria FROM versions WHERE state = 'RES' AND tender = "
     [(criteria,)] = ask(store, f"{weights}{PADEL}")
     assert {c["description"]: c["weight"] for c in criteria} == {
@@ -264,13 +274,20 @@ def test_the_recount_of_a_month_notices_what_is_lost(make_month: MakeMonth, tmp_
         load_month(make_month("202609", {f"cac:{lost}>": f"cac:Other{lost}>"}, "without"), store)
         assert recount(file, store / "202609"), f"nobody noticed that {lost} is missing"
     load_month(make_month("202610"), store)
-    assert recount(file, store / "202610")[0] == "2 entries were lost and 0 appeared"
+    difference = recount(file, store / "202610")[0]
+    assert re.fullmatch(r"2 entries were lost and [1-9]\d* appeared", difference)
 
 
 # T2.6
+@pytest.mark.parametrize("label", ["NIF", "OTROS"])
 @pytest.mark.parametrize("letter", ["", "X"], ids=["DNI", "NIE"])
-def test_nothing_of_a_person_is_kept(letter: str, make_month: MakeMonth, tmp_path: Path) -> None:
-    """The person is made up: the number and the name of a real one cannot be published."""
+def test_nothing_of_a_person_is_kept(
+    letter: str, label: str, make_month: MakeMonth, tmp_path: Path
+) -> None:
+    """The person is made up: the number and the name of a real one cannot be published.
+
+    Many companies come with the label "OTROS" instead of "NIF", and they are kept too.
+    """
     number = f"{letter}1234567" + ("L" if letter else "8Z")
     name = "Persona Inventada Para Este Test"
     store = tmp_path / "store"
@@ -281,6 +298,7 @@ def test_nothing_of_a_person_is_kept(letter: str, make_month: MakeMonth, tmp_pat
         "pistas de pádel": f"pistas ({number})",
         ">Pliego administrativo.pdf<": f">{number} pliego.pdf<",
         ">P1939600A<": f">{number}<",
+        'schemeName="NIF"': f'schemeName="{label}"',
     }
     load_month(make_month("202609", changes), store)
     kept = str(everything(store))

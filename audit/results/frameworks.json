@@ -1,0 +1,452 @@
+{
+ "as in the first audit": [
+  {
+   "year": 2021,
+   "results": 105705,
+   "single_bid": 0.26345016792015513,
+   "median_discount": 0.12068965517241381,
+   "no_discount": 0.1500080649497285
+  },
+  {
+   "year": 2022,
+   "results": 115133,
+   "single_bid": 0.30997194548913,
+   "median_discount": 0.08499999999999996,
+   "no_discount": 0.16124002414324995
+  },
+  {
+   "year": 2023,
+   "results": 112987,
+   "single_bid": 0.32057670351456363,
+   "median_discount": 0.08220469231460631,
+   "no_discount": 0.16969767752269088
+  },
+  {
+   "year": 2024,
+   "results": 140612,
+   "single_bid": 0.35767726335253536,
+   "median_discount": 0.0621350498915767,
+   "no_discount": 0.2594762795016249
+  },
+  {
+   "year": 2025,
+   "results": 148286,
+   "single_bid": 0.37015706453200975,
+   "median_discount": 0.056499055432340684,
+   "no_discount": 0.26152500874431617
+  },
+  {
+   "year": 2026,
+   "results": 125318,
+   "single_bid": 0.38051995722880994,
+   "median_discount": 0.05083148125000003,
+   "no_discount": 0.2635590144763902
+  }
+ ],
+ "own tenders": [
+  {
+   "year": 2021,
+   "results": 105070,
+   "single_bid": 0.26264395165128007,
+   "median_discount": 0.12100000313209552,
+   "no_discount": 0.14852554639397977
+  },
+  {
+   "year": 2022,
+   "results": 114695,
+   "single_bid": 0.3095950128601944,
+   "median_discount": 0.08544303797468344,
+   "no_discount": 0.15951240016813786
+  },
+  {
+   "year": 2023,
+   "results": 111858,
+   "single_bid": 0.31961057769672263,
+   "median_discount": 0.08334729853737977,
+   "no_discount": 0.1646106464262273
+  },
+  {
+   "year": 2024,
+   "results": 119894,
+   "single_bid": 0.31260634571114004,
+   "median_discount": 0.09113690815109665,
+   "no_discount": 0.16681289756525555
+  },
+  {
+   "year": 2025,
+   "results": 123227,
+   "single_bid": 0.3203190936830488,
+   "median_discount": 0.08804846840701097,
+   "no_discount": 0.1530467998075072
+  },
+  {
+   "year": 2026,
+   "results": 103299,
+   "single_bid": 0.32941267582454814,
+   "median_discount": 0.08063011401743791,
+   "no_discount": 0.15916679642220724
+  }
+ ],
+ "own tenders, IT": [
+  {
+   "year": 2021,
+   "results": 5162,
+   "single_bid": 0.4099186361875242,
+   "median_discount": 0.11663714285714288,
+   "no_discount": 0.13288948069241013
+  },
+  {
+   "year": 2022,
+   "results": 5683,
+   "single_bid": 0.4480028154143938,
+   "median_discount": 0.10069013808195348,
+   "no_discount": 0.1392998027613412
+  },
+  {
+   "year": 2023,
+   "results": 5801,
+   "single_bid": 0.435959317359076,
+   "median_discount": 0.10114136940303076,
+   "no_discount": 0.13688485427615862
+  },
+  {
+   "year": 2024,
+   "results": 5385,
+   "single_bid": 0.4346210995542348,
+   "median_discount": 0.10095871559633024,
+   "no_discount": 0.1377575467177767
+  },
+  {
+   "year": 2025,
+   "results": 5787,
+   "single_bid": 0.40902021772939345,
+   "median_discount": 0.11305759052530545,
+   "no_discount": 0.11473214285714285
+  },
+  {
+   "year": 2026,
+   "results": 4875,
+   "single_bid": 0.3801025641025641,
+   "median_discount": 0.12590983606557377,
+   "no_discount": 0.12081589958158996
+  }
+ ],
+ "under a framework agreement": [
+  {
+   "year": 2021,
+   "results": 19014,
+   "single_bid": 0.650731040286105,
+   "median_discount": 0.0,
+   "no_discount": 0.7126203750633553
+  },
+  {
+   "year": 2022,
+   "results": 25623,
+   "single_bid": 0.6227998282792804,
+   "median_discount": 0.0,
+   "no_discount": 0.6533978234582829
+  },
+  {
+   "year": 2023,
+   "results": 32563,
+   "single_bid": 0.5615575960445904,
+   "median_discount": 0.0,
+   "no_discount": 0.6184779147523086
+  },
+  {
+   "year": 2024,
+   "results": 38536,
+   "single_bid": 0.5682478721195765,
+   "median_discount": 0.0,
+   "no_discount": 0.6276378755785675
+  },
+  {
+   "year": 2025,
+   "results": 44363,
+   "single_bid": 0.5701147352523499,
+   "median_discount": 0.0,
+   "no_discount": 0.6630812324929972
+  },
+  {
+   "year": 2026,
+   "results": 39541,
+   "single_bid": 0.5595204977112365,
+   "median_discount": 0.0,
+   "no_discount": 0.6712496042693682
+  }
+ ],
+ "by procedure": [
+  {
+   "procedure": "1",
+   "results": 367303,
+   "single_bid": 0.31134053176949755,
+   "median_discount": 0.07499999999999996,
+   "no_discount": 0.18564777866453844
+  },
+  {
+   "procedure": "10",
+   "results": 19,
+   "single_bid": 0.2631578947368421,
+   "median_discount": 0.09999999999999998,
+   "no_discount": 0.2
+  },
+  {
+   "procedure": "100",
+   "results": 33948,
+   "single_bid": 0.49354895722870273,
+   "median_discount": 0.0,
+   "no_discount": 0.569248202840044
+  },
+  {
+   "procedure": "12",
+   "results": 14,
+   "single_bid": 0.2857142857142857,
+   "median_discount": 0.24617844579469134,
+   "no_discount": 0.0
+  },
+  {
+   "procedure": "13",
+   "results": 1213,
+   "single_bid": 0.37180544105523494,
+   "median_discount": 0.01728398812257137,
+   "no_discount": 0.37089201877934275
+  },
+  {
+   "procedure": "2",
+   "results": 5117,
+   "single_bid": 0.3687707641196013,
+   "median_discount": 0.0,
+   "no_discount": 0.5963945918878317
+  },
+  {
+   "procedure": "3",
+   "results": 84074,
+   "single_bid": 0.8883351373211376,
+   "median_discount": 0.0,
+   "no_discount": 0.7629725020831755
+  },
+  {
+   "procedure": "4",
+   "results": 3724,
+   "single_bid": 0.42346938775510207,
+   "median_discount": 0.008799781342442137,
+   "no_discount": 0.39163916391639164
+  },
+  {
+   "procedure": "5",
+   "results": 41,
+   "single_bid": 0.3170731707317073,
+   "median_discount": 0.03748113782087337,
+   "no_discount": 0.08333333333333333
+  },
+  {
+   "procedure": "8",
+   "results": 262,
+   "single_bid": 0.032,
+   "median_discount": 0.06382978723404253,
+   "no_discount": 0.3389830508474576
+  },
+  {
+   "procedure": "9",
+   "results": 310740,
+   "single_bid": 0.3072640440760002,
+   "median_discount": 0.10009722222222217,
+   "no_discount": 0.13962102326545808
+  },
+  {
+   "procedure": "999",
+   "results": 1043,
+   "single_bid": 0.7430488974113135,
+   "median_discount": 0.0,
+   "no_discount": 0.584
+  }
+ ],
+ "by procedure, IT": [
+  {
+   "procedure": "1",
+   "results": 18351,
+   "single_bid": 0.41182561307901905,
+   "median_discount": 0.10124921428571432,
+   "no_discount": 0.12946322067594435
+  },
+  {
+   "procedure": "10",
+   "results": 1,
+   "single_bid": 1.0,
+   "median_discount": 0.0,
+   "no_discount": 1.0
+  },
+  {
+   "procedure": "100",
+   "results": 1806,
+   "single_bid": 0.7131782945736435,
+   "median_discount": 0.0006349790846255088,
+   "no_discount": 0.4570737605804111
+  },
+  {
+   "procedure": "13",
+   "results": 67,
+   "single_bid": 0.2537313432835821,
+   "median_discount": 0.11647053390500683,
+   "no_discount": 0.09433962264150944
+  },
+  {
+   "procedure": "2",
+   "results": 136,
+   "single_bid": 0.5882352941176471,
+   "median_discount": 0.0,
+   "no_discount": 0.5961538461538461
+  },
+  {
+   "procedure": "3",
+   "results": 9643,
+   "single_bid": 0.9600705247873885,
+   "median_discount": 0.0,
+   "no_discount": 0.6964863357501394
+  },
+  {
+   "procedure": "4",
+   "results": 150,
+   "single_bid": 0.4866666666666667,
+   "median_discount": 0.08340000479478327,
+   "no_discount": 0.304
+  },
+  {
+   "procedure": "5",
+   "results": 1,
+   "single_bid": 1.0,
+   "median_discount": 0.0,
+   "no_discount": 1.0
+  },
+  {
+   "procedure": "8",
+   "results": 35,
+   "single_bid": 0.0,
+   "median_discount": 0.0,
+   "no_discount": 1.0
+  },
+  {
+   "procedure": "9",
+   "results": 14342,
+   "single_bid": 0.4318783991075164,
+   "median_discount": 0.11668336130449825,
+   "no_discount": 0.13109243697478992
+  }
+ ],
+ "under a framework agreement, all years": [
+  {
+   "procedure": "1",
+   "results": 68810,
+   "single_bid": 0.6103473332364482,
+   "median_discount": 0.0,
+   "no_discount": 0.634363196125908
+  },
+  {
+   "procedure": "100",
+   "results": 754,
+   "single_bid": 0.08090185676392574,
+   "median_discount": 0.55,
+   "no_discount": 0.11388888888888889
+  },
+  {
+   "procedure": "12",
+   "results": 23,
+   "single_bid": 0.13043478260869565,
+   "median_discount": 0.3794749403341289,
+   "no_discount": 0.043478260869565216
+  },
+  {
+   "procedure": "13",
+   "results": 1492,
+   "single_bid": 0.6568364611260054,
+   "median_discount": 0.018867924528301883,
+   "no_discount": 0.3973509933774834
+  },
+  {
+   "procedure": "2",
+   "results": 32170,
+   "single_bid": 0.3021448554553932,
+   "median_discount": 0.08339123835486284,
+   "no_discount": 0.17121261912586264
+  },
+  {
+   "procedure": "3",
+   "results": 4575,
+   "single_bid": 0.8904918032786885,
+   "median_discount": 0.0,
+   "no_discount": 0.8600303183425972
+  },
+  {
+   "procedure": "4",
+   "results": 819,
+   "single_bid": 0.9181929181929182,
+   "median_discount": 0.0,
+   "no_discount": 0.9420849420849421
+  },
+  {
+   "procedure": "7",
+   "results": 89809,
+   "single_bid": 0.6408155084679709,
+   "median_discount": 0.0,
+   "no_discount": 0.6872117032025655
+  },
+  {
+   "procedure": "9",
+   "results": 1188,
+   "single_bid": 0.6666666666666666,
+   "median_discount": 0.0,
+   "no_discount": 0.5554502369668246
+  }
+ ],
+ "under a framework agreement, all years, IT": [
+  {
+   "procedure": "1",
+   "results": 1040,
+   "single_bid": 0.6538461538461539,
+   "median_discount": 0.0,
+   "no_discount": 0.55053974484789
+  },
+  {
+   "procedure": "13",
+   "results": 25,
+   "single_bid": 0.56,
+   "median_discount": 0.0,
+   "no_discount": 1.0
+  },
+  {
+   "procedure": "2",
+   "results": 5527,
+   "single_bid": 0.42590917314999094,
+   "median_discount": 0.10283156780308111,
+   "no_discount": 0.10092240911557243
+  },
+  {
+   "procedure": "3",
+   "results": 94,
+   "single_bid": 0.9468085106382979,
+   "median_discount": 0.0,
+   "no_discount": 0.925531914893617
+  },
+  {
+   "procedure": "4",
+   "results": 79,
+   "single_bid": 1.0,
+   "median_discount": 0.0,
+   "no_discount": 1.0
+  },
+  {
+   "procedure": "7",
+   "results": 2949,
+   "single_bid": 0.4581213970837572,
+   "median_discount": 0.011235440300451316,
+   "no_discount": 0.39117538005190955
+  },
+  {
+   "procedure": "9",
+   "results": 3,
+   "single_bid": 0.0,
+   "median_discount": 0.17546651236800237,
+   "no_discount": 0.0
+  }
+ ]
+}

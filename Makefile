@@ -61,10 +61,12 @@ check: lint test test-image coverage secrets scan ## Everything a pull request m
 
 # Which files `make ingest` and `make recount` use: state or regions.
 DATASET ?= state
+# The reason to load a month that the checks refuse (D-024).
+ACCEPT ?=
 MONTH ?= $(error MONTH is missing, such as MONTH=202611)
 
 ingest: ## Download and load months of tenders: make ingest MONTH=202611
-	$(UV) python -m tender_agents.ingest $(MONTH) --dataset $(DATASET)
+	$(UV) python -m tender_agents.ingest $(MONTH) --dataset $(DATASET) --accept "$(ACCEPT)"
 
 recount: ## Compare a loaded month with its original: make recount MONTH=202611
 	$(UV) python -m ci.recount data/originals/$(DATASET)/$(MONTH).zip data/store/$(DATASET)

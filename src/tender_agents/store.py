@@ -10,9 +10,11 @@ from collections import Counter
 from collections.abc import Iterable
 from contextlib import ExitStack
 from pathlib import Path
+from typing import NamedTuple
 
 import duckdb
 
+from tender_agents.checks import check, problems
 from tender_agents.placsp import FileError, Row, read_month
 
 _KEY = "tender BIGINT, updated TIMESTAMPTZ, seen_at TIMESTAMPTZ, content VARCHAR, position INTEGER"
@@ -25,11 +27,13 @@ _SAME = dict.fromkeys(("versions", "lots", "results", "documents", "notices"), _
 }
 TABLES = {
     "versions": f"""{_KEY}, state VARCHAR, file_number VARCHAR, {_PROJECT}, contract_type VARCHAR,
-        estimated_value DOUBLE, duration DOUBLE, duration_unit VARCHAR, start_date VARCHAR,
-        end_date VARCHAR, buyer_name VARCHAR, buyer_dir3 VARCHAR, buyer_nif VARCHAR,
-        buyer_type VARCHAR, "procedure" VARCHAR, urgency VARCHAR, deadline_date VARCHAR,
-        deadline_time VARCHAR, criteria {_CRITERIA}, technical_solvency VARCHAR[],
-        financial_solvency VARCHAR[], appeals DOUBLE, modifications INTEGER, link VARCHAR""",
+        contract_subtype VARCHAR, estimated_value DOUBLE, duration DOUBLE, duration_unit VARCHAR,
+        start_date VARCHAR, end_date VARCHAR, buyer_name VARCHAR, buyer_dir3 VARCHAR,
+        buyer_nif VARCHAR, buyer_type VARCHAR, "procedure" VARCHAR, system VARCHAR,
+        over_threshold BOOLEAN, legislation VARCHAR, funding VARCHAR, urgency VARCHAR,
+        deadline_date VARCHAR, deadline_time VARCHAR, criteria {_CRITERIA},
+        technical_solvency VARCHAR[], financial_solvency VARCHAR[], appeals DOUBLE,
+        modifications INTEGER, link VARCHAR""",
     "lots": f"{_KEY}, lot VARCHAR, {_PROJECT}, criteria {_CRITERIA}",
     "results": f"""{_KEY}, lots VARCHAR[], code VARCHAR, award_date VARCHAR, bids DOUBLE,
         lowest_bid DOUBLE, highest_bid DOUBLE, price DOUBLE,
@@ -70,8 +74,16 @@ def _write_rows(entries: Iterable[dict[str, list[Row]]], folder: Path) -> int:
     return count
 
 
-def write_month(entries: Iterable[dict[str, list[Row]]], folder: Path) -> Counter[str]:
-    """Write one month. Exact copies of an entry are kept once, with the first time it was seen."""
+class Loaded(NamedTuple):
+    rows: Counter[str]
+    notices: list[str]
+
+
+def write_month(entries: Iterable[dict[str, list[Row]]], folder: Path, accept: str = "") -> Loaded:
+    """Write one month. Exact copies of an entry are kept once, with the first time it was seen.
+
+    A month with a fault (D-024) is refused, unless `accept` has the reason to take it.
+    """
     aside, old = folder.with_name(f".loading-{folder.name}"), folder.with_name(f"{folder.name}.old")
     # What a load that was killed left here.
     shutil.rmtree(aside, ignore_errors=True)
@@ -87,31 +99,37 @@ def write_month(entries: Iterable[dict[str, list[Row]]], folder: Path) -> Counte
                 kind = f"format='newline_delimited', columns={_columns(table)}"
                 source = f"read_json('{aside}/{table}.json', {kind})"
                 [(counts[table],)] = db.execute(
-                    f"COPY (SELECT DISTINCT ON ({same}) * FROM {source}"  # noqa: S608
+                    f"COPY (SELECT DISTINCT ON ({same}) * FROM {source}"
                     f" ORDER BY {same}, seen_at)"
                     f" TO '{new}/{table}.parquet' (FORMAT parquet, COMPRESSION zstd)"
                 ).fetchall()
+        faults, notices = check(new, folder.parent, folder.name)
+        if faults and not accept:
+            raise FileError("it looks broken: " + "; ".join(faults))
+        if faults:
+            notices = [f"ACCEPTED, {accept}: {fault}" for fault in faults] + notices
         if folder.exists():
             folder.rename(old)
         new.rename(folder)
         shutil.rmtree(old, ignore_errors=True)
     finally:
         shutil.rmtree(aside, ignore_errors=True)
-    return counts
+    return Loaded(counts, notices)
 
 
-def load_month(file: Path, store: Path) -> Counter[str]:
-    return write_month(read_month(file), store / file.stem)
+def load_month(file: Path, store: Path, accept: str = "") -> Loaded:
+    return write_month(read_month(file), store / file.stem, accept)
 
 
 def connect(store: Path) -> duckdb.DuckDBPyConnection:
-    """A database with one view per table. The same entry in two months counts once."""
+    """A database with one view per table, and `problems`. An entry in two months counts once."""
     _recover(store)
     db = duckdb.connect()
     for table, same in _SAME.items():
         db.execute(
-            f"CREATE VIEW {table} AS"  # noqa: S608
+            f"CREATE VIEW {table} AS"
             f" SELECT * FROM read_parquet('{store}/[0-9]*[0-9]/{table}.parquet')"
             f" QUALIFY row_number() OVER (PARTITION BY {same} ORDER BY seen_at) = 1"
         )
+    db.execute(f"CREATE VIEW problems AS {problems()}")
     return db

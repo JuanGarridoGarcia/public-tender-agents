@@ -10,6 +10,7 @@ entries again, with their old time and the new content (E-013). So each version 
 
 import hashlib
 import json
+import re
 import zipfile
 import zlib
 from collections.abc import Iterator
@@ -23,8 +24,8 @@ from tender_agents.personal_ids import find_personal_ids
 
 Row = dict[str, Any]
 
-# First letters of the tax numbers of organisations. The rest belong to people.
-_ORGANISATION = set("ABCDEFGHJNPQRSUVW")
+# The tax number of an organisation. The ones of people start with a digit, K, L, M, X, Y or Z.
+_ORGANISATION = re.compile(r"[A-HJNP-SUVW]\d{7}[\dA-J]")
 _ZIP_END = 22  # bytes of the last record of a ZIP
 _DOCUMENTS = {
     "LegalDocumentReference": "administrative",
@@ -106,16 +107,15 @@ def winners(result: Element) -> list[Row]:
     """Who won. The number and the name are kept for organisations only, never for people."""
     out: list[Row] = []
     for party in result.iterfind("WinningParty"):
-        ids = {
-            i.get("schemeName"): (i.text or "") for i in party.iterfind("PartyIdentification/ID")
-        }
-        nif = ids.get("NIF", "").strip().upper().replace("-", "").replace(" ", "")
-        company = nif[:1] in _ORGANISATION and len(nif) == 9
+        ids = party.findall("PartyIdentification/ID")
+        # Two thirds of the numbers labelled as "other" are normal ones of companies.
+        numbers = [re.sub(r"[\s.-]", "", i.text or "").upper() for i in ids]
+        nif = next((n for n in numbers if _ORGANISATION.fullmatch(n)), None)
         out.append(
             {
-                "nif": nif if company else None,
-                "name": text(party, "PartyName/Name") if company else None,
-                "scheme": next(iter(ids), None),
+                "nif": nif,
+                "name": text(party, "PartyName/Name") if nif else None,
+                "scheme": ids[0].get("schemeName") if ids else None,
             }
         )
     return out
@@ -148,6 +148,7 @@ def read_entry(entry: Element) -> dict[str, list[Row]]:
         "file_number": text(status, "ContractFolderID"),
         **project(work),
         "contract_type": text(work, "TypeCode"),
+        "contract_subtype": text(work, "SubTypeCode"),
         "estimated_value": number(work, "BudgetAmount/EstimatedOverallContractAmount"),
         "duration": number(work, "PlannedPeriod/DurationMeasure"),
         "duration_unit": length.get("unitCode") if length is not None else None,
@@ -158,6 +159,12 @@ def read_entry(entry: Element) -> dict[str, list[Row]]:
         "buyer_nif": buyer.get("NIF"),
         "buyer_type": text(party, "ContractingPartyTypeCode"),
         "procedure": text(process, "ProcedureCode"),
+        # 3 and 4 are contracts under a framework agreement or a dynamic system, whose own
+        # competition can be none. Since February 2024 the procedure does not tell them apart.
+        "system": text(process, "ContractingSystemCode"),
+        "over_threshold": text(process, "OverThresholdIndicator"),
+        "legislation": text(terms, "ProcurementNationalLegislationCode"),
+        "funding": text(terms, "FundingProgramCode"),
         "urgency": text(process, "UrgencyCode"),
         "deadline_date": text(process, "TenderSubmissionDeadlinePeriod/EndDate"),
         "deadline_time": text(process, "TenderSubmissionDeadlinePeriod/EndTime"),

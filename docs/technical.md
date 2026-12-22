@@ -11,7 +11,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | PDF reader | Gives the text of a document page by page | Provisional, in `src/tender_agents/pdf.py` |
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
-| Data store | Tenders as they were known on each date | The monthly files are loaded (step 2.1). Validation and the rule of dates come next |
+| Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). The rule of dates comes next |
 | Model of competition and price | Estimates a single bid and the winning discount | Planned, phase F3 |
 | Agents | Read the documents and write the report | Planned, phases F4 and F5 |
 | Cloud | Runs the system on AWS without servers | Planned, phase F6 |
@@ -95,16 +95,21 @@ The accounts also keep the provider, the rate and the tokens of each call. They 
 |---|---|
 | `download.py` | Gets the original of a month, one at a time. It gives the file its name only when it is whole, and writes down its SHA-256 |
 | `placsp.py` | Reads the original. A file that is damaged anywhere is refused whole |
+| `checks.py` | Compares the month with the ones around it and refuses it if it looks broken (D-024) |
 | `store.py` | Writes the month in Parquet and opens all the months with DuckDB (D-022) |
-| `ingest.py` | The command that joins the three |
+| `ingest.py` | The command that joins the others |
 
 There are six tables. `versions` has one row for each version of the record of a tender, and `lots`, `results`, `documents` and `notices` hang from it. `deletions` has the tenders that the platform withdrew.
 
 - **Two times.** `updated` is the time that the record says. `seen_at` is the time of the file that brought it, and it is the one that tells what was known on a date (E-013).
 - **Repeated entries.** Exact copies count once. Copies with different content are all kept, so a question about a tender has to choose a version.
 - **Loading again.** A month is prepared aside and then takes the place of the old one, so a program that dies does not leave it halfway.
+- **Broken months.** They are refused with the reason. If the platform has really changed, `make ingest MONTH=202611 ACCEPT="the reason"` loads the month anyway.
+- **Strange values.** They stay as the platform wrote them. The view `problems` has one row for each one, with the tender, the version, the award if there is one, and the name of the problem. Whoever uses the data decides what to leave out.
+- **Framework agreements.** `system` says how a contract is made: 1 sets up a framework agreement, 2 a dynamic system, and 3 and 4 are contracts under one of them. `procedure` does not say it since February 2024 (E-017).
+- **Changing the reader.** `content` is a fingerprint of what was read, so all the months have to be loaded again after a change in the reader. Months read in two ways would look like different copies.
 
-On 22 December 2026 all the months from January 2018 to November 2026 were loaded: 107 files of the national platform and 107 of the regions. It took 33 minutes and the data takes 1.9 GB. `make recount` found nothing missing in any of them.
+On 22 December 2026 all the months from January 2018 to November 2026 were loaded: 107 files of the national platform and 107 of the regions. They were loaded again in step 2.2, with more fields. It took 33 minutes and the data takes 1.9 GB. No month was refused, and counting them again in another way found nothing missing.
 
 | Without repeated entries | National platform | Regions |
 |---|---|---|

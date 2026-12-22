@@ -30,7 +30,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-020](#d-020-at-most-003--per-tender-on-average) | 2026-12-22 | 1.5 | At most 0.03 $ per tender on average | Active |
 | [D-021](#d-021-at-most-25--in-models-for-the-whole-project) | 2026-12-22 | 1.5 | At most 25 $ in models for the whole project | Active |
 | [D-022](#d-022-the-tenders-are-kept-in-parquet-files-read-with-duckdb) | 2026-12-22 | 2.1 | The tenders are kept in Parquet files, read with DuckDB | Active |
-| [D-023](#d-023-the-lasting-copy-of-the-originals-is-in-amazon-s3) | 2026-12-22 | 2.1 | The lasting copy of the originals is in Amazon S3 | Active, not in place yet |
+| [D-023](#d-023-the-lasting-copy-of-the-originals-is-in-amazon-s3) | 2026-12-22 | 2.1 | The lasting copy of the originals is in Amazon S3 | Active |
+| [D-024](#d-024-a-broken-file-does-not-enter-and-a-strange-value-enters-with-a-mark) | 2026-12-22 | 2.2 | A broken file does not enter, and a strange value enters with a mark | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -327,7 +328,7 @@ Conditions:
 
 ## D-023. The lasting copy of the originals is in Amazon S3
 
-2026-12-22 · Step 2.1 · Active, not in place yet
+2026-12-22 · Step 2.1 · Active
 
 - **Decision.** The original monthly files and the documents are copied to a private bucket of Amazon S3, in an AWS account of this project.
 - **Alternatives.** A private repository of GitHub. The computer of Juan.
@@ -337,4 +338,44 @@ Conditions:
 
 - It costs about 0.26 $ a month for 11.5 GB, and up to 0.30 $ with 300 tenders. It is the one accepted exception to having no monthly fee.
 - The bucket is private. Uploads that were cut are deleted after 7 days, an original is never written over, and a budget of 1 $ a month sends a warning.
-- The key that uploads can only do that, and it is deleted when the copy is finished. It is the one of E-014, kept on purpose.
+- The copy was made on 22 December 2026: 291 files, 11.54 GB. Names and sizes are the same as ours, and S3 checked the SHA-256 of each file when it arrived. Bringing a file back has not been tried, because the key cannot read.
+- The key that uploads can only do that. It was the one of E-014, kept on purpose for this copy, and Juan deleted it afterwards. New documents will need another one.
+
+## D-024. A broken file does not enter, and a strange value enters with a mark
+
+2026-12-22 · Step 2.2 · Active
+
+- **Decision.** There are two levels. A month is refused only when it shows that the file or the reader is broken. A strange value in one tender enters as the platform wrote it, and the view `problems` says that it is strange. Each later step decides what to do with it.
+- **Alternatives.** Refuse a month with any strange value. Load everything and only warn.
+- **Why.** Since 2021, 17 % of the awards have some strange value, and every month has prices of zero. Refusing them would leave no month in. Only warning would let a broken file in, and nobody would notice until the figures were wrong. A strange value can also be right: the price of a concession can be above the budget. If the loader corrected it, the mistake would be ours and it could not be seen.
+
+A month is refused when, compared with the median of the 12 closest months that are loaded:
+
+| Sign | Limit | Reason for the limit |
+|---|---|---|
+| A usual field is lost | At least half of the records usually have it, and now less than half of that | No field did this in the 214 months from 2018 to 2026 |
+| A strange value is suddenly everywhere | 25 points more than usual | The largest real jump was 21 points |
+| A code that nobody knows | More than 1 % of the records | Real months have only a handful, always the same two |
+
+- With fewer than 6 months to compare with, only the codes are checked, and it says so.
+- Half of the usual records is only a notice. It really happened: the records fell by 58 % in April 2020, with the lockdown.
+- When the platform really changes, the month is accepted by writing the reason: `make ingest MONTH=202611 ACCEPT="the reason"`. The faults are still printed.
+- The files of a month are a chain of pages. The links are not checked, because 7 of the 214 good months have old links at the end that lead out.
+
+The strange values since 2021 in the national platform, out of 907,764 tenders. One tender can have several:
+
+| Mark | Tenders |
+|---|---|
+| Weights do not add up to 100 | 61,418 |
+| Price outside the bids | 43,187 |
+| Budget is zero | 25,187 |
+| Price is zero | 15,265 |
+| Price over the budget | 14,345 |
+| Price under 1 % of the budget | 13,707 |
+| Lots do not add up to the budget | 7,935 |
+| Estimated value under the budget | 6,887 |
+| Impossible award date | 363 |
+| Lowest bid over the highest | 27 |
+| Impossible deadline | 11 |
+
+A price outside the bids is not always an error. In about half of them, the bids include VAT and the price does not. In others, the bids are prices per unit and the price is a total.
