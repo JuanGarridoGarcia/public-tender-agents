@@ -29,6 +29,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-019](#d-019-at-most-010--per-report) | 2026-12-22 | 1.5 | At most 0.10 $ per report | Active |
 | [D-020](#d-020-at-most-003--per-tender-on-average) | 2026-12-22 | 1.5 | At most 0.03 $ per tender on average | Active |
 | [D-021](#d-021-at-most-25--in-models-for-the-whole-project) | 2026-12-22 | 1.5 | At most 25 $ in models for the whole project | Active |
+| [D-022](#d-022-the-tenders-are-kept-in-parquet-files-read-with-duckdb) | 2026-12-22 | 2.1 | The tenders are kept in Parquet files, read with DuckDB | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -307,3 +308,17 @@ Conditions:
 - Each paid step still needs the permission of Juan.
 - The limit of the key stays at 5 $ and is raised by phases.
 - Juan is told at 50 % and at 80 % of the total, and before a paid step whose maximum does not fit in the balance or in the limit of the key.
+
+## D-022. The tenders are kept in Parquet files, read with DuckDB
+
+2026-12-22 · Step 2.1 · Active
+
+- **Decision.** One folder of Parquet files per month, read with DuckDB. There is no database server.
+- **Alternatives.** Postgres. A single DuckDB file with every month.
+- **Why.** Three real months (138,455 versions) take 32 MB in Parquet, 104 MB in a DuckDB file and 223 MB in Postgres. Postgres finds one company faster (0.3 ms against 5 ms), which nobody notices here, but on AWS its server costs about 12 $ a month even when idle. A DuckDB file cannot be opened by a second program while one writes, and a fault in it affects every month.
+
+Conditions:
+
+- Parquet does not refuse duplicates. The code does it, and a test loads the same month twice.
+- DuckDB adds about 66 MB to the image, which has a limit of 250 MB.
+- The prices come from third-party pages. Step 6.1 confirms them with AWS.

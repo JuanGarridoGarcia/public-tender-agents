@@ -7,6 +7,7 @@ requires-python = ">=3.12,<3.13"
 authors = [{ name = "Juan Garrido García" }]
 dependencies = [
     "awslambdaric>=4.2",
+    "duckdb>=2.0",
     "httpx>=0.29",
     "pypdfium2>=5.16",
 ]
