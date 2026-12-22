@@ -28,6 +28,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-018](#d-018-one-fixed-provider-serves-the-model-with-a-backup) | 2026-12-22 | 1.5 | One fixed provider serves the model, with a backup | Active |
 | [D-019](#d-019-at-most-010--per-report) | 2026-12-22 | 1.5 | At most 0.10 $ per report | Active |
 | [D-020](#d-020-at-most-003--per-tender-on-average) | 2026-12-22 | 1.5 | At most 0.03 $ per tender on average | Active |
+| [D-021](#d-021-at-most-25--in-models-for-the-whole-project) | 2026-12-22 | 1.5 | At most 25 $ in models for the whole project | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -291,3 +292,18 @@ Conditions:
 
 - It is the average over the tenders of the evaluation, and it is the same for the single agent and for the team.
 - The limit of one report is still 0.10 $ (D-019): that one is an emergency brake.
+
+## D-021. At most 25 $ in models for the whole project
+
+2026-12-22 · Step 1.5 · Active
+
+- **Decision.** The whole project spends at most 25 $ in models, without counting AWS.
+- **Alternatives.** 15 $. 40 $.
+- **Why.** About 21 $ are expected: 6 $ for the answer keys (D-010), 3.50 $ for the single agent, 9.50 $ for the team, 0.50 $ for the security tests and 1.50 $ for the cloud and the future tenders. With 15 $ there would be fewer rounds or repetitions, and an improvement would be harder to tell from noise. With 40 $ it would be easy to try things without thinking.
+
+Conditions:
+
+- Only the cost of reading a tender is measured. The rest supposes 0.006 $ per report of the single agent and 0.015 $ per report of the team, and is corrected in phase F4 before the team spends anything.
+- Each paid step still needs the permission of Juan.
+- The limit of the key stays at 5 $ and is raised by phases.
+- Juan is told at 50 % and at 80 % of the total.
