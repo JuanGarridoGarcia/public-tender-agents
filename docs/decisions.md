@@ -1,0 +1,23 @@
+# Decisions
+
+One entry per decision: date, decision, alternatives and reasons. Newest last.
+
+| ID | Date | Decision | Alternatives | Why |
+|---|---|---|---|---|
+| D-001 | 2026-12-22 | Topic: Spanish public tenders | US flood insurance, customs classification, invented insurance claims | A complete business process with real documents and a known outcome |
+| D-002 | 2026-12-22 | The agents run on Qwen4-35B-A3B, paid per use | A subscription account, Claude Haiku through its API, Kaggle, Groq | The cheapest option that is always available. It is an open model |
+| D-003 | 2026-12-22 | The finished system lives on AWS without servers | GitHub Actions, Google Cloud Run | No server fee when idle, and it is a common setup in industry |
+| D-004 | 2026-12-22 | Repository name: `public-tender-agents` | `tender-desk`, `bid-or-not` | Says what it is at first sight |
+| D-005 | 2026-12-22 | User: the person in charge of tenders at a small or medium company. Output: a full report with requirements, eligibility, competition, price range, risks and recommendation | Document analysis only, without a company. Full report plus a draft of the bid | Covers the whole decision. Without a company the decision is lost. A draft bid has no correct answer to compare with, needs company data that is not public, and comes close to legal advice |
+| D-006 | 2026-12-22 | The price model learns from all sectors. The agents read IT tenders only | IT only for both. All sectors for both | Uses all the free data and limits what has to be labelled by hand |
+
+## Conditions attached to decisions
+
+**D-005**
+- Each block of the report is evaluated separately.
+- The recommendation always shows its reasons and is marked as not directly measurable.
+
+**D-006**
+- The general price model is compared with an IT-only model on the same IT tenders, and the better one is kept.
+- A tender is IT when its first CPV code starts with 72 or 48.
+- Minor contracts are out. Tenders with lots are handled separately.
