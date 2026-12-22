@@ -2,7 +2,7 @@
 
 Step 0.2. Version 1, 22 December 2026. Status: draft for review.
 
-This document says what the public tender data contains, when each field becomes known, and which defects must be handled before building anything. Every figure comes from [audit/data_audit.ipynb](../audit/data_audit.ipynb).
+This document says what the public tender data contains, when each field becomes known, and which defects must be handled before building anything. Every figure comes from [audit/data_audit.ipynb](../audit/data_audit.ipynb), except the ones of section 7, which were wrong (E-017) and now come from [audit/frameworks.py](../audit/frameworks.py).
 
 ## 1. What matters most
 
@@ -11,11 +11,12 @@ This document says what the public tender data contains, when each field becomes
 | 1 | The record as first published exists for 95 % or more of new tenders since August 2020, except in September 2026 (88 %), and for almost none before June 2020 | The price model learns from 2021 onwards, always from the first published version |
 | 2 | Everything about the result is empty until the award. 29 of the 34 fields that grow later are never present at publication. The dangerous ones are the few that exist from the start and keep filling in, such as the number of appeals | The reader of tenders returns only an approved list of fields. New fields are out by default |
 | 3 | Until July 2022 the first published record does not say that a tender has lots. Later it does, in about 15 % of tenders | For those months, the lots are copied from a later version. This is safe: in later years the lots never changed after publication |
-| 4 | "Only one bid" depends on the procedure. In IT it is 54 % of all results, but 43 % in open procedures and 96 % in negotiated procedures without publicity, where the buyer chooses whom to invite | The model must know the procedure, and the headline figures are given for open procedures only |
+| 4 | "Only one bid" depends on the procedure. In IT it is 54 % of all results, but 42 % in open procedures and 96 % in negotiated procedures without publicity, where the buyer chooses whom to invite | The model must know the procedure, and the headline figures are given for open procedures only |
 | 5 | The budget in the record matches the document in 20 of 20 tenders read by hand. With lots, the lot budgets can be wrong | The record can be used as the correct answer for the budget, duration and weights. Lot budgets need a check |
 | 6 | Catalonia and the Basque Country are almost missing: 92 % and 93 % of their tenders are in a second dataset | The second dataset is added for the history of companies and buyers only (D-009) |
 | 7 | Before November 2023 the first CPV code of a tender with several codes is not its main code: it matches no better than chance | The IT label is safe from February 2024. Before that, about one in ten IT tenders is uncertain |
-| 8 | In open procedures, one-bid results grew from 26 % in 2021 to 38 % in 2026, and the median discount fell from 12 % to 5 %. In IT both stayed roughly level | The time split matters. A random split would hide this drift |
+| 8 | In open procedures, one-bid results grew from 26 % in 2021 to 33 % in 2026, and the median discount fell from 12 % to 8 %. Most of the change was in 2022. In IT both stayed roughly level (corrected in step 2.2, E-017) | The time split matters. A random split would hide this drift |
+| 9 | Since February 2024, contracts under a framework agreement have the code of open procedures. Two thirds of them have a discount of exactly zero | They are told apart with `ContractingSystemCode` and never mixed with tenders of their own |
 
 ## 2. The source
 
@@ -183,7 +184,8 @@ About one result in ten has no company identifier. Natural persons are among the
 | Price under 1 % of the budget | 10,005 | 1.3 % |
 
 - A price under 1 % of the budget is hard to believe as a discount. The likely reason is a unit price (per hour or per item) next to a total budget. This has not been checked in the documents.
-- In open procedures, 22 % of the discounts are exactly zero, and the share jumped from 17 % in 2023 to 26 % in 2024. Contracts that fix the total and compete on unit prices would look like this. The reason has to be found before training (step 2.2).
+- In open procedures, 22 % of the discounts are exactly zero, and the share jumped from 17 % in 2023 to 26 % in 2024. The reason was found in step 2.2: since February 2024 the contracts under a framework agreement come as open procedures, with a price that was already fixed. Without them the share is stable, between 15 % and 17 % every year.
+- A price of zero is usually not an error either. Of the ones published in October 2026, 68 % set up a framework agreement, which chooses the companies and does not fix a total.
 - Dates also fail: 4,669 awards are dated before the notice, and 1,139 fall outside 2012 to 2026.
 
 ## 6. Lots
@@ -205,12 +207,12 @@ Results awarded from 2021 to 2026. A tender with several lots gives several resu
 
 | Procedure | One bid, all sectors | One bid, IT | Median discount, all | Median discount, IT |
 |---|---|---|---|---|
-| Open | 36 % | 43 % | 4 % | 10 % |
+| Open | 31 % | 41 % | 8 % | 10 % |
 | Simplified open | 31 % | 43 % | 10 % | 12 % |
-| Restricted | 30 % | 43 % | 3 % | 10 % |
-| Based on a framework agreement | 64 % | 46 % | 0 % | 1 % |
+| Restricted | 37 % | 59 % | 0 % | 0 % |
 | Negotiated without publicity | 89 % | 96 % | 0 % | 0 % |
-| All | 42 % | 54 % | 3 % | 4 % |
+
+Contracts under a framework agreement or a dynamic system are not in these tables. They have a single bid in 56 % to 65 % of the cases, depending on the year, and a median discount of zero every year.
 
 Open procedures only (open, simplified and shortened), by year of award:
 
@@ -219,11 +221,11 @@ Open procedures only (open, simplified and shortened), by year of award:
 | 2021 | 26 % | 41 % | 12 % | 12 % |
 | 2022 | 31 % | 45 % | 9 % | 10 % |
 | 2023 | 32 % | 44 % | 8 % | 10 % |
-| 2024 | 36 % | 46 % | 6 % | 10 % |
-| 2025 | 37 % | 42 % | 6 % | 11 % |
-| 2026 | 38 % | 39 % | 5 % | 12 % |
+| 2024 | 31 % | 43 % | 9 % | 10 % |
+| 2025 | 32 % | 41 % | 9 % | 11 % |
+| 2026 | 33 % | 38 % | 8 % | 13 % |
 
-In half of the IT tenders with open procedures the discount is between 1 % and 24 %. That spread is what the price model has to explain. Part of the fall in all sectors comes from the growth of discounts of exactly zero, so it may be a change in how records are filled in and not only in the market.
+In half of the IT tenders with open procedures the discount is between 1 % and 24 %. That spread is what the price model has to explain. The first version of this table said that competition kept falling after 2023. It did not: contracts under a framework agreement had been counted as open tenders (E-017).
 
 A single bid describes a market. It does not mean that anything was done wrong.
 
@@ -291,7 +293,7 @@ The example of [problem.md](problem.md) adds a warning: its record says 3 months
 3. Do not trust the first CPV code before February 2024 in tenders with several codes. Proposal for step 2.3: before that date, a tender counts as IT only when all its codes are IT, or when a later version gives the main code.
 4. Drop a repeated entry only when its content is the same too. Of the 31,228 entries that September 2026 repeats, 14,382 have different content under the same time, so the time of an entry does not prove what was known then (E-013). Corrected in step 2.1.
 5. Compare lists without looking at their order.
-6. Compute discounts without VAT, on tenders without lots. Leave out budgets of zero and prices of zero. Do not trust a discount above 60 % without a second look. Study discounts of exactly zero apart.
+6. Compute discounts without VAT, on tenders without lots. Leave out budgets of zero and prices of zero. Do not trust a discount above 60 % without a second look. Take out the contracts under a framework agreement, which explain most discounts of exactly zero.
 7. Give competition figures by procedure. Never mix negotiated procedures, where only one company may be invited, with open ones.
 8. Read from the document whether a simplified procedure is the shortened one. The record does not say it reliably.
 9. The history of a company or a buyer only counts awards made public before the cut-off date.
