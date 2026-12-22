@@ -306,4 +306,4 @@ Conditions:
 - Only the cost of reading a tender is measured. The rest supposes 0.006 $ per report of the single agent and 0.015 $ per report of the team, and is corrected in phase F4 before the team spends anything.
 - Each paid step still needs the permission of Juan.
 - The limit of the key stays at 5 $ and is raised by phases.
-- Juan is told at 50 % and at 80 % of the total.
+- Juan is told at 50 % and at 80 % of the total, and before a paid step whose maximum does not fit in the balance or in the limit of the key.
