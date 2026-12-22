@@ -12,6 +12,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | E-006 | 2026-12-22 | The secret scanner did not recognise OpenRouter keys | Solved |
 | E-007 | 2026-12-22 | A secret forgotten in the code folder would enter the image | Solved |
 | E-008 | 2026-12-22 | A test could have spent money without anybody writing a key | Solved, nothing was spent |
+| E-009 | 2026-12-22 | The first update proposals of Dependabot could not work | Solved |
 
 ## E-001. Old document links are refused
 
@@ -68,3 +69,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The key is kept out of the machine, and the proxy of its network adds it to every request to that address. That protects the key, but it also means that any program can spend, including a test that calls the model by mistake.
 - **What was done.** While the tests run, calls to OpenRouter are refused before they leave, and the programs that a test starts go around the proxy, so they have no key.
 - **What changed.** T1.9 tries to call the model and has to be refused. CI has no key at all. What does spend will be a separate command with its own limit (step 1.5).
+
+## E-009. The first update proposals of Dependabot could not work
+
+- **What happened.** Minutes after CI reached main, Dependabot proposed Python 3.15 and a newer uv for the image. CI stopped both.
+- **Why.** The project needs Python 3.12, and it accepts one exact version of uv, which is written in two places. Dependabot changes only the one in the `Dockerfile`.
+- **What was done.** Dependabot now proposes only corrections of Python 3.12 and leaves uv alone.
+- **What changed.** A new version of Python or of uv is a change of its own, made in every place at once.
