@@ -18,6 +18,8 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 | D-012 | 2026-12-22 | Reuse `credit-risk-mlops` piece by piece: only what is needed, reviewed and adapted, with its origin written down | Copying the whole setup and deleting what is not needed. Starting from zero | Keeps what already works without inheriting what does not fit. That setup has 12 security exceptions for programs this project does not use, a weekly scan that only reports, and a coverage figure that mixes lines and branches |
 | D-013 | 2026-12-22 | The image is built on the official slim Python image (Debian) | The AWS image for Lambda. Alpine | 147 MB with everything inside, and it runs anywhere. The AWS image is 3.5 times larger and ties the system to one provider. Alpine has no ready-made scikit-learn or LightGBM |
 | D-014 | 2026-12-22 | CI reads a real tender announcement of the official gazette (BOE), saved in the repository | Downloading a tender document in CI. Reading documents only on the development machine | It is real and it may be copied when the source is cited. Downloading would ask for the same document many times (D-008) and depend on a web page. Without a document in CI, a change that breaks the reading would go unnoticed |
+| D-015 | 2026-12-22 | A known vulnerability in someone else's software stops a pull request only when it is serious and already has a fix | Stopping on every serious one. Only warning | On the day it was decided the image had 53 serious ones without a fix and none with one. Stopping on those would block all the work with nothing to do about it, and a warning that asks for nothing stops being read |
+| D-016 | 2026-12-22 | Two minimums of coverage: 90 % of the lines that each pull request adds or changes, and 85 % of the branches of the whole code, over all the tests | One minimum for everything. 100 % | The first makes every change bring its tests and the second protects what exists. Asking for 100 % leads to tests that run lines without checking anything |
 
 ## Conditions attached to decisions
 
@@ -81,3 +83,13 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 **D-014**
 - It is the only PDF of the repository, accepted by its exact fingerprint (T1.3). The source is cited in `tests/fixtures/README.md`.
 - It has 3 pages and is simpler than a tender document. When the reader changes, it is also tried on the documents saved from the audit, which have tables and stamps.
+
+**D-015**
+- Serious means HIGH or CRITICAL in Trivy. It looks at the image and at every locked package, also the development ones.
+- main is scanned every Monday. That run fails when a serious one has a fix, and its report also shows those without one.
+- An exception needs its reason and an expiry date in `.trivyignore.yaml`. There are none today.
+- `pip` was removed from the image: nothing uses it, and it had the only six vulnerabilities with a fix.
+
+**D-016**
+- Branches are counted alone, in `ci/branches.py`. The percentage of coverage.py mixes lines and branches, and `credit-risk-mlops` used that one.
+- The analysis of phase F0 (`audit/` and `evaluation/`) is not part of the system and does not count.

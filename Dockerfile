@@ -35,6 +35,8 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 # ---------------------------------------------------------------- final image
 FROM python-base AS runtime
 LABEL org.opencontainers.image.source="https://github.com/JuanGarridoGarcia/public-tender-agents"
+# pip came with the base image. Nothing here installs packages, and it has known faults.
+RUN python -m pip uninstall --yes --quiet --root-user-action=ignore pip
 RUN groupadd --system --gid 10001 app \
  && useradd --system --uid 10001 --gid app --no-create-home --shell /usr/sbin/nologin app
 ENV PATH="/opt/venv/bin:${PATH}" \

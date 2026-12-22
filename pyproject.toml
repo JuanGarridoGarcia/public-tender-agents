@@ -12,11 +12,13 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "diff-cover>=12",
     "mypy>=2.4",
     "pre-commit>=4.7",
     "pytest>=9.2",
     "pytest-cov>=7.1",
     "ruff>=0.17",
+    "zizmor>=1",
 ]
 
 [tool.uv]
@@ -33,7 +35,7 @@ module-name = "tender_agents"
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-src = ["src", "tests"]
+src = ["src", "tests", "ci"]
 extend-include = ["*.ipynb"]
 
 [tool.ruff.lint]
@@ -64,7 +66,7 @@ select = [
 [tool.mypy]
 python_version = "3.12"
 # audit/ and evaluation/sample_size.py stay out: one-off analysis of phase F0, without types.
-files = ["src", "tests"]
+files = ["src", "tests", "ci"]
 strict = true
 warn_unreachable = true
 
@@ -80,3 +82,12 @@ addopts = ["-ra", "--strict-markers", "--strict-config"]
 markers = ["image: needs Docker and the image of `make build`"]
 xfail_strict = true
 filterwarnings = ["error"]
+
+[tool.coverage.run]
+# The analysis of phase F0 (audit/, evaluation/) is not part of the system.
+source = ["tender_agents", "ci"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+exclude_also = ['if __name__ == "__main__":']
