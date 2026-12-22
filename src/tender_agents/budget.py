@@ -35,8 +35,10 @@ class Budget:
         with self._open() as file:
             calls = _calls(file)
             mine = [call for call in calls.values() if call["report"] == self.report]
-            if len(mine) >= self.report_calls:
-                raise LimitReachedError(f"{self.report}: {len(mine)} calls made, the most allowed")
+            # Refused calls cost nothing and do not count: a busy provider is not a loop.
+            made = sum(call.get("cost") != 0 for call in mine)
+            if made >= self.report_calls:
+                raise LimitReachedError(f"{self.report}: {made} calls made, the most allowed")
             for name, spent, limit in (
                 (self.report, _total(mine), self.report_limit),
                 ("the round", _total(calls.values()), self.round_limit),

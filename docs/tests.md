@@ -4,7 +4,7 @@ Every test of the project, what it protects and its history. T1.4 keeps this pag
 
 ## How a test is added
 
-1. It is reviewed before it is proposed: can it be stronger, and can it get in the way of normal work?
+1. It is reviewed before it is proposed: can it be stronger, and can it get in the way of normal work? When money is at stake, the code is attacked first, and the proposal says what was found (E-010).
 2. Juan approves it before it is written.
 3. It is reviewed again once it is written, and it has to be seen failing: what it protects is broken on purpose.
 4. It gets a row here and a line in the history.
@@ -39,6 +39,13 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 | T1.11 | Each of the two minimums of coverage stops a change by itself (D-016). It runs `make coverage` on a small made-up project: everything tried, half of the branches not tried, and new lines not tried | `tests/repository/test_coverage.py` |
 | T1.12 | A serious vulnerability with a fix stops a change (D-015), tried with a real one of PyYAML 5.3. A written exception lets it pass until its date, and not after | `tests/image/test_scan.py` |
 | T1.13 | The documents do not contradict each other. Every link between them arrives, every decision and every error is in its index, and every number that is mentioned exists, also in the code. Links to other sites are not visited | `tests/repository/test_documents.py` |
+| T1.14 | The limits of money hold (D-019). A loop, many reports at once, a program that dies halfway, accounts left half written and a cost that cannot be believed never pass 0.10 $ per report or the limit of the round. The longest tender of the audit still fits on the worst day, and a report that is stopped does not stop the others | `tests/client/test_limit.py` |
+| T1.15 | A failed call does what was decided (D-018): refused, it waits and then uses the backup; lost, it is asked again once and counts as spent; with an error that waiting does not fix, it stops at once | `tests/client/test_backup.py` |
+| T1.16 | No call leaves without a fixed provider, a maximum price and a maximum length, and no other file can call the model. The model and the provider change only in the configuration, which travels in the image | `tests/client/test_brakes.py`, `tests/image/test_image.py` |
+| T1.17 | A recorded answer is repeated without paying, and a question that changed is never answered with an old one nor paid without asking. The part with real answers arrives with the first measurement | `tests/client/test_recordings.py` |
+| T1.18 | The key is never written: not in the logs, the accounts, the recordings or the messages of any failure | `tests/client/test_key.py` |
+
+T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client/imitation.py`, because the real one cannot be asked to fail. It keeps its own bill, so the client is not judged by its own accounts.
 
 ## History
 
@@ -49,3 +56,4 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 | 2026-12-22 | T1.3 | One exact PDF is accepted, by its fingerprint | T1.5 needs a real document that can be published (D-014) |
 | 2026-12-22 | T1.9 to T1.12 | Written (step 1.3) | First version |
 | 2026-12-22 | T1.13 | Written (step 1.4) | In `credit-risk-mlops`, 7 of 1,061 links between documents lead nowhere |
+| 2026-12-22 | T1.14 to T1.18 | Written (step 1.5) | First version. The review with the tests written broke 29 things on purpose. Three were not noticed at first: the limit of calls, the turns on the accounts and an infinite cost. Those tests were made stronger, and now all 29 are noticed |

@@ -62,6 +62,11 @@ class Answer:
     cost: float
     expected_cost: float
 
+    @property
+    def cut_short(self) -> bool:
+        """The answer reached its maximum length, so something is missing."""
+        return self.finish == "length"
+
 
 @dataclass
 class Model:

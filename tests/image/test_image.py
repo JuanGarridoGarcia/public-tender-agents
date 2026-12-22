@@ -21,6 +21,7 @@ import pytest
 
 from tender_agents.lambda_handler import handler
 from tender_agents.pdf import read_pages
+from tender_agents.settings import read_settings
 from tests.repository.files import ROOT, repository_files
 
 IMAGE = os.environ.get("IMAGE", "tender-agents:local")
@@ -142,6 +143,13 @@ def files_with(image: str, text: bytes) -> list[str]:
                     if text in cast(IO[bytes], layer.extractfile(file)).read()
                 ]
     return found
+
+
+# T1.16
+def test_the_configuration_of_the_model_travels_in_the_image() -> None:
+    code = "from tender_agents.settings import read_settings; print(read_settings())"
+    command = ["run", "--rm", "--network", "none", "--entrypoint", "python", IMAGE, "-c", code]
+    assert docker(*command).strip() == str(read_settings())
 
 
 # T1.7
