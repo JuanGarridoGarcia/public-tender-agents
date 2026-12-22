@@ -58,7 +58,7 @@ Chosen in D-011.
 | **Recall of requirements** | Of the requirements in the key, how many were found? | **Decides** |
 | Precision | Of the requirements given, how many are true? | Minimum 85 % |
 | Correct citations | Does the cited page say it? | Minimum 95 % |
-| Cost per tender | How much does one report cost? | Maximum fixed in step 1.5, with measured data |
+| Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |
 | Recall of requirements that exclude a bidder | How many of the ones that leave a company out were found? | Reported apart |
 | Abstention | When the information is not there, does the system say so? | Reported apart |
 | Stability | Does it give the same answer when repeated? | Reported apart |
