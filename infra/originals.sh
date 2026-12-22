@@ -57,7 +57,11 @@ for old in $(aws iam list-access-keys --user-name "$user" \
   aws iam delete-access-key --user-name "$user" --access-key-id "$old"
 done
 echo
-echo "Done. Copy these two values to the network secret. Do not send them to anybody:"
+echo "Done. Copy these three lines to the environment variables. Do not send them to anybody:"
+echo
 aws iam create-access-key --user-name "$user" \
-  --query 'AccessKey.[AccessKeyId,SecretAccessKey]' --output text | tr '\t' '\n'
-echo "The key stops working on $end. Bucket: $bucket"
+  --query 'AccessKey.[AccessKeyId,SecretAccessKey]' --output text |
+  { read -r id secret; echo "ORIGINALS_KEY_ID=$id"; echo "ORIGINALS_SECRET=$secret"; }
+echo "ORIGINALS_BUCKET=$bucket"
+echo
+echo "The key stops working on $end."
