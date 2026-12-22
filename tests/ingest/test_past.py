@@ -2,8 +2,6 @@
 
 import ast
 import shutil
-import zipfile
-from collections.abc import Iterable, Iterator
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -12,8 +10,7 @@ import duckdb
 import pytest
 
 from tender_agents.past import LOTS_SINCE, open_past, tender_at
-from tender_agents.store import load_month
-from tests.ingest.conftest import MONTHS
+from tests.ingest.conftest import MONTHS, arrival, load_pages
 from tests.repository.files import ROOT
 
 ADOBE = 20417387  # the first version is missing, and one from the past brought the award (E-013)
@@ -33,40 +30,12 @@ PAGES = sorted((MONTHS / "past").glob("*/*.atom"))
 ANSWERS = ("price", "bids", "lowest_bid", "highest_bid", "winners", "award_date", "code")
 
 
-def arrival(page: Path) -> datetime:
-    """When a file was made. It is the only clock that counts (D-025)."""
-    text = page.read_text()
-    written = text[text.index("<updated>") + 9 : text.index("</updated>")]
-    return datetime.fromisoformat(written).astimezone(UTC)
-
-
 MOMENTS = sorted({arrival(page) for page in PAGES})
 
 
-def load(pages: Iterable[Path], store: Path, months: list[str] | None = None) -> Path:
-    pages = list(pages)
-    for month in months or sorted({page.parent.name for page in pages}):
-        file = store.with_name("originals") / f"{month}.zip"
-        file.parent.mkdir(exist_ok=True)
-        with zipfile.ZipFile(file, "w") as z:
-            for page in pages:
-                if page.parent.name == month:
-                    z.write(page, page.name)
-        load_month(file, store)
-    return store
-
-
-@pytest.fixture(autouse=True, scope="module")
-def tiny_months() -> Iterator[None]:
-    """These months have one or two tenders, so comparing them says nothing (T2.7 does it)."""
-    with pytest.MonkeyPatch.context() as patch:
-        patch.setattr("tender_agents.store.check", lambda *_: ([], []))
-        yield
-
-
 @pytest.fixture(scope="module")
-def store(tmp_path_factory: pytest.TempPathFactory) -> Path:
-    return load(PAGES, tmp_path_factory.mktemp("past") / "store")
+def store(tiny_months: None, tmp_path_factory: pytest.TempPathFactory) -> Path:
+    return load_pages(PAGES, tmp_path_factory.mktemp("past") / "store")
 
 
 def ask(store: Path, question: str, *values: object) -> list[tuple[Any, ...]]:
@@ -99,7 +68,7 @@ def test_the_past_is_the_same_with_and_without_the_future(store: Path, tmp_path:
         if then.exists():
             assert known(store, just_before) == known(then, just_before), f"before {moment}"
         now = [p for p in PAGES if arrival(p) <= moment]
-        load(now, then, sorted({p.parent.name for p in now if arrival(p) == moment}))
+        load_pages(now, then, sorted({p.parent.name for p in now if arrival(p) == moment}))
         assert known(store, moment) == known(then, moment), f"at {moment}"
 
 
@@ -235,7 +204,7 @@ def test_lots_are_copied_only_when_the_platform_did_not_give_them(store: Path) -
 # T2.13
 def test_the_order_of_the_load_changes_nothing(store: Path, tmp_path: Path) -> None:
     months = sorted({page.parent.name for page in PAGES}, reverse=True)
-    again = load(PAGES, tmp_path / "store", [*months, months[0], months[-1]])
+    again = load_pages(PAGES, tmp_path / "store", [*months, months[0], months[-1]])
     for table in ("tenders", "awards", "published"):
         question = f"SELECT * FROM {table} ORDER BY ALL"
         assert ask(again, question) == ask(store, question)

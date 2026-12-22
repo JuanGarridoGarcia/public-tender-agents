@@ -151,8 +151,6 @@ def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> l
         " WHERE len(list_filter(winners, lambda w: w.nif = ?)) > 0",
         [nif],
     ).fetchall()
-    if not found:
-        return []
     tenders = ", ".join(str(tender) for (tender,) in found)
     question = _CONTRACTS.format(tenders=tenders, one=_ONE)
     answer = db.execute(question, {"nif": nif, "moment": moment})
