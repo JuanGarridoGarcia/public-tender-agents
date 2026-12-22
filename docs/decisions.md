@@ -15,6 +15,7 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 | D-009 | 2026-12-22 | The dataset of the regions with their own platform is used only for the history of companies and buyers | Not using it. Using it also to train the price model | Without it, more than 90 % of the tenders of Catalonia and the Basque Country are missing and histories are incomplete. It has no award criteria or solvency, so in the price model it would only be a test |
 | D-010 | 2026-12-22 | The agents are examined on 20 development tenders, 20 test tenders and about 200 automatic ones. The answer keys of the test tenders are written by three readers from different companies, and Juan settles the doubts | Every key reviewed by hand (20 to 30 hours). Two readers instead of three. Automatic checks only | Automatic checks cannot see requirements, which are the main thing. A full manual review takes too long. A third reader gives a second chance to catch what the first two missed |
 | D-011 | 2026-12-22 | Two main metrics. Agents: recall of requirements, with minimums of precision (85 %), correct citations (95 %) and a maximum cost. Price model: mean absolute error of the winning discount | Agents only, leaving the price model without a metric. One weighted mark for everything | A missed requirement is the most expensive error, and a weighted mark can hide it. Reading a document and predicting a discount are different jobs |
+| D-012 | 2026-12-22 | Reuse `credit-risk-mlops` piece by piece: only what is needed, reviewed and adapted, with its origin written down | Copying the whole setup and deleting what is not needed. Starting from zero | Keeps what already works without inheriting what does not fit. That setup has 12 security exceptions for programs this project does not use, a weekly scan that only reports, and a coverage figure that mixes lines and branches |
 
 ## Conditions attached to decisions
 
@@ -55,3 +56,16 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 - A tie is won by the simpler and cheaper system. The single agent stays unless the team clearly beats it.
 - The minimums were chosen without data. They are not lowered after seeing results without a new decision.
 - The maximum cost per tender is fixed in step 1.5. The details of the price metric are decided in phase F3.
+
+**D-012**
+- Origin of each piece, all from [credit-risk-mlops](https://github.com/JuanGarridoGarcia/credit-risk-mlops) at commit `b3046ad`:
+
+| Piece | What changed here |
+|---|---|
+| `pyproject.toml`: uv, ruff, mypy and pytest settings | Only the tools this project uses today. The analysis scripts of phase F0 are formatted, but they do not follow every style rule and have no types |
+| `.pre-commit-config.yaml` | Without the notebook cleaner. The secret scanner has one more rule (E-006) |
+| `.gitignore` | Also PDF and ZIP files (D-008) |
+| `Makefile` | Basic commands only |
+
+- Left out: Postgres, Grafana, Prefect, the migrations and the publication of images.
+- Decided in their own phase: MLflow and Terraform.
