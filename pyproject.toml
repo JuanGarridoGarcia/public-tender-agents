@@ -17,7 +17,9 @@ dev = [
     "pre-commit>=4.7",
     "pytest>=9.2",
     "pytest-cov>=7.1",
+    "pyyaml>=6",
     "ruff>=0.17",
+    "types-pyyaml>=6",
     "zizmor>=1",
 ]
 
@@ -57,8 +59,8 @@ select = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
-# assert is the point of a test, and the tests of the hooks run git.
-"tests/**" = ["S101", "S603", "S607"]
+# assert is the point of a test, and some run git and Docker or open addresses written there.
+"tests/**" = ["S101", "S310", "S603", "S607"]
 # One-off analysis of phase F0. Its results are published, so only its layout is touched.
 "audit/**" = ["B905", "C408", "C420", "E501", "E731", "E741", "PTH", "SIM115"]
 "evaluation/sample_size.py" = ["E501", "PTH"]

@@ -11,6 +11,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | E-005 | 2026-12-22 | A parsed month was left half written | Solved |
 | E-006 | 2026-12-22 | The secret scanner did not recognise OpenRouter keys | Solved |
 | E-007 | 2026-12-22 | A secret forgotten in the code folder would enter the image | Solved |
+| E-008 | 2026-12-22 | A test could have spent money without anybody writing a key | Solved, nothing was spent |
 
 ## E-001. Old document links are refused
 
@@ -60,3 +61,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** `.dockerignore`, copied from `credit-risk-mlops`, let the whole `src` folder in.
 - **What was done.** Only Python files and `py.typed` enter now. The same trial no longer finds the made-up file.
 - **What changed.** T1.7 repeats the trial with several kinds of files. A new kind of file that the package needs gets its own line in `.dockerignore`.
+
+## E-008. A test could have spent money without anybody writing a key
+
+- **What happened.** On the development machine, a request to OpenRouter sent without a key got an answer as if it had one. It was a free question about the key. Nothing was spent.
+- **Why.** The key is kept out of the machine, and the proxy of its network adds it to every request to that address. That protects the key, but it also means that any program can spend, including a test that calls the model by mistake.
+- **What was done.** While the tests run, calls to OpenRouter are refused before they leave, and the programs that a test starts go around the proxy, so they have no key.
+- **What changed.** T1.9 tries to call the model and has to be refused. CI has no key at all. What does spend will be a separate command with its own limit (step 1.5).
