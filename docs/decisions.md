@@ -465,6 +465,7 @@ How the contracts are counted (`contracts_at`, in `past.py`):
 - **The date.** The file of the regions never says when a contract was awarded. The first day it was known is used, with a mark (`exact_date`), because the same award can come again more than a year later. About 1,300 awards of the national platform have a year with two digits, such as 0020, and it is read as 2020. With an impossible date, the first day is used too.
 - **Framework agreements are marked and are not work.** Each company in the agreement gets the same maximum. Added up they are 1.4 million million euros, more than twice all the other contracts together. The older records do not say if they are an agreement, and the mark is empty.
 - **Each lot for its winner**, with the codes of that lot and not the ones of the whole tender.
+- **A filler is nobody.** Some buyers write B00000000 or B88888888 when a joint venture has no number yet. Those numbers give no contracts (E-020).
 - **Once.** Some records repeat an award, and others have the vote of the board as well as the award.
 
 What cannot be seen:

@@ -76,6 +76,7 @@ And these look strange but are right, so they have no mark:
 | 15025993, a web system for Andújar | It was awarded in the year 0024 |
 | 13426955 and 19579405 | They were awarded in the years 2029 and 1926 |
 | 9595502, the tax program of Navàs * | It has no date, and it came again two years later |
+| 2016989, docks in the port of Cabo de Cruz *, and 4475989, tunnels in Asturias | The buyer wrote a filler instead of the number of the joint venture: U00000005 and B88888888 |
 | 2354200, support for electronic administration * | The winner was Everis, and it was corrected to its joint venture |
 
 `months/history.json` is a summary of the 214 months from 2018 to 2026, made by `months/history.py`: how many records each one has and which share of them has each field, each strange value and each unknown code. It also has 13 ways of breaking a real month. There are only numbers, no tender can be told from them.

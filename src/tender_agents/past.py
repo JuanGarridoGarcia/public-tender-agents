@@ -13,6 +13,7 @@ moment" is always the same condition:
 - `awards`: who won and for how much, for the history of companies and buyers.
 """
 
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -116,6 +117,9 @@ def tender_at(
     return dict(zip(names, rows[0], strict=True)) if rows else None
 
 
+# Buyers write B00000000 or U88888888 when a winner has no number yet. It is nobody's (E-020).
+_FILLER = re.compile(r".(\d)\1{6}")
+
 # The rows of one company among the awards of its tenders, as they were known at $moment.
 _CONTRACTS = """
     WITH won AS (
@@ -146,6 +150,8 @@ def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> l
     It is only what can be seen: a company can have private contracts, and others won in a joint
     venture, whose members are not published.
     """
+    if _FILLER.match(nif):
+        return []
     found = db.execute(
         "SELECT DISTINCT tender FROM results"
         " WHERE len(list_filter(winners, lambda w: w.nif = ?)) > 0",

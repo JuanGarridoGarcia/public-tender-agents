@@ -41,7 +41,7 @@ def test_no_contract_comes_from_the_future(
     store: Path, companies: list[str], tmp_path: Path
 ) -> None:
     """The files arrive one by one, as they did. All the data must say the same about each day."""
-    assert len(companies) == 14
+    assert len(companies) == 17
     then = tmp_path / "store"
     for moment in MOMENTS:
         just_before = moment - timedelta(microseconds=1)
@@ -97,6 +97,8 @@ def test_each_contract_is_counted_well(store: Path, companies: list[str]) -> Non
         # The records say 2029 and 1926.
         "B61622262": [(date(2023, 12, 13), False, ["79212000"], 21500, False)],
         "A87385092": [(date(2026, 8, 3), False, ["66171000"], 50000, False)],
+        # The record has the award twice: with a filler, and with the number of the joint venture.
+        "U01686161": [(date(2020, 9, 22), True, ["45233000"], 8471400.61, False)],
         ITS_VENTURE: [(date(2019, 4, 5), False, ["72610000"], 168290.79, None)],
     }
     [cabins] = found["B72226020"]
@@ -117,4 +119,14 @@ def test_what_is_not_known_is_not_made_up(store: Path) -> None:
     assert after[EVERIS] == []
     assert [c["price"] for c in after[ITS_VENTURE]] == [168290.79]
     # A company without public contracts has an empty list. It is not an error, and not a "no".
-    assert won(store, ["B00000000"], corrected) == {"B00000000": []}
+    assert won(store, ["B12345674"], corrected) == {"B12345674": []}
+
+
+# T2.21
+@pytest.mark.parametrize("filler", ["U00000005", "B88888888"])
+def test_a_number_that_is_only_filler_is_not_a_company(
+    store: Path, companies: list[str], filler: str
+) -> None:
+    """Many joint ventures share these numbers, and one would get the contracts of the others."""
+    assert filler in companies
+    assert won(store, [filler], MOMENTS[-1]) == {filler: []}
