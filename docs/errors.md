@@ -13,6 +13,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-007](#e-007-a-secret-forgotten-in-the-code-folder-would-enter-the-image) | 2026-12-22 | A secret forgotten in the code folder would enter the image | Solved |
 | [E-008](#e-008-a-test-could-have-spent-money-without-anybody-writing-a-key) | 2026-12-22 | A test could have spent money without anybody writing a key | Solved, nothing was spent |
 | [E-009](#e-009-the-first-update-proposals-of-dependabot-could-not-work) | 2026-12-22 | The first update proposals of Dependabot could not work | Solved |
+| [E-010](#e-010-the-limit-of-a-report-had-two-holes) | 2026-12-22 | The limit of a report had two holes | Solved, nothing was spent |
+| [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
 
 ## E-001. Old document links are refused
 
@@ -76,3 +78,17 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The project needs Python 3.12, and it accepts one exact version of uv, which is written in two places. Dependabot changes only the one in the `Dockerfile`.
 - **What was done.** Dependabot now proposes only corrections of Python 3.12 and leaves uv alone.
 - **What changed.** A new version of Python or of uv is a change of its own, made in every place at once.
+
+## E-010. The limit of a report had two holes
+
+- **What happened.** The first version of the client was attacked before its tests were written, with an imitation of OpenRouter on the same machine. An answer that said it cost 0 $, a negative amount or something that is not a number was believed, and a report in a loop reached 0.35 $ with a limit of 0.10 $. Only the limit of 40 calls stopped it. Also, when the program died while writing its accounts, it could not start again.
+- **Why.** The amount of the invoice was added without looking at it, and the file of accounts was expected to be always complete.
+- **What was done.** An answer without a believable cost counts as the most it could cost, and the report stops. A line of the accounts left half written is removed, which is safe because a call leaves only after its line is complete.
+- **What changed.** The tests of the client include both cases. No real money was involved.
+
+## E-011. A test passed here and failed in CI
+
+- **What happened.** The test that looks for the configuration inside the image failed in CI, with "unable to find image".
+- **Why.** It was missing the mark that says it needs the image, so it ran before the image was built. On the development machine an image from before was there, and it passed.
+- **What was done.** The mark was added.
+- **What changed.** Before a pull request, the tests without Docker are also run with an image name that does not exist, as in CI.

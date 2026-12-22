@@ -25,6 +25,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-015](#d-015-only-serious-vulnerabilities-with-a-fix-stop-a-pull-request) | 2026-12-22 | 1.3 | Only serious vulnerabilities with a fix stop a pull request | Active |
 | [D-016](#d-016-two-minimums-of-coverage) | 2026-12-22 | 1.3 | Two minimums of coverage | Active |
 | [D-017](#d-017-a-short-index-and-one-brief-record-per-decision) | 2026-12-22 | 1.4 | A short index and one brief record per decision | Active |
+| [D-018](#d-018-one-fixed-provider-serves-the-model-with-a-backup) | 2026-12-22 | 1.5 | One fixed provider serves the model, with a backup | Active |
+| [D-019](#d-019-at-most-010--per-report) | 2026-12-22 | 1.5 | At most 0.10 $ per report | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -243,3 +245,35 @@ Conditions:
 - **Decision.** This page has a short index and one brief record per decision: decision, alternatives, why, and conditions only when there are any.
 - **Alternatives.** One table with everything inside. The full record of `credit-risk-mlops`, with five sections every time.
 - **Why.** Each decision is complete in one place and easy to find. In the table the cells were already long, and the conditions were in another section. The full record takes about 12 lines even for a simple decision, and that project reached 286 of them.
+
+## D-018. One fixed provider serves the model, with a backup
+
+2026-12-22 · Step 1.5 · Active
+
+- **Decision.** PrimeIntellect serves Qwen4-35B-A3B, always at the same compression (fp8). Its flexible rate goes first and its normal rate is the backup.
+- **Alternatives.** Venice. Darkbloom. Letting OpenRouter choose in every call.
+- **Why.** An agent sends the document again in every turn, so the price of repeated text matters more than the list price. With the prices of 22 December 2026 and 10 turns over 65,000 tokens, a report costs about 0.006 $ here, 0.016 $ with Venice, which has no cache, and 0.005 $ with Darkbloom, which compresses the model more (int4) and could miss requirements. If the provider changed between calls, two agents could not be compared.
+
+Conditions:
+
+- These figures suppose that 90 % of the repeated text comes from the cache. Step 1.5 measures it.
+- When a call is refused, it is repeated up to 3 times at the flexible rate, after 5, 20 and 60 seconds, and then sent at the normal rate, which costs twice as much. If that fails too, the run stops, keeps what it has, and Juan is told.
+- A call that is cut halfway can be charged in full. It is repeated only once and counts as spent.
+- Moving to another company is done by hand, in the configuration, and never in the middle of an evaluation. Phase F6 decides whether the finished system may do it alone.
+- Every answer keeps which provider and which rate gave it.
+
+## D-019. At most 0.10 $ per report
+
+2026-12-22 · Step 1.5 · Active
+
+- **Decision.** A report stops before it spends more than 0.10 $.
+- **Alternatives.** 0.05 $. 0.25 $.
+- **Why.** The longest of the 21 tenders saved, read in 10 turns without cache and at the normal rate, would cost about 0.073 $, so an honest report always fits. With 0.05 $ it could be cut on a bad day. With 0.25 $, twenty reports in a loop would use up the whole limit of the key, which is 5 $.
+
+Conditions:
+
+- Before each call, the most it can cost is computed. If it does not fit in what is left, the call is not made.
+- A report that is stopped is marked as incomplete, never as finished.
+- A round of many reports shows its expected cost first and needs a total limit of its own.
+- It is an emergency brake. The maximum acceptable cost per tender (D-011) is decided with the measured data.
+- It is reviewed in phase F5, because a team reads more times than one agent.
