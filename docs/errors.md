@@ -23,6 +23,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-017](#e-017-the-audit-said-that-competition-fell-twice-as-much-as-it-did) | 2026-12-22 | The audit said that competition fell twice as much as it did | Solved, the audit is corrected |
 | [E-018](#e-018-a-document-without-text-was-taken-for-a-scan) | 2026-12-22 | A document without text was taken for a scan | Solved |
 | [E-019](#e-019-a-document-full-of-codes-was-taken-for-good) | 2026-12-22 | A document full of codes was taken for good | Solved |
+| [E-020](#e-020-a-made-up-number-had-116-contracts) | 2026-12-22 | A made-up number had 116 contracts | Solved |
 
 ## E-001. Old document links are refused
 
@@ -163,3 +164,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** An agent reading 127 pages without meaning, and paying for them, without any warning in the report.
 - **What was done.** A page is marked when more than 1 % of its characters are control codes. All the pages of that tender have at least 2.6 %, and none of the other 4,101 pages has a single one. The rule of the vowels is gone.
 - **What changed.** T2.14 tries it. It was found because each page is compared with a second reader after each download, so that comparison stays as a step of its own (`audit/documents.py`).
+
+## E-020. A made-up number had 116 contracts
+
+- **What happened.** To see how long it takes to find nothing, all the data was asked about a company that does not exist, B00000000. It had 116 public contracts.
+- **Why.** Some buyers write a filler when the winner has no number yet, almost always a new joint venture, or when several companies share a lot. It has the form of a real number, and with zeros even its control letter is right.
+- **What it could have caused.** The contracts of dozens of companies that have nothing in common, given to one as its own experience. More than 800 awards have a number like this.
+- **What was done.** A number whose seven digits are the same gives no contracts. All the numbers of that kind in the data were looked at, and none is of a real company.
+- **What changed.** T2.21 tries it with two real tenders. In one of them the record has the award twice, with the filler and with the real number, and the real one counts. An empty answer is now also tried with all the data, not only with the small sample of the tests.

@@ -12,7 +12,7 @@ It is the only PDF of the repository (D-014). T1.3 accepts it by its fingerprint
 
 ## Records of tenders
 
-`months/` has a small part of five monthly files of 2026, downloaded on 22 December 2026. `months/make.py` cuts it from the originals. The records are copied letter by letter, except for the contact persons of each buyer, which are taken out: they are personal data and no test needs them.
+`months/` has a small part of some monthly files, downloaded on 22 December 2026. `months/make.py` cuts it from the originals. The records are copied letter by letter, except for the contact persons of each buyer, which are taken out: they are personal data and no test needs them.
 
 | Tender | Why it is here |
 |---|---|
@@ -63,6 +63,21 @@ And these look strange but are right, so they have no mark:
 | 19957503, an old house for the police | The platform took it off after a day |
 | 20697652, cooling for an auditorium | Its budget of 1,211,359 € was corrected to 12,113.59 € before the next file |
 | 19965524, a demolition | It is only announced, not open |
+
+`months/company/` has awards that are easy to count wrong for a company (T2.19 to T2.21). The ones marked with an asterisk come from the file of the regions with their own platform:
+
+| Tender | Why it is here |
+|---|---|
+| 17303985, the head of a project for the port of Barcelona | A contract under a framework agreement, awarded in 2025 and withdrawn in May 2026 |
+| 17494259, loudspeakers and cabins for the beaches | Each lot has its winner and its codes |
+| 5514369, support of software for the INTA | The record repeats the award |
+| 4064941, lighting in Garachico | The record has the award, and also the vote of the board before it, with a price of zero |
+| 14481764, virtual reality for a university * | A framework agreement with three companies, each with the same maximum |
+| 15025993, a web system for Andújar | It was awarded in the year 0024 |
+| 13426955 and 19579405 | They were awarded in the years 2029 and 1926 |
+| 9595502, the tax program of Navàs * | It has no date, and it came again two years later |
+| 2016989, docks in the port of Cabo de Cruz *, and 4475989, tunnels in Asturias | The buyer wrote a filler instead of the number of the joint venture: U00000005 and B88888888 |
+| 2354200, support for electronic administration * | The winner was Everis, and it was corrected to its joint venture |
 
 `months/history.json` is a summary of the 214 months from 2018 to 2026, made by `months/history.py`: how many records each one has and which share of them has each field, each strange value and each unknown code. It also has 13 ways of breaking a real month. There are only numbers, no tender can be told from them.
 

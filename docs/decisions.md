@@ -36,6 +36,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-026](#d-026-only-the-lots-are-completed-with-a-later-version) | 2026-12-22 | 2.3 | Only the lots are completed with a later version | Active |
 | [D-027](#d-027-one-reader-for-every-page-and-a-mark-on-what-it-cannot-read) | 2026-12-22 | 2.4 | One reader for every page, and a mark on what it cannot read | Active |
 | [D-028](#d-028-the-documents-are-drawn-by-kind-of-buyer) | 2026-12-22 | 2.4 | The documents are drawn by kind of buyer | Active |
+| [D-029](#d-029-the-company-is-the-real-one-that-won-with-what-it-had-won-before) | 2026-12-22 | 2.5 | The company is the real one that won, with what it had won before | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -438,3 +439,38 @@ Conditions:
 - The kinds of buyer are town and provincial councils, state bodies, the state, the regions, other public bodies, and the rest. Of 2,000 draws, the one closest to the real shares of procedure and size is kept.
 - With 20 tenders nothing can be said about each kind of buyer.
 - The draw is in [`evaluation/choose.py`](../evaluation/choose.py), with a fixed seed, and its result, with the link and the fingerprint of each document, in [`evaluation/tenders.csv`](../evaluation/tenders.csv).
+
+## D-029. The company is the real one that won, with what it had won before
+
+2026-12-22 · Step 2.5 · Active
+
+- **Decision.** To say if a company meets a requirement, the agents need a company. In the evaluation it is the real one that won each tender, with the public contracts that it had on the day the tender was published. In the interface, a company gives its tax number, the system finds its public contracts, and the company adds what is not public.
+- **Alternatives.** Only public contracts, also in the interface. A profile written by the user, also in the evaluation.
+- **Why.** The tenders usually ask for similar work done in the last three years, and public contracts show part of it. A written profile would have to be made up for the evaluation. Public contracts alone would leave a company with private clients without a way to say so.
+- **What it measures.** A company that won met the requirements. If the system says that it does not, that is a false rejection. It says nothing about false approvals: those need the answers reviewed by a person (D-010).
+
+What is not seen is "information is missing", never "it does not meet it". Two real tenders show why:
+
+| Tender | What it asks for | What the winner had in public contracts |
+|---|---|---|
+| 19429129, a new intranet | Similar work for about 28,900 € in the best of the last three years | About 997,000 € in 2025 |
+| 20697894, selling theatre tickets | The same, for about 41,000 € | 37,500 € in its best year, and it won |
+
+Of the 194 winners with a company number in the tenders of the evaluation, 174 had a public computing contract in the three years before, and 145 had one of the same type, that is, with the same first three digits of the code. This is only a count over all of them: no rule was adjusted with the tenders of the exam.
+
+How the contracts are counted (`contracts_at`, in `past.py`):
+
+- **By number, not by name.** The same company is written in many ways: 29 % of the numbers come with more than one name.
+- **As it was known that day** (D-025). An award that was withdrawn or corrected counts until that day.
+- **The date.** The file of the regions never says when a contract was awarded. The first day it was known is used, with a mark (`exact_date`), because the same award can come again more than a year later. About 1,300 awards of the national platform have a year with two digits, such as 0020, and it is read as 2020. With an impossible date, the first day is used too.
+- **Framework agreements are marked and are not work.** Each company in the agreement gets the same maximum. Added up they are 1.4 million million euros, more than twice all the other contracts together. The older records do not say if they are an agreement, and the mark is empty.
+- **Each lot for its winner**, with the codes of that lot and not the ones of the whole tender.
+- **A filler is nobody.** Some buyers write B00000000 or B88888888 when a joint venture has no number yet. Those numbers give no contracts (E-020).
+- **Once.** Some records repeat an award, and others have the vote of the board as well as the award.
+
+What cannot be seen:
+
+- Private contracts, turnover, certificates and staff.
+- The members of a joint venture. It has its own number, and its contracts are not given to any partner.
+- Foreign companies, whose number is not a Spanish one.
+- Companies whose number the buyer covered with asterisks, as if they were people. In September 2026 they were about 3 % of the winners in the national platform.

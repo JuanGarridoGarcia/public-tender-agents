@@ -1,0 +1,132 @@
+"""What a company had won at each moment, as the public records say it."""
+
+from datetime import UTC, date, datetime, timedelta
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+from tender_agents.past import contracts_at, open_past
+from tests.ingest.conftest import MONTHS, arrival, load_pages
+
+PAGES = sorted((MONTHS / "company").glob("*/*.atom"))
+MOMENTS = sorted({arrival(page) for page in PAGES})
+
+EVERIS, ITS_VENTURE = "B82387770", "U90414087"
+INETUM = "A28855260"
+
+type Contract = dict[str, Any]
+
+
+@pytest.fixture(scope="module")
+def store(tiny_months: None, tmp_path_factory: pytest.TempPathFactory) -> Path:
+    return load_pages(PAGES, tmp_path_factory.mktemp("company") / "store")
+
+
+@pytest.fixture(scope="module")
+def companies(store: Path) -> list[str]:
+    """Every company that ever appears in these records, also the ones that were corrected."""
+    with open_past(store) as db:
+        found = db.execute("SELECT DISTINCT unnest(winners).nif AS nif FROM awards ORDER BY nif")
+        return [nif for (nif,) in found.fetchall()]
+
+
+def won(store: Path, companies: list[str], moment: datetime) -> dict[str, list[Contract]]:
+    with open_past(store) as db:
+        return {nif: contracts_at(db, nif, moment) for nif in companies}
+
+
+# T2.19
+def test_no_contract_comes_from_the_future(
+    store: Path, companies: list[str], tmp_path: Path
+) -> None:
+    """The files arrive one by one, as they did. All the data must say the same about each day."""
+    assert len(companies) == 17
+    then = tmp_path / "store"
+    for moment in MOMENTS:
+        just_before = moment - timedelta(microseconds=1)
+        if then.exists():
+            before = won(then, companies, just_before)
+            assert won(store, companies, just_before) == before, f"before {moment}"
+        now = [p for p in PAGES if arrival(p) <= moment]
+        load_pages(now, then, sorted({p.parent.name for p in now if arrival(p) == moment}))
+        assert won(store, companies, moment) == won(then, companies, moment), f"at {moment}"
+
+
+# T2.19
+def test_an_award_counts_until_the_day_it_is_withdrawn(store: Path) -> None:
+    awarded = datetime(2025, 5, 19, 16, 24, 26, 24000, UTC)
+    withdrawn = datetime(2026, 5, 6, 18, 16, 45, 251000, UTC)
+    second = timedelta(seconds=1)
+    counted = {
+        moment: [
+            (c["awarded"], c["exact_date"], c["price"], c["framework"])
+            for c in won(store, [INETUM], moment)[INETUM]
+        ]
+        for moment in (awarded - second, awarded, withdrawn - second, withdrawn)
+    }
+    # It was done under a framework agreement, so it is work, and not the agreement itself.
+    contract = (date(2025, 5, 19), True, 46080, False)
+    assert list(counted.values()) == [[], [contract], [contract], []]
+
+
+# T2.20
+def test_each_contract_is_counted_well(store: Path, companies: list[str]) -> None:
+    """The values were read by hand in the original records."""
+    found = won(store, companies, MOMENTS[-1])
+    counted = {
+        nif: [(c["awarded"], c["exact_date"], c["cpv"], c["price"], c["framework"]) for c in rows]
+        for nif, rows in found.items()
+        if rows
+    }
+    framework = [(date(2024, 5, 18), False, ["72200000"], 121100, True)]
+    assert counted == {
+        # Loudspeakers for the beaches, and cabins for the lifeguards: a lot for each company.
+        "B30665400": [(date(2025, 9, 18), True, ["48952000", "51100000"], 58815.19, False)],
+        "B72226020": [(date(2025, 9, 18), True, ["44211100", "39100000"], 66750, False)],
+        # The record repeats the award. It does not say if it belongs to a framework agreement.
+        "A08480519": [(date(2020, 2, 18), True, ["72000000"], 79541, None)],
+        # The record also has the vote of the board, before the award, with a price of zero.
+        "A35038900": [(date(2019, 10, 21), True, ["45316100"], 62851.11, None)],
+        # A framework agreement gives each of the three the same maximum, and it is not work.
+        **dict.fromkeys(("B95745592", "B99418956", "B67220160"), framework),
+        # The record says the year 0024.
+        "A50878842": [(date(2024, 7, 17), True, ["72267000"], 42890.05, False)],
+        # It has no date. It was known in 2022, and it came again two years later.
+        "B59383596": [(date(2022, 3, 26), False, ["72267000"], 2900, False)],
+        # The records say 2029 and 1926.
+        "B61622262": [(date(2023, 12, 13), False, ["79212000"], 21500, False)],
+        "A87385092": [(date(2026, 8, 3), False, ["66171000"], 50000, False)],
+        # The record has the award twice: with a filler, and with the number of the joint venture.
+        "U01686161": [(date(2020, 9, 22), True, ["45233000"], 8471400.61, False)],
+        ITS_VENTURE: [(date(2019, 4, 5), False, ["72610000"], 168290.79, None)],
+    }
+    [cabins] = found["B72226020"]
+    assert cabins["lots"] == [
+        "Suministro e instalación de tres módulos prefabricados para socorrismo"
+    ]
+    assert cabins["buyer_name"] == "Junta de Gobierno del Ayuntamiento de San Pedro del Pinatar"
+
+
+# T2.21
+def test_what_is_not_known_is_not_made_up(store: Path) -> None:
+    corrected = datetime(2019, 4, 5, 1, 8, 20, 942000, UTC)
+    before = won(store, [EVERIS, ITS_VENTURE], corrected - timedelta(seconds=1))
+    after = won(store, [EVERIS, ITS_VENTURE], corrected)
+    # The buyer wrote the name of one of the partners, and then the one of the joint venture.
+    assert [c["price"] for c in before[EVERIS]] == [168290.79]
+    assert before[ITS_VENTURE] == []
+    assert after[EVERIS] == []
+    assert [c["price"] for c in after[ITS_VENTURE]] == [168290.79]
+    # A company without public contracts has an empty list. It is not an error, and not a "no".
+    assert won(store, ["B12345674"], corrected) == {"B12345674": []}
+
+
+# T2.21
+@pytest.mark.parametrize("filler", ["U00000005", "B88888888"])
+def test_a_number_that_is_only_filler_is_not_a_company(
+    store: Path, companies: list[str], filler: str
+) -> None:
+    """Many joint ventures share these numbers, and one would get the contracts of the others."""
+    assert filler in companies
+    assert won(store, [filler], MOMENTS[-1]) == {filler: []}

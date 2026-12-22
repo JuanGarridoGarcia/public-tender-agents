@@ -13,6 +13,7 @@ moment" is always the same condition:
 - `awards`: who won and for how much, for the history of companies and buyers.
 """
 
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -32,7 +33,7 @@ LOT = "lot title cpv budget region criteria"
 DOCUMENT = "kind name address hash"
 AWARD = "position lots code award_date bids lowest_bid highest_bid price winners"
 # What the history needs to know about the tender of each award.
-ABOUT = "cpv budget region buyer_dir3 buyer_nif procedure system"
+ABOUT = "title cpv budget region buyer_name buyer_dir3 buyer_nif procedure system"
 # Before this day the first version did not say that a tender had lots (D-026).
 LOTS_SINCE = "2022-08-01"
 
@@ -114,3 +115,50 @@ def tender_at(
     names = [column[0] for column in answer.description]
     rows = answer.fetchall()
     return dict(zip(names, rows[0], strict=True)) if rows else None
+
+
+# Buyers write B00000000 or U88888888 when a winner has no number yet. It is nobody's (E-020).
+_FILLER = re.compile(r".(\d)\1{6}")
+
+# The rows of one company among the awards of its tenders, as they were known at $moment.
+_CONTRACTS = """
+    WITH won AS (
+        SELECT *, min(known_from) OVER (PARTITION BY tender, lots)::DATE AS first_day,
+            -- Some buyers write the year with two digits, and 2020 arrives as the year 20.
+            try_cast(regexp_replace(award_date, '^00', '20') AS DATE) AS written
+        FROM awards WHERE tender IN ({tenders}) AND known_from <= $moment AND code IN ('8', '9')
+            AND len(list_filter(winners, lambda w: w.nif = $nif)) > 0
+    ), own AS (
+        SELECT won.*, coalesce(written BETWEEN DATE '2000-01-01' AND first_day + 1, false)
+                AS exact_date,
+            list_filter(l.lots, lambda x: list_contains(won.lots, x.lot)) AS parts
+        FROM won LEFT JOIN (
+            SELECT tender, known_from, lots FROM (FROM timeline WHERE tender IN ({tenders}))
+            JOIN (FROM own_lots WHERE tender IN ({tenders})) USING ({one})
+        ) l USING (tender, known_from) WHERE $moment < won.known_until
+    )
+    SELECT DISTINCT if(exact_date, written, first_day) AS awarded, exact_date, tender, title,
+        list_transform(coalesce(parts, []), lambda x: x.title) AS lots,
+        coalesce(nullif(flatten(list_transform(parts, lambda x: x.cpv)), []), cpv) AS cpv,
+        buyer_name, price, system IN ('1', '2') AS framework
+    FROM own ORDER BY ALL DESC"""
+
+
+def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> list[dict[str, Any]]:
+    """The public contracts that a company had won, as they were known at a moment.
+
+    It is only what can be seen: a company can have private contracts, and others won in a joint
+    venture, whose members are not published.
+    """
+    if _FILLER.match(nif):
+        return []
+    found = db.execute(
+        "SELECT DISTINCT tender FROM results"
+        " WHERE len(list_filter(winners, lambda w: w.nif = ?)) > 0",
+        [nif],
+    ).fetchall()
+    tenders = ", ".join(str(tender) for (tender,) in found)
+    question = _CONTRACTS.format(tenders=tenders, one=_ONE)
+    answer = db.execute(question, {"nif": nif, "moment": moment})
+    names = [column[0] for column in answer.description]
+    return [dict(zip(names, row, strict=True)) for row in answer.fetchall()]

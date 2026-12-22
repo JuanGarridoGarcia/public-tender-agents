@@ -1,6 +1,6 @@
 """Cuts the excerpt of real monthly files that the tests use.
 
-Usage: python tests/fixtures/months/make.py FOLDER_WITH_THE_ORIGINALS
+Usage: python tests/fixtures/months/make.py ORIGINALS ORIGINALS_OF_THE_REGIONS
 
 The records are copied letter by letter, except for the contact persons, which are taken out.
 """
@@ -64,6 +64,28 @@ PAST = [
     ("202610", f"{NAME}_20261016_201839_1.atom", ["20697652"]),
     ("202610", f"{NAME}_20261016_201839_5.atom", ["20697652"]),
 ]
+# Awards that are easy to count wrong for a company. They are in the folder `company`.
+REGIONS = "PlataformasAgregadasSinMenores"
+COMPANY = [
+    ("201812", f"{REGIONS}_20181218_031330_1.atom", ["2354200"]),
+    ("201901", f"{REGIONS}_20190108_030708.atom", ["2016989"]),
+    ("201904", f"{REGIONS}_20190405_030820.atom", ["2354200"]),
+    ("201910", f"{NAME}_20200704_214144_7.atom", ["4064941"]),
+    ("202003", f"{NAME}_20200721_225545_1.atom", ["5514369"]),
+    ("202203", f"{REGIONS}_20220326_030804.atom", ["9595502"]),
+    ("202312", f"{NAME}_20231213_185411_6.atom", ["13426955"]),
+    ("202401", f"{REGIONS}_20240124_040040.atom", ["9595502"]),
+    ("202405", f"{REGIONS}_20240518_040044.atom", ["14481764"]),
+    ("202407", f"{NAME}_20240704_180513_2.atom", ["4475989"]),
+    ("202408", f"{REGIONS}_20240807_040012.atom", ["14481764"]),
+    ("202408", f"{NAME}_20240829_175326.atom", ["15025993"]),
+    ("202505", f"{NAME}_20250519_182426_3.atom", ["17303985"]),
+    ("202509", f"{NAME}_20250922_182547.atom", ["17494259"]),
+    ("202510", f"{NAME}_20251024_184707_20.atom", ["17494259"]),
+    ("202604", f"{NAME}_20260420_201724_4.atom", ["17303985"]),
+    ("202605", f"{NAME}_20260506_201645.atom", ["17303985"]),
+    ("202608", f"{NAME}_20260803_215634_13.atom", ["19579405"]),
+]
 ENTRY = re.compile(r"[ \t]*<entry>.*?</entry>\n?", re.DOTALL)
 CONTACT = re.compile(r"[ \t]*<cac:Contact>.*?</cac:Contact>\n?", re.DOTALL)
 GONE = re.compile(r"[ \t]*<at:deleted-entry\b.*?</at:deleted-entry>\n?", re.DOTALL)
@@ -79,10 +101,12 @@ def cut(page: str, tenders: list[str]) -> str:
     return start + CONTACT.sub("", "".join(kept)) + "</feed>\n"
 
 
-def main(source: Path) -> None:
+def main(national: Path, regions: Path) -> None:
     here = Path(__file__).parent
     past = [(f"past/{month}", name, tenders) for month, name, tenders in PAST]
-    for folder, name, tenders in TAKEN + past:
+    company = [(f"company/{month}", name, tenders) for month, name, tenders in COMPANY]
+    for folder, name, tenders in TAKEN + past + company:
+        source = regions if name.startswith(REGIONS) else national
         with zipfile.ZipFile(source / f"{Path(folder).name}.zip") as z:
             page = z.read(name).decode()
         (here / folder).mkdir(parents=True, exist_ok=True)
@@ -90,4 +114,4 @@ def main(source: Path) -> None:
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), Path(sys.argv[2]))
