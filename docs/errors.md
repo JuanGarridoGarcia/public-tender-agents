@@ -4,15 +4,15 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 
 | ID | Date | What failed | Status |
 |---|---|---|---|
-| E-001 | 2026-12-22 | Links to documents published before September 2024 are refused | Not solvable from here. Scope changed |
-| E-002 | 2026-12-22 | Large downloads are cut by the server | Solved |
-| E-003 | 2026-12-22 | The web page of a tender is refused to programs | Not solvable from here. Method changed |
-| E-004 | 2026-12-22 | The download queue would have waited forever | Solved |
-| E-005 | 2026-12-22 | A parsed month was left half written | Solved |
-| E-006 | 2026-12-22 | The secret scanner did not recognise OpenRouter keys | Solved |
-| E-007 | 2026-12-22 | A secret forgotten in the code folder would enter the image | Solved |
-| E-008 | 2026-12-22 | A test could have spent money without anybody writing a key | Solved, nothing was spent |
-| E-009 | 2026-12-22 | The first update proposals of Dependabot could not work | Solved |
+| [E-001](#e-001-old-document-links-are-refused) | 2026-12-22 | Links to documents published before September 2024 are refused | Not solvable from here. Scope changed |
+| [E-002](#e-002-large-downloads-are-cut) | 2026-12-22 | Large downloads are cut by the server | Solved |
+| [E-003](#e-003-the-web-page-of-a-tender-is-refused-to-programs) | 2026-12-22 | The web page of a tender is refused to programs | Not solvable from here. Method changed |
+| [E-004](#e-004-the-download-queue-would-have-waited-forever) | 2026-12-22 | The download queue would have waited forever | Solved |
+| [E-005](#e-005-a-parsed-month-was-left-half-written) | 2026-12-22 | A parsed month was left half written | Solved |
+| [E-006](#e-006-the-secret-scanner-did-not-recognise-openrouter-keys) | 2026-12-22 | The secret scanner did not recognise OpenRouter keys | Solved |
+| [E-007](#e-007-a-secret-forgotten-in-the-code-folder-would-enter-the-image) | 2026-12-22 | A secret forgotten in the code folder would enter the image | Solved |
+| [E-008](#e-008-a-test-could-have-spent-money-without-anybody-writing-a-key) | 2026-12-22 | A test could have spent money without anybody writing a key | Solved, nothing was spent |
+| [E-009](#e-009-the-first-update-proposals-of-dependabot-could-not-work) | 2026-12-22 | The first update proposals of Dependabot could not work | Solved |
 
 ## E-001. Old document links are refused
 
