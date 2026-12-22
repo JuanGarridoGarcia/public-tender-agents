@@ -57,11 +57,14 @@ for old in $(aws iam list-access-keys --user-name "$user" \
   aws iam delete-access-key --user-name "$user" --access-key-id "$old"
 done
 echo
-echo "Done. Copy these three lines to the environment variables. Do not send them to anybody:"
+echo "Done. Copy these three lines to the environment variables, and nowhere else:"
 echo
 aws iam create-access-key --user-name "$user" \
   --query 'AccessKey.[AccessKeyId,SecretAccessKey]' --output text |
   { read -r id secret; echo "ORIGINALS_KEY_ID=$id"; echo "ORIGINALS_SECRET=$secret"; }
 echo "ORIGINALS_BUCKET=$bucket"
 echo
-echo "The key stops working on $end."
+# The key does not stay on the screen, where it could be copied with the rest (E-014).
+read -r -p "Press Enter when they are saved. The screen will be cleared. " _ || true
+clear 2> /dev/null || true
+echo "Ready. The key stops working on $end. It is safe to share this line."

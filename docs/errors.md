@@ -17,6 +17,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
 | [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Open, for phase F4 |
 | [E-013](#e-013-the-time-of-a-record-can-hide-later-content) | 2026-12-22 | The time of a record can hide later content | Cause found. The rule of dates is decided in step 2.3 |
+| [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Replacement asked for, the key was not used |
 
 ## E-001. Old document links are refused
 
@@ -109,3 +110,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it would have caused.** Asking what was known on 10 September 2026 by the time of the entries shows 21,170 tenders with a result. By the time of the files that brought them, there are 14,901. The rest is the answer, seen too early.
 - **What was done.** Every version carries two times: its own, and the time of the Atom file that brought it (`seen_at`). Copies with different content are both kept. The figures of the audit do not change, because it had kept the older copy in the 31,228 cases.
 - **What changed.** What was known on a date is read with `seen_at`. Step 2.3 fixes the exact rule and its test.
+
+## E-014. A key was pasted in the chat
+
+- **What happened.** The program that creates the bucket of the originals (D-023) ended by showing its key, and its whole output was copied to the chat of the project. The key was never in the repository, and nothing was uploaded with it.
+- **Why.** The program printed the key together with messages that are normal to share, so copying everything was the natural thing to do.
+- **What it could have caused.** Little: the key can only upload to that bucket, which was empty, and it stops after 7 days. Somebody could have filled it with files that cost money, and the warning of 1 $ would have told.
+- **What was done.** The key was not used, and a new one was asked for. Running the program again deletes the old key before it makes another.
+- **What changed.** The program waits until the key is saved, clears the screen and ends with a line that is safe to share.
