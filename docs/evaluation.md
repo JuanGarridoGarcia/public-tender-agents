@@ -58,7 +58,7 @@ Chosen in D-011.
 | **Recall of requirements** | Of the requirements in the key, how many were found? | **Decides** |
 | Precision | Of the requirements given, how many are true? | Minimum 85 % |
 | Correct citations | Does the cited page say it? | Minimum 95 % |
-| Cost per tender | How much does one report cost? | Maximum fixed in step 1.5, with measured data |
+| Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |
 | Recall of requirements that exclude a bidder | How many of the ones that leave a company out were found? | Reported apart |
 | Abstention | When the information is not there, does the system say so? | Reported apart |
 | Stability | Does it give the same answer when repeated? | Reported apart |
@@ -126,7 +126,9 @@ During development this rule is applied on the development set. Repeated compari
 | The same, if the agents read the documents five times | 5 times as much | 2.13 $ |
 | One automatic round | 200 tenders, 1 run, 2 systems, one read | 1.42 $ |
 
-Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $ per million input tokens and 0.15 $ per million output tokens for Qwen4-35B-A3B. The calculation takes 65,000 input tokens per tender, as measured in the documents of the audit, and assumes 15,000 output tokens. The real figure is measured in step 1.5, and Juan approves the budget with it. No round starts without a spending limit.
+Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $ per million input tokens and 0.15 $ per million output tokens for Qwen4-35B-A3B. The calculation takes 65,000 input tokens per tender, as measured in the documents of the audit, and assumes 15,000 output tokens. No round starts without a spending limit.
+
+**Measured in step 1.5**, on 22 December 2026, with 5 tenders of 56 to 137 pages and the provider of D-018: reading a whole tender in one call costs 0.0036 $ on average, between 0.0022 $ and 0.0045 $, with 72,000 input tokens and 7,700 output tokens. When an agent sends the same text again, between 97 % and 99 % of it comes from the cache. The data is in [`evaluation/results/cost.json`](../evaluation/results/cost.json), and the program is [`evaluation/measure_cost.py`](../evaluation/measure_cost.py). An agent that asked for pages did not read them all (E-012), so its cost is not comparable.
 
 ## 11. What this protocol cannot answer
 

@@ -27,6 +27,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-017](#d-017-a-short-index-and-one-brief-record-per-decision) | 2026-12-22 | 1.4 | A short index and one brief record per decision | Active |
 | [D-018](#d-018-one-fixed-provider-serves-the-model-with-a-backup) | 2026-12-22 | 1.5 | One fixed provider serves the model, with a backup | Active |
 | [D-019](#d-019-at-most-010--per-report) | 2026-12-22 | 1.5 | At most 0.10 $ per report | Active |
+| [D-020](#d-020-at-most-003--per-tender-on-average) | 2026-12-22 | 1.5 | At most 0.03 $ per tender on average | Active |
+| [D-021](#d-021-at-most-25--in-models-for-the-whole-project) | 2026-12-22 | 1.5 | At most 25 $ in models for the whole project | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -277,3 +279,31 @@ Conditions:
 - A round of many reports shows its expected cost first and needs a total limit of its own.
 - It is an emergency brake. The maximum acceptable cost per tender (D-011) is decided with the measured data.
 - It is reviewed in phase F5, because a team reads more times than one agent.
+
+## D-020. At most 0.03 $ per tender on average
+
+2026-12-22 · Step 1.5 · Active
+
+- **Decision.** A system that costs more than 0.03 $ per tender on average is not accepted, even if it finds more requirements. It is the maximum cost that D-011 left open.
+- **Alternatives.** 0.01 $. 0.10 $.
+- **Why.** Reading a whole tender in one call costs 0.0036 $ on average, measured with 5 tenders. With 0.03 $ a team of five agents that read everything and a reviewer fits. With 0.01 $ a team of four would be out before trying. With 0.10 $ one round of 120 reports could cost 12 $, and a team could win only by spending more.
+
+Conditions:
+
+- It is the average over the tenders of the evaluation, and it is the same for the single agent and for the team.
+- The limit of one report is still 0.10 $ (D-019): that one is an emergency brake.
+
+## D-021. At most 25 $ in models for the whole project
+
+2026-12-22 · Step 1.5 · Active
+
+- **Decision.** The whole project spends at most 25 $ in models, without counting AWS.
+- **Alternatives.** 15 $. 40 $.
+- **Why.** About 21 $ are expected: 6 $ for the answer keys (D-010), 3.50 $ for the single agent, 9.50 $ for the team, 0.50 $ for the security tests and 1.50 $ for the cloud and the future tenders. With 15 $ there would be fewer rounds or repetitions, and an improvement would be harder to tell from noise. With 40 $ it would be easy to try things without thinking.
+
+Conditions:
+
+- Only the cost of reading a tender is measured. The rest supposes 0.006 $ per report of the single agent and 0.015 $ per report of the team, and is corrected in phase F4 before the team spends anything.
+- Each paid step still needs the permission of Juan.
+- The limit of the key stays at 5 $ and is raised by phases.
+- Juan is told at 50 % and at 80 % of the total, and before a paid step whose maximum does not fit in the balance or in the limit of the key.

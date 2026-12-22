@@ -15,6 +15,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-009](#e-009-the-first-update-proposals-of-dependabot-could-not-work) | 2026-12-22 | The first update proposals of Dependabot could not work | Solved |
 | [E-010](#e-010-the-limit-of-a-report-had-two-holes) | 2026-12-22 | The limit of a report had two holes | Solved, nothing was spent |
 | [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
+| [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Open, for phase F4 |
 
 ## E-001. Old document links are refused
 
@@ -92,3 +93,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** It was missing the mark that says it needs the image, so it ran before the image was built. On the development machine an image from before was there, and it passed.
 - **What was done.** The mark was added.
 - **What changed.** Before a pull request, the tests without Docker are also run with an image name that does not exist, as in CI.
+
+## E-012. An agent can answer without reading the documents
+
+- **What happened.** In the measurement of step 1.5, an agent had to read five tenders with a tool that gives pages. In one of them it did not open any document, and said that it was missing their names, which it had. In the other four it read between 54 % and 93 % of the pages.
+- **Why.** The model decides alone which pages to ask for, and nothing checks it.
+- **What was done.** Nothing yet: that step measured the cost, not the quality. The cost of these readings is not used as a saving, because they read less.
+- **What changed.** Phase F4 has to check with code which pages were read, because a requirement on a page that nobody read is lost without a trace.

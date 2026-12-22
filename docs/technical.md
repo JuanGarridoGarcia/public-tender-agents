@@ -10,7 +10,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | Evaluation protocol | Sets the rules before there is anything to judge | Written in [evaluation.md](evaluation.md) |
 | PDF reader | Gives the text of a document page by page | Provisional, in `src/tender_agents/pdf.py` |
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
-| Client of the paid model | Calls Qwen with a limit of money | Works with an imitation. The real measurement is pending, step 1.5 |
+| Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
 | Data store | Tenders as they were known on each date | Planned, phase F2 |
 | Model of competition and price | Estimates a single bid and the winning discount | Planned, phase F3 |
 | Agents | Read the documents and write the report | Planned, phases F4 and F5 |
@@ -25,8 +25,8 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/repository/` | Tests that do not need Docker |
 | `tests/client/` | Tests of the client of the model, with an imitation of OpenRouter |
 | `tests/image/` | Tests that build the image and use it |
-| `tests/fixtures/` | The one real document of the repository, with its source (D-014) |
-| `audit/`, `evaluation/` | The analysis of phase F0. It is not part of the system |
+| `tests/fixtures/` | The one real document of the repository, with its source (D-014), and the real answers of the model about it |
+| `audit/`, `evaluation/` | The analysis of phase F0 and the measurement of the cost. They are not part of the system |
 | `docs/` | These documents |
 
 ## 3. Working on it

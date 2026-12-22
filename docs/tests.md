@@ -42,7 +42,7 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 | T1.14 | The limits of money hold (D-019). A loop, many reports at once, a program that dies halfway, accounts left half written and a cost that cannot be believed never pass 0.10 $ per report or the limit of the round. The longest tender of the audit still fits on the worst day, and a report that is stopped does not stop the others | `tests/client/test_limit.py` |
 | T1.15 | A failed call does what was decided (D-018): refused, it waits and then uses the backup; lost, it is asked again once and counts as spent; with an error that waiting does not fix, it stops at once | `tests/client/test_backup.py` |
 | T1.16 | No call leaves without a fixed provider, a maximum price and a maximum length, and no other file can call the model. The model and the provider change only in the configuration, which travels in the image | `tests/client/test_brakes.py`, `tests/image/test_image.py` |
-| T1.17 | A recorded answer is repeated without paying, and a question that changed is never answered with an old one nor paid without asking. The part with real answers arrives with the first measurement | `tests/client/test_recordings.py` |
+| T1.17 | A recorded answer is repeated without paying, and a question that changed is never answered with an old one nor paid without asking. The real reading of the BOE announcement, paid on 22 December 2026, is repeated whole, our prices match its invoice, and the imitation answers with the same shape | `tests/client/test_recordings.py` |
 | T1.18 | The key is never written: not in the logs, the accounts, the recordings or the messages of any failure | `tests/client/test_key.py` |
 
 T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client/imitation.py`, because the real one cannot be asked to fail. It keeps its own bill, so the client is not judged by its own accounts.
@@ -57,3 +57,4 @@ T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client
 | 2026-12-22 | T1.9 to T1.12 | Written (step 1.3) | First version |
 | 2026-12-22 | T1.13 | Written (step 1.4) | In `credit-risk-mlops`, 7 of 1,061 links between documents lead nowhere |
 | 2026-12-22 | T1.14 to T1.18 | Written (step 1.5) | First version. The review with the tests written broke 29 things on purpose. Three were not noticed at first: the limit of calls, the turns on the accounts and an infinite cost. Those tests were made stronger, and now all 29 are noticed |
+| 2026-12-22 | T1.17 | Real answers added | The first measurement was paid (step 1.5) |

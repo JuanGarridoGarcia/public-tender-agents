@@ -69,7 +69,7 @@ select = [
 [tool.mypy]
 python_version = "3.12"
 # audit/ and evaluation/sample_size.py stay out: one-off analysis of phase F0, without types.
-files = ["src", "tests", "ci"]
+files = ["src", "tests", "ci", "evaluation/measure_cost.py"]
 strict = true
 warn_unreachable = true
 
