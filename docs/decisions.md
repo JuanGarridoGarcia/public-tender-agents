@@ -12,6 +12,7 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 | D-006 | 2026-12-22 | The price model learns from all sectors. The agents read IT tenders only | IT only for both. All sectors for both | Uses all the free data and limits what has to be labelled by hand |
 | D-007 | 2026-12-22 | The price model learns from tenders since 2021. The years 2018 to 2020 are used only as history of companies and buyers. Documents are used from December 2024 | Only since December 2024. Everything since 2018 for learning | The record as it was published exists only since the second half of 2020. A model trained on older years could learn from information added later. Older documents cannot be opened (E-001) |
 | D-008 | 2026-12-22 | At most 300 tenders with documents, and a letter to the Ministry at the same time | Fewer than 100. Waiting for an answer before downloading | Enough to label and test, small enough not to be a burden for the platform |
+| D-009 | 2026-12-22 | The dataset of the regions with their own platform is used only for the history of companies and buyers | Not using it. Using it also to train the price model | Without it, more than 90 % of the tenders of Catalonia and the Basque Country are missing and histories are incomplete. It has no award criteria or solvency, so in the price model it would only be a test |
 
 ## Conditions attached to decisions
 
@@ -30,3 +31,8 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 - After three refusals in a row the download stops. The program never pretends to be a person.
 - The PDF files are not published in this repository, only their link and fingerprint.
 - Going over 300 needs a new decision. If the Ministry says no, the downloads stop.
+
+**D-009**
+- A tender that is in both datasets counts once.
+- Phase F3 tests whether adding it to the price model helps. It stays out unless it does.
+- The agents read documents from the state platform only.

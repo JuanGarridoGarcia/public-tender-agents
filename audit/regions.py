@@ -7,6 +7,7 @@ MAIN is a month parsed by parse_month.py. AGGREGATED is the file of the same mon
 """
 import gzip
 import json
+import re
 import sys
 from collections import Counter
 
@@ -18,11 +19,26 @@ REGIONS = {"11": "Galicia", "12": "Asturias", "13": "Cantabria", "21": "Basque C
            "64": "Melilla", "70": "Canary Islands"}
 
 
-def summary(records):
+def plain(s):
+    return re.sub(r"\W+", "", (s or "").lower())
+
+
+def latest(records):
     last = {}
     for r in records:
         if r["id"] not in last or r["upd"] > last[r["id"]]["upd"]:
             last[r["id"]] = r
+    return last
+
+
+def overlap(a, b):
+    """Tenders of b that could also be in a, under three ways of recognising the same tender."""
+    keys = dict(identifier=lambda r: r["id"], title_and_budget=lambda r: (plain(r["title"]), r["net"]),
+                file_number_and_budget=lambda r: (plain(r["exp"]), r["net"]))
+    return {k: sum(f(r) in known for r in b.values()) for k, f in keys.items() for known in [set(map(f, a.values()))]}
+
+
+def summary(last):
     region = Counter(REGIONS.get((r["nuts"] or "")[2:4], "Not given") for r in last.values())
     awarded = [r for r in last.values() if any(t["code"] in ("8", "9") for t in r["res"])]
     checks = dict(budget=lambda r: r["net"], cpv=lambda r: r["cpv"], offers=lambda r: any(t["n"] for t in r["res"]),
@@ -37,8 +53,9 @@ def summary(records):
 
 def main(rows, aggregated, out):
     with gzip.open(rows, "rt") as f:
-        one = summary(map(json.loads, f))
-    json.dump(dict(main=one, aggregated=summary(map(record, entries(aggregated)))), open(out, "w"), indent=0)
+        one = latest(map(json.loads, f))
+    two = latest(map(record, entries(aggregated)))
+    json.dump(dict(main=summary(one), aggregated=summary(two), overlap=overlap(one, two)), open(out, "w"), indent=0)
 
 
 if __name__ == "__main__":

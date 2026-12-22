@@ -13,7 +13,7 @@ This document says what the public tender data contains, when each field becomes
 | 3 | Until July 2022 the first published record does not say that a tender has lots. Later it does, in about 15 % of tenders | For those months, the lots are copied from a later version. This is safe: in later years the lots never changed after publication |
 | 4 | "Only one bid" depends on the procedure. In IT it is 54 % of all results, but 43 % in open procedures and 96 % in negotiated procedures without publicity, where the buyer chooses whom to invite | The model must know the procedure, and the headline figures are given for open procedures only |
 | 5 | The budget in the record matches the document in 20 of 20 tenders read by hand. With lots, the lot budgets can be wrong | The record can be used as the correct answer for the budget, duration and weights. Lot budgets need a check |
-| 6 | Catalonia and the Basque Country are almost missing: 92 % and 93 % of their tenders are in a second dataset | Either the second dataset is added, or the system says it does not cover them. Open decision |
+| 6 | Catalonia and the Basque Country are almost missing: 92 % and 93 % of their tenders are in a second dataset | The second dataset is added for the history of companies and buyers only (D-009) |
 | 7 | Before November 2023 the first CPV code of a tender with several codes is not its main code: it matches no better than chance | The IT label is safe from February 2024. Before that, about one in ten IT tenders is uncertain |
 | 8 | In open procedures, one-bid results grew from 26 % in 2021 to 38 % in 2026, and the median discount fell from 12 % to 5 %. In IT both stayed roughly level | The time split matters. A random split would hide this drift |
 
@@ -244,7 +244,9 @@ Catalonia, the Basque Country, Navarre and other regions run their own platforms
 | Lowest and highest bid | 63 % | 0 % |
 | Solvency | 55 % | 0 % |
 
-The second dataset is useful for the history of companies and buyers. It is too poor to be the correct answer for the agents. Whether to add it is an open decision.
+The second dataset is useful for the history of companies and buyers. It is too poor to be the correct answer for the agents, and mixing it into the price model could teach the model which file a tender comes from. Decision D-009: history only.
+
+The two datasets hardly repeat each other. In November 2026 no tender shares its identifier, or its title and budget, with one of the other dataset. Five share file number and budget. The check has to be repeated for every year when the data is loaded (step 2.1).
 
 ## 9. Documents
 
