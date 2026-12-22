@@ -1,0 +1,8 @@
+# Only what the Dockerfile needs enters the build. Secrets and data never do.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+**/__pycache__
+**/*.py[cod]

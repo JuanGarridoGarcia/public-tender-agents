@@ -16,6 +16,7 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 | D-010 | 2026-12-22 | The agents are examined on 20 development tenders, 20 test tenders and about 200 automatic ones. The answer keys of the test tenders are written by three readers from different companies, and Juan settles the doubts | Every key reviewed by hand (20 to 30 hours). Two readers instead of three. Automatic checks only | Automatic checks cannot see requirements, which are the main thing. A full manual review takes too long. A third reader gives a second chance to catch what the first two missed |
 | D-011 | 2026-12-22 | Two main metrics. Agents: recall of requirements, with minimums of precision (85 %), correct citations (95 %) and a maximum cost. Price model: mean absolute error of the winning discount | Agents only, leaving the price model without a metric. One weighted mark for everything | A missed requirement is the most expensive error, and a weighted mark can hide it. Reading a document and predicting a discount are different jobs |
 | D-012 | 2026-12-22 | Reuse `credit-risk-mlops` piece by piece: only what is needed, reviewed and adapted, with its origin written down | Copying the whole setup and deleting what is not needed. Starting from zero | Keeps what already works without inheriting what does not fit. That setup has 12 security exceptions for programs this project does not use, a weekly scan that only reports, and a coverage figure that mixes lines and branches |
+| D-013 | 2026-12-22 | The image is built on the official slim Python image (Debian) | The AWS image for Lambda. Alpine | 147 MB with everything inside, and it runs anywhere. The AWS image is 3.5 times larger and ties the system to one provider. Alpine has no ready-made scikit-learn or LightGBM |
 
 ## Conditions attached to decisions
 
@@ -69,3 +70,9 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 
 - Left out: Postgres, Grafana, Prefect, the migrations and the publication of images.
 - Decided in their own phase: MLflow and Terraform.
+
+**D-013**
+- The three images were tried with a real document of 53 pages, and all gave the same text. With the reader and the connector for Lambda they took 156 MB (slim), 552 MB (AWS, a copy 23 months old) and 87 MB (Alpine).
+- The PDF reader inside, `pypdfium2`, is provisional. On the 43 documents saved from the audit it finds 99.87 % of the words that `pdftotext` finds. Step 2.4 chooses the final one.
+- LightGBM would need one more system library (`libgomp1`).
+- The `Dockerfile` starts from the one of `credit-risk-mlops`, without its database tools and its second image.

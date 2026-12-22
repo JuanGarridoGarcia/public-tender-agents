@@ -5,7 +5,10 @@ description = "A team of AI agents that reads Spanish public tenders and helps a
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 authors = [{ name = "Juan Garrido García" }]
-dependencies = []
+dependencies = [
+    "awslambdaric>=4.2",
+    "pypdfium2>=5.16",
+]
 
 [dependency-groups]
 dev = [
@@ -64,6 +67,11 @@ python_version = "3.12"
 files = ["src", "tests"]
 strict = true
 warn_unreachable = true
+
+[[tool.mypy.overrides]]
+# Libraries without type information.
+module = ["pypdfium2.*"]
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 minversion = "9.0"
