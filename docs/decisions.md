@@ -319,6 +319,7 @@ Conditions:
 
 Conditions:
 
+- The sizes compare the three options with the same subset of fields. With every field the system reads, a recent month takes about 30 MB in Parquet.
 - Parquet does not refuse duplicates. The code does it, and a test loads the same month twice.
 - DuckDB adds about 66 MB to the image, which has a limit of 250 MB.
 - The prices come from third-party pages. Step 6.1 confirms them with AWS.
