@@ -13,6 +13,8 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 | D-007 | 2026-12-22 | The price model learns from tenders since 2021. The years 2018 to 2020 are used only as history of companies and buyers. Documents are used from December 2024 | Only since December 2024. Everything since 2018 for learning | The record as it was published exists only since the second half of 2020. A model trained on older years could learn from information added later. Older documents cannot be opened (E-001) |
 | D-008 | 2026-12-22 | At most 300 tenders with documents, and a letter to the Ministry at the same time | Fewer than 100. Waiting for an answer before downloading | Enough to label and test, small enough not to be a burden for the platform |
 | D-009 | 2026-12-22 | The dataset of the regions with their own platform is used only for the history of companies and buyers | Not using it. Using it also to train the price model | Without it, more than 90 % of the tenders of Catalonia and the Basque Country are missing and histories are incomplete. It has no award criteria or solvency, so in the price model it would only be a test |
+| D-010 | 2026-12-22 | The agents are examined on 20 development tenders, 20 test tenders and about 200 automatic ones. The answer keys of the test tenders are written by three readers from different companies, and Juan settles the doubts | Every key reviewed by hand (20 to 30 hours). Two readers instead of three. Automatic checks only | Automatic checks cannot see requirements, which are the main thing. A full manual review takes too long. A third reader gives a second chance to catch what the first two missed |
+| D-011 | 2026-12-22 | Two main metrics. Agents: recall of requirements, with minimums of precision (85 %), correct citations (95 %) and a maximum cost. Price model: mean absolute error of the winning discount | Agents only, leaving the price model without a metric. One weighted mark for everything | A missed requirement is the most expensive error, and a weighted mark can hide it. Reading a document and predicting a discount are different jobs |
 
 ## Conditions attached to decisions
 
@@ -36,3 +38,20 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 - A tender that is in both datasets counts once.
 - Phase F3 tests whether adding it to the price model helps. It stays out unless it does.
 - The agents read documents from the state platform only.
+
+**D-010**
+- Development tenders are the 20 already downloaded for the audit. Test tenders are new, and they are not used to adjust anything.
+- Reader 1 is Claude and reader 2 is Gemini 4 Hydrogen. They work separately and do not see each other's list. Reader 3 is Mistral Large 4. It goes page by page looking for what is missing in the joint list, and must answer for every page. None of them is Qwen, which is the model under examination.
+- A program checks that every quote is on the page it cites.
+- What readers 1 and 2 agree on is accepted. Disagreements, and everything reader 3 adds, go to Juan with the sentence and the page.
+- Juan reviews 3 of the test tenders in full. The share of requirements missing from their keys is published.
+- When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
+- The keys of the 20 development tenders are written without Juan.
+- The automatic tenders use the budget, the duration and the weights of the record, which are hidden from the agents.
+- The work is done in phase F4. Expected cost: about 6 $, with a limit of 10 $. Models and prices are checked again before spending. Expected time for Juan: about 6 hours, measured with the first three.
+
+**D-011**
+- A new version is accepted only if its recall is higher, the whole 95 % interval of the difference is above zero, and it meets the three limits.
+- A tie is won by the simpler and cheaper system. The single agent stays unless the team clearly beats it.
+- The minimums were chosen without data. They are not lowered after seeing results without a new decision.
+- The maximum cost per tender is fixed in step 1.5. The details of the price metric are decided in phase F3.
