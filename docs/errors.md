@@ -4,7 +4,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 
 | ID | Date | What failed | Status |
 |---|---|---|---|
-| E-001 | 2026-12-22 | Links to documents published before December 2024 are refused | Not solvable from here. Scope changed |
+| E-001 | 2026-12-22 | Links to documents published before September 2024 are refused | Not solvable from here. Scope changed |
 | E-002 | 2026-12-22 | Large downloads are cut by the server | Solved |
 | E-003 | 2026-12-22 | The web page of a tender is refused to programs | Not solvable from here. Method changed |
 | E-004 | 2026-12-22 | The download queue would have waited forever | Solved |
@@ -13,7 +13,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 ## E-001. Old document links are refused
 
 - **What happened.** 18 of 18 attempts to open tender documents with the old link format (`docAccCmpnt`) returned a page that says "Request Rejected". The new format (`GetDocumentByIdServlet`) worked in every attempt.
-- **Why.** The platform filters automatic requests to the old address. Nearly all documents before December 2024 use it.
+- **Why.** The platform filters automatic requests to the old address. All tenders published before August 2024 use it, and nearly none since October 2024.
 - **What was done.** The attempts stopped. The filter was not worked around: that would mean pretending to be a person.
 - **What changed.** The documents used in the project start in December 2024 (D-007). The structured records are not affected.
 

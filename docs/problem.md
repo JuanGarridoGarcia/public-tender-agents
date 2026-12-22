@@ -37,7 +37,7 @@ The structured record says this about solvency: "Según lo establecido en los pl
 | Competition and price model | All sectors |
 | Agents that read the documents | IT only |
 
-- A tender counts as IT when its first CPV code starts with 72 or 48. In 1,790 tenders from 14 December 2026, 132 had an IT code somewhere, but in 33 of them the first code belonged to another sector. The [data audit](data_audit.md) (step 0.2) confirms that the first code is the main one.
+- A tender counts as IT when its first CPV code starts with 72 or 48. In 1,790 tenders from 14 December 2026, 132 had an IT code somewhere, but in 33 of them the first code belonged to another sector. The [data audit](data_audit.md) (step 0.2) shows that the first code is the main one only since the platform changed the order in November 2023.
 - Minor contracts (`contratos menores`) are out.
 - Tenders divided into lots are handled separately, because budget and winner are set per lot.
 - In phase F3, the general price model is compared with one trained only on IT tenders, on the same IT tenders. The better one is kept.

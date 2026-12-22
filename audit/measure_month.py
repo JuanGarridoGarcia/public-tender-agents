@@ -74,6 +74,7 @@ def main(month, rows, out):
     s["coverage_at_publication"] = {k: sum(map(fn, fresh)) for k, fn in at_publication.items()}
     links = Counter("new" if "GetDocumentByIdServlet" in r["pcap"] else "old" for r in last if r["pcap"])
     s["links"] = dict(links)
+    s["links_at_publication"] = dict(Counter("new" if "GetDocumentByIdServlet" in r["pcap"] else "old" for r in fresh if r["pcap"]))
     multi = [h for h in versions.values() if len(h) > 1]
     key = lambda x: sorted(map(str, x))
     s["several_versions"] = len(multi)
@@ -92,6 +93,19 @@ def main(month, rows, out):
                 first_cpv=lambda r: r["cpv"][:1], weights=lambda r: key(c[2] for c in r["crit"]), documents=lambda r: bool(r["pcap"]))
     s["changed_since_publication"] = {k: sum(f(a) != f(b) for a, b in moved) for k, f in same.items()}
     s["lots_added_since_publication"] = sum(not a["lots"] and bool(b["lots"]) for a, b in moved)
+    # days on which many newly published records came without weights: a sign of a failure in the platform
+    day, bare = Counter(), Counter()
+    for h in versions.values():
+        for r in h:
+            if r["st"] == "PUB":
+                day[r["upd"][:10]] += 1
+                bare[r["upd"][:10]] += not (any(c[2] for c in r["crit"]) or any(any(x[3]) for x in r["lots"]))
+    s["days_without_weights"] = {d: round(bare[d] / n, 3) for d, n in sorted(day.items()) if n >= 100}
+    # share of the IT label that does not depend on which code comes first
+    s["awarded_several_codes"] = sum(len(r["cpv"]) > 1 for r in awarded)
+    s["entries_by_procedure"] = dict(Counter(r["proc"] for h in versions.values() for r in h))
+    it_awarded = [r for r in awarded if is_it(r)]
+    s["awarded_it_all_codes"] = sum(all(c[:2] in IT for c in r["cpv"]) for r in it_awarded)
     lots = Counter()
     for r in last:
         if len(r["lots"]) > 1:
