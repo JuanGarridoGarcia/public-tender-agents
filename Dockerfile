@@ -4,7 +4,7 @@
 # uv, caches and build tools never reach the final image.
 # Base images are pinned by version and digest in FROM lines, where Dependabot reads them.
 
-FROM astral/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af AS uv
+FROM astral/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 AS uv
 FROM python:3.12.16-slim-trixie@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 AS python-base
 
 # ---------------------------------------------------------------- builder
