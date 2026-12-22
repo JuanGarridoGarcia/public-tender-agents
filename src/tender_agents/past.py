@@ -126,13 +126,16 @@ _CONTRACTS = """
             AND len(list_filter(winners, lambda w: w.nif = $nif)) > 0
     ), own AS (
         SELECT won.*, coalesce(written BETWEEN DATE '2000-01-01' AND first_day + 1, false)
-                AS exact_date, list_filter(t.lots, lambda l: list_contains(won.lots, l.lot)) AS parts
-        FROM won JOIN (FROM tenders WHERE tender IN ({tenders})) t USING (tender, known_from)
-        WHERE $moment < won.known_until
+                AS exact_date,
+            list_filter(l.lots, lambda x: list_contains(won.lots, x.lot)) AS parts
+        FROM won LEFT JOIN (
+            SELECT tender, known_from, lots FROM (FROM timeline WHERE tender IN ({tenders}))
+            JOIN (FROM own_lots WHERE tender IN ({tenders})) USING ({one})
+        ) l USING (tender, known_from) WHERE $moment < won.known_until
     )
     SELECT DISTINCT if(exact_date, written, first_day) AS awarded, exact_date, tender, title,
-        list_transform(parts, lambda l: l.title) AS lots,
-        coalesce(nullif(flatten(list_transform(parts, lambda l: l.cpv)), []), cpv) AS cpv,
+        list_transform(coalesce(parts, []), lambda x: x.title) AS lots,
+        coalesce(nullif(flatten(list_transform(parts, lambda x: x.cpv)), []), cpv) AS cpv,
         buyer_name, price, system IN ('1', '2') AS framework
     FROM own ORDER BY ALL DESC"""
 
@@ -151,6 +154,6 @@ def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> l
     if not found:
         return []
     tenders = ", ".join(str(tender) for (tender,) in found)
-    answer = db.execute(_CONTRACTS.format(tenders=tenders), {"nif": nif, "moment": moment})
+    answer = db.execute(_CONTRACTS.format(tenders=tenders, one=_ONE), {"nif": nif, "moment": moment})
     names = [column[0] for column in answer.description]
     return [dict(zip(names, row, strict=True)) for row in answer.fetchall()]
