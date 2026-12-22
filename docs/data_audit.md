@@ -288,8 +288,8 @@ The example of [problem.md](problem.md) adds a warning: its record says 3 months
 
 ## 10. Rules for the next steps
 
-1. Read tenders only through one function with a cut-off date. It returns the first PUB version, and an approved list of fields.
-2. Take the lots from a later version until July 2022, when the first one does not carry them.
+1. Read tenders only through one function with a cut-off date. It returns the first PUB version, and an approved list of fields. Done in step 2.3 (`past.py`), with the time of the file as the clock (D-025).
+2. Take the lots from a later version until July 2022, when the first one does not carry them (D-026).
 3. Do not trust the first CPV code before February 2024 in tenders with several codes. Proposal for step 2.3: before that date, a tender counts as IT only when all its codes are IT, or when a later version gives the main code.
 4. Drop a repeated entry only when its content is the same too. Of the 31,228 entries that September 2026 repeats, 14,382 have different content under the same time, so the time of an entry does not prove what was known then (E-013). Corrected in step 2.1.
 5. Compare lists without looking at their order.

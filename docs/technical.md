@@ -11,7 +11,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | PDF reader | Gives the text of a document page by page | Provisional, in `src/tender_agents/pdf.py` |
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
-| Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). The rule of dates comes next |
+| Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). They are read as they were known on each date (step 2.3) |
 | Model of competition and price | Estimates a single bid and the winning discount | Planned, phase F3 |
 | Agents | Read the documents and write the report | Planned, phases F4 and F5 |
 | Cloud | Runs the system on AWS without servers | Planned, phase F6 |
@@ -98,6 +98,7 @@ The accounts also keep the provider, the rate and the tokens of each call. They 
 | `checks.py` | Compares the month with the ones around it and refuses it if it looks broken (D-024) |
 | `store.py` | Writes the month in Parquet and opens all the months with DuckDB (D-022) |
 | `ingest.py` | The command that joins the others |
+| `past.py` | Says what was known at each moment. The model and the tools only read from here (D-025) |
 
 There are six tables. `versions` has one row for each version of the record of a tender, and `lots`, `results`, `documents` and `notices` hang from it. `deletions` has the tenders that the platform withdrew.
 
@@ -116,13 +117,36 @@ On 22 December 2026 all the months from January 2018 to November 2026 were loade
 | Versions | 3,957,655 | 1,916,612 |
 | Tenders | 1,131,037 | 460,809 |
 
-```python
-from pathlib import Path
-from tender_agents.store import connect
+### What was known at each moment
 
-with connect(Path("data/store/state")) as db:
-    print(db.execute("SELECT count(DISTINCT tender) FROM versions").fetchall())
+The tables above have the answers: prices, bids and winners. The model and the tools of the agents do not read them. They use `past.py`, which has three tables without the future:
+
+| Table | What it has |
+|---|---|
+| `tenders` | Every version of a tender, with its lots and documents, and nothing about the result |
+| `published` | One row for each tender, as it was published. The model learns from it. `lots_from_later` marks the lots that were copied (D-026) |
+| `awards` | Who won and for how much, for the history of companies and buyers |
+
+Each row says from when it was known, and until when. This condition gives what was known at a moment:
+
+```sql
+known_from <= moment AND moment < known_until
 ```
+
+```python
+from datetime import UTC, datetime
+from pathlib import Path
+from tender_agents.past import open_past, tender_at
+
+with open_past(Path("data/store/state")) as db:
+    print(tender_at(db, 20417387, datetime(2026, 9, 15, tzinfo=UTC)))
+```
+
+- **Allowed fields.** Only the fields of a list are shown. A new field of the reader stays hidden until somebody adds it to the list.
+- **No other way in.** A test fails if another program of `src/` reads the store or uses DuckDB (T2.11). Loading and checking the months are the only exceptions.
+- **The history.** To use `awards` for a tender, compare its `known_from` with the one of the tender. An award that arrived later was not known.
+
+With the 107 months of the national platform, `published` has 599,309 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
 
 ## 9. Private data
 
