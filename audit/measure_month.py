@@ -33,10 +33,16 @@ def is_it(r):
 def main(month, rows, out):
     versions = defaultdict(list)
     states = Counter()
+    seen = set()
+    duplicates = 0
     early_results = 0
     with gzip.open(f"{rows}/{month}.jsonl.gz", "rt") as f:
         for line in f:
             r = json.loads(line)
+            if (r["id"], r["upd"]) in seen:
+                duplicates += 1
+                continue
+            seen.add((r["id"], r["upd"]))
             states[r["st"]] += 1
             early_results += bool(r["res"]) and r["st"] in ("PRE", "PUB", "EV")
             versions[r["id"]].append(r)
@@ -46,7 +52,7 @@ def main(month, rows, out):
     month_dash = f"{month[:4]}-{month[4:]}"
     new = [h for h in versions.values() if first_notice(h[-1])[:7] == month_dash]
     awarded = [r for r in last if any(t["win"] for t in r["res"])]
-    s = dict(month=month, entries=sum(states.values()), tenders=len(last), states=dict(states),
+    s = dict(month=month, entries=sum(states.values()), duplicates=duplicates, tenders=len(last), states=dict(states),
              published=len(new), published_it=sum(is_it(h[-1]) for h in new),
              published_with_original=sum(any(r["st"] == "PUB" for r in h) for h in new),
              awarded=len(awarded), awarded_it=sum(map(is_it, awarded)),

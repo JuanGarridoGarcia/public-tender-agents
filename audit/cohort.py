@@ -3,7 +3,7 @@
 Usage: python audit/cohort.py 202501 ROWS_FOLDER audit/results/cohort.json
 
 Measuring the time to award on awarded tenders alone hides the slow ones. Here every tender published in
-the month counts, awarded or not.
+the month counts, awarded or not. Entries repeated with the same time are counted once.
 """
 import datetime
 import glob
@@ -56,7 +56,7 @@ def main(month, rows, out):
         for part in pool.map(partial(read, f"{month[:4]}-{month[4:]}"), files):
             for v in part:
                 tenders[v[0]].append(v)
-    history = [sorted(h, key=lambda v: v[1]) for h in tenders.values()]
+    history = [sorted(set(h), key=lambda v: v[1]) for h in tenders.values()]
     json.dump(dict(month=month, files=len(files), last_file=files[-1].rsplit("/", 1)[-1][:6], all=describe(history),
                    it=describe([h for h in history if h[0][3]])), open(out, "w"), indent=0)
 
