@@ -104,6 +104,13 @@ There are six tables. `versions` has one row for each version of the record of a
 - **Repeated entries.** Exact copies count once. Copies with different content are all kept, so a question about a tender has to choose a version.
 - **Loading again.** A month is prepared aside and then takes the place of the old one, so a program that dies does not leave it halfway.
 
+On 22 December 2026 all the months from January 2018 to November 2026 were loaded: 107 files of the national platform and 107 of the regions. It took 33 minutes and the data takes 1.9 GB. `make recount` found nothing missing in any of them.
+
+| Without repeated entries | National platform | Regions |
+|---|---|---|
+| Versions | 3,957,655 | 1,916,612 |
+| Tenders | 1,131,037 | 460,809 |
+
 ```python
 from pathlib import Path
 from tender_agents.store import connect
