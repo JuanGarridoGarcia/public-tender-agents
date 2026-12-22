@@ -154,6 +154,7 @@ def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> l
     if not found:
         return []
     tenders = ", ".join(str(tender) for (tender,) in found)
-    answer = db.execute(_CONTRACTS.format(tenders=tenders, one=_ONE), {"nif": nif, "moment": moment})
+    question = _CONTRACTS.format(tenders=tenders, one=_ONE)
+    answer = db.execute(question, {"nif": nif, "moment": moment})
     names = [column[0] for column in answer.description]
     return [dict(zip(names, row, strict=True)) for row in answer.fetchall()]
