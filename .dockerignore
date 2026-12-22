@@ -1,0 +1,9 @@
+# Only what the Dockerfile needs enters the build. Everything else stays out, also inside
+# src/: a forgotten .env there would travel inside the image (E-007). A new kind of file
+# that the package needs gets its own line here.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/**/*.py
+!src/**/py.typed

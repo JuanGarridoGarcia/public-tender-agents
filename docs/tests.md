@@ -28,11 +28,22 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 |---|---|---|
 | T1.1 | A key cannot be committed. Three made-up OpenRouter keys are refused: in a variable, loose in the code and in a header. The same files without the key enter, and so do two texts that only look like a key: the real SHA-256 fingerprints of the audit and the example of a manual | `tests/repository/test_commits.py` |
 | T1.2 | Careless code cannot be committed: a badly formatted file and a type error are refused, and correct code enters. No Python file escapes the checks, except a short list with its reasons | `tests/repository/test_commits.py` |
-| T1.3 | Nothing private or heavy is published: no PDF, no compressed data and no tax number of a person. Files are recognised by their content, not by their name | `tests/repository/test_contents.py` |
+| T1.3 | Nothing private or heavy is published: no PDF except one exact file (D-014), no compressed data and no tax number of a person. Files are recognised by their content, not by their name | `tests/repository/test_contents.py` |
 | T1.4 | This catalogue is true: every test has a row and every row has a test | `tests/repository/test_catalogue.py` |
+| T1.5 | A real document is read page by page: the announcement of a tender in the official gazette has 3 pages, and its reference, its deadline and the day it was sent are each on the right one. It is read twice: directly, and inside the image as Lambda runs it, without network, privileges or a disk to write on | `tests/image/test_image.py` |
+| T1.6 | The image answers as in AWS Lambda, tried with the official emulator and two requests in a row, because Lambda uses the same container again | `tests/image/test_image.py` |
+| T1.7 | No forgotten secret enters the image. Made-up keys and data are left in the main folder and inside `src`, the image is built, and they must not be in any of its layers or its history (E-007) | `tests/image/test_image.py` |
+| T1.8 | The image carries only what it needs: no development tools and at most 250 MB (147 MB today). A higher limit needs its reason in the decisions | `tests/image/test_image.py` |
+| T1.9 | No test can spend money. A call to OpenRouter is refused while the tests run, also from a program that a test starts, and other addresses still work. No workflow of CI reads a key (E-008) | `tests/conftest.py`, `tests/repository/test_money.py` |
+| T1.10 | CI checks the same as `make check`, for every pull request. No step hides a failure, no job can be left out, and each one stops after 5 minutes | `tests/repository/test_ci.py` |
+| T1.11 | Each of the two minimums of coverage stops a change by itself (D-016). It runs `make coverage` on a small made-up project: everything tried, half of the branches not tried, and new lines not tried | `tests/repository/test_coverage.py` |
+| T1.12 | A serious vulnerability with a fix stops a change (D-015), tried with a real one of PyYAML 5.3. A written exception lets it pass until its date, and not after | `tests/image/test_scan.py` |
 
 ## History
 
 | Date | Tests | Change | Why |
 |---|---|---|---|
 | 2026-12-22 | T1.1 to T1.4 | Written (step 1.1) | First version |
+| 2026-12-22 | T1.5 to T1.8 | Written (step 1.2) | First version |
+| 2026-12-22 | T1.3 | One exact PDF is accepted, by its fingerprint | T1.5 needs a real document that can be published (D-014) |
+| 2026-12-22 | T1.9 to T1.12 | Written (step 1.3) | First version |

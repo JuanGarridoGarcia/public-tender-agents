@@ -1,6 +1,7 @@
 # Data and tender documents are downloaded per machine, never committed (D-008)
 /data/
 *.pdf
+!/tests/fixtures/BOE-B-2026-41491.pdf
 *.zip
 
 # Secrets
@@ -23,5 +24,6 @@ dist/
 .pytest_cache/
 .coverage
 .coverage.*
+coverage.json
 coverage.xml
 htmlcov/

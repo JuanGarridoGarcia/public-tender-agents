@@ -1,6 +1,7 @@
 """What the public repository must never contain."""
 
 import gzip
+import hashlib
 
 import pytest
 
@@ -19,6 +20,13 @@ FORBIDDEN = {
     b"PAR1": "parquet",
 }
 
+# The exact files that may be published although their kind is forbidden, with the reason.
+ACCEPTED = {
+    "ac0a68ae74a4c4c1623011a6c2677b28e0b53b560a6a98ca951cedc4fbc6a85a": (
+        "announcement of the official gazette, which allows copies (D-014)"
+    ),
+}
+
 
 def forbidden_kind(content: bytes) -> str | None:
     return next((kind for start, kind in FORBIDDEN.items() if content.startswith(start)), None)
@@ -26,8 +34,12 @@ def forbidden_kind(content: bytes) -> str | None:
 
 # T1.3
 def test_no_document_or_compressed_data_is_published() -> None:
-    kinds = {name: forbidden_kind((ROOT / name).read_bytes()) for name in repository_files()}
-    found = {name: kind for name, kind in kinds.items() if kind}
+    contents = {name: (ROOT / name).read_bytes() for name in repository_files()}
+    found = {
+        name: kind
+        for name, content in contents.items()
+        if (kind := forbidden_kind(content)) and hashlib.sha256(content).hexdigest() not in ACCEPTED
+    }
     assert not found, f"{found}: publish the link and the fingerprint instead (D-008)"
 
 
