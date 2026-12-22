@@ -119,19 +119,20 @@ def tender_at(
 # The rows of one company among the awards of its tenders, as they were known at $moment.
 _CONTRACTS = """
     WITH won AS (
-        SELECT *, min(known_from) OVER (PARTITION BY tender, lots) AS first_known
+        SELECT *, min(known_from) OVER (PARTITION BY tender, lots)::DATE AS first_day,
+            -- Some buyers write the year with two digits, and 2020 arrives as the year 20.
+            try_cast(regexp_replace(award_date, '^00', '20') AS DATE) AS written
         FROM awards WHERE tender IN ({tenders}) AND known_from <= $moment AND code IN ('8', '9')
             AND len(list_filter(winners, lambda w: w.nif = $nif)) > 0
     ), own AS (
-        SELECT won.*, list_filter(t.lots, lambda l: list_contains(won.lots, l.lot)) AS parts
+        SELECT won.*, coalesce(written BETWEEN DATE '2000-01-01' AND first_day + 1, false)
+                AS exact_date, list_filter(t.lots, lambda l: list_contains(won.lots, l.lot)) AS parts
         FROM won JOIN (FROM tenders WHERE tender IN ({tenders})) t USING (tender, known_from)
         WHERE $moment < won.known_until
     )
-    SELECT DISTINCT coalesce(try_cast(award_date AS DATE), first_known::DATE) AS awarded,
-        award_date IS NOT NULL AS exact_date, tender, title,
+    SELECT DISTINCT if(exact_date, written, first_day) AS awarded, exact_date, tender, title,
         list_transform(parts, lambda l: l.title) AS lots,
-        coalesce(nullif(list_sort(list_distinct(flatten(list_transform(parts, lambda l: l.cpv)))),
-            []), cpv) AS cpv,
+        coalesce(nullif(flatten(list_transform(parts, lambda l: l.cpv)), []), cpv) AS cpv,
         buyer_name, price, system IN ('1', '2') AS framework
     FROM own ORDER BY ALL DESC"""
 
