@@ -1,0 +1,88 @@
+{
+"main": {
+"tenders": 39375,
+"awarded": 21733,
+"regions": {
+"Madrid": 7171,
+"Andalusia": 7128,
+"Valencia": 4973,
+"Canary Islands": 2913,
+"Castile and Leon": 2467,
+"Not given": 1914,
+"Castile-La Mancha": 1790,
+"Galicia": 1610,
+"Aragon": 1594,
+"Extremadura": 1470,
+"Balearic Islands": 1394,
+"Murcia": 1213,
+"Asturias": 1188,
+"Cantabria": 765,
+"Catalonia": 658,
+"La Rioja": 312,
+"Melilla": 257,
+"Basque Country": 241,
+"Ceuta": 230,
+"Navarre": 87
+},
+"states": {
+"RES": 17127,
+"EV": 7738,
+"ADJ": 6116,
+"PUB": 8182,
+"PRE": 170,
+"ANUL": 42
+},
+"coverage_of_awarded": {
+"budget": 21733,
+"cpv": 21684,
+"offers": 21729,
+"price": 21733,
+"low_high": 13695,
+"weights": 19139,
+"solvency": 12000,
+"company_id": 19191,
+"admin_doc": 16916
+}
+},
+"aggregated": {
+"tenders": 15398,
+"awarded": 8342,
+"regions": {
+"Catalonia": 7319,
+"Basque Country": 3057,
+"Andalusia": 2240,
+"Madrid": 1528,
+"Galicia": 565,
+"Navarre": 455,
+"La Rioja": 155,
+"Not given": 74,
+"Balearic Islands": 2,
+"Castile and Leon": 2,
+"Castile-La Mancha": 1
+},
+"states": {
+"ADJ": 3329,
+"PUB": 2958,
+"EV": 3644,
+"RES": 5387,
+"ANUL": 39,
+"PRE": 41
+},
+"coverage_of_awarded": {
+"budget": 8342,
+"cpv": 8342,
+"offers": 8342,
+"price": 8280,
+"low_high": 0,
+"weights": 0,
+"solvency": 0,
+"company_id": 7860,
+"admin_doc": 5483
+}
+},
+"overlap": {
+"identifier": 0,
+"title_and_budget": 0,
+"file_number_and_budget": 5
+}
+}

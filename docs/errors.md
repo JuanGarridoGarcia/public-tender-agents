@@ -1,0 +1,46 @@
+# Errors
+
+One entry per error: what failed, why, how it was solved, and what changed so that it does not happen again. Newest last.
+
+| ID | Date | What failed | Status |
+|---|---|---|---|
+| E-001 | 2026-12-22 | Links to documents published before September 2024 are refused | Not solvable from here. Scope changed |
+| E-002 | 2026-12-22 | Large downloads are cut by the server | Solved |
+| E-003 | 2026-12-22 | The web page of a tender is refused to programs | Not solvable from here. Method changed |
+| E-004 | 2026-12-22 | The download queue would have waited forever | Solved |
+| E-005 | 2026-12-22 | A parsed month was left half written | Solved |
+
+## E-001. Old document links are refused
+
+- **What happened.** 18 of 18 attempts to open tender documents with the old link format (`docAccCmpnt`) returned a page that says "Request Rejected". The new format (`GetDocumentByIdServlet`) worked in every attempt.
+- **Why.** The platform filters automatic requests to the old address. All tenders published before August 2024 use it, and nearly none since October 2024.
+- **What was done.** The attempts stopped. The filter was not worked around: that would mean pretending to be a person.
+- **What changed.** The documents used in the project start in December 2024 (D-007). The structured records are not affected.
+
+## E-002. Large downloads are cut
+
+- **What happened.** The yearly file for 2018 stopped at 98 MB with a connection reset. The monthly file for July 2026 stopped at 108 MB of 192 MB.
+- **Why.** The server closes some long connections and does not support resuming a download.
+- **What was done.** Yearly files were replaced by monthly files, which exist for every year. Each one is downloaded whole, up to three times, opened to check that it is complete, and only then given its final name. July 2026 worked on the second attempt.
+- **What changed.** A partial file can never be taken for a complete one. Each file is stored with its SHA-256 fingerprint and time of download. Step 2.1 will keep the same rule.
+
+## E-003. The web page of a tender is refused to programs
+
+- **What happened.** One attempt to open the public page of a tender returned "Request Rejected".
+- **Why.** Same filter as E-001.
+- **What was done.** It was not tried again. The playbook asked to compare 20 tenders by hand with the web page. They were compared with their official documents instead, which is a harder check: the documents are the binding source.
+- **What changed.** Nothing in the project depends on reading web pages, only on the open data files and the documents they link to.
+
+## E-004. The download queue would have waited forever
+
+- **What happened.** A script waited for another program to finish by looking for its name in the list of running programs. The search found the script itself, so the wait would never have ended.
+- **Why.** The name was part of the script's own command line.
+- **What was done.** It was noticed when reviewing the queue, before any time was lost. The new version waits for a process number and keeps a list of pending months.
+- **What changed.** Waiting by name is not used any more.
+
+## E-005. A parsed month was left half written
+
+- **What happened.** A reader was stopped to change it, and one output file was left cut. The next program failed with "Compressed file ended before the end-of-stream marker was reached".
+- **Why.** The output was written directly under its final name.
+- **What was done.** The month was parsed again.
+- **What changed.** `parse_month.py` writes to a temporary name and renames the file at the end.

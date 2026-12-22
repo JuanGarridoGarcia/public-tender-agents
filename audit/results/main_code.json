@@ -1,0 +1,20 @@
+{
+"both before the change": {
+"tenders": 626,
+"same_first_code": 0.9488817891373802,
+"expected_by_chance": 0.36638810171939773,
+"it_label_changes": 0.004792332268370607
+},
+"one on each side": {
+"tenders": 698,
+"same_first_code": 0.38108882521489973,
+"expected_by_chance": 0.3580095220188654,
+"it_label_changes": 0.025787965616045846
+},
+"both after the change": {
+"tenders": 988,
+"same_first_code": 1.0,
+"expected_by_chance": 0.3434474316198672,
+"it_label_changes": 0.0
+}
+}

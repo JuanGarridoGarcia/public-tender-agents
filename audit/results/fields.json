@@ -1,0 +1,1142 @@
+{
+"month": "202611",
+"one_in": 5,
+"entries": {
+"RES": 3764,
+"EV": 3381,
+"PUB": 2785,
+"ADJ": 2091,
+"ANUL": 18,
+"PRE": 72
+},
+"share": {
+"AdditionalDocumentReference/Attachment/ExternalReference/DocumentHash": {
+"PUB": 0.581,
+"EV": 0.5765,
+"ADJ": 0.516,
+"RES": 0.4453
+},
+"AdditionalDocumentReference/Attachment/ExternalReference/URI": {
+"PUB": 0.581,
+"EV": 0.5765,
+"ADJ": 0.516,
+"RES": 0.4453
+},
+"AdditionalDocumentReference/ID": {
+"PUB": 0.581,
+"EV": 0.5765,
+"ADJ": 0.516,
+"RES": 0.4453
+},
+"ContractFolderID": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ContractFolderStatusCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ContractModification/ContractID": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0062,
+"RES": 0.1055
+},
+"ContractModification/ContractModificationDurationMeasure": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0038,
+"RES": 0.068
+},
+"ContractModification/ContractModificationLegalMonetaryTotal/TaxExclusiveAmount": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0043,
+"RES": 0.0911
+},
+"ContractModification/FinalDurationMeasure": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0038,
+"RES": 0.068
+},
+"ContractModification/FinalLegalMonetaryTotal/TaxExclusiveAmount": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0043,
+"RES": 0.0911
+},
+"ContractModification/ID": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0062,
+"RES": 0.1055
+},
+"ContractModification/Note": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0057,
+"RES": 0.0778
+},
+"GeneralDocument/GeneralDocumentDocumentReference/Attachment/ExternalReference/FileName": {
+"PUB": 0.7526,
+"EV": 0.9932,
+"ADJ": 0.8384,
+"RES": 0.7628
+},
+"GeneralDocument/GeneralDocumentDocumentReference/Attachment/ExternalReference/URI": {
+"PUB": 0.7526,
+"EV": 0.9932,
+"ADJ": 0.8384,
+"RES": 0.7628
+},
+"GeneralDocument/GeneralDocumentDocumentReference/DocumentTypeCode": {
+"PUB": 0.7526,
+"EV": 0.9932,
+"ADJ": 0.8384,
+"RES": 0.7628
+},
+"GeneralDocument/GeneralDocumentDocumentReference/ID": {
+"PUB": 0.7526,
+"EV": 0.9932,
+"ADJ": 0.8384,
+"RES": 0.7628
+},
+"LegalDocumentReference/Attachment/ExternalReference/DocumentHash": {
+"PUB": 0.9806,
+"EV": 0.9873,
+"ADJ": 0.8651,
+"RES": 0.7816
+},
+"LegalDocumentReference/Attachment/ExternalReference/URI": {
+"PUB": 0.9806,
+"EV": 0.9873,
+"ADJ": 0.8651,
+"RES": 0.7816
+},
+"LegalDocumentReference/ID": {
+"PUB": 0.9806,
+"EV": 0.9873,
+"ADJ": 0.8651,
+"RES": 0.7816
+},
+"LocatedContractingParty/ActivityCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/BuyerProfileURIID": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/ContractingPartyTypeCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 0.0183,
+"EV": 0.0189,
+"ADJ": 0.0187,
+"RES": 0.0221
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyIdentification/ID": {
+"PUB": 0.0086,
+"EV": 0.0059,
+"ADJ": 0.0048,
+"RES": 0.0066
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 0.5106,
+"EV": 0.4969,
+"ADJ": 0.4452,
+"RES": 0.432
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyIdentification/ID": {
+"PUB": 0.047,
+"EV": 0.0396,
+"ADJ": 0.0397,
+"RES": 0.0428
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 0.8636,
+"EV": 0.8489,
+"ADJ": 0.8455,
+"RES": 0.8725
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyIdentification/ID": {
+"PUB": 0.1332,
+"EV": 0.0932,
+"ADJ": 0.1621,
+"RES": 0.2245
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 0.9508,
+"EV": 0.9379,
+"ADJ": 0.944,
+"RES": 0.9615
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyIdentification/ID": {
+"PUB": 0.2129,
+"EV": 0.1594,
+"ADJ": 0.2267,
+"RES": 0.3395
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 0.9989,
+"EV": 0.9994,
+"ADJ": 0.9981,
+"RES": 0.9981
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/PartyIdentification/ID": {
+"PUB": 0.3052,
+"EV": 0.2544,
+"ADJ": 0.3601,
+"RES": 0.4737
+},
+"LocatedContractingParty/ParentLocatedParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/ParentLocatedParty/PartyName/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/Contact/ElectronicMail": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/Contact/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/Contact/Telefax": {
+"PUB": 0.4402,
+"EV": 0.4836,
+"ADJ": 0.4591,
+"RES": 0.512
+},
+"LocatedContractingParty/Party/Contact/Telephone": {
+"PUB": 0.963,
+"EV": 0.9894,
+"ADJ": 0.9747,
+"RES": 0.9894
+},
+"LocatedContractingParty/Party/PartyIdentification/ID": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/PartyName/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/PostalAddress/AddressLine/Line": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/PostalAddress/CityName": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/PostalAddress/Country/IdentificationCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/PostalAddress/Country/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/PostalAddress/PostalZone": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"LocatedContractingParty/Party/WebsiteURI": {
+"PUB": 0.6873,
+"EV": 0.7169,
+"ADJ": 0.6662,
+"RES": 0.665
+},
+"ProcurementProject/BudgetAmount/EstimatedOverallContractAmount": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ProcurementProject/BudgetAmount/TaxExclusiveAmount": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ProcurementProject/BudgetAmount/TotalAmount": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ProcurementProject/ContractExtension/OptionValidityPeriod/Description": {
+"PUB": 0.3127,
+"EV": 0.3446,
+"ADJ": 0.3008,
+"RES": 0.2667
+},
+"ProcurementProject/ContractExtension/OptionsDescription": {
+"PUB": 0.0736,
+"EV": 0.0899,
+"ADJ": 0.0818,
+"RES": 0.0816
+},
+"ProcurementProject/MixContractIndicator": {
+"PUB": 0.9996,
+"EV": 0.9994,
+"ADJ": 0.9986,
+"RES": 0.9872
+},
+"ProcurementProject/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ProcurementProject/PlannedPeriod/DurationMeasure": {
+"PUB": 0.9278,
+"EV": 0.9426,
+"ADJ": 0.9264,
+"RES": 0.8448
+},
+"ProcurementProject/PlannedPeriod/EndDate": {
+"PUB": 0.0722,
+"EV": 0.0571,
+"ADJ": 0.0732,
+"RES": 0.1552
+},
+"ProcurementProject/PlannedPeriod/StartDate": {
+"PUB": 0.144,
+"EV": 0.1301,
+"ADJ": 0.1597,
+"RES": 0.2516
+},
+"ProcurementProject/RealizedLocation/Address/CityName": {
+"PUB": 0.3695,
+"EV": 0.3375,
+"ADJ": 0.3405,
+"RES": 0.3084
+},
+"ProcurementProject/RealizedLocation/Address/Country/IdentificationCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 0.9995,
+"RES": 1.0
+},
+"ProcurementProject/RealizedLocation/Address/Country/Name": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 0.9995,
+"RES": 1.0
+},
+"ProcurementProject/RealizedLocation/Address/PostalZone": {
+"PUB": 0.344,
+"EV": 0.3097,
+"ADJ": 0.3137,
+"RES": 0.2864
+},
+"ProcurementProject/RealizedLocation/Address/StreetName": {
+"PUB": 0.0154,
+"EV": 0.0163,
+"ADJ": 0.0124,
+"RES": 0.0093
+},
+"ProcurementProject/RealizedLocation/CountrySubentity": {
+"PUB": 0.9253,
+"EV": 0.9228,
+"ADJ": 0.9374,
+"RES": 0.9509
+},
+"ProcurementProject/RealizedLocation/CountrySubentityCode": {
+"PUB": 0.9993,
+"EV": 0.9991,
+"ADJ": 0.999,
+"RES": 0.9963
+},
+"ProcurementProject/RequiredCommodityClassification/ItemClassificationCode": {
+"PUB": 0.9903,
+"EV": 0.9959,
+"ADJ": 0.9962,
+"RES": 0.9979
+},
+"ProcurementProject/SubTypeCode": {
+"PUB": 0.9666,
+"EV": 0.9731,
+"ADJ": 0.9675,
+"RES": 0.9694
+},
+"ProcurementProject/TypeCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ProcurementProjectLot/ID": {
+"PUB": 0.167,
+"EV": 0.2062,
+"ADJ": 0.2659,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/BudgetAmount/TaxExclusiveAmount": {
+"PUB": 0.167,
+"EV": 0.2062,
+"ADJ": 0.2659,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/BudgetAmount/TotalAmount": {
+"PUB": 0.167,
+"EV": 0.2062,
+"ADJ": 0.2659,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/Name": {
+"PUB": 0.167,
+"EV": 0.2062,
+"ADJ": 0.2659,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/RealizedLocation/Address/CityName": {
+"PUB": 0.0122,
+"EV": 0.0101,
+"ADJ": 0.0172,
+"RES": 0.0085
+},
+"ProcurementProjectLot/ProcurementProject/RealizedLocation/Address/Country/IdentificationCode": {
+"PUB": 0.167,
+"EV": 0.2062,
+"ADJ": 0.2659,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/RealizedLocation/Address/Country/Name": {
+"PUB": 0.167,
+"EV": 0.2062,
+"ADJ": 0.2659,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/RealizedLocation/Address/PostalZone": {
+"PUB": 0.0104,
+"EV": 0.0074,
+"ADJ": 0.0153,
+"RES": 0.0077
+},
+"ProcurementProjectLot/ProcurementProject/RealizedLocation/CountrySubentity": {
+"PUB": 0.149,
+"EV": 0.1905,
+"ADJ": 0.2549,
+"RES": 0.1748
+},
+"ProcurementProjectLot/ProcurementProject/RealizedLocation/CountrySubentityCode": {
+"PUB": 0.1666,
+"EV": 0.2062,
+"ADJ": 0.2654,
+"RES": 0.182
+},
+"ProcurementProjectLot/ProcurementProject/RequiredCommodityClassification/ItemClassificationCode": {
+"PUB": 0.1655,
+"EV": 0.2053,
+"ADJ": 0.2635,
+"RES": 0.1815
+},
+"ProcurementProjectLot/TenderingTerms/AwardingTerms/AwardingCriteria/AwardingCriteriaSubTypeCode": {
+"PUB": 0.079,
+"EV": 0.0911,
+"ADJ": 0.1277,
+"RES": 0.0542
+},
+"ProcurementProjectLot/TenderingTerms/AwardingTerms/AwardingCriteria/AwardingCriteriaTypeCode": {
+"PUB": 0.079,
+"EV": 0.0911,
+"ADJ": 0.1277,
+"RES": 0.0542
+},
+"ProcurementProjectLot/TenderingTerms/AwardingTerms/AwardingCriteria/Description": {
+"PUB": 0.079,
+"EV": 0.0911,
+"ADJ": 0.1277,
+"RES": 0.0542
+},
+"ProcurementProjectLot/TenderingTerms/AwardingTerms/AwardingCriteria/Note": {
+"PUB": 0.0373,
+"EV": 0.0482,
+"ADJ": 0.056,
+"RES": 0.0231
+},
+"ProcurementProjectLot/TenderingTerms/AwardingTerms/AwardingCriteria/WeightNumeric": {
+"PUB": 0.079,
+"EV": 0.0911,
+"ADJ": 0.1277,
+"RES": 0.0542
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/FinancialEvaluationCriteria/Description": {
+"PUB": 0.0291,
+"EV": 0.0518,
+"ADJ": 0.0435,
+"RES": 0.0207
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/FinancialEvaluationCriteria/EvaluationCriteriaTypeCode": {
+"PUB": 0.0291,
+"EV": 0.0518,
+"ADJ": 0.0435,
+"RES": 0.0207
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/FinancialEvaluationCriteria/ThresholdQuantity": {
+"PUB": 0.0104,
+"EV": 0.0192,
+"ADJ": 0.012,
+"RES": 0.0093
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/SpecificTendererRequirement/Description": {
+"PUB": 0.0111,
+"EV": 0.016,
+"ADJ": 0.0163,
+"RES": 0.009
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/SpecificTendererRequirement/RequirementTypeCode": {
+"PUB": 0.0111,
+"EV": 0.016,
+"ADJ": 0.0163,
+"RES": 0.009
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/TechnicalEvaluationCriteria/Description": {
+"PUB": 0.0298,
+"EV": 0.0538,
+"ADJ": 0.0454,
+"RES": 0.0213
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/TechnicalEvaluationCriteria/EvaluationCriteriaTypeCode": {
+"PUB": 0.0298,
+"EV": 0.0538,
+"ADJ": 0.0454,
+"RES": 0.0213
+},
+"ProcurementProjectLot/TenderingTerms/TendererQualificationRequest/TechnicalEvaluationCriteria/ThresholdQuantity": {
+"PUB": 0.009,
+"EV": 0.0183,
+"ADJ": 0.0115,
+"RES": 0.0074
+},
+"TechnicalDocumentReference/Attachment/ExternalReference/DocumentHash": {
+"PUB": 0.9763,
+"EV": 0.9834,
+"ADJ": 0.868,
+"RES": 0.7649
+},
+"TechnicalDocumentReference/Attachment/ExternalReference/URI": {
+"PUB": 0.9763,
+"EV": 0.9834,
+"ADJ": 0.868,
+"RES": 0.7649
+},
+"TechnicalDocumentReference/ID": {
+"PUB": 0.9763,
+"EV": 0.9834,
+"ADJ": 0.868,
+"RES": 0.7649
+},
+"TenderResult/AbnormallyLowTendersIndicator": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.1186,
+"RES": 0.0747
+},
+"TenderResult/AwardDate": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9995,
+"RES": 1.0
+},
+"TenderResult/AwardedOwnerNationalityCode": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.4596,
+"RES": 0.3855
+},
+"TenderResult/AwardedTenderedProject/LegalMonetaryTotal/PayableAmount": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9823,
+"RES": 0.9275
+},
+"TenderResult/AwardedTenderedProject/LegalMonetaryTotal/TaxExclusiveAmount": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9823,
+"RES": 0.9275
+},
+"TenderResult/AwardedTenderedProject/ProcurementProjectLotID": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.2654,
+"RES": 0.182
+},
+"TenderResult/Contract/ID": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.2257,
+"RES": 0.8262
+},
+"TenderResult/Contract/IssueDate": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.1583,
+"RES": 0.8212
+},
+"TenderResult/Description": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9938,
+"RES": 0.9543
+},
+"TenderResult/EUNationalsReceivedTenderQuantity": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.1655,
+"RES": 0.1456
+},
+"TenderResult/HigherTenderAmount": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.6638,
+"RES": 0.6204
+},
+"TenderResult/LowerTenderAmount": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.6662,
+"RES": 0.6214
+},
+"TenderResult/NonEUNationalsReceivedTenderQuantity": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.1679,
+"RES": 0.1435
+},
+"TenderResult/ReceivedTenderQuantity": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9986,
+"RES": 0.9867
+},
+"TenderResult/ResultCode": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9995,
+"RES": 1.0
+},
+"TenderResult/SMEAwardedIndicator": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9818,
+"RES": 0.9283
+},
+"TenderResult/SMEsReceivedTenderQuantity": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9971,
+"RES": 0.9827
+},
+"TenderResult/StartDate": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0555,
+"RES": 0.4152
+},
+"TenderResult/SubcontractTerms/Description": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0062,
+"RES": 0.005
+},
+"TenderResult/SubcontractTerms/Rate": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.0086,
+"RES": 0.0064
+},
+"TenderResult/WinningParty/PartyIdentification/ID": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9823,
+"RES": 0.9275
+},
+"TenderResult/WinningParty/PartyName/Name": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.9823,
+"RES": 0.9275
+},
+"TenderResult/WinningParty/PhysicalLocation/Address/CityName": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.6901,
+"RES": 0.6852
+},
+"TenderResult/WinningParty/PhysicalLocation/Address/Country/IdentificationCode": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.7312,
+"RES": 0.7569
+},
+"TenderResult/WinningParty/PhysicalLocation/Address/PostalZone": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.6858,
+"RES": 0.6793
+},
+"TenderResult/WinningParty/PhysicalLocation/CountrySubentityCode": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.6332,
+"RES": 0.6429
+},
+"TenderingProcess/AuctionTerms/AuctionConstraintIndicator": {
+"PUB": 0.8815,
+"EV": 0.9119,
+"ADJ": 0.8694,
+"RES": 0.7875
+},
+"TenderingProcess/ContractingSystemCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 0.9995,
+"RES": 0.9997
+},
+"TenderingProcess/DocumentAvailabilityPeriod/EndDate": {
+"PUB": 0.5957,
+"EV": 0.5957,
+"ADJ": 0.4902,
+"RES": 0.4628
+},
+"TenderingProcess/DocumentAvailabilityPeriod/EndTime": {
+"PUB": 0.5957,
+"EV": 0.5957,
+"ADJ": 0.4902,
+"RES": 0.4628
+},
+"TenderingProcess/EconomicOperatorShortList/ExpectedQuantity": {
+"PUB": 0.0039,
+"EV": 0.0056,
+"ADJ": 0.0177,
+"RES": 0.017
+},
+"TenderingProcess/EconomicOperatorShortList/LimitationDescription": {
+"PUB": 0.0237,
+"EV": 0.026,
+"ADJ": 0.0201,
+"RES": 0.0189
+},
+"TenderingProcess/EconomicOperatorShortList/MaximumQuantity": {
+"PUB": 0.0172,
+"EV": 0.0142,
+"ADJ": 0.0172,
+"RES": 0.0221
+},
+"TenderingProcess/EconomicOperatorShortList/MinimumQuantity": {
+"PUB": 0.0108,
+"EV": 0.0204,
+"ADJ": 0.0148,
+"RES": 0.0186
+},
+"TenderingProcess/LotsCombinationContractingAuthorityRights": {
+"PUB": 0.0093,
+"EV": 0.0151,
+"ADJ": 0.0148,
+"RES": 0.0043
+},
+"TenderingProcess/MaximumLotPresentationQuantity": {
+"PUB": 0.1408,
+"EV": 0.1692,
+"ADJ": 0.197,
+"RES": 0.0903
+},
+"TenderingProcess/MaximumTendererAwardedLotsQuantity": {
+"PUB": 0.1497,
+"EV": 0.1748,
+"ADJ": 0.2023,
+"RES": 0.0917
+},
+"TenderingProcess/OverThresholdIndicator": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 0.9995,
+"RES": 1.0
+},
+"TenderingProcess/PartPresentationCode": {
+"PUB": 0.167,
+"EV": 0.2047,
+"ADJ": 0.2554,
+"RES": 0.1775
+},
+"TenderingProcess/ParticipationRequestReceptionPeriod/Description": {
+"PUB": 0.0079,
+"EV": 0.0024,
+"ADJ": 0.0072,
+"RES": 0.0093
+},
+"TenderingProcess/ParticipationRequestReceptionPeriod/EndDate": {
+"PUB": 0.0388,
+"EV": 0.0358,
+"ADJ": 0.0359,
+"RES": 0.0685
+},
+"TenderingProcess/ParticipationRequestReceptionPeriod/EndTime": {
+"PUB": 0.0388,
+"EV": 0.0358,
+"ADJ": 0.0359,
+"RES": 0.0685
+},
+"TenderingProcess/ProcedureCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"TenderingProcess/SubmissionMethodCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"TenderingProcess/TenderSubmissionDeadlinePeriod/Description": {
+"PUB": 0.247,
+"EV": 0.2555,
+"ADJ": 0.2033,
+"RES": 0.2067
+},
+"TenderingProcess/TenderSubmissionDeadlinePeriod/EndDate": {
+"PUB": 0.9978,
+"EV": 0.9991,
+"ADJ": 0.913,
+"RES": 0.831
+},
+"TenderingProcess/TenderSubmissionDeadlinePeriod/EndTime": {
+"PUB": 0.9978,
+"EV": 0.9991,
+"ADJ": 0.913,
+"RES": 0.831
+},
+"TenderingProcess/UrgencyCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"TenderingTerms/AllowedSubcontractTerms/Description": {
+"PUB": 0.2057,
+"EV": 0.2357,
+"ADJ": 0.2229,
+"RES": 0.2038
+},
+"TenderingTerms/AllowedSubcontractTerms/Rate": {
+"PUB": 0.0262,
+"EV": 0.021,
+"ADJ": 0.0349,
+"RES": 0.0367
+},
+"TenderingTerms/AwardingTerms/AwardingCriteria/AwardingCriteriaSubTypeCode": {
+"PUB": 0.9045,
+"EV": 0.9107,
+"ADJ": 0.8154,
+"RES": 0.8377
+},
+"TenderingTerms/AwardingTerms/AwardingCriteria/AwardingCriteriaTypeCode": {
+"PUB": 0.9045,
+"EV": 0.9107,
+"ADJ": 0.8154,
+"RES": 0.8377
+},
+"TenderingTerms/AwardingTerms/AwardingCriteria/Description": {
+"PUB": 0.9045,
+"EV": 0.9107,
+"ADJ": 0.8154,
+"RES": 0.8377
+},
+"TenderingTerms/AwardingTerms/AwardingCriteria/Note": {
+"PUB": 0.4542,
+"EV": 0.4783,
+"ADJ": 0.3764,
+"RES": 0.3688
+},
+"TenderingTerms/AwardingTerms/AwardingCriteria/WeightNumeric": {
+"PUB": 0.9045,
+"EV": 0.9107,
+"ADJ": 0.8154,
+"RES": 0.8377
+},
+"TenderingTerms/ContractExecutionRequirement/Description": {
+"PUB": 0.5828,
+"EV": 0.6359,
+"ADJ": 0.549,
+"RES": 0.4429
+},
+"TenderingTerms/ContractExecutionRequirement/ExecutionRequirementCode": {
+"PUB": 0.5828,
+"EV": 0.6359,
+"ADJ": 0.549,
+"RES": 0.4429
+},
+"TenderingTerms/ContractExecutionRequirement/Name": {
+"PUB": 0.5828,
+"EV": 0.6359,
+"ADJ": 0.549,
+"RES": 0.4429
+},
+"TenderingTerms/FundingProgram": {
+"PUB": 0.0571,
+"EV": 0.0698,
+"ADJ": 0.0512,
+"RES": 0.0582
+},
+"TenderingTerms/FundingProgramCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"TenderingTerms/Language/ID": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"TenderingTerms/PriceRevisionFormulaDescription": {
+"PUB": 0.1081,
+"EV": 0.1316,
+"ADJ": 0.0985,
+"RES": 0.1243
+},
+"TenderingTerms/ProcurementLegislationDocumentReference/ID": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 0.9995,
+"RES": 1.0
+},
+"TenderingTerms/ProcurementNationalLegislationCode": {
+"PUB": 1.0,
+"EV": 1.0,
+"ADJ": 0.9995,
+"RES": 0.9997
+},
+"TenderingTerms/ReceivedAppealQuantity": {
+"PUB": 0.1325,
+"EV": 0.1461,
+"ADJ": 0.2736,
+"RES": 0.7779
+},
+"TenderingTerms/RequiredCurriculaIndicator": {
+"PUB": 0.9285,
+"EV": 0.9417,
+"ADJ": 0.8991,
+"RES": 0.9272
+},
+"TenderingTerms/RequiredFinancialGuarantee/AmountRate": {
+"PUB": 0.5803,
+"EV": 0.656,
+"ADJ": 0.4668,
+"RES": 0.3611
+},
+"TenderingTerms/RequiredFinancialGuarantee/GuaranteeTypeCode": {
+"PUB": 0.6061,
+"EV": 0.6835,
+"ADJ": 0.4902,
+"RES": 0.3789
+},
+"TenderingTerms/RequiredFinancialGuarantee/LiabilityAmount": {
+"PUB": 0.0384,
+"EV": 0.0408,
+"ADJ": 0.034,
+"RES": 0.0199
+},
+"TenderingTerms/TenderRecipientParty/EndpointID": {
+"PUB": 0.8427,
+"EV": 0.8607,
+"ADJ": 0.7628,
+"RES": 0.8273
+},
+"TenderingTerms/TendererQualificationRequest/Description": {
+"PUB": 0.0614,
+"EV": 0.0689,
+"ADJ": 0.0684,
+"RES": 0.0672
+},
+"TenderingTerms/TendererQualificationRequest/FinancialEvaluationCriteria/Description": {
+"PUB": 0.7131,
+"EV": 0.7518,
+"ADJ": 0.649,
+"RES": 0.4801
+},
+"TenderingTerms/TendererQualificationRequest/FinancialEvaluationCriteria/EvaluationCriteriaTypeCode": {
+"PUB": 0.7156,
+"EV": 0.753,
+"ADJ": 0.649,
+"RES": 0.4806
+},
+"TenderingTerms/TendererQualificationRequest/FinancialEvaluationCriteria/ThresholdQuantity": {
+"PUB": 0.0772,
+"EV": 0.0944,
+"ADJ": 0.0756,
+"RES": 0.0515
+},
+"TenderingTerms/TendererQualificationRequest/OperatingYearsDescription": {
+"PUB": 0.0039,
+"EV": 0.005,
+"ADJ": 0.0033,
+"RES": 0.0016
+},
+"TenderingTerms/TendererQualificationRequest/OperatingYearsQuantity": {
+"PUB": 0.0047,
+"EV": 0.005,
+"ADJ": 0.0038,
+"RES": 0.0016
+},
+"TenderingTerms/TendererQualificationRequest/PersonalSituation": {
+"PUB": 0.0876,
+"EV": 0.0725,
+"ADJ": 0.0655,
+"RES": 0.0513
+},
+"TenderingTerms/TendererQualificationRequest/RequiredBusinessClassificationScheme/ClassificationCategory/CodeValue": {
+"PUB": 0.0715,
+"EV": 0.0663,
+"ADJ": 0.0402,
+"RES": 0.0489
+},
+"TenderingTerms/TendererQualificationRequest/RequiredBusinessClassificationScheme/ID": {
+"PUB": 0.0715,
+"EV": 0.0663,
+"ADJ": 0.0402,
+"RES": 0.0489
+},
+"TenderingTerms/TendererQualificationRequest/SpecificTendererRequirement/Description": {
+"PUB": 0.8352,
+"EV": 0.8382,
+"ADJ": 0.7346,
+"RES": 0.5757
+},
+"TenderingTerms/TendererQualificationRequest/SpecificTendererRequirement/RequirementTypeCode": {
+"PUB": 0.8352,
+"EV": 0.8382,
+"ADJ": 0.7346,
+"RES": 0.5757
+},
+"TenderingTerms/TendererQualificationRequest/TechnicalEvaluationCriteria/Description": {
+"PUB": 0.7232,
+"EV": 0.7551,
+"ADJ": 0.6466,
+"RES": 0.4838
+},
+"TenderingTerms/TendererQualificationRequest/TechnicalEvaluationCriteria/EvaluationCriteriaTypeCode": {
+"PUB": 0.7264,
+"EV": 0.7563,
+"ADJ": 0.6471,
+"RES": 0.4849
+},
+"TenderingTerms/TendererQualificationRequest/TechnicalEvaluationCriteria/ThresholdQuantity": {
+"PUB": 0.0661,
+"EV": 0.0837,
+"ADJ": 0.0684,
+"RES": 0.0404
+},
+"TenderingTerms/VariantConstraintIndicator": {
+"PUB": 0.8772,
+"EV": 0.8994,
+"ADJ": 0.8369,
+"RES": 0.7362
+},
+"UUID": {
+"PUB": 0.2506,
+"EV": 0.2597,
+"ADJ": 0.252,
+"RES": 0.1594
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationDocumentReference/Attachment/ExternalReference/FileName": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.7642,
+"RES": 0.7978
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationDocumentReference/Attachment/ExternalReference/URI": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.7642,
+"RES": 0.7978
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationDocumentReference/DocumentTypeCode": {
+"PUB": 0.0,
+"EV": 0.0,
+"ADJ": 0.7642,
+"RES": 0.7978
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationDocumentReference/IssueDate": {
+"PUB": 1.0,
+"EV": 0.9979,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationRequest/AgencyID": {
+"PUB": 0.2348,
+"EV": 0.2629,
+"ADJ": 0.2463,
+"RES": 0.1679
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationRequest/SendDate": {
+"PUB": 0.2348,
+"EV": 0.2629,
+"ADJ": 0.2463,
+"RES": 0.1679
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/AdditionalPublicationRequest/SendTime": {
+"PUB": 0.2348,
+"EV": 0.2629,
+"ADJ": 0.2463,
+"RES": 0.1679
+},
+"ValidNoticeInfo/AdditionalPublicationStatus/PublicationMediaName": {
+"PUB": 1.0,
+"EV": 0.9979,
+"ADJ": 1.0,
+"RES": 1.0
+},
+"ValidNoticeInfo/NoticeTypeCode": {
+"PUB": 1.0,
+"EV": 0.9979,
+"ADJ": 1.0,
+"RES": 1.0
+}
+}
+}
