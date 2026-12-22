@@ -16,6 +16,9 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-010](#e-010-the-limit-of-a-report-had-two-holes) | 2026-12-22 | The limit of a report had two holes | Solved, nothing was spent |
 | [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
 | [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Open, for phase F4 |
+| [E-013](#e-013-the-time-of-a-record-can-hide-later-content) | 2026-12-22 | The time of a record can hide later content | Cause found. The rule of dates is decided in step 2.3 |
+| [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Solved. The key is kept, on purpose, for one copy |
+| [E-015](#e-015-a-damaged-file-could-lose-tenders-in-silence) | 2026-12-22 | A damaged file could lose tenders in silence | Solved, no file was affected |
 
 ## E-001. Old document links are refused
 
@@ -100,3 +103,27 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The model decides alone which pages to ask for, and nothing checks it.
 - **What was done.** Nothing yet: that step measured the cost, not the quality. The cost of these readings is not used as a saving, because they read less.
 - **What changed.** Phase F4 has to check with code which pages were read, because a requirement on a page that nobody read is lost without a trace.
+
+## E-013. The time of a record can hide later content
+
+- **What happened.** Before writing the reader of step 2.1, the repeated entries of September 2026 were compared. 14,382 of the 31,228 pairs with the same tender and the same time have different content. In about 1,800 of them the first copy says that the tender is open and the second says that it is closed, awarded or cancelled. The audit had said that dropping entries with the same tender and time was enough. That was wrong.
+- **Why.** On 23, 25 and 26 September 2026 the platform sent old entries again, with their old time and the content of that day. Another 10,286 entries exist only in that late copy. In the other months since September 2020, a look at the first entry of every Atom file found delays of up to 9 days. The files from January 2018 to July 2020 were made again between May and August 2020.
+- **What it would have caused.** Asking what was known on 10 September 2026 by the time of the entries shows 21,170 tenders with a result. By the time of the files that brought them, there are 14,901. The rest is the answer, seen too early.
+- **What was done.** Every version carries two times: its own, and the time of the Atom file that brought it (`seen_at`). Copies with different content are both kept. The figures of the audit do not change, because it had kept the older copy in the 31,228 cases.
+- **What changed.** What was known on a date is read with `seen_at`. Step 2.3 fixes the exact rule and its test.
+
+## E-014. A key was pasted in the chat
+
+- **What happened.** The program that creates the bucket of the originals (D-023) ended by showing its key, and its whole output was copied to the chat of the project. The key was never in the repository, and nothing was uploaded with it.
+- **Why.** The program printed the key together with messages that are normal to share, so copying everything was the natural thing to do.
+- **What it could have caused.** Little: the key can only upload to that bucket, which was empty, and it stops after 7 days. Somebody could have filled it with files that cost money, and the warning of 1 $ would have told.
+- **What was done.** The risk was explained, and Juan decided to keep that key for this one copy, because of how little it can do. It is read only from the environment, and it is deleted when the copy is finished. Running the program again would also delete it.
+- **What changed.** The program waits until the key is saved, clears the screen and ends with a line that is safe to share.
+
+## E-015. A damaged file could lose tenders in silence
+
+- **What happened.** While T2.3 was being written, about a thousand bytes of a monthly file were changed, one each time. In 21 cases the reader loaded fewer tenders and said nothing. In another 244 it stopped with an internal error instead of the one that the rest of the program expects, so a damaged download was not tried again.
+- **Why.** The files inside a ZIP are protected by a checksum, but its index is not, and damage there hides files. The reader also skipped any file with an unexpected name, and it knew only two of the errors that a damaged ZIP can cause.
+- **What it could have caused.** A month with fewer tenders and no warning. The 214 files that we have were checked, and none is affected.
+- **What was done.** The number of files found is compared with the number that the ZIP says it has, every file inside is read, and any failure becomes the same error, which refuses the month.
+- **What changed.** T2.3 damages about 800 bytes, every one of the index among them. The same tests found two smaller defects of the draft: a tender withdrawn by the platform counted twice if two months had it, and files were left open after a failure.

@@ -29,6 +29,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-019](#d-019-at-most-010--per-report) | 2026-12-22 | 1.5 | At most 0.10 $ per report | Active |
 | [D-020](#d-020-at-most-003--per-tender-on-average) | 2026-12-22 | 1.5 | At most 0.03 $ per tender on average | Active |
 | [D-021](#d-021-at-most-25--in-models-for-the-whole-project) | 2026-12-22 | 1.5 | At most 25 $ in models for the whole project | Active |
+| [D-022](#d-022-the-tenders-are-kept-in-parquet-files-read-with-duckdb) | 2026-12-22 | 2.1 | The tenders are kept in Parquet files, read with DuckDB | Active |
+| [D-023](#d-023-the-lasting-copy-of-the-originals-is-in-amazon-s3) | 2026-12-22 | 2.1 | The lasting copy of the originals is in Amazon S3 | Active, not in place yet |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -307,3 +309,32 @@ Conditions:
 - Each paid step still needs the permission of Juan.
 - The limit of the key stays at 5 $ and is raised by phases.
 - Juan is told at 50 % and at 80 % of the total, and before a paid step whose maximum does not fit in the balance or in the limit of the key.
+
+## D-022. The tenders are kept in Parquet files, read with DuckDB
+
+2026-12-22 · Step 2.1 · Active
+
+- **Decision.** One folder of Parquet files per month, read with DuckDB. There is no database server.
+- **Alternatives.** Postgres. A single DuckDB file with every month.
+- **Why.** Three real months (138,455 versions) take 32 MB in Parquet, 104 MB in a DuckDB file and 223 MB in Postgres. Postgres finds one company faster (0.3 ms against 5 ms), which nobody notices here, but on AWS its server costs about 12 $ a month even when idle. A DuckDB file cannot be opened by a second program while one writes, and a fault in it affects every month.
+
+Conditions:
+
+- The sizes compare the three options with the same subset of fields. With every field the system reads, a recent month takes about 30 MB in Parquet.
+- Parquet does not refuse duplicates. The code does it, and a test loads the same month twice.
+- DuckDB adds about 72 MB. The image has 228 MB and its limit is 250 MB (T1.8). The libraries of the price model may not fit, so phase F3 has to look at it.
+- The prices come from third-party pages. Step 6.1 confirms them with AWS.
+
+## D-023. The lasting copy of the originals is in Amazon S3
+
+2026-12-22 · Step 2.1 · Active, not in place yet
+
+- **Decision.** The original monthly files and the documents are copied to a private bucket of Amazon S3, in an AWS account of this project.
+- **Alternatives.** A private repository of GitHub. The computer of Juan.
+- **Why.** Originals can change: the platform made the files of 2018 to 2020 again in 2020. Old documents stop opening (E-001). GitHub is not made to store data, and a computer is a single disk. S3 is the usual place in a company, and the system will live in AWS (D-003). The Parquet files are not copied, because they are made again from the originals.
+
+Conditions:
+
+- It costs about 0.26 $ a month for 11.5 GB, and up to 0.30 $ with 300 tenders. It is the one accepted exception to having no monthly fee.
+- The bucket is private. Uploads that were cut are deleted after 7 days, an original is never written over, and a budget of 1 $ a month sends a warning.
+- The key that uploads can only do that, and it is deleted when the copy is finished. It is the one of E-014, kept on purpose.

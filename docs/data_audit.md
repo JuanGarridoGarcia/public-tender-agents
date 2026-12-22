@@ -116,7 +116,7 @@ Tenders that were open and moved to a later state within the same month, 2023 to
 Two larger changes were not decisions of the buyers but of the platform:
 
 - **November 2023.** The order of the CPV codes changed (section 3.5).
-- **27 August to 8 September 2026.** Between 25 % and 64 % of the open records of each day came without weights. The September file also lacks the first version of one new tender in eight, and repeats 31,228 entries. An empty field does not always mean that the buyer left it empty.
+- **27 August to 8 September 2026.** Between 25 % and 64 % of the open records of each day came without weights. The September file also lacks the first version of one new tender in eight, and repeats 31,228 entries. The platform sent them again on 23, 25 and 26 September with their old time, and 14,382 of them with newer content (E-013). An empty field does not always mean that the buyer left it empty.
 
 The order of lists is not stable: criteria appear in a different order in 25 % of the tenders with several versions. Two versions must be compared without looking at the order.
 
@@ -289,7 +289,7 @@ The example of [problem.md](problem.md) adds a warning: its record says 3 months
 1. Read tenders only through one function with a cut-off date. It returns the first PUB version, and an approved list of fields.
 2. Take the lots from a later version until July 2022, when the first one does not carry them.
 3. Do not trust the first CPV code before February 2024 in tenders with several codes. Proposal for step 2.3: before that date, a tender counts as IT only when all its codes are IT, or when a later version gives the main code.
-4. Drop repeated entries with the same tender and time. The file of September 2026 has 31,228.
+4. Drop a repeated entry only when its content is the same too. Of the 31,228 entries that September 2026 repeats, 14,382 have different content under the same time, so the time of an entry does not prove what was known then (E-013). Corrected in step 2.1.
 5. Compare lists without looking at their order.
 6. Compute discounts without VAT, on tenders without lots. Leave out budgets of zero and prices of zero. Do not trust a discount above 60 % without a second look. Study discounts of exactly zero apart.
 7. Give competition figures by procedure. Never mix negotiated procedures, where only one company may be invited, with open ones.
