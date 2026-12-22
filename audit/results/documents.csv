@@ -1,0 +1,21 @@
+tender,record_budget,budget,budget_place,record_duration,duration,duration_place,record_weights,weights,weights_place,note
+21008888,4440,match,admin p. 1,731 days,match,admin p. 2,100,match,admin p. 4,
+21008355,6250,match,admin p. 1,365 days,match,admin p. 2,100,match,admin p. 4,
+21026894,11000,match,admin p. 2,12 months,match,admin p. 3,30 + 70,match,admin p. 6-7,
+20906039,16254,match,admin p. 2,3 years,match,admin p. 3,70 + 15 + 15,match,admin p. 9,
+20876891,18000,match,admin p. 11,3 years,match,admin p. 6,100,match,admin p. 13,
+20897374,28200,match,admin p. 7,1 year,match,admin p. 7,40 + 60,match,admin p. 79-80,The price weight is on page 80 of 151
+20982940,35000,match,admin p. 13,26 months,match,admin p. 12,15 + 75 + 10,match,admin p. 15-17,The document gives 2 months of set-up plus 2 years of use. The record adds them up
+21008660,43000,match,admin p. 23,24 months,match,admin p. 26,100,match,admin p. 24,
+20845616,47500,match,admin p. 11,1 year,match,admin p. 7,by lot: 45 + 10 + 35 + 10; 38 + 42 + 20,match,admin p. 19-27,Two lots. The document gives 29000 and 18500. The record gives 73000 and 92500: the estimated value of each lot instead of its budget
+20934470,70000,match,admin p. 39,24 months,match,technical p. 5,20 + 80,match,admin p. 45,
+20876933,80803.16,match,admin p. 4,2 years,match,admin p. 5,35 + 16 + 49,match,admin p. 6-7,Both documents are scanned images without text. Read by eye
+20780311,94720,match,admin p. 5,4 years,match,admin p. 9,10 + 15 + 10 + 35 + 15 + 5 + 10,match,admin p. 7-8,
+20867219,119008.26,match,admin p. 38,3 years,match,admin p. 39,100,match,admin p. 48,
+20957024,155400,match,admin p. 5,12 months,match,admin p. 6,100,match,admin p. 15,
+20867499,233644.86,match,admin p. 10,30 days,different meaning,admin p. 9,100,match,admin p. 15,The document asks for installation in 30 working days. The licences last 48 months (p. 6). The record only says 30 days. Same PDF filed as both documents
+20897195,246000,match,admin p. 8,36 months,match,admin p. 8,100,match,admin p. 20,The document names 48900000 as first CPV code and the record 48000000
+21025398,410000,match,admin p. 3,4 years,match,admin p. 22,10 + 70 + 10 + 10,match,admin p. 11-12,Delivery takes 24 weeks. The 4 years are support and warranty
+21009201,628900,match,technical p. 40,2 years,match,technical p. 40,12 + 1.2 + 12 + 12 + 10.8 + 12 + 40,match,technical p. 37-38,Budget and weights are only in the technical document. The record shows nested weights already multiplied (18 points x 60 % = 10.8)
+20958240,1182666.40,match,admin p. 11,start and end date,match,admin p. 10,6 + 55 + 4 + 35,match,admin p. 17,No duration in the record, only a start and an end date (12 April to 15 October 2027). Both match
+20846195,3123966.90,match,admin p. 3,24 months,match,admin p. 3,70 + 30,match,admin p. 19-20,The document says 3123966.91: one cent of difference

@@ -37,7 +37,7 @@ The structured record says this about solvency: "Según lo establecido en los pl
 | Competition and price model | All sectors |
 | Agents that read the documents | IT only |
 
-- A tender counts as IT when its first CPV code starts with 72 or 48. In 1,790 tenders from 14 December 2026, 132 had an IT code somewhere, but in 33 of them the first code belonged to another sector. The data audit (step 0.2) will check whether the first code is always the main one.
+- A tender counts as IT when its first CPV code starts with 72 or 48. In 1,790 tenders from 14 December 2026, 132 had an IT code somewhere, but in 33 of them the first code belonged to another sector. The [data audit](data_audit.md) (step 0.2) confirms that the first code is the main one.
 - Minor contracts (`contratos menores`) are out.
 - Tenders divided into lots are handled separately, because budget and winner are set per lot.
 - In phase F3, the general price model is compared with one trained only on IT tenders, on the same IT tenders. The better one is kept.
@@ -87,7 +87,7 @@ Taken from the specific administrative clauses unless another document is named.
 | G | 0.06 % of the contract price per day of delay. This is the legal default (article 193.3), so it is not an unusual risk | 23 |
 | G | Page 21 says "IVA = 16%", but the amount shown (19,017.60 €) is 21 % of the budget | 21 |
 
-The two disagreements in this table came from reading one tender. The audit will measure how common they are.
+The two disagreements in this table came from reading one tender. The [data audit](data_audit.md) compared 20 more.
 
 ## 5. What the system does not do
 
