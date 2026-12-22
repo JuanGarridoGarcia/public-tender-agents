@@ -25,6 +25,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-019](#e-019-a-document-full-of-codes-was-taken-for-good) | 2026-12-22 | A document full of codes was taken for good | Solved |
 | [E-020](#e-020-a-made-up-number-had-116-contracts) | 2026-12-22 | A made-up number had 116 contracts | Solved |
 | [E-021](#e-021-three-mistakes-in-the-figures-of-the-exploration) | 2026-12-22 | Three mistakes in the figures of the exploration | Solved |
+| [E-022](#e-022-the-linear-rival-depended-on-luck) | 2026-12-22 | The linear rival depended on luck | Solved |
 
 ## E-001. Old document links are refused
 
@@ -181,3 +182,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** Wrong discounts in one tender of 300, and in 15 % of those that seemed to be over the budget. A model that ignores the most recent contracts of a buyer.
 - **What was done.** The discount uses the last budget published before the award. An award counts from the first day it was known. A group without valid discounts takes the usual value. The figures were made again: the best field went from 8.4 % to 8.6 %, and no conclusion changed.
 - **What changed.** T2.22 protects the three. The figures were made a second time in plain Python, and 2,246 awards of June 2025 were compared with the original files: budgets, prices and bids are the same in all of them.
+
+## E-022. The linear rival depended on luck
+
+- **What happened.** The linear regression, one of the two rivals of the price model (D-032), was trained again after a change that touched a few hundred awards out of 283,013. Its error went from 10.74 to 10.80 points, and the share of winners inside its range in IT fell from 75 % to 73 %.
+- **Why.** It learns award by award and kept only its last step, which depends on the order in which they arrive. With three different orders, the error in IT was 12.45, 12.32 and 12.31.
+- **What it could have caused.** A rival that is weaker by chance. The advantage that is expected of the model is a few tenths of a point, so it could have won because of the order.
+- **What was done.** The mean of all the steps is kept. The three orders now give 12.30, 12.30 and 12.30, and the rival is also stronger.
+- **Two more things found in the same review.** In the tenders whose lots came later (D-026), when several lists had the same length the last one was copied. In 1,146 lots that brought codes changed later. Now the first of them is copied, and 3 are left. And in 8 awards the price of one lot was compared with the budget of the whole tender, because the lots had appeared after the publication. They are not paired any more.
+- **How it was seen.** All the data was prepared twice: with every month, and only with the months until May 2024. What the model learns from has to be the same. No bid and no discount came from the future.
