@@ -45,9 +45,20 @@ def _columns(table: str) -> str:
     return "{" + ", ".join(f"'{n}': '{k}'" for n, k in kinds) + "}"
 
 
+def _recover(store: Path) -> None:
+    """Put back a month whose replacement was cut between its two renames."""
+    for old in store.glob("*.old"):
+        month = old.with_suffix("")
+        if month.exists():
+            shutil.rmtree(old)
+        else:
+            old.rename(month)
+
+
 def write_month(entries: Iterable[dict[str, list[Row]]], folder: Path) -> Counter[str]:
     """Write one month. Exact copies of an entry are kept once, with the first time it was seen."""
     folder.parent.mkdir(parents=True, exist_ok=True)
+    _recover(folder.parent)
     old = folder.with_name(folder.name + ".old")
     counts: Counter[str] = Counter()
     with tempfile.TemporaryDirectory(dir=folder.parent, prefix=".loading-") as aside:
@@ -72,7 +83,6 @@ def write_month(entries: Iterable[dict[str, list[Row]]], folder: Path) -> Counte
                     f" TO '{new}/{table}.parquet' (FORMAT parquet, COMPRESSION zstd)"
                 ).fetchall()
                 counts[table] = rows
-        shutil.rmtree(old, ignore_errors=True)
         if folder.exists():
             folder.rename(old)
         new.rename(folder)
@@ -86,6 +96,7 @@ def load_month(file: Path, store: Path) -> Counter[str]:
 
 def connect(store: Path) -> duckdb.DuckDBPyConnection:
     """A database with one view per table. The same entry in two months counts once."""
+    _recover(store)
     db = duckdb.connect()
     for table in TABLES:
         source = f"read_parquet('{store}/[0-9]*[0-9]/{table}.parquet')"

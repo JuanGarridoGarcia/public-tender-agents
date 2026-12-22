@@ -30,6 +30,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-020](#d-020-at-most-003--per-tender-on-average) | 2026-12-22 | 1.5 | At most 0.03 $ per tender on average | Active |
 | [D-021](#d-021-at-most-25--in-models-for-the-whole-project) | 2026-12-22 | 1.5 | At most 25 $ in models for the whole project | Active |
 | [D-022](#d-022-the-tenders-are-kept-in-parquet-files-read-with-duckdb) | 2026-12-22 | 2.1 | The tenders are kept in Parquet files, read with DuckDB | Active |
+| [D-023](#d-023-the-lasting-copy-of-the-originals-is-in-amazon-s3) | 2026-12-22 | 2.1 | The lasting copy of the originals is in Amazon S3 | Active, not in place yet |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -323,3 +324,17 @@ Conditions:
 - Parquet does not refuse duplicates. The code does it, and a test loads the same month twice.
 - DuckDB adds about 66 MB to the image, which has a limit of 250 MB.
 - The prices come from third-party pages. Step 6.1 confirms them with AWS.
+
+## D-023. The lasting copy of the originals is in Amazon S3
+
+2026-12-22 · Step 2.1 · Active, not in place yet
+
+- **Decision.** The original monthly files and the documents are copied to a private bucket of Amazon S3, in an AWS account of this project.
+- **Alternatives.** A private repository of GitHub. The computer of Juan.
+- **Why.** Originals can change: the platform made the files of 2018 to 2020 again in 2020. Old documents stop opening (E-001). GitHub is not made to store data, and a computer is a single disk. S3 is the usual place in a company, and the system will live in AWS (D-003). The Parquet files are not copied, because they are made again from the originals.
+
+Conditions:
+
+- It costs about 0.26 $ a month for 11.5 GB, and up to 0.30 $ with 300 tenders. It is the one accepted exception to having no monthly fee.
+- The bucket is private. Uploads that were cut are deleted after 7 days, an original is never written over, and a budget of 1 $ a month sends a warning.
+- The key that uploads can only do that, and it is deleted when the copy is finished.

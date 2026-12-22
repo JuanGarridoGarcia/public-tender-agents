@@ -18,6 +18,8 @@ from typing import Any
 from xml.etree import ElementTree
 from xml.etree.ElementTree import Element
 
+from tender_agents.personal_ids import find_personal_ids
+
 Row = dict[str, Any]
 
 # First letters of the tax numbers of organisations. The rest belong to people.
@@ -33,9 +35,16 @@ class FileError(Exception):
     """A monthly file that cannot be trusted: nothing of it is loaded."""
 
 
+def without_people(value: str | None) -> str | None:
+    """A text without the tax numbers of people that somebody wrote in it."""
+    value = value.strip() if value else ""
+    for number in find_personal_ids(value):
+        value = value.replace(number, "[personal number]")
+    return value or None
+
+
 def text(e: Element | None, path: str) -> str | None:
-    found = e.findtext(path) if e is not None else None
-    return (found.strip() or None) if found else None
+    return without_people(e.findtext(path)) if e is not None else None
 
 
 def number(e: Element | None, path: str) -> float | None:
@@ -126,7 +135,7 @@ def read_entry(entry: Element) -> dict[str, list[Row]]:
     process, party = status.find("TenderingProcess"), status.find("LocatedContractingParty")
     length = work.find("PlannedPeriod/DurationMeasure") if work is not None else None
     buyer = {
-        i.get("schemeName"): i.text
+        i.get("schemeName"): without_people(i.text)
         for i in (party.iterfind("Party/PartyIdentification/ID") if party is not None else ())
     }
     version = {
