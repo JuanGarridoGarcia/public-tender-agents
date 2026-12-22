@@ -47,16 +47,16 @@
   {
    "it": false,
    "awards": 479217,
-   "over_budget": 0.009315,
+   "over_budget": 0.008301,
    "price_of_a_unit": 0.024025,
-   "no_discount_with_five_bids": 0.091439
+   "no_discount_with_five_bids": 0.091688
   },
   {
    "it": true,
    "awards": 27464,
-   "over_budget": 0.006663,
+   "over_budget": 0.005753,
    "price_of_a_unit": 0.012744,
-   "no_discount_with_five_bids": 0.052666
+   "no_discount_with_five_bids": 0.052882
   }
  ],
  "weights without a type": [
@@ -91,40 +91,40 @@
    "awards": 162298,
    "single_bid": 1.0,
    "bids": 1.0,
-   "discount": 0.01776,
+   "discount": 0.017689,
    "low": 0.0,
-   "high": 0.095248,
-   "no_discount": 0.261187
+   "high": 0.095073,
+   "no_discount": 0.261335
   },
   {
    "up_to": 2,
    "awards": 109262,
    "single_bid": 0.0,
    "bids": 2.0,
-   "discount": 0.085,
-   "low": 0.013802,
-   "high": 0.193708,
-   "no_discount": 0.145429
+   "discount": 0.08478,
+   "low": 0.013693,
+   "high": 0.193457,
+   "no_discount": 0.145608
   },
   {
    "up_to": 3,
    "awards": 71081,
    "single_bid": 0.0,
    "bids": 3.0,
-   "discount": 0.126941,
+   "discount": 0.126626,
    "low": 0.04,
-   "high": 0.242969,
-   "no_discount": 0.119801
+   "high": 0.242577,
+   "no_discount": 0.119955
   },
   {
    "up_to": 4,
    "awards": 47179,
    "single_bid": 0.0,
    "bids": 4.0,
-   "discount": 0.153836,
-   "low": 0.060262,
-   "high": 0.271827,
-   "no_discount": 0.110694
+   "discount": 0.153729,
+   "low": 0.060124,
+   "high": 0.271525,
+   "no_discount": 0.110858
   },
   {
    "up_to": 5,
@@ -132,49 +132,49 @@
    "single_bid": 0.0,
    "bids": 5.0,
    "discount": 0.175,
-   "low": 0.078224,
-   "high": 0.3,
-   "no_discount": 0.105901
+   "low": 0.078202,
+   "high": 0.299999,
+   "no_discount": 0.106092
   },
   {
    "up_to": 6,
    "awards": 21820,
    "single_bid": 0.0,
    "bids": 6.0,
-   "discount": 0.190374,
-   "low": 0.096909,
-   "high": 0.31264,
-   "no_discount": 0.096359
+   "discount": 0.190152,
+   "low": 0.0968,
+   "high": 0.312474,
+   "no_discount": 0.09651
   },
   {
    "up_to": 7,
    "awards": 15110,
    "single_bid": 0.0,
    "bids": 7.0,
-   "discount": 0.206236,
-   "low": 0.10747,
-   "high": 0.332821,
-   "no_discount": 0.095212
+   "discount": 0.206181,
+   "low": 0.107451,
+   "high": 0.332318,
+   "no_discount": 0.095345
   },
   {
    "up_to": 8,
    "awards": 10960,
    "single_bid": 0.0,
    "bids": 8.0,
-   "discount": 0.218559,
-   "low": 0.117954,
+   "discount": 0.218613,
+   "low": 0.11797,
    "high": 0.35,
-   "no_discount": 0.085148
+   "no_discount": 0.085255
   },
   {
    "up_to": 9,
    "awards": 8128,
    "single_bid": 0.0,
    "bids": 9.0,
-   "discount": 0.224346,
-   "low": 0.12751,
-   "high": 0.357172,
-   "no_discount": 0.084058
+   "discount": 0.22405,
+   "low": 0.127375,
+   "high": 0.357036,
+   "no_discount": 0.084509
   },
   {
    "up_to": 10,
@@ -182,9 +182,9 @@
    "single_bid": 0.0,
    "bids": 13.0,
    "discount": 0.25,
-   "low": 0.146658,
-   "high": 0.384466,
-   "no_discount": 0.077592
+   "low": 0.146683,
+   "high": 0.384218,
+   "no_discount": 0.077689
   }
  ],
  "total, all": [
@@ -192,10 +192,10 @@
    "awards": 506681,
    "single_bid": 0.320316,
    "bids": 2.0,
-   "discount": 0.098815,
-   "low": 0.009741,
-   "high": 0.222222,
-   "no_discount": 0.163256
+   "discount": 0.098642,
+   "low": 0.009685,
+   "high": 0.222155,
+   "no_discount": 0.163416
   }
  ],
  "year, all": [
@@ -206,58 +206,58 @@
    "bids": 3.0,
    "discount": 0.12,
    "low": 0.016667,
-   "high": 0.246667,
-   "no_discount": 0.152199
+   "high": 0.246365,
+   "no_discount": 0.152284
   },
   {
    "year": 2022,
    "awards": 92102,
    "single_bid": 0.337832,
    "bids": 2.0,
-   "discount": 0.08856,
-   "low": 0.007828,
-   "high": 0.208786,
-   "no_discount": 0.165915
+   "discount": 0.08845,
+   "low": 0.0078,
+   "high": 0.20851,
+   "no_discount": 0.16603
   },
   {
    "year": 2023,
    "awards": 91301,
    "single_bid": 0.325582,
    "bids": 2.0,
-   "discount": 0.092443,
-   "low": 0.007351,
-   "high": 0.215686,
-   "no_discount": 0.169933
+   "discount": 0.092253,
+   "low": 0.007267,
+   "high": 0.215385,
+   "no_discount": 0.170045
   },
   {
    "year": 2024,
    "awards": 98796,
    "single_bid": 0.323616,
    "bids": 2.0,
-   "discount": 0.1,
+   "discount": 0.099997,
    "low": 0.01,
-   "high": 0.225534,
-   "no_discount": 0.163727
+   "high": 0.225195,
+   "no_discount": 0.163894
   },
   {
    "year": 2025,
    "awards": 100583,
    "single_bid": 0.328386,
    "bids": 2.0,
-   "discount": 0.0925,
-   "low": 0.008306,
-   "high": 0.219094,
-   "no_discount": 0.16427
+   "discount": 0.092383,
+   "low": 0.008224,
+   "high": 0.21875,
+   "no_discount": 0.164507
   },
   {
    "year": 2026,
    "awards": 37558,
    "single_bid": 0.331221,
    "bids": 2.0,
-   "discount": 0.091288,
-   "low": 0.008892,
-   "high": 0.21842,
-   "no_discount": 0.161851
+   "discount": 0.091115,
+   "low": 0.00878,
+   "high": 0.217986,
+   "no_discount": 0.16218
   }
  ],
  "size, all": [
@@ -266,10 +266,10 @@
    "awards": 109049,
    "single_bid": 0.362278,
    "bids": 2.0,
-   "discount": 0.109935,
-   "low": 0.004999,
-   "high": 0.271429,
-   "no_discount": 0.207244
+   "discount": 0.109797,
+   "low": 0.004972,
+   "high": 0.271295,
+   "no_discount": 0.207407
   },
   {
    "size": "2. to 40,000 €",
@@ -277,59 +277,59 @@
    "single_bid": 0.347553,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.006321,
-   "high": 0.238225,
-   "no_discount": 0.181108
+   "low": 0.006267,
+   "high": 0.238095,
+   "no_discount": 0.181197
   },
   {
    "size": "3. to 100,000 €",
    "awards": 126712,
    "single_bid": 0.319843,
    "bids": 2.0,
-   "discount": 0.091225,
+   "discount": 0.091111,
    "low": 0.01,
-   "high": 0.208735,
-   "no_discount": 0.152893
+   "high": 0.208512,
+   "no_discount": 0.15305
   },
   {
    "size": "4. to 250,000 €",
    "awards": 79420,
    "single_bid": 0.297897,
    "bids": 2.0,
-   "discount": 0.092501,
-   "low": 0.011307,
-   "high": 0.200801,
-   "no_discount": 0.134976
+   "discount": 0.092427,
+   "low": 0.011197,
+   "high": 0.200595,
+   "no_discount": 0.13522
   },
   {
    "size": "5. to 1 million €",
    "awards": 55011,
    "single_bid": 0.266529,
    "bids": 3.0,
-   "discount": 0.095257,
+   "discount": 0.095,
    "low": 0.015,
-   "high": 0.1999,
-   "no_discount": 0.120536
+   "high": 0.199538,
+   "no_discount": 0.120698
   },
   {
    "size": "6. to 5 million €",
    "awards": 18828,
    "single_bid": 0.210325,
    "bids": 3.0,
-   "discount": 0.097696,
-   "low": 0.018208,
-   "high": 0.195175,
-   "no_discount": 0.122408
+   "discount": 0.0975,
+   "low": 0.01795,
+   "high": 0.195,
+   "no_discount": 0.122789
   },
   {
    "size": "7. over 5 million €",
    "awards": 4838,
    "single_bid": 0.159363,
    "bids": 4.0,
-   "discount": 0.0888,
-   "low": 0.0106,
-   "high": 0.17,
-   "no_discount": 0.15505
+   "discount": 0.088011,
+   "low": 0.010397,
+   "high": 0.169814,
+   "no_discount": 0.154981
   }
  ],
  "deadline, all": [
@@ -339,9 +339,9 @@
    "single_bid": 0.372693,
    "bids": 2.0,
    "discount": 0.082828,
-   "low": 0.002755,
-   "high": 0.220044,
-   "no_discount": 0.198368
+   "low": 0.002769,
+   "high": 0.22,
+   "no_discount": 0.198243
   },
   {
    "deadline": "2. 8 to 14",
@@ -349,9 +349,9 @@
    "single_bid": 0.337958,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.009527,
-   "high": 0.237652,
-   "no_discount": 0.165288
+   "low": 0.009514,
+   "high": 0.237453,
+   "no_discount": 0.165436
   },
   {
    "deadline": "3. 15 to 21",
@@ -359,39 +359,39 @@
    "single_bid": 0.320638,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.011213,
-   "high": 0.223476,
-   "no_discount": 0.155791
+   "low": 0.011161,
+   "high": 0.22324,
+   "no_discount": 0.155896
   },
   {
    "deadline": "4. 22 to 30",
    "awards": 86649,
    "single_bid": 0.291371,
    "bids": 3.0,
-   "discount": 0.093856,
-   "low": 0.009785,
-   "high": 0.21,
-   "no_discount": 0.157058
+   "discount": 0.093681,
+   "low": 0.009722,
+   "high": 0.209941,
+   "no_discount": 0.157227
   },
   {
    "deadline": "5. 31 to 44",
    "awards": 49598,
    "single_bid": 0.321485,
    "bids": 2.0,
-   "discount": 0.084805,
-   "low": 0.001757,
-   "high": 0.211395,
-   "no_discount": 0.200247
+   "discount": 0.084375,
+   "low": 0.001739,
+   "high": 0.211049,
+   "no_discount": 0.200762
   },
   {
    "deadline": "6. 45 or more",
    "awards": 8209,
    "single_bid": 0.290535,
    "bids": 3.0,
-   "discount": 0.1025,
-   "low": 0.01222,
-   "high": 0.213866,
-   "no_discount": 0.150661
+   "discount": 0.102415,
+   "low": 0.01233,
+   "high": 0.213321,
+   "no_discount": 0.150542
   }
  ],
  "weight, all": [
@@ -400,30 +400,30 @@
    "awards": 20459,
    "single_bid": 0.348551,
    "bids": 2.0,
-   "discount": 0.05015,
-   "low": 0.005566,
-   "high": 0.150178,
-   "no_discount": 0.128039
+   "discount": 0.050101,
+   "low": 0.005539,
+   "high": 0.150098,
+   "no_discount": 0.1283
   },
   {
    "weight": "2. 30 to 44",
    "awards": 38807,
    "single_bid": 0.364676,
    "bids": 2.0,
-   "discount": 0.076997,
-   "low": 0.006098,
-   "high": 0.199747,
-   "no_discount": 0.15783
+   "discount": 0.076661,
+   "low": 0.006067,
+   "high": 0.199308,
+   "no_discount": 0.157839
   },
   {
    "weight": "3. 45 to 59",
    "awards": 63780,
    "single_bid": 0.344559,
    "bids": 2.0,
-   "discount": 0.097241,
-   "low": 0.010449,
-   "high": 0.210165,
-   "no_discount": 0.150892
+   "discount": 0.097073,
+   "low": 0.010417,
+   "high": 0.210001,
+   "no_discount": 0.151097
   },
   {
    "weight": "4. 60 to 79",
@@ -431,29 +431,29 @@
    "single_bid": 0.32547,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.014696,
-   "high": 0.220971,
-   "no_discount": 0.132148
+   "low": 0.014577,
+   "high": 0.220595,
+   "no_discount": 0.132323
   },
   {
    "weight": "5. 80 to 99",
    "awards": 64253,
    "single_bid": 0.302009,
    "bids": 2.0,
-   "discount": 0.105738,
+   "discount": 0.105643,
    "low": 0.01,
-   "high": 0.242301,
-   "no_discount": 0.170886
+   "high": 0.2419,
+   "no_discount": 0.171151
   },
   {
    "weight": "6. only price",
    "awards": 85500,
    "single_bid": 0.308643,
    "bids": 2.0,
-   "discount": 0.107266,
-   "low": 0.010575,
-   "high": 0.245791,
-   "no_discount": 0.170076
+   "discount": 0.107155,
+   "low": 0.010529,
+   "high": 0.245611,
+   "no_discount": 0.170197
   },
   {
    "weight": "not given",
@@ -461,9 +461,9 @@
    "single_bid": 0.308374,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.007389,
-   "high": 0.224899,
-   "no_discount": 0.17916
+   "low": 0.007345,
+   "high": 0.224681,
+   "no_discount": 0.179307
   }
  ],
  "procedure, all": [
@@ -472,20 +472,20 @@
    "awards": 237578,
    "single_bid": 0.343176,
    "bids": 2.0,
-   "discount": 0.087617,
-   "low": 0.004588,
-   "high": 0.211801,
-   "no_discount": 0.183325
+   "discount": 0.087417,
+   "low": 0.004537,
+   "high": 0.211446,
+   "no_discount": 0.183518
   },
   {
    "procedure": "9",
    "awards": 269103,
    "single_bid": 0.300134,
    "bids": 2.0,
-   "discount": 0.103571,
-   "low": 0.01452,
-   "high": 0.2317,
-   "no_discount": 0.145721
+   "discount": 0.103435,
+   "low": 0.014472,
+   "high": 0.231504,
+   "no_discount": 0.145843
   }
  ],
  "contract_type, all": [
@@ -494,30 +494,30 @@
    "awards": 184913,
    "single_bid": 0.347077,
    "bids": 2.0,
-   "discount": 0.079999,
-   "low": 0.00227,
-   "high": 0.224499,
-   "no_discount": 0.192406
+   "discount": 0.079859,
+   "low": 0.002244,
+   "high": 0.224306,
+   "no_discount": 0.192571
   },
   {
    "contract_type": "2",
    "awards": 228320,
    "single_bid": 0.351056,
    "bids": 2.0,
-   "discount": 0.109794,
-   "low": 0.008652,
+   "discount": 0.109541,
+   "low": 0.008571,
    "high": 0.25,
-   "no_discount": 0.183596
+   "no_discount": 0.183795
   },
   {
    "contract_type": "3",
    "awards": 93448,
    "single_bid": 0.192257,
    "bids": 3.0,
-   "discount": 0.0963,
+   "discount": 0.09619,
    "low": 0.031,
-   "high": 0.175205,
-   "no_discount": 0.059082
+   "high": 0.175049,
+   "no_discount": 0.059118
   }
  ],
  "buyer_type, all": [
@@ -526,30 +526,30 @@
    "awards": 66380,
    "single_bid": 0.301778,
    "bids": 2.0,
-   "discount": 0.117625,
-   "low": 0.0025,
-   "high": 0.25,
-   "no_discount": 0.209405
+   "discount": 0.117326,
+   "low": 0.002482,
+   "high": 0.249997,
+   "no_discount": 0.209538
   },
   {
    "buyer_type": "10",
    "awards": 3052,
    "single_bid": 0.395806,
    "bids": 2.0,
-   "discount": 0.086821,
-   "low": 0.001306,
-   "high": 0.219638,
-   "no_discount": 0.221382
+   "discount": 0.086797,
+   "low": 0.001167,
+   "high": 0.219051,
+   "no_discount": 0.22226
   },
   {
    "buyer_type": "11",
    "awards": 4966,
    "single_bid": 0.350383,
    "bids": 2.0,
-   "discount": 0.100688,
-   "low": 0.0101,
-   "high": 0.244204,
-   "no_discount": 0.176852
+   "discount": 0.100336,
+   "low": 0.010062,
+   "high": 0.243404,
+   "no_discount": 0.17716
   },
   {
    "buyer_type": "12",
@@ -557,59 +557,59 @@
    "single_bid": 0.525974,
    "bids": 1.0,
    "discount": 0.047619,
-   "low": 6.9e-05,
-   "high": 0.166476,
-   "no_discount": 0.23882
+   "low": 7.4e-05,
+   "high": 0.165758,
+   "no_discount": 0.238593
   },
   {
    "buyer_type": "2",
    "awards": 62330,
    "single_bid": 0.341537,
    "bids": 2.0,
-   "discount": 0.10395,
-   "low": 0.013086,
-   "high": 0.237159,
-   "no_discount": 0.114756
+   "discount": 0.103891,
+   "low": 0.013053,
+   "high": 0.23701,
+   "no_discount": 0.114898
   },
   {
    "buyer_type": "3",
    "awards": 237745,
    "single_bid": 0.28475,
    "bids": 3.0,
-   "discount": 0.093344,
-   "low": 0.012225,
-   "high": 0.20924,
-   "no_discount": 0.144163
+   "discount": 0.093167,
+   "low": 0.012114,
+   "high": 0.2088,
+   "no_discount": 0.144349
   },
   {
    "buyer_type": "4",
    "awards": 13892,
    "single_bid": 0.348546,
    "bids": 2.0,
-   "discount": 0.108397,
-   "low": 0.01063,
-   "high": 0.229579,
-   "no_discount": 0.150156
+   "discount": 0.108143,
+   "low": 0.010609,
+   "high": 0.229454,
+   "no_discount": 0.150104
   },
   {
    "buyer_type": "5",
    "awards": 61672,
    "single_bid": 0.39436,
    "bids": 2.0,
-   "discount": 0.086703,
-   "low": 0.001783,
-   "high": 0.218263,
-   "no_discount": 0.217571
+   "discount": 0.086667,
+   "low": 0.001763,
+   "high": 0.218137,
+   "no_discount": 0.217756
   },
   {
    "buyer_type": "6",
    "awards": 19457,
    "single_bid": 0.404482,
    "bids": 2.0,
-   "discount": 0.090186,
-   "low": 0.002306,
-   "high": 0.21568,
-   "no_discount": 0.20922
+   "discount": 0.090149,
+   "low": 0.002279,
+   "high": 0.215583,
+   "no_discount": 0.209506
   },
   {
    "buyer_type": "7",
@@ -617,29 +617,29 @@
    "single_bid": 0.369302,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.007658,
-   "high": 0.233769,
-   "no_discount": 0.150299
+   "low": 0.007642,
+   "high": 0.233243,
+   "no_discount": 0.150329
   },
   {
    "buyer_type": "8",
    "awards": 9678,
    "single_bid": 0.313391,
    "bids": 2.0,
-   "discount": 0.097114,
+   "discount": 0.0969,
    "low": 0.001046,
-   "high": 0.244249,
-   "no_discount": 0.22916
+   "high": 0.244034,
+   "no_discount": 0.229138
   },
   {
    "buyer_type": "9",
    "awards": 14955,
    "single_bid": 0.353862,
    "bids": 2.0,
-   "discount": 0.105612,
+   "discount": 0.105542,
    "low": 0.018,
-   "high": 0.249877,
-   "no_discount": 0.128794
+   "high": 0.249869,
+   "no_discount": 0.128759
   }
  ],
  "cpv2, all": [
@@ -651,7 +651,7 @@
    "discount": 0.076923,
    "low": 0.0,
    "high": 0.214815,
-   "no_discount": 0.268848
+   "no_discount": 0.269551
   },
   {
    "cpv2": "09",
@@ -660,28 +660,28 @@
    "bids": 2.0,
    "discount": 0.0204,
    "low": 0.0,
-   "high": 0.180928,
-   "no_discount": 0.446065
+   "high": 0.180776,
+   "no_discount": 0.446253
   },
   {
    "cpv2": "14",
    "awards": 2597,
    "single_bid": 0.338853,
    "bids": 2.0,
-   "discount": 0.069385,
-   "low": 0.005862,
-   "high": 0.178308,
-   "no_discount": 0.191975
+   "discount": 0.069078,
+   "low": 0.005817,
+   "high": 0.17853,
+   "no_discount": 0.192217
   },
   {
    "cpv2": "15",
    "awards": 8102,
    "single_bid": 0.400518,
    "bids": 2.0,
-   "discount": 0.076395,
+   "discount": 0.076107,
    "low": 0.0,
-   "high": 0.209801,
-   "no_discount": 0.272821
+   "high": 0.209893,
+   "no_discount": 0.273163
   },
   {
    "cpv2": "16",
@@ -698,30 +698,30 @@
    "awards": 7714,
    "single_bid": 0.31553,
    "bids": 2.0,
-   "discount": 0.091162,
+   "discount": 0.090908,
    "low": 0.0,
-   "high": 0.287926,
-   "no_discount": 0.292255
+   "high": 0.287753,
+   "no_discount": 0.293024
   },
   {
    "cpv2": "19",
    "awards": 660,
    "single_bid": 0.304545,
    "bids": 2.0,
-   "discount": 0.076291,
-   "low": 1.8e-05,
-   "high": 0.241144,
-   "no_discount": 0.247619
+   "discount": 0.076923,
+   "low": 2.6e-05,
+   "high": 0.241981,
+   "no_discount": 0.247227
   },
   {
    "cpv2": "22",
    "awards": 3108,
    "single_bid": 0.19112,
    "bids": 4.0,
-   "discount": 0.114935,
+   "discount": 0.114869,
    "low": 0.0,
-   "high": 0.270531,
-   "no_discount": 0.315522
+   "high": 0.270436,
+   "no_discount": 0.315541
   },
   {
    "cpv2": "24",
@@ -730,7 +730,7 @@
    "bids": 2.0,
    "discount": 0.090281,
    "low": 0.0,
-   "high": 0.249879,
+   "high": 0.25,
    "no_discount": 0.327356
   },
   {
@@ -738,10 +738,10 @@
    "awards": 12245,
    "single_bid": 0.227766,
    "bids": 3.0,
-   "discount": 0.133569,
-   "low": 0.005458,
-   "high": 0.299553,
-   "no_discount": 0.191356
+   "discount": 0.133412,
+   "low": 0.005424,
+   "high": 0.298935,
+   "no_discount": 0.191449
   },
   {
    "cpv2": "31",
@@ -749,59 +749,59 @@
    "single_bid": 0.283058,
    "bids": 3.0,
    "discount": 0.11,
-   "low": 0.00645,
-   "high": 0.26092,
-   "no_discount": 0.172333
+   "low": 0.006433,
+   "high": 0.260894,
+   "no_discount": 0.172233
   },
   {
    "cpv2": "32",
    "awards": 6227,
    "single_bid": 0.341095,
    "bids": 2.0,
-   "discount": 0.110003,
-   "low": 0.015467,
-   "high": 0.236839,
-   "no_discount": 0.106817
+   "discount": 0.110001,
+   "low": 0.015752,
+   "high": 0.236781,
+   "no_discount": 0.106782
   },
   {
    "cpv2": "33",
    "awards": 24870,
    "single_bid": 0.421834,
    "bids": 2.0,
-   "discount": 0.057561,
-   "low": 0.00177,
-   "high": 0.21806,
-   "no_discount": 0.172745
+   "discount": 0.0574,
+   "low": 0.001754,
+   "high": 0.217778,
+   "no_discount": 0.173054
   },
   {
    "cpv2": "34",
    "awards": 21081,
    "single_bid": 0.386746,
    "bids": 2.0,
-   "discount": 0.044643,
-   "low": 0.003,
-   "high": 0.148249,
-   "no_discount": 0.152643
+   "discount": 0.044521,
+   "low": 0.002994,
+   "high": 0.148047,
+   "no_discount": 0.152859
   },
   {
    "cpv2": "35",
    "awards": 5661,
    "single_bid": 0.403462,
    "bids": 2.0,
-   "discount": 0.047702,
+   "discount": 0.047944,
    "low": 0.0,
-   "high": 0.206075,
-   "no_discount": 0.285454
+   "high": 0.206053,
+   "no_discount": 0.285584
   },
   {
    "cpv2": "37",
    "awards": 4189,
    "single_bid": 0.265457,
    "bids": 3.0,
-   "discount": 0.089107,
-   "low": 0.008386,
-   "high": 0.199,
-   "no_discount": 0.148652
+   "discount": 0.088753,
+   "low": 0.00834,
+   "high": 0.198844,
+   "no_discount": 0.149029
   },
   {
    "cpv2": "38",
@@ -809,19 +809,19 @@
    "single_bid": 0.532723,
    "bids": 1.0,
    "discount": 0.03,
-   "low": 0.000929,
-   "high": 0.148678,
-   "no_discount": 0.132095
+   "low": 0.000921,
+   "high": 0.147971,
+   "no_discount": 0.132314
   },
   {
    "cpv2": "39",
    "awards": 14631,
    "single_bid": 0.260474,
    "bids": 3.0,
-   "discount": 0.144091,
-   "low": 0.020697,
+   "discount": 0.143697,
+   "low": 0.020622,
    "high": 0.3,
-   "no_discount": 0.15211
+   "no_discount": 0.152305
   },
   {
    "cpv2": "41",
@@ -838,50 +838,50 @@
    "awards": 8114,
    "single_bid": 0.322652,
    "bids": 2.0,
-   "discount": 0.101868,
-   "low": 0.013269,
-   "high": 0.226711,
-   "no_discount": 0.130413
+   "discount": 0.101758,
+   "low": 0.013263,
+   "high": 0.226745,
+   "no_discount": 0.130522
   },
   {
    "cpv2": "43",
    "awards": 2120,
    "single_bid": 0.333019,
    "bids": 2.0,
-   "discount": 0.071605,
-   "low": 0.005938,
-   "high": 0.197915,
-   "no_discount": 0.154545
+   "discount": 0.07153,
+   "low": 0.005861,
+   "high": 0.197899,
+   "no_discount": 0.154876
   },
   {
    "cpv2": "44",
    "awards": 23032,
    "single_bid": 0.305922,
    "bids": 2.0,
-   "discount": 0.086782,
-   "low": 0.003944,
-   "high": 0.234997,
-   "no_discount": 0.200438
+   "discount": 0.086768,
+   "low": 0.003934,
+   "high": 0.23482,
+   "no_discount": 0.200483
   },
   {
    "cpv2": "45",
    "awards": 94436,
    "single_bid": 0.197742,
    "bids": 3.0,
-   "discount": 0.095,
-   "low": 0.030005,
-   "high": 0.174259,
-   "no_discount": 0.062931
+   "discount": 0.094904,
+   "low": 0.030002,
+   "high": 0.174076,
+   "no_discount": 0.062981
   },
   {
    "cpv2": "48",
    "awards": 10239,
    "single_bid": 0.443891,
    "bids": 2.0,
-   "discount": 0.102414,
-   "low": 0.014998,
-   "high": 0.216721,
-   "no_discount": 0.113531
+   "discount": 0.102201,
+   "low": 0.014955,
+   "high": 0.216678,
+   "no_discount": 0.113517
   },
   {
    "cpv2": "50",
@@ -889,19 +889,19 @@
    "single_bid": 0.393791,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.000401,
-   "high": 0.2512,
-   "no_discount": 0.228219
+   "low": 0.0004,
+   "high": 0.251013,
+   "no_discount": 0.228278
   },
   {
    "cpv2": "51",
    "awards": 2218,
    "single_bid": 0.404869,
    "bids": 2.0,
-   "discount": 0.093817,
-   "low": 0.007734,
-   "high": 0.217947,
-   "no_discount": 0.151557
+   "discount": 0.09375,
+   "low": 0.007669,
+   "high": 0.217473,
+   "no_discount": 0.151881
   },
   {
    "cpv2": "55",
@@ -910,58 +910,58 @@
    "bids": 2.0,
    "discount": 0.04,
    "low": 0.0,
-   "high": 0.144956,
-   "no_discount": 0.277688
+   "high": 0.144388,
+   "no_discount": 0.277808
   },
   {
    "cpv2": "60",
    "awards": 11635,
    "single_bid": 0.475634,
    "bids": 2.0,
-   "discount": 0.041681,
+   "discount": 0.04163,
    "low": 0.0,
-   "high": 0.181818,
-   "no_discount": 0.257615
+   "high": 0.181778,
+   "no_discount": 0.25763
   },
   {
    "cpv2": "63",
    "awards": 3683,
    "single_bid": 0.363291,
    "bids": 2.0,
-   "discount": 0.048246,
+   "discount": 0.048,
    "low": 0.0,
-   "high": 0.152545,
-   "no_discount": 0.294283
+   "high": 0.1511,
+   "no_discount": 0.294796
   },
   {
    "cpv2": "64",
    "awards": 3053,
    "single_bid": 0.467737,
    "bids": 2.0,
-   "discount": 0.130055,
-   "low": 0.001852,
-   "high": 0.295982,
-   "no_discount": 0.21289
+   "discount": 0.129935,
+   "low": 0.001744,
+   "high": 0.295378,
+   "no_discount": 0.213699
   },
   {
    "cpv2": "65",
    "awards": 484,
    "single_bid": 0.345041,
    "bids": 2.0,
-   "discount": 0.128157,
-   "low": 0.015565,
-   "high": 0.265486,
-   "no_discount": 0.167756
+   "discount": 0.125771,
+   "low": 0.016045,
+   "high": 0.264968,
+   "no_discount": 0.168831
   },
   {
    "cpv2": "66",
    "awards": 7335,
    "single_bid": 0.467757,
    "bids": 2.0,
-   "discount": 0.210233,
-   "low": 0.075402,
-   "high": 0.370003,
-   "no_discount": 0.081612
+   "discount": 0.21,
+   "low": 0.075359,
+   "high": 0.369559,
+   "no_discount": 0.081814
   },
   {
    "cpv2": "70",
@@ -980,8 +980,8 @@
    "bids": 3.0,
    "discount": 0.21,
    "low": 0.1,
-   "high": 0.315404,
-   "no_discount": 0.070011
+   "high": 0.315048,
+   "no_discount": 0.070154
   },
   {
    "cpv2": "72",
@@ -989,16 +989,16 @@
    "single_bid": 0.421713,
    "bids": 2.0,
    "discount": 0.125,
-   "low": 0.023935,
-   "high": 0.252928,
-   "no_discount": 0.112333
+   "low": 0.023728,
+   "high": 0.252857,
+   "no_discount": 0.11253
   },
   {
    "cpv2": "73",
    "awards": 1246,
    "single_bid": 0.434189,
    "bids": 2.0,
-   "discount": 0.100691,
+   "discount": 0.100909,
    "low": 0.0101,
    "high": 0.25,
    "no_discount": 0.167216
@@ -1008,10 +1008,10 @@
    "awards": 1214,
    "single_bid": 0.378913,
    "bids": 2.0,
-   "discount": 0.075423,
-   "low": 0.006793,
-   "high": 0.190192,
-   "no_discount": 0.171353
+   "discount": 0.075118,
+   "low": 0.006795,
+   "high": 0.189321,
+   "no_discount": 0.171203
   },
   {
    "cpv2": "76",
@@ -1028,209 +1028,209 @@
    "awards": 5376,
    "single_bid": 0.289807,
    "bids": 3.0,
-   "discount": 0.112037,
-   "low": 0.0182,
-   "high": 0.2225,
-   "no_discount": 0.157413
+   "discount": 0.1119,
+   "low": 0.018017,
+   "high": 0.221837,
+   "no_discount": 0.157015
   },
   {
    "cpv2": "79",
    "awards": 33265,
    "single_bid": 0.251946,
    "bids": 3.0,
-   "discount": 0.132976,
-   "low": 0.024591,
-   "high": 0.28125,
-   "no_discount": 0.153015
+   "discount": 0.132884,
+   "low": 0.02439,
+   "high": 0.280885,
+   "no_discount": 0.153286
   },
   {
    "cpv2": "80",
    "awards": 12477,
    "single_bid": 0.299671,
    "bids": 2.0,
-   "discount": 0.10995,
-   "low": 0.014286,
-   "high": 0.259841,
-   "no_discount": 0.161351
+   "discount": 0.109375,
+   "low": 0.014085,
+   "high": 0.259397,
+   "no_discount": 0.161757
   },
   {
    "cpv2": "85",
    "awards": 24250,
    "single_bid": 0.522309,
    "bids": 1.0,
-   "discount": 0.013194,
+   "discount": 0.013158,
    "low": 0.0,
-   "high": 0.110392,
-   "no_discount": 0.408588
+   "high": 0.110038,
+   "no_discount": 0.408531
   },
   {
    "cpv2": "90",
    "awards": 20075,
    "single_bid": 0.249813,
    "bids": 3.0,
-   "discount": 0.133654,
-   "low": 0.040991,
-   "high": 0.249995,
-   "no_discount": 0.1
+   "discount": 0.133347,
+   "low": 0.040914,
+   "high": 0.2499,
+   "no_discount": 0.100452
   },
   {
    "cpv2": "92",
    "awards": 15073,
    "single_bid": 0.364493,
    "bids": 2.0,
-   "discount": 0.064234,
-   "low": 0.004014,
-   "high": 0.16118,
-   "no_discount": 0.180294
+   "discount": 0.064,
+   "low": 0.004,
+   "high": 0.160915,
+   "no_discount": 0.180118
   },
   {
    "cpv2": "98",
    "awards": 4205,
    "single_bid": 0.357669,
    "bids": 2.0,
-   "discount": 0.084152,
-   "low": 0.002993,
-   "high": 0.231515,
-   "no_discount": 0.19969
+   "discount": 0.084188,
+   "low": 0.002973,
+   "high": 0.231185,
+   "no_discount": 0.199846
   }
  ],
  "factors, all": [
   {
    "factor": "nothing",
    "awards": 138141,
-   "error": 0.121539,
-   "log_loss": 0.633995,
+   "error": 0.121377,
+   "log_loss": 0.633807,
    "known": 1.0
   },
   {
    "factor": "size of the budget",
    "awards": 138141,
-   "error": 0.12136,
-   "log_loss": 0.632427,
+   "error": 0.121184,
+   "log_loss": 0.632045,
    "known": 1.0
   },
   {
    "factor": "days to bid",
    "awards": 138141,
-   "error": 0.121463,
-   "log_loss": 0.633749,
+   "error": 0.121237,
+   "log_loss": 0.633449,
    "known": 1.0
   },
   {
    "factor": "weight of the price",
    "awards": 138141,
-   "error": 0.121047,
-   "log_loss": 0.633646,
+   "error": 0.120874,
+   "log_loss": 0.633822,
    "known": 1.0
   },
   {
    "factor": "procedure",
    "awards": 138141,
-   "error": 0.121427,
-   "log_loss": 0.634,
+   "error": 0.121225,
+   "log_loss": 0.633862,
    "known": 1.0
   },
   {
    "factor": "kind of contract",
    "awards": 138141,
-   "error": 0.121462,
-   "log_loss": 0.63555,
+   "error": 0.121303,
+   "log_loss": 0.635589,
    "known": 1.0
   },
   {
    "factor": "lot or whole tender",
    "awards": 138141,
-   "error": 0.121544,
-   "log_loss": 0.63421,
+   "error": 0.121364,
+   "log_loss": 0.634107,
    "known": 1.0
   },
   {
    "factor": "kind of buyer",
    "awards": 138141,
-   "error": 0.12149,
-   "log_loss": 0.63151,
+   "error": 0.121187,
+   "log_loss": 0.631657,
    "known": 1.0
   },
   {
    "factor": "region",
    "awards": 138141,
-   "error": 0.120896,
-   "log_loss": 0.63007,
+   "error": 0.120663,
+   "log_loss": 0.629746,
    "known": 0.999862
   },
   {
    "factor": "European funds",
    "awards": 138141,
-   "error": 0.121337,
-   "log_loss": 0.632988,
+   "error": 0.12117,
+   "log_loss": 0.633068,
    "known": 1.0
   },
   {
    "factor": "what is bought, 2 digits",
    "awards": 138141,
-   "error": 0.117381,
-   "log_loss": 0.624632,
+   "error": 0.117124,
+   "log_loss": 0.624394,
    "known": 1.0
   },
   {
    "factor": "what is bought, 3 digits",
    "awards": 138141,
-   "error": 0.114253,
-   "log_loss": 0.613615,
+   "error": 0.113994,
+   "log_loss": 0.613109,
    "known": 0.999993
   },
   {
    "factor": "what is bought, 5 digits",
    "awards": 138141,
-   "error": 0.111329,
-   "log_loss": 0.60222,
-   "known": 0.998711
+   "error": 0.110947,
+   "log_loss": 0.601342,
+   "known": 0.998813
   },
   {
    "factor": "buyer",
    "awards": 138141,
-   "error": 0.116677,
-   "log_loss": 0.616852,
-   "known": 0.986268
+   "error": 0.116277,
+   "log_loss": 0.615735,
+   "known": 0.987694
   },
   {
    "factor": "buyer and 2 digits",
    "awards": 138141,
-   "error": 0.113206,
-   "log_loss": 0.600166,
-   "known": 0.894333
+   "error": 0.112472,
+   "log_loss": 0.598468,
+   "known": 0.904974
   }
  ],
  "before, all": [
   {
    "bids_before": 1,
-   "awards": 30543,
-   "single_bid": 0.489441,
-   "discount": 0.045455
+   "awards": 31187,
+   "single_bid": 0.487992,
+   "discount": 0.04587
   },
   {
    "bids_before": 2,
-   "awards": 19829,
-   "single_bid": 0.346916,
-   "discount": 0.078652
+   "awards": 20474,
+   "single_bid": 0.351812,
+   "discount": 0.075819
   },
   {
    "bids_before": 3,
-   "awards": 13272,
-   "single_bid": 0.266576,
-   "discount": 0.100006
+   "awards": 13664,
+   "single_bid": 0.270492,
+   "discount": 0.100688
   },
   {
    "bids_before": 4,
-   "awards": 29588,
-   "single_bid": 0.188015,
-   "discount": 0.130436
+   "awards": 29930,
+   "single_bid": 0.181123,
+   "discount": 0.131377
   },
   {
    "bids_before": null,
-   "awards": 44909,
-   "single_bid": 0.323788,
-   "discount": 0.100468
+   "awards": 42886,
+   "single_bid": 0.324838,
+   "discount": 0.100433
   }
  ],
  "total, IT": [
@@ -1238,10 +1238,10 @@
    "awards": 27464,
    "single_bid": 0.429981,
    "bids": 2.0,
-   "discount": 0.114836,
+   "discount": 0.114571,
    "low": 0.02,
-   "high": 0.24446,
-   "no_discount": 0.112782
+   "high": 0.244172,
+   "no_discount": 0.1129
   }
  ],
  "year, IT": [
@@ -1251,29 +1251,29 @@
    "single_bid": 0.430975,
    "bids": 2.0,
    "discount": 0.12,
-   "low": 0.023392,
-   "high": 0.24472,
-   "no_discount": 0.105927
+   "low": 0.023358,
+   "high": 0.244558,
+   "no_discount": 0.106077
   },
   {
    "year": 2022,
    "awards": 5299,
    "single_bid": 0.452916,
    "bids": 2.0,
-   "discount": 0.108507,
-   "low": 0.015851,
-   "high": 0.228335,
-   "no_discount": 0.127055
+   "discount": 0.108527,
+   "low": 0.015833,
+   "high": 0.228395,
+   "no_discount": 0.127125
   },
   {
    "year": 2023,
    "awards": 5102,
    "single_bid": 0.459036,
    "bids": 2.0,
-   "discount": 0.101854,
-   "low": 0.014031,
-   "high": 0.227834,
-   "no_discount": 0.125821
+   "discount": 0.10186,
+   "low": 0.014004,
+   "high": 0.227757,
+   "no_discount": 0.125572
   },
   {
    "year": 2024,
@@ -1282,28 +1282,28 @@
    "bids": 2.0,
    "discount": 0.11,
    "low": 0.02,
-   "high": 0.24359,
-   "no_discount": 0.110689
+   "high": 0.243368,
+   "no_discount": 0.110801
   },
   {
    "year": 2025,
    "awards": 5350,
    "single_bid": 0.401121,
    "bids": 2.0,
-   "discount": 0.127128,
-   "low": 0.025608,
-   "high": 0.252552,
-   "no_discount": 0.098895
+   "discount": 0.126667,
+   "low": 0.025268,
+   "high": 0.251801,
+   "no_discount": 0.099334
   },
   {
    "year": 2026,
    "awards": 1993,
    "single_bid": 0.378826,
    "bids": 2.0,
-   "discount": 0.134834,
-   "low": 0.027565,
+   "discount": 0.134049,
+   "low": 0.027405,
    "high": 0.269466,
-   "no_discount": 0.100051
+   "no_discount": 0.100357
   }
  ],
  "size, IT": [
@@ -1312,10 +1312,10 @@
    "awards": 5318,
    "single_bid": 0.431177,
    "bids": 2.0,
-   "discount": 0.136533,
+   "discount": 0.136,
    "low": 0.025,
-   "high": 0.278058,
-   "no_discount": 0.133999
+   "high": 0.278,
+   "no_discount": 0.133985
   },
   {
    "size": "2. to 40,000 €",
@@ -1323,37 +1323,37 @@
    "single_bid": 0.433162,
    "bids": 2.0,
    "discount": 0.120956,
-   "low": 0.020189,
+   "low": 0.02012,
    "high": 0.251926,
-   "no_discount": 0.119853
+   "no_discount": 0.120119
   },
   {
    "size": "3. to 100,000 €",
    "awards": 6880,
    "single_bid": 0.447674,
    "bids": 2.0,
-   "discount": 0.105906,
-   "low": 0.017696,
-   "high": 0.233997,
-   "no_discount": 0.105901
+   "discount": 0.105719,
+   "low": 0.017605,
+   "high": 0.233437,
+   "no_discount": 0.10594
   },
   {
    "size": "4. to 250,000 €",
    "awards": 4361,
    "single_bid": 0.464802,
    "bids": 2.0,
-   "discount": 0.100185,
-   "low": 0.016533,
-   "high": 0.215436,
-   "no_discount": 0.105092
+   "discount": 0.100103,
+   "low": 0.01648,
+   "high": 0.215427,
+   "no_discount": 0.105043
   },
   {
    "size": "5. to 1 million €",
    "awards": 3229,
    "single_bid": 0.407866,
    "bids": 2.0,
-   "discount": 0.10825,
-   "low": 0.020118,
+   "discount": 0.108149,
+   "low": 0.020088,
    "high": 0.225,
    "no_discount": 0.09042
   },
@@ -1362,20 +1362,20 @@
    "awards": 1563,
    "single_bid": 0.31094,
    "bids": 2.0,
-   "discount": 0.13354,
-   "low": 0.031826,
+   "discount": 0.133072,
+   "low": 0.03126,
    "high": 0.24,
-   "no_discount": 0.10568
+   "no_discount": 0.10679
   },
   {
    "size": "7. over 5 million €",
    "awards": 293,
    "single_bid": 0.290102,
    "bids": 2.0,
-   "discount": 0.093433,
-   "low": 0.012396,
-   "high": 0.207683,
-   "no_discount": 0.150183
+   "discount": 0.093466,
+   "low": 0.01287,
+   "high": 0.207012,
+   "no_discount": 0.149635
   }
  ],
  "deadline, IT": [
@@ -1385,7 +1385,7 @@
    "single_bid": 0.412621,
    "bids": 2.0,
    "discount": 0.101471,
-   "low": 0.023538,
+   "low": 0.024223,
    "high": 0.202195,
    "no_discount": 0.103618
   },
@@ -1394,40 +1394,40 @@
    "awards": 7266,
    "single_bid": 0.434902,
    "bids": 2.0,
-   "discount": 0.115636,
-   "low": 0.022222,
-   "high": 0.249609,
-   "no_discount": 0.111313
+   "discount": 0.115452,
+   "low": 0.022165,
+   "high": 0.24957,
+   "no_discount": 0.1115
   },
   {
    "deadline": "3. 15 to 21",
    "awards": 11892,
    "single_bid": 0.444585,
    "bids": 2.0,
-   "discount": 0.11752,
+   "discount": 0.117171,
    "low": 0.02,
    "high": 0.25,
-   "no_discount": 0.115094
+   "no_discount": 0.115042
   },
   {
    "deadline": "4. 22 to 30",
    "awards": 4133,
    "single_bid": 0.414711,
    "bids": 2.0,
-   "discount": 0.117299,
-   "low": 0.018321,
-   "high": 0.233047,
-   "no_discount": 0.116498
+   "discount": 0.116443,
+   "low": 0.01748,
+   "high": 0.232994,
+   "no_discount": 0.116934
   },
   {
    "deadline": "5. 31 to 44",
    "awards": 3053,
    "single_bid": 0.397314,
    "bids": 2.0,
-   "discount": 0.105108,
-   "low": 0.016129,
-   "high": 0.222,
-   "no_discount": 0.107011
+   "discount": 0.104903,
+   "low": 0.015919,
+   "high": 0.221996,
+   "no_discount": 0.107239
   },
   {
    "deadline": "6. 45 or more",
@@ -1436,7 +1436,7 @@
    "bids": 2.0,
    "discount": 0.115789,
    "low": 0.026298,
-   "high": 0.2379,
+   "high": 0.23876,
    "no_discount": 0.095142
   }
  ],
@@ -1447,69 +1447,69 @@
    "single_bid": 0.397373,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.021004,
+   "low": 0.021,
    "high": 0.2,
-   "no_discount": 0.084034
+   "no_discount": 0.083893
   },
   {
    "weight": "2. 30 to 44",
    "awards": 2878,
    "single_bid": 0.374218,
    "bids": 2.0,
-   "discount": 0.13344,
-   "low": 0.039936,
-   "high": 0.246328,
-   "no_discount": 0.068806
+   "discount": 0.133333,
+   "low": 0.039873,
+   "high": 0.246059,
+   "no_discount": 0.069039
   },
   {
    "weight": "3. 45 to 59",
    "awards": 3556,
    "single_bid": 0.400731,
    "bids": 2.0,
-   "discount": 0.132046,
-   "low": 0.031368,
+   "discount": 0.131738,
+   "low": 0.031,
    "high": 0.25,
-   "no_discount": 0.095609
+   "no_discount": 0.095815
   },
   {
    "weight": "4. 60 to 79",
    "awards": 2664,
    "single_bid": 0.445571,
    "bids": 2.0,
-   "discount": 0.145701,
-   "low": 0.024495,
+   "discount": 0.145266,
+   "low": 0.024178,
    "high": 0.3,
-   "no_discount": 0.101682
+   "no_discount": 0.101604
   },
   {
    "weight": "5. 80 to 99",
    "awards": 1806,
    "single_bid": 0.434662,
    "bids": 2.0,
-   "discount": 0.116729,
-   "low": 0.011167,
-   "high": 0.264588,
-   "no_discount": 0.131073
+   "discount": 0.116658,
+   "low": 0.011138,
+   "high": 0.264459,
+   "no_discount": 0.132129
   },
   {
    "weight": "6. only price",
    "awards": 6629,
    "single_bid": 0.464625,
    "bids": 2.0,
-   "discount": 0.098093,
+   "discount": 0.098107,
    "low": 0.01,
-   "high": 0.220785,
-   "no_discount": 0.138673
+   "high": 0.220789,
+   "no_discount": 0.138525
   },
   {
    "weight": "not given",
    "awards": 8713,
    "single_bid": 0.432802,
    "bids": 2.0,
-   "discount": 0.113321,
-   "low": 0.020197,
-   "high": 0.239992,
-   "no_discount": 0.117937
+   "discount": 0.113222,
+   "low": 0.020117,
+   "high": 0.239969,
+   "no_discount": 0.118102
   }
  ],
  "procedure, IT": [
@@ -1518,20 +1518,20 @@
    "awards": 14711,
    "single_bid": 0.433961,
    "bids": 2.0,
-   "discount": 0.1069,
-   "low": 0.019509,
-   "high": 0.22728,
-   "no_discount": 0.110539
+   "discount": 0.106692,
+   "low": 0.019444,
+   "high": 0.226968,
+   "no_discount": 0.110625
   },
   {
    "procedure": "9",
    "awards": 12753,
    "single_bid": 0.42539,
    "bids": 2.0,
-   "discount": 0.124994,
-   "low": 0.021581,
-   "high": 0.258829,
-   "no_discount": 0.115354
+   "discount": 0.124942,
+   "low": 0.021471,
+   "high": 0.2588,
+   "no_discount": 0.11551
   }
  ],
  "contract_type, IT": [
@@ -1540,20 +1540,20 @@
    "awards": 10285,
    "single_bid": 0.439767,
    "bids": 2.0,
-   "discount": 0.103593,
-   "low": 0.016148,
-   "high": 0.218304,
-   "no_discount": 0.111067
+   "discount": 0.103511,
+   "low": 0.016,
+   "high": 0.217958,
+   "no_discount": 0.111056
   },
   {
    "contract_type": "2",
    "awards": 17164,
    "single_bid": 0.424144,
    "bids": 2.0,
-   "discount": 0.124887,
-   "low": 0.022873,
-   "high": 0.252858,
-   "no_discount": 0.113802
+   "discount": 0.124543,
+   "low": 0.022725,
+   "high": 0.25271,
+   "no_discount": 0.113998
   },
   {
    "contract_type": "3",
@@ -1572,10 +1572,10 @@
    "awards": 3483,
    "single_bid": 0.440712,
    "bids": 2.0,
-   "discount": 0.121639,
-   "low": 0.0199,
-   "high": 0.242037,
-   "no_discount": 0.11939
+   "discount": 0.121657,
+   "low": 0.019921,
+   "high": 0.242196,
+   "no_discount": 0.119355
   },
   {
    "buyer_type": "10",
@@ -1592,9 +1592,9 @@
    "awards": 377,
    "single_bid": 0.405836,
    "bids": 2.0,
-   "discount": 0.11988,
+   "discount": 0.119536,
    "low": 0.021424,
-   "high": 0.223947,
+   "high": 0.222691,
    "no_discount": 0.096515
   },
   {
@@ -1622,20 +1622,20 @@
    "awards": 8872,
    "single_bid": 0.372633,
    "bids": 2.0,
-   "discount": 0.15005,
-   "low": 0.03684,
-   "high": 0.287119,
-   "no_discount": 0.096023
+   "discount": 0.150002,
+   "low": 0.036122,
+   "high": 0.285936,
+   "no_discount": 0.096176
   },
   {
    "buyer_type": "4",
    "awards": 1474,
    "single_bid": 0.495929,
    "bids": 2.0,
-   "discount": 0.074994,
-   "low": 0.002543,
-   "high": 0.202492,
-   "no_discount": 0.170629
+   "discount": 0.074426,
+   "low": 0.0025,
+   "high": 0.202466,
+   "no_discount": 0.17097
   },
   {
    "buyer_type": "5",
@@ -1643,39 +1643,39 @@
    "single_bid": 0.467574,
    "bids": 2.0,
    "discount": 0.1,
-   "low": 0.017589,
-   "high": 0.211249,
-   "no_discount": 0.118475
+   "low": 0.017736,
+   "high": 0.211463,
+   "no_discount": 0.118306
   },
   {
    "buyer_type": "6",
    "awards": 1996,
    "single_bid": 0.448397,
    "bids": 2.0,
-   "discount": 0.105485,
-   "low": 0.019281,
-   "high": 0.225605,
-   "no_discount": 0.091556
+   "discount": 0.105239,
+   "low": 0.019112,
+   "high": 0.225831,
+   "no_discount": 0.091972
   },
   {
    "buyer_type": "7",
    "awards": 1200,
    "single_bid": 0.490833,
    "bids": 2.0,
-   "discount": 0.067765,
-   "low": 0.00208,
-   "high": 0.197248,
-   "no_discount": 0.185654
+   "discount": 0.066971,
+   "low": 0.002066,
+   "high": 0.197163,
+   "no_discount": 0.186341
   },
   {
    "buyer_type": "8",
    "awards": 635,
    "single_bid": 0.359055,
    "bids": 2.0,
-   "discount": 0.123426,
+   "discount": 0.12146,
    "low": 0.025231,
    "high": 0.25,
-   "no_discount": 0.120385
+   "no_discount": 0.121212
   },
   {
    "buyer_type": "9",
@@ -1684,7 +1684,7 @@
    "bids": 2.0,
    "discount": 0.105814,
    "low": 0.021213,
-   "high": 0.23673,
+   "high": 0.235342,
    "no_discount": 0.101377
   }
  ],
@@ -1694,10 +1694,10 @@
    "awards": 10239,
    "single_bid": 0.443891,
    "bids": 2.0,
-   "discount": 0.102414,
-   "low": 0.014998,
-   "high": 0.216721,
-   "no_discount": 0.113531
+   "discount": 0.102201,
+   "low": 0.014955,
+   "high": 0.216678,
+   "no_discount": 0.113517
   },
   {
    "cpv2": "72",
@@ -1705,148 +1705,148 @@
    "single_bid": 0.421713,
    "bids": 2.0,
    "discount": 0.125,
-   "low": 0.023935,
-   "high": 0.252928,
-   "no_discount": 0.112333
+   "low": 0.023728,
+   "high": 0.252857,
+   "no_discount": 0.11253
   }
  ],
  "factors, IT": [
   {
    "factor": "nothing",
    "awards": 7343,
-   "error": 0.136371,
-   "log_loss": 0.684982,
+   "error": 0.136192,
+   "log_loss": 0.683739,
    "known": 1.0
   },
   {
    "factor": "size of the budget",
    "awards": 7343,
-   "error": 0.136271,
-   "log_loss": 0.68758,
+   "error": 0.136262,
+   "log_loss": 0.685617,
    "known": 1.0
   },
   {
    "factor": "days to bid",
    "awards": 7343,
-   "error": 0.136482,
-   "log_loss": 0.684514,
+   "error": 0.136447,
+   "log_loss": 0.68305,
    "known": 1.0
   },
   {
    "factor": "weight of the price",
    "awards": 7343,
-   "error": 0.138501,
-   "log_loss": 0.687505,
+   "error": 0.138654,
+   "log_loss": 0.687535,
    "known": 1.0
   },
   {
    "factor": "procedure",
    "awards": 7343,
-   "error": 0.136733,
-   "log_loss": 0.685472,
+   "error": 0.136786,
+   "log_loss": 0.684762,
    "known": 1.0
   },
   {
    "factor": "kind of contract",
    "awards": 7343,
-   "error": 0.136102,
-   "log_loss": 0.675371,
+   "error": 0.136325,
+   "log_loss": 0.674891,
    "known": 1.0
   },
   {
    "factor": "lot or whole tender",
    "awards": 7343,
-   "error": 0.136351,
-   "log_loss": 0.686934,
+   "error": 0.136236,
+   "log_loss": 0.686128,
    "known": 1.0
   },
   {
    "factor": "kind of buyer",
    "awards": 7343,
-   "error": 0.136945,
-   "log_loss": 0.675516,
+   "error": 0.136954,
+   "log_loss": 0.674628,
    "known": 1.0
   },
   {
    "factor": "region",
    "awards": 7343,
-   "error": 0.136939,
-   "log_loss": 0.682051,
+   "error": 0.136963,
+   "log_loss": 0.681371,
    "known": 1.0
   },
   {
    "factor": "European funds",
    "awards": 7343,
-   "error": 0.136692,
-   "log_loss": 0.677051,
+   "error": 0.136656,
+   "log_loss": 0.675698,
    "known": 1.0
   },
   {
    "factor": "what is bought, 2 digits",
    "awards": 7343,
-   "error": 0.13474,
-   "log_loss": 0.677513,
+   "error": 0.134759,
+   "log_loss": 0.676533,
    "known": 1.0
   },
   {
    "factor": "what is bought, 3 digits",
    "awards": 7343,
-   "error": 0.133448,
-   "log_loss": 0.673367,
+   "error": 0.133321,
+   "log_loss": 0.671848,
    "known": 1.0
   },
   {
    "factor": "what is bought, 5 digits",
    "awards": 7343,
-   "error": 0.131509,
-   "log_loss": 0.661298,
-   "known": 0.999183
+   "error": 0.131482,
+   "log_loss": 0.659213,
+   "known": 0.999319
   },
   {
    "factor": "buyer",
    "awards": 7343,
-   "error": 0.134975,
-   "log_loss": 0.671381,
-   "known": 0.990467
+   "error": 0.134727,
+   "log_loss": 0.670412,
+   "known": 0.991148
   },
   {
    "factor": "buyer and 2 digits",
    "awards": 7343,
-   "error": 0.13209,
-   "log_loss": 0.658141,
-   "known": 0.909982
+   "error": 0.13162,
+   "log_loss": 0.653926,
+   "known": 0.921286
   }
  ],
  "before, IT": [
   {
    "bids_before": 1,
-   "awards": 2146,
-   "single_bid": 0.526561,
-   "discount": 0.086859
+   "awards": 2157,
+   "single_bid": 0.518776,
+   "discount": 0.090431
   },
   {
    "bids_before": 2,
-   "awards": 926,
-   "single_bid": 0.366091,
-   "discount": 0.124002
+   "awards": 913,
+   "single_bid": 0.366922,
+   "discount": 0.129516
   },
   {
    "bids_before": 3,
-   "awards": 517,
-   "single_bid": 0.377176,
-   "discount": 0.12
+   "awards": 570,
+   "single_bid": 0.370175,
+   "discount": 0.122832
   },
   {
    "bids_before": 4,
-   "awards": 1146,
-   "single_bid": 0.288831,
-   "discount": 0.15
+   "awards": 1213,
+   "single_bid": 0.304204,
+   "discount": 0.143097
   },
   {
    "bids_before": null,
-   "awards": 2608,
-   "single_bid": 0.347393,
-   "discount": 0.159963
+   "awards": 2490,
+   "single_bid": 0.348193,
+   "discount": 0.156356
   }
  ]
 }

@@ -35,17 +35,33 @@ TABLES = {
         )
         SELECT first.* FROM first LEFT JOIN awarded USING (tender)
         WHERE (day IS NULL OR day > known_from) AND known_from < '{EXAM}'""",
+    # A budget can be corrected while the tender is open: the discount is on the last one.
+    "last": """
+        SELECT t.tender, t.updated, t.content, t.known_from, t.budget
+        FROM timeline t JOIN published p ON p.tender = t.tender
+        LEFT JOIN (SELECT tender, min(known_from) AS day FROM awards WHERE code IN ('8', '9')
+            GROUP BY 1) a ON a.tender = t.tender
+        WHERE t.state = 'PUB' AND (a.day IS NULL OR t.known_from < a.day)
+        QUALIFY row_number() OVER (PARTITION BY t.tender ORDER BY t.known_from DESC) = 1""",
     "their_lots": f"""
         SELECT p.tender, max_by(o.lots, (len(o.lots), o.updated, o.content)) AS lots
         FROM published p JOIN own_lots o ON o.tender = p.tender
             AND (p.known_from < '{LOTS_SINCE}'
                 OR (o.updated = p.updated AND o.content = p.content))
         GROUP BY 1""",
+    "last_lots": """
+        SELECT l.tender, unnest(o.lots) AS y FROM last l JOIN own_lots o
+            ON o.tender = l.tender AND o.updated = l.updated AND o.content = l.content""",
+    # `day` is when the award was known for the first time. Most come again when they are signed.
     "result": """
-        SELECT tender, lots, bids, lowest_bid, highest_bid, price, known_from AS day,
+        WITH each AS (
+            SELECT *, min(known_from) OVER (PARTITION BY tender, lots) AS day
+            FROM awards WHERE code IN ('8', '9')
+        )
+        SELECT tender, lots, bids, lowest_bid, highest_bid, price, day,
             count(*) OVER (PARTITION BY tender) AS in_tender,
             count(*) OVER (PARTITION BY tender, lots) AS in_lot
-        FROM awards WHERE known_until = 'infinity' AND code IN ('8', '9')""",
+        FROM each WHERE known_until = 'infinity'""",
     # One row for each award that can be paired with one budget: a whole tender, or one lot.
     "paired": """
         WITH lot AS (SELECT tender, unnest(lots) AS x FROM their_lots), rows AS (
@@ -53,6 +69,8 @@ TABLES = {
                 r.lots[1] AS lot, l.tender IS NOT NULL AS has_lots,
                 coalesce(lot.x.cpv[1], p.cpv[1]) AS cpv,
                 if(has_lots, lot.x.budget, p.budget) AS budget,
+                if(has_lots, coalesce(y.budget, lot.x.budget), coalesce(last.budget, p.budget))
+                    AS last_budget,
                 if(len(lot.x.criteria) > 0, lot.x.criteria, p.criteria) AS criteria,
                 CASE WHEN NOT has_lots AND in_tender = 1 THEN 'one award'
                     WHEN has_lots AND len(r.lots) = 1 AND in_lot = 1 AND lot.x.lot IS NOT NULL
@@ -62,8 +80,10 @@ TABLES = {
             FROM published p JOIN result r USING (tender)
             LEFT JOIN their_lots l ON l.tender = p.tender
             LEFT JOIN lot ON lot.tender = p.tender AND lot.x.lot = r.lots[1]
+            LEFT JOIN last ON last.tender = p.tender
+            LEFT JOIN last_lots ON last_lots.tender = p.tender AND y.lot = r.lots[1]
         )
-        SELECT *, 1 - price / budget AS raw, cpv[:2] IN ('72', '48') AS it,
+        SELECT *, 1 - price / last_budget AS raw, cpv[:2] IN ('72', '48') AS it,
             year(known_from) AS year, coalesce(buyer_nif, buyer_dir3, buyer_name) AS buyer,
             date_diff('day', known_from::DATE, try_cast(deadline_date AS DATE)) AS days,
             list_sum(list_transform(list_filter(criteria, lambda k: k.type = 'OBJ'
@@ -86,7 +106,7 @@ TABLES = {
                 WHEN price_weight < 100 THEN '5. 80 to 99' ELSE '6. only price' END AS weight
         FROM paired WHERE pair IN ('one award', 'one lot') AND coalesce(system, '0') = '0'
             AND procedure IN ('1', '9') AND contract_type IN ('1', '2', '3') AND cpv IS NOT NULL
-            AND price > 0 AND budget > 0 AND bids > 0 AND known_from >= '2021-01-01'""",
+            AND price > 0 AND budget > 0 AND last_budget > 0 AND bids > 0 AND known_from >= '2021-01-01'""",
 }
 MEASURES = """count(*) AS awards, avg(single) AS single_bid, median(bids) AS bids,
     median(discount) AS discount, quantile_cont(discount, 0.25) AS low,
@@ -115,11 +135,12 @@ SCORE = """
 WITH general AS (
     SELECT median(discount) AS usual, avg(single) AS share FROM learn
 ), groups AS (
-    SELECT {keys} median(discount) AS usual, avg(single) AS share, count(*) AS n
+    SELECT {keys} median(discount) AS usual, avg(single) AS share, count(*) AS n,
+        count(discount) AS m
     FROM learn GROUP BY {group}
 ), guess AS (
     SELECT now.discount, now.single, coalesce(g.n, 0) AS n,
-        (coalesce(g.n * g.usual, 0) + 20 * general.usual) / (coalesce(g.n, 0) + 20) AS usual,
+        (coalesce(g.m * g.usual, 0) + 20 * general.usual) / (coalesce(g.m, 0) + 20) AS usual,
         (coalesce(g.n * g.share, 0) + 20 * general.share) / (coalesce(g.n, 0) + 20) AS share
     FROM now CROSS JOIN general LEFT JOIN groups g ON {same} WHERE {which}
 )
