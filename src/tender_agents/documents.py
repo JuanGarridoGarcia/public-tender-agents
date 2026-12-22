@@ -92,10 +92,13 @@ def _alone(folder: Path) -> Iterator[None]:
         yield
 
 
-def _check_limits(register: list[Line], seen: int, tender: int, now: datetime) -> None:
-    last = [line.status for line in register[seen:][-IN_A_ROW:]]
+def _check_failures(lines: list[Line]) -> None:
+    last = [line.status for line in lines[-IN_A_ROW:]]
     if len(last) == IN_A_ROW and "ok" not in last:
         raise StopError(f"{IN_A_ROW} failures in a row, the last one: {last[-1]}")
+
+
+def _check_limits(register: list[Line], tender: int, now: datetime) -> None:
     day = now - timedelta(days=1)
     if sum(datetime.fromisoformat(line.when) > day for line in register) >= A_DAY:
         raise StopError(f"{A_DAY} requests in the last 24 hours")
@@ -145,6 +148,8 @@ def download(
     with _alone(folder):
         register = read_register(folder)
         before = len(register)
+        if not after_stop:
+            _check_failures(register)
         for document in wanted:
             if not document.address.startswith(SITE):
                 raise ValueError(f"not an address of documents: {document.address[:80]}")
@@ -155,7 +160,7 @@ def download(
                 continue
             if asked >= TIMES:
                 continue
-            _check_limits(register, before if after_stop else 0, document.tender, clock())
+            _check_limits(register, document.tender, clock())
             if register:
                 since = (clock() - datetime.fromisoformat(register[-1].when)).total_seconds()
                 wait(max(0.0, PAUSE - since))
@@ -186,6 +191,7 @@ def download(
                 )
                 _write(folder, line)
                 register.append(line)
+            _check_failures(register[before:] if after_stop else register)
 
 
 def read_list(file: Path) -> list[Document]:

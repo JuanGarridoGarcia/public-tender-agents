@@ -26,6 +26,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/repository/` | Tests that do not need Docker |
 | `tests/client/` | Tests of the client of the model, with an imitation of OpenRouter |
 | `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
+| `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, and a few real records of tenders |
 | `audit/`, `evaluation/` | The analysis of phase F0, the measurement of the cost and the draw of the tenders for the exam. They are not part of the system |
@@ -157,7 +158,7 @@ With the 107 months of the national platform, `published` has 599,309 tenders si
 | `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
 | `audit/documents.py` | Compares every page with a second reader, `pdftotext` |
 
-`python -m tender_agents.documents evaluation/tenders.csv FOLDER` goes on where it stopped. The documents and `register.csv` stay in that folder, which is not published.
+`python -m tender_agents.documents evaluation/tenders.csv FOLDER` goes on where it stopped. The documents and `register.csv` stay in that folder, which is not published. Origen de los datos: Ministerio de Hacienda.
 
 - **The register.** It has a line for each request, also for the failed ones. The limits of each day and of the total are counted with it, so they hold when the program starts again. Two programs cannot download at the same time.
 - **Three failures in a row.** Everything stops, also the next time. A person looks at what happened and then uses `--after-stop`.
