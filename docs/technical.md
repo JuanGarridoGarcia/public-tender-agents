@@ -29,7 +29,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, and a few real records of tenders |
-| `audit/`, `evaluation/` | The analysis of phase F0, the measurement of the cost and the draw of the tenders for the exam. They are not part of the system |
+| `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost and the draw of the tenders for the exam. They are not part of the system |
 | `docs/` | These documents |
 
 ## 3. Working on it

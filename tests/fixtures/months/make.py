@@ -86,6 +86,25 @@ COMPANY = [
     ("202605", f"{NAME}_20260506_201645.atom", ["17303985"]),
     ("202608", f"{NAME}_20260803_215634_13.atom", ["19579405"]),
 ]
+# Tenders of the same buyers, to find the earlier contract. They are in the folder `exploration`.
+EXPLORATION = [
+    ("202311", f"{NAME}_20231114_175800_2.atom", ["13689318"]),
+    ("202401", f"{NAME}_20240108_174809_3.atom", ["13689318"]),
+    ("202409", f"{NAME}_20240917_181724_2.atom", ["15667375"]),
+    ("202409", f"{NAME}_20240919_181010_2.atom", ["15667375"]),
+    ("202411", f"{NAME}_20241109_123957_1.atom", ["15667375"]),
+    ("202411", f"{NAME}_20241113_181537_2.atom", ["16051904"]),
+    ("202412", f"{NAME}_20241212_181637_3.atom", ["16264501"]),
+    ("202501", f"{NAME}_20250125_113810.atom", ["16051904"]),
+    ("202501", f"{NAME}_20250128_175733_1.atom", ["16559659"]),
+    ("202502", f"{NAME}_20250205_181433_3.atom", ["16616258"]),
+    ("202502", f"{NAME}_20250224_151100_9.atom", ["16051904"]),
+    ("202503", f"{NAME}_20250329_124159_2.atom", ["16559659"]),
+    ("202504", f"{NAME}_20250404_183722_1.atom", ["16616258"]),
+    ("202504", f"{NAME}_20250423_180636_1.atom", ["16264501"]),
+    ("202505", f"{NAME}_20250516_204640_1.atom", ["17275270"]),
+    ("202508", f"{NAME}_20250807_181115_1.atom", ["17275270"]),
+]
 ENTRY = re.compile(r"[ \t]*<entry>.*?</entry>\n?", re.DOTALL)
 CONTACT = re.compile(r"[ \t]*<cac:Contact>.*?</cac:Contact>\n?", re.DOTALL)
 GONE = re.compile(r"[ \t]*<at:deleted-entry\b.*?</at:deleted-entry>\n?", re.DOTALL)
@@ -105,7 +124,8 @@ def main(national: Path, regions: Path) -> None:
     here = Path(__file__).parent
     past = [(f"past/{month}", name, tenders) for month, name, tenders in PAST]
     company = [(f"company/{month}", name, tenders) for month, name, tenders in COMPANY]
-    for folder, name, tenders in TAKEN + past + company:
+    explored = [(f"exploration/{month}", name, tenders) for month, name, tenders in EXPLORATION]
+    for folder, name, tenders in TAKEN + past + company + explored:
         source = regions if name.startswith(REGIONS) else national
         with zipfile.ZipFile(source / f"{Path(folder).name}.zip") as z:
             page = z.read(name).decode()
