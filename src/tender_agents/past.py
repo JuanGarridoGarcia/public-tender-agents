@@ -32,7 +32,7 @@ LOT = "lot title cpv budget region criteria"
 DOCUMENT = "kind name address hash"
 AWARD = "position lots code award_date bids lowest_bid highest_bid price winners"
 # What the history needs to know about the tender of each award.
-ABOUT = "cpv budget region buyer_dir3 buyer_nif procedure system"
+ABOUT = "title cpv budget region buyer_name buyer_dir3 buyer_nif procedure system"
 # Before this day the first version did not say that a tender had lots (D-026).
 LOTS_SINCE = "2022-08-01"
 
@@ -114,3 +114,42 @@ def tender_at(
     names = [column[0] for column in answer.description]
     rows = answer.fetchall()
     return dict(zip(names, rows[0], strict=True)) if rows else None
+
+
+# The rows of one company among the awards of its tenders, as they were known at $moment.
+_CONTRACTS = """
+    WITH won AS (
+        SELECT *, min(known_from) OVER (PARTITION BY tender, lots) AS first_known
+        FROM awards WHERE tender IN ({tenders}) AND known_from <= $moment AND code IN ('8', '9')
+            AND len(list_filter(winners, lambda w: w.nif = $nif)) > 0
+    ), own AS (
+        SELECT won.*, list_filter(t.lots, lambda l: list_contains(won.lots, l.lot)) AS parts
+        FROM won JOIN (FROM tenders WHERE tender IN ({tenders})) t USING (tender, known_from)
+        WHERE $moment < won.known_until
+    )
+    SELECT DISTINCT coalesce(try_cast(award_date AS DATE), first_known::DATE) AS awarded,
+        award_date IS NOT NULL AS exact_date, tender, title,
+        list_transform(parts, lambda l: l.title) AS lots,
+        coalesce(nullif(list_sort(list_distinct(flatten(list_transform(parts, lambda l: l.cpv)))),
+            []), cpv) AS cpv,
+        buyer_name, price, system IN ('1', '2') AS framework
+    FROM own ORDER BY ALL DESC"""
+
+
+def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> list[dict[str, Any]]:
+    """The public contracts that a company had won, as they were known at a moment.
+
+    It is only what can be seen: a company can have private contracts, and others won in a joint
+    venture, whose members are not published.
+    """
+    found = db.execute(
+        "SELECT DISTINCT tender FROM results"
+        " WHERE len(list_filter(winners, lambda w: w.nif = ?)) > 0",
+        [nif],
+    ).fetchall()
+    if not found:
+        return []
+    tenders = ", ".join(str(tender) for (tender,) in found)
+    answer = db.execute(_CONTRACTS.format(tenders=tenders), {"nif": nif, "moment": moment})
+    names = [column[0] for column in answer.description]
+    return [dict(zip(names, row, strict=True)) for row in answer.fetchall()]
