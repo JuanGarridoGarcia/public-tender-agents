@@ -263,7 +263,7 @@ The old format is refused to programs: 18 of 18 attempts (E-001). The new one wo
 
 ### 9.2 Record against document: 20 tenders by hand
 
-One IT tender per twentieth of the budget distribution, from 4,440 € to 3.1 million €, drawn at random among the 421 that were open for bids in November 2026 with both documents. The plan was to compare them with the web page. The page refuses programs (E-003), so they were compared with their official documents, 40 PDF files and 1,631 pages.
+One IT tender per twentieth of the budget distribution, from 4,440 € to 3.1 million €, drawn at random among the 421 that were open for bids in November 2026 with both documents. The plan was to compare them with the web page. The page refuses programs (E-003), so they were compared with their official documents, 40 PDF files and 1,631 pages. One buyer published the same file under both links, so 39 of the files are different.
 
 | Field | Matches | Notes |
 |---|---|---|

@@ -1,0 +1,133 @@
+# Evaluation protocol
+
+Version 1, 22 December 2026. Written before any agent or model exists, so that the results cannot shape the rules.
+
+Data source: "Origen de los datos: Ministerio de Hacienda". The Ministry does not endorse this project.
+
+## 1. The question
+
+Does a team of agents read a tender better than one agent with the same budget? If it does not, the single agent is kept and the result is published.
+
+## 2. Four sources of correct answers
+
+| Level | What it checks | Where the correct answer comes from | Report blocks |
+|---|---|---|---|
+| 1. Automatic | Budget, duration, criteria and weights | Fields of the public record, hidden from the agents | A, B |
+| 2. Answer keys | Requirements, evidence to provide, risks, price formula | Lists written by three readers and settled by Juan | B, C, G, I |
+| 3. Judge | Clarity and usefulness of the text | A model that is not Qwen, used only after its agreement with Juan has been measured | H |
+| 4. The future | Number of bids, winning discount, false rejections | The award, weeks or months later | D, E, F |
+
+The record can be wrong. In the [data audit](data_audit.md), budget and weights matched the documents in 20 of 20 tenders, and duration in 19 of 20. When an agent and the record disagree at level 1, a sample of the cases is checked against the document before it counts as an error.
+
+## 3. The sets
+
+| Set | Size | Use |
+|---|---|---|
+| Development | 20 tenders, the ones of the data audit | Find mistakes and adjust the agents, as often as needed |
+| Test | 20 new tenders | The final comparison. Never used to adjust anything |
+| Automatic | About 200 tenders | Level 1 only |
+
+Rules:
+
+- A tender is in one set only. Different calls of the same framework or purchasing system stay in the same set, because their documents repeat.
+- Test tenders are published after the release of the model that is examined, when possible, so that the model cannot have seen them during training.
+- The test set is closed before the first agent runs. Each use of it is written down with its date and reason.
+- If a test tender is used to adjust something, it moves to development and is replaced.
+- All sets count towards the limit of 300 tenders (D-008).
+
+## 4. The answer keys
+
+Who writes them, and the limits on cost, are in D-010. In short:
+
+1. Two models from different companies write their lists separately.
+2. A program checks that every quote is on the page it cites.
+3. What both agree on is accepted. Juan settles the rest.
+4. A third model goes page by page looking for what is missing. Everything it adds goes to Juan.
+5. Juan reviews 3 test tenders in full. The share of requirements missing from their keys is published next to the results.
+
+**Known limits.** Something that all three readers miss is not in the key, so recall can look better than it is. This affects every system in the same way, and point 5 measures it. With only 3 tenders, that measure is rough. When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
+
+A written guide will say what counts as one requirement and when two answers are the same. It is part of step 4.1, before the first key.
+
+## 5. Metrics
+
+| Metric | Question | Role |
+|---|---|---|
+| **Recall of requirements** | Of the requirements in the key, how many were found? | **Decides** |
+| Precision | Of the requirements given, how many are true? | Minimum 85 % |
+| Correct citations | Does the cited page say it? | Minimum 95 % |
+| Cost per tender | How much does one report cost? | Maximum fixed in step 1.5, with measured data |
+| Recall of requirements that exclude a bidder | How many of the ones that leave a company out were found? | Reported apart |
+| Abstention | When the information is not there, does the system say so? | Reported apart |
+| Stability | Does it give the same answer when repeated? | Reported apart |
+| Time per tender | How long does it take? | Reported apart |
+
+There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
+
+The minimums of 85 % and 95 % are choices, not findings. They are not lowered after seeing results. A change needs a new decision with its reason.
+
+## 6. The price model
+
+The price model has its own metric: the mean absolute error of the winning discount, in points. If the winner offered 27 % and the model said 20 %, the error is 7 points. It has to beat a simple rule, such as the usual discount in similar tenders. It only uses what was known on the day the tender was published. The details, including the check of the ranges and the model of competition, are decided in phase F3.
+
+## 7. Repetitions and noise
+
+The same agent can give two different answers to the same tender. Each tender is therefore run 3 times by each system, and systems are always compared on the same tenders. The 95 % interval of the difference comes from a bootstrap over tenders, not over requirements, because the requirements of one tender are not independent.
+
+### What 20 tenders can and cannot show
+
+Share of simulated experiments in which a real improvement in recall is detected, with 3 runs per tender:
+
+| Test tenders | 3 points | 5 points | 8 points | 10 points | 15 points |
+|---|---|---|---|---|---|
+| **20** | 21 % | 38 % | 78 % | **91 %** | 100 % |
+| 30 | 21 % | 49 % | 88 % | 98 % | 100 % |
+| 40 | 26 % | 61 % | 95 % | 99 % | 100 % |
+| 50 | 32 % | 69 % | 97 % | 100 % | 100 % |
+| 80 | 42 % | 87 % | 100 % | 100 % | 100 % |
+
+With 20 tenders and a single run, an improvement of 10 points is detected 75 % of the time instead of 91 %.
+
+So this test is made for improvements of about 10 points. A real improvement of 5 points will usually look like a tie. With no real difference, the interval leaves out zero in 5 % to 9 % of the experiments, slightly more than the 5 % expected, because the bootstrap is optimistic with few tenders.
+
+The table comes from [`evaluation/sample_size.py`](../evaluation/sample_size.py). It assumes a recall of 75 %, about 12 requirements per tender, and two systems that often fail on the same ones. These are assumptions. They are replaced with measured values in step 4.3, and the table is computed again.
+
+## 8. A fair comparison
+
+The single agent and the team get:
+
+- the same model, documents and tools;
+- the same maximum cost per tender, counting every call, retry and re-read;
+- the same tuning effort: the number of rounds on the development set is written down for both.
+
+A third and simpler system, one call with the whole document, is also measured.
+
+## 9. When a new version is accepted
+
+A new version replaces the current one only if all of this is true:
+
+1. Its recall is higher, and the whole 95 % interval of the difference is above zero.
+2. Its precision is at least 85 %.
+3. Its citations are correct at least 95 % of the time.
+4. It stays within the maximum cost per tender.
+
+**A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
+
+During development this rule is applied on the development set. Repeated comparisons on the same 20 tenders will sooner or later produce a lucky win, so those results are used to choose, never to claim. The only result that is published as a claim is the one on the test set.
+
+## 10. Expected cost
+
+| Item | Calculation | Cost |
+|---|---|---|
+| Answer keys | 20 test tenders, once | About 6 $, limit 10 $ |
+| One development round | 20 tenders, 3 runs, 2 systems, one read of the documents | 0.43 $ |
+| The same, if the agents read the documents five times | 5 times as much | 2.13 $ |
+| One automatic round | 200 tenders, 1 run, 2 systems, one read | 1.42 $ |
+
+Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $ per million input tokens and 0.15 $ per million output tokens for Qwen4-35B-A3B. The calculation takes 65,000 input tokens per tender, as measured in the documents of the audit, and assumes 15,000 output tokens. The real figure is measured in step 1.5, and Juan approves the budget with it. No round starts without a spending limit.
+
+## 11. What this protocol cannot answer
+
+- Whether the recommendation was right. Nobody publishes what would have happened with a bid that was not made.
+- Whether the system works outside IT tenders, or on documents of other platforms.
+- Whether an improvement smaller than about 10 points is real.
