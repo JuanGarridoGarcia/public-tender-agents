@@ -146,6 +146,7 @@ def files_with(image: str, text: bytes) -> list[str]:
 
 
 # T1.16
+@pytest.mark.image
 def test_the_configuration_of_the_model_travels_in_the_image() -> None:
     code = "from tender_agents.settings import read_settings; print(read_settings())"
     command = ["run", "--rm", "--network", "none", "--entrypoint", "python", IMAGE, "-c", code]
