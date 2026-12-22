@@ -5,6 +5,7 @@ requirement that one system misses is often missed by the other too. The test is
 
 Usage: python evaluation/sample_size.py evaluation/results/sample_size.json
 """
+
 import json
 import sys
 
@@ -29,7 +30,17 @@ def simulate(tenders, base, gain, runs, per_tender=12, hard=0.6, shared=1.2, own
     hits = []
     for p in (base, base + gain):
         # difficulty of the tender for this system, and of each requirement for this system
-        q = 1 / (1 + np.exp(-(z(p) * scale + level + rng.normal(0, own, (times, tenders, 1)) + rng.normal(0, own, (times, tenders, k)))))
+        q = 1 / (
+            1
+            + np.exp(
+                -(
+                    z(p) * scale
+                    + level
+                    + rng.normal(0, own, (times, tenders, 1))
+                    + rng.normal(0, own, (times, tenders, k))
+                )
+            )
+        )
         hits.append(rng.binomial(runs, q) / runs * mask)
     d = (hits[1] - hits[0]).sum(-1)
     pick = rng.integers(0, tenders, (400, tenders))

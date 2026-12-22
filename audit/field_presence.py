@@ -6,6 +6,7 @@ Reads one entry out of EVERY (default 5) and counts, for each path of the record
 of entries that carry it. A field that is empty when the tender is published and full later cannot be used
 to predict anything at publication time.
 """
+
 import json
 import sys
 from collections import Counter, defaultdict
@@ -39,9 +40,14 @@ def main(month, zips, out, every=5):
         total[state] += 1
         for p in paths(status):
             seen[p][state] += 1
-    share = {p: {s: round(c[s] / total[s], 4) for s in STATES} for p, c in sorted(seen.items())
-             if max(c[s] / total[s] for s in STATES) >= 0.005}
-    json.dump(dict(month=month, one_in=int(every), entries=total, share=share), open(out, "w"), indent=0)
+    share = {
+        p: {s: round(c[s] / total[s], 4) for s in STATES}
+        for p, c in sorted(seen.items())
+        if max(c[s] / total[s] for s in STATES) >= 0.005
+    }
+    json.dump(
+        dict(month=month, one_in=int(every), entries=total, share=share), open(out, "w"), indent=0
+    )
 
 
 if __name__ == "__main__":

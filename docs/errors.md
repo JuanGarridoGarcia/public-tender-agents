@@ -9,6 +9,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | E-003 | 2026-12-22 | The web page of a tender is refused to programs | Not solvable from here. Method changed |
 | E-004 | 2026-12-22 | The download queue would have waited forever | Solved |
 | E-005 | 2026-12-22 | A parsed month was left half written | Solved |
+| E-006 | 2026-12-22 | The secret scanner did not recognise OpenRouter keys | Solved |
 
 ## E-001. Old document links are refused
 
@@ -44,3 +45,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The output was written directly under its final name.
 - **What was done.** The month was parsed again.
 - **What changed.** `parse_month.py` writes to a temporary name and renames the file at the end.
+
+## E-006. The secret scanner did not recognise OpenRouter keys
+
+- **What happened.** The scanner that checks every commit (gitleaks) was tried with three made-up OpenRouter keys. It found the one written as `OPENROUTER_API_KEY=...` and missed the other two: one loose in the code and one in an authorization header. No real key was involved, and none has ever been in the repository.
+- **Why.** The default rules do not include the format of these keys. The first one was found only because the word "key" was next to it.
+- **What was done.** `.gitleaks.toml` adds a rule for that format. The three keys are now found, and the whole history of the repository is clean.
+- **What changed.** The key this project uses is recognised wherever it is written. When another service is added, its key format has to be tried in the same way.

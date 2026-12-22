@@ -5,6 +5,7 @@ Usage: python audit/main_code.py ROWS_FOLDER audit/results/main_code.json
 Takes the tenders with two or more codes that appear in two periods with the same set of codes, and counts how
 often the same code comes first. If the first place means something, it should not depend on the period.
 """
+
 import gzip
 import json
 import sys
@@ -37,11 +38,17 @@ def main(rows, out):
     results = {}
     for name, sides in PAIRS.items():
         a, b = ({i: c for m in side for i, c in by_month[m].items()} for side in sides)
-        both = [(a[i], b[i]) for i in a.keys() & b.keys() if sorted(a[i]) == sorted(b[i]) and len(set(a[i])) > 1]
+        both = [
+            (a[i], b[i])
+            for i in a.keys() & b.keys()
+            if sorted(a[i]) == sorted(b[i]) and len(set(a[i])) > 1
+        ]
         results[name] = dict(
-            tenders=len(both), same_first_code=sum(x[0] == y[0] for x, y in both) / len(both),
+            tenders=len(both),
+            same_first_code=sum(x[0] == y[0] for x, y in both) / len(both),
             expected_by_chance=sum(1 / len(x) for x, _ in both) / len(both),
-            it_label_changes=sum((x[0][:2] in IT) != (y[0][:2] in IT) for x, y in both) / len(both))
+            it_label_changes=sum((x[0][:2] in IT) != (y[0][:2] in IT) for x, y in both) / len(both),
+        )
     json.dump(results, open(out, "w"), indent=0)
 
 

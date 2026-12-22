@@ -1,0 +1,9 @@
+# The default rules of gitleaks, plus the key this project uses (E-006).
+[extend]
+useDefault = true
+
+[[rules]]
+id = "openrouter-api-key"
+description = "OpenRouter API key, wherever it is written"
+regex = '''\bsk-or-v1-[0-9a-f]{64}\b'''
+keywords = ["sk-or-v1-"]
