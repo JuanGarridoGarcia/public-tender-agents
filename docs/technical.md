@@ -146,7 +146,7 @@ with open_past(Path("data/store/state")) as db:
 - **No other way in.** A test fails if another program of `src/` reads the store or uses DuckDB (T2.11). Loading and checking the months are the only exceptions.
 - **The history.** To use `awards` for a tender, compare its `known_from` with the one of the tender. An award that arrived later was not known.
 
-With the 107 months of the national platform, `published` has 599,306 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
+With the 107 months of the national platform, `published` has 599,309 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
 
 ## 9. Private data
 
