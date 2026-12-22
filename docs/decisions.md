@@ -337,4 +337,4 @@ Conditions:
 
 - It costs about 0.26 $ a month for 11.5 GB, and up to 0.30 $ with 300 tenders. It is the one accepted exception to having no monthly fee.
 - The bucket is private. Uploads that were cut are deleted after 7 days, an original is never written over, and a budget of 1 $ a month sends a warning.
-- The key that uploads can only do that, and it is deleted when the copy is finished.
+- The key that uploads can only do that, and it is deleted when the copy is finished. It is the one of E-014, kept on purpose.

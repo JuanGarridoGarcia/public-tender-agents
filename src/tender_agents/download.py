@@ -6,12 +6,13 @@ three times, checked, and only then given its name. An original is never written
 
 import hashlib
 import time
-import zipfile
 from collections.abc import Callable
 from datetime import UTC, datetime
 from pathlib import Path
 
 import httpx
+
+from tender_agents.placsp import FileError, atom_files
 
 SITE = "https://contrataciondelsectorpublico.gob.es/sindicacion"
 DATASETS = {
@@ -27,9 +28,8 @@ class DownloadError(Exception):
 
 def is_whole(file: Path) -> bool:
     try:
-        with zipfile.ZipFile(file) as z:
-            return z.testzip() is None
-    except (zipfile.BadZipFile, EOFError):
+        return sum(1 for _ in atom_files(file)) > 0
+    except FileError:
         return False
 
 

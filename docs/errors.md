@@ -17,7 +17,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
 | [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Open, for phase F4 |
 | [E-013](#e-013-the-time-of-a-record-can-hide-later-content) | 2026-12-22 | The time of a record can hide later content | Cause found. The rule of dates is decided in step 2.3 |
-| [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Replacement asked for, the key was not used |
+| [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Solved. The key is kept, on purpose, for one copy |
+| [E-015](#e-015-a-damaged-file-could-lose-tenders-in-silence) | 2026-12-22 | A damaged file could lose tenders in silence | Solved, no file was affected |
 
 ## E-001. Old document links are refused
 
@@ -116,5 +117,13 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What happened.** The program that creates the bucket of the originals (D-023) ended by showing its key, and its whole output was copied to the chat of the project. The key was never in the repository, and nothing was uploaded with it.
 - **Why.** The program printed the key together with messages that are normal to share, so copying everything was the natural thing to do.
 - **What it could have caused.** Little: the key can only upload to that bucket, which was empty, and it stops after 7 days. Somebody could have filled it with files that cost money, and the warning of 1 $ would have told.
-- **What was done.** The key was not used, and a new one was asked for. Running the program again deletes the old key before it makes another.
+- **What was done.** The risk was explained, and Juan decided to keep that key for this one copy, because of how little it can do. It is read only from the environment, and it is deleted when the copy is finished. Running the program again would also delete it.
 - **What changed.** The program waits until the key is saved, clears the screen and ends with a line that is safe to share.
+
+## E-015. A damaged file could lose tenders in silence
+
+- **What happened.** While T2.3 was being written, about a thousand bytes of a monthly file were changed, one each time. In 21 cases the reader loaded fewer tenders and said nothing. In another 244 it stopped with an internal error instead of the one that the rest of the program expects, so a damaged download was not tried again.
+- **Why.** The files inside a ZIP are protected by a checksum, but its index is not, and damage there hides files. The reader also skipped any file with an unexpected name, and it knew only two of the errors that a damaged ZIP can cause.
+- **What it could have caused.** A month with fewer tenders and no warning. The 214 files that we have were checked, and none is affected.
+- **What was done.** The number of files found is compared with the number that the ZIP says it has, every file inside is read, and any failure becomes the same error, which refuses the month.
+- **What changed.** T2.3 damages about 800 bytes, every one of the index among them. The same tests found two smaller defects of the draft: a tender withdrawn by the platform counted twice if two months had it, and files were left open after a failure.

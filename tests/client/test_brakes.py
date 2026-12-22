@@ -19,7 +19,10 @@ NewModel = Callable[..., Model]
 HELLO = [{"role": "user", "content": "Hola"}]
 
 # Code that may use the network, each with its reason. The model is called only in the first.
-NETWORK = {"src/tender_agents/model.py": "the door to the paid model, with its limits"}
+NETWORK = {
+    "src/tender_agents/model.py": "the door to the paid model, with its limits",
+    "src/tender_agents/download.py": "the public monthly files of tenders, which are free",
+}
 LIBRARIES = {
     *("httpx", "requests", "aiohttp", "urllib3", "http.client", "urllib.request", "socket"),
     *("openai", "anthropic", "openrouter", "litellm", "langchain", "langgraph", "boto3"),

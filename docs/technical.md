@@ -11,7 +11,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | PDF reader | Gives the text of a document page by page | Provisional, in `src/tender_agents/pdf.py` |
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
-| Data store | Tenders as they were known on each date | Planned, phase F2 |
+| Data store | Tenders as they were known on each date | The monthly files are loaded (step 2.1). Validation and the rule of dates come next |
 | Model of competition and price | Estimates a single bid and the winning discount | Planned, phase F3 |
 | Agents | Read the documents and write the report | Planned, phases F4 and F5 |
 | Cloud | Runs the system on AWS without servers | Planned, phase F6 |
@@ -21,11 +21,13 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | Folder | Content |
 |---|---|
 | `src/tender_agents/` | The system. The only code that enters the image |
-| `ci/` | Small programs that only continuous integration needs |
+| `ci/` | Small programs that check the project and are not part of the system |
+| `infra/` | The programs that create the private bucket and copy the originals to it (D-023) |
 | `tests/repository/` | Tests that do not need Docker |
 | `tests/client/` | Tests of the client of the model, with an imitation of OpenRouter |
+| `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
 | `tests/image/` | Tests that build the image and use it |
-| `tests/fixtures/` | The one real document of the repository, with its source (D-014), and the real answers of the model about it |
+| `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, and a few real records of tenders |
 | `audit/`, `evaluation/` | The analysis of phase F0 and the measurement of the cost. They are not part of the system |
 | `docs/` | These documents |
 
@@ -85,6 +87,31 @@ What happens in each call:
 
 The accounts also keep the provider, the rate and the tokens of each call. They are a file on the disk, so phase F6 has to find them another place in AWS Lambda.
 
-## 8. Private data
+## 8. The data store
 
-The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3).
+`make ingest MONTH=202611` downloads a month and loads it. With `DATASET=regions` it takes the platforms of the regions instead. Everything goes to `data/`, which is never published.
+
+| File of `src/tender_agents/` | What it does |
+|---|---|
+| `download.py` | Gets the original of a month, one at a time. It gives the file its name only when it is whole, and writes down its SHA-256 |
+| `placsp.py` | Reads the original. A file that is damaged anywhere is refused whole |
+| `store.py` | Writes the month in Parquet and opens all the months with DuckDB (D-022) |
+| `ingest.py` | The command that joins the three |
+
+There are six tables. `versions` has one row for each version of the record of a tender, and `lots`, `results`, `documents` and `notices` hang from it. `deletions` has the tenders that the platform withdrew.
+
+- **Two times.** `updated` is the time that the record says. `seen_at` is the time of the file that brought it, and it is the one that tells what was known on a date (E-013).
+- **Repeated entries.** Exact copies count once. Copies with different content are all kept, so a question about a tender has to choose a version.
+- **Loading again.** A month is prepared aside and then takes the place of the old one, so a program that dies does not leave it halfway.
+
+```python
+from pathlib import Path
+from tender_agents.store import connect
+
+with connect(Path("data/store/state")) as db:
+    print(db.execute("SELECT count(DISTINCT tender) FROM versions").fetchall())
+```
+
+## 9. Private data
+
+The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).

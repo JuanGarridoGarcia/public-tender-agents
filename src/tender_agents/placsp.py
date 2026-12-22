@@ -11,6 +11,7 @@ entries again, with their old time and the new content (E-013). So each version 
 import hashlib
 import json
 import zipfile
+import zlib
 from collections.abc import Iterator
 from datetime import UTC, datetime
 from pathlib import Path
@@ -24,6 +25,7 @@ Row = dict[str, Any]
 
 # First letters of the tax numbers of organisations. The rest belong to people.
 _ORGANISATION = set("ABCDEFGHJNPQRSUVW")
+_ZIP_END = 22  # bytes of the last record of a ZIP
 _DOCUMENTS = {
     "LegalDocumentReference": "administrative",
     "TechnicalDocumentReference": "technical",
@@ -59,7 +61,10 @@ def moment(value: str | None) -> str:
     """A time in UTC. The files mix summer and winter time."""
     if not value:
         raise FileError("a time is missing")
-    when = datetime.fromisoformat(value)
+    try:
+        when = datetime.fromisoformat(value)
+    except ValueError as error:
+        raise FileError(f"not a time: {value}") from error
     if when.tzinfo is None:
         raise FileError(f"a time without its zone: {value}")
     return when.astimezone(UTC).isoformat()
@@ -241,14 +246,31 @@ def read_atom(data: bytes) -> Iterator[dict[str, list[Row]]]:
         }
 
 
-def read_month(path: Path) -> Iterator[dict[str, list[Row]]]:
-    """Every entry of a monthly file. A file that is cut or damaged raises FileError."""
+def atom_files(path: Path) -> Iterator[bytes]:
+    """The Atom files inside a monthly file. If it is cut or damaged anywhere, FileError."""
     try:
         with zipfile.ZipFile(path) as z:
-            names = [n for n in z.namelist() if n.endswith(".atom")]
-            if not names:
-                raise FileError(f"{path.name} has no Atom files")
+            names = z.namelist()
+            # A damaged index can hide files without any other sign (E-015).
+            if len(names) != _files_announced(path):
+                raise FileError(f"the index of {path.name} is damaged")
             for name in names:
-                yield from read_atom(z.read(name))
-    except (zipfile.BadZipFile, EOFError, ElementTree.ParseError) as error:
+                yield z.read(name)
+    except (zipfile.BadZipFile, zlib.error, EOFError, OSError, RuntimeError) as error:
         raise FileError(f"{path.name} is damaged: {error}") from error
+
+
+def _files_announced(path: Path) -> int:
+    """How many files the ZIP says it has, in the record at its end."""
+    with path.open("rb") as f:
+        f.seek(-_ZIP_END, 2)
+        return int.from_bytes(f.read(_ZIP_END)[10:12], "little")
+
+
+def read_month(path: Path) -> Iterator[dict[str, list[Row]]]:
+    """Every entry of a monthly file."""
+    for data in atom_files(path):
+        try:
+            yield from read_atom(data)
+        except ElementTree.ParseError as error:
+            raise FileError(f"{path.name} has a broken page: {error}") from error

@@ -47,6 +47,19 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 
 T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client/imitation.py`, because the real one cannot be asked to fail. It keeps its own bill, so the client is not judged by its own accounts.
 
+### Phase F2. Data
+
+| ID | What it protects | Where |
+|---|---|---|
+| T2.1 | A tender is never counted twice. A month loaded twice leaves the same data, a corrected month replaces the old one, and an entry that is in two months counts once, with the first time it was seen, whichever month is loaded first | `tests/ingest/test_store.py` |
+| T2.2 | The past is not lost. Two copies with the same time and different content are both kept, each with the time of the file that brought it (E-013) | `tests/ingest/test_store.py` |
+| T2.3 | A damaged file does not enter, and the month that was there stays. Tried with a file that is cut, empty or a web page, with one bad record, with about 800 damaged bytes one by one (E-015), and with the program killed at every step that moves files | `tests/ingest/test_store.py` |
+| T2.4 | Only a whole file is kept as an original. A download that is cut is tried again, up to three times. An original is never written over, a month that is not over is not downloaded, and a month that fails does not stop the others | `tests/ingest/test_download.py` |
+| T2.5 | Nothing is lost on the way. The values of a real tender with two lots are the ones read by hand, and `make recount`, which counts a month again in another way, notices when something is missing | `tests/ingest/test_store.py` |
+| T2.6 | Nothing of a person is kept: neither the number and name of a person who wins, nor a number written inside a title, a document or a buyer. Those of companies stay. The person is made up, because a real one cannot be published | `tests/ingest/test_store.py` |
+
+They use real records of September and October 2026, described in [the page of the fixtures](../tests/fixtures/README.md), and an imitation of the server of the platform on the same machine. `make recount MONTH=202611` does the comparison of T2.5 with a whole month. It needs the original and takes about a minute, so it is not part of CI.
+
 ## History
 
 | Date | Tests | Change | Why |
@@ -58,3 +71,5 @@ T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client
 | 2026-12-22 | T1.13 | Written (step 1.4) | In `credit-risk-mlops`, 7 of 1,061 links between documents lead nowhere |
 | 2026-12-22 | T1.14 to T1.18 | Written (step 1.5) | First version. The review with the tests written broke 29 things on purpose. Three were not noticed at first: the limit of calls, the turns on the accounts and an infinite cost. Those tests were made stronger, and now all 29 are noticed |
 | 2026-12-22 | T1.17 | Real answers added | The first measurement was paid (step 1.5) |
+| 2026-12-22 | T2.1 to T2.6 | Written (step 2.1) | First version. The review broke 35 things on purpose. Four were not noticed at first: the recovery of a month before loading it, a broken page that is skipped, the reason of a failed download and entries that disappear from the recount. Those tests were made stronger, and now all 35 are noticed. Writing them found E-015 |
+| 2026-12-22 | T1.16 | The download of the monthly files is allowed | It is the second file that uses the network. It is free and has no key |

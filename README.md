@@ -12,7 +12,7 @@ The project is being built, phase by phase. There are no agents and no results y
 |---|---|---|
 | F0 | Problem, data audit and evaluation protocol | Done |
 | F1 | Repository, tests, continuous integration and the paid model under control | Done |
-| F2 | Data: tenders, awards and documents page by page | Next |
+| F2 | Data: tenders, awards and documents page by page | In progress |
 | F3 | Model of competition and price | |
 | F4 | Evaluation and a single agent | |
 | F5 | The team of agents, compared with the single agent on the same budget | |
