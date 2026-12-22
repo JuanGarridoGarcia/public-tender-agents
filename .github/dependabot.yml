@@ -12,6 +12,12 @@ updates:
     directory: /
     schedule: { interval: weekly }
     cooldown: { default-days: 7 }
+    ignore:
+      # Python stays in 3.12 until the project decides to move: only its corrections arrive.
+      - dependency-name: python
+        update-types: [version-update:semver-major, version-update:semver-minor]
+      # uv has one version in the image and in pyproject.toml. They move together, by hand.
+      - dependency-name: astral/uv
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
