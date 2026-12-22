@@ -24,6 +24,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-018](#e-018-a-document-without-text-was-taken-for-a-scan) | 2026-12-22 | A document without text was taken for a scan | Solved |
 | [E-019](#e-019-a-document-full-of-codes-was-taken-for-good) | 2026-12-22 | A document full of codes was taken for good | Solved |
 | [E-020](#e-020-a-made-up-number-had-116-contracts) | 2026-12-22 | A made-up number had 116 contracts | Solved |
+| [E-021](#e-021-three-mistakes-in-the-figures-of-the-exploration) | 2026-12-22 | Three mistakes in the figures of the exploration | Solved |
 
 ## E-001. Old document links are refused
 
@@ -172,3 +173,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** The contracts of dozens of companies that have nothing in common, given to one as its own experience. More than 800 awards have a number like this.
 - **What was done.** A number whose seven digits are the same gives no contracts. All the numbers of that kind in the data were looked at, and none is of a real company.
 - **What changed.** T2.21 tries it with two real tenders. In one of them the record has the award twice, with the filler and with the real number, and the real one counts. An empty answer is now also tried with all the data, not only with the small sample of the tests.
+
+## E-021. Three mistakes in the figures of the exploration
+
+- **What happened.** Real tenders were being chosen for a test of the exploration (step 2.6), and one had a price 54 % over its budget. It was published with 72,000 € by mistake and corrected to 120,000 € the next day. The price was 110,880 €. Looking further, two more mistakes appeared.
+- **Why.** The first published version was taken for everything, also for the budget that the companies saw when they bid. The day of an award was the one of its last notice, usually when the contract is signed, a month after the award was known. And a group whose discounts were all impossible counted as a group with no discount.
+- **What it could have caused.** Wrong discounts in one tender of 300, and in 15 % of those that seemed to be over the budget. A model that ignores the most recent contracts of a buyer.
+- **What was done.** The discount uses the last budget published before the award. An award counts from the first day it was known. A group without valid discounts takes the usual value. The figures were made again: the best field went from 8.4 % to 8.6 %, and no conclusion changed.
+- **What changed.** T2.22 protects the three. The figures were made a second time in plain Python, and 2,246 awards of June 2025 were compared with the original files: budgets, prices and bids are the same in all of them.

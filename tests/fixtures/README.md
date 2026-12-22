@@ -79,6 +79,17 @@ And these look strange but are right, so they have no mark:
 | 2016989, docks in the port of Cabo de Cruz *, and 4475989, tunnels in Asturias | The buyer wrote a filler instead of the number of the joint venture: U00000005 and B88888888 |
 | 2354200, support for electronic administration * | The winner was Everis, and it was corrected to its joint venture |
 
+`months/exploration/` has tenders of two buyers that buy the same thing again, to check the figures of the exploration together with `months/past/` (T2.22):
+
+| Tender | Why it is here |
+|---|---|
+| 15667375, support for a project of Isdefe | Its budget of 72,000 € was corrected to 120,000 € the next day (E-021) |
+| 16051904, the next one of Isdefe | Its award was known three days before 16559659 was published, and signed a month later |
+| 16559659 and 16616258, also of Isdefe | They were open at the same time, so neither can be the earlier contract of the other |
+| 13689318, software for the government of Asturias | Its price is more than twice its budget, and it is the only earlier contract of 17275270 |
+| 17275270, a project office for the government of Asturias | Its earlier contract had a single bid |
+| 16264501, repairs in the dock of Ribadesella, also of Asturias | It is not for the same thing, so it is not the earlier contract of 17275270 |
+
 `months/history.json` is a summary of the 214 months from 2018 to 2026, made by `months/history.py`: how many records each one has and which share of them has each field, each strange value and each unknown code. It also has 13 ways of breaking a real month. There are only numbers, no tender can be told from them.
 
 Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público. The Ministry does not take part in this project or endorse it.

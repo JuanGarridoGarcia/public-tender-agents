@@ -37,6 +37,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-027](#d-027-one-reader-for-every-page-and-a-mark-on-what-it-cannot-read) | 2026-12-22 | 2.4 | One reader for every page, and a mark on what it cannot read | Active |
 | [D-028](#d-028-the-documents-are-drawn-by-kind-of-buyer) | 2026-12-22 | 2.4 | The documents are drawn by kind of buyer | Active |
 | [D-029](#d-029-the-company-is-the-real-one-that-won-with-what-it-had-won-before) | 2026-12-22 | 2.5 | The company is the real one that won, with what it had won before | Active |
+| [D-030](#d-030-the-price-model-gets-everything-known-at-publication-and-the-earlier-contract) | 2026-12-22 | 2.6 | The price model gets everything known at publication, and the earlier contract | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -474,3 +475,31 @@ What cannot be seen:
 - The members of a joint venture. It has its own number, and its contracts are not given to any partner.
 - Foreign companies, whose number is not a Spanish one.
 - Companies whose number the buyer covered with asterisks, as if they were people. In September 2026 they were about 3 % of the winners in the national platform.
+
+## D-030. The price model gets everything known at publication, and the earlier contract
+
+2026-12-22 · Step 2.6 · Active
+
+- **Decision.** The model of phase F3 starts with all that the record says when a tender is published, the history of its buyer, and the earlier contract of that buyer for the same thing: how many bids it had and its discount. What does not help is taken out in F3, with numbers.
+- **Alternatives.** Only what is bought and who buys it. Everything, and also the words of the title.
+- **Why.** What is bought and who buys it are the only fields that help much alone, but a field that does nothing alone can help together with another one. The title is left for later: it may add something, and it makes the model harder to explain.
+
+It was measured with 506,681 awards of tenders published from January 2021 to May 2026. A guess is made with one field at a time, learnt from the awards known before 2025, and checked with 138,141 later ones. Without any field, the discount is missed by 12.1 points on average ([notebook](../audit/exploration.ipynb)).
+
+| Field alone | Less error in the discount | Less error in the single bid |
+|---|---|---|
+| What is bought, 5 digits of the code | 8.6 % | 5.1 % |
+| The buyer | 4.2 % | 2.9 % |
+| What is bought, 2 digits | 3.5 % | 1.5 % |
+| The region | 0.6 % | 0.6 % |
+| The weight of the price, the budget, the kind of buyer, the procedure, the days to bid | 0.4 % or less | 0.3 % or less |
+
+The earlier contract is a clear sign. After one with a single bid, 49 % of the new ones have a single bid again. After one with four or more, 18 %. In computing they are 52 % and 30 %. Two thirds of the tenders have an earlier contract.
+
+What F3 has to take into account:
+
+- **Discounts that are not real.** With five bids or more, 9 % of the awards have no discount at all (5 % in computing), usually because the discount was in the prices of the units. In 2.4 % the price is the one of a unit and not of the contract.
+- **The budget is the last one published before the award.** One tender in 300 corrects it while it is open (E-021).
+- **The weight of the price is missing in the old years.** In 2021, 83 % of the records do not say which criterion is the price, and in 2022, 44 %.
+- **Framework agreements.** Setting one up has no price of its own. The contracts under one are almost never published first: 1,302 of 547,624 tenders. The proposal is to leave both out, and it is decided in F3.
+- **Leases and concessions** are not in these figures. A discount does not mean the same there.
