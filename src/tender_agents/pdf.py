@@ -1,7 +1,8 @@
 """Reads the text of a PDF page by page, and says what could not be read (D-027).
 
 A person can see a page full of words where the program finds none: a photo of a paper, letters
-drawn as shapes, or a table pasted as a picture. Nothing fails, so each page carries a mark:
+drawn as shapes, a font without its alphabet, or a table pasted as a picture. Nothing fails, so
+each page carries a mark:
 
 - `unread`: most of what is printed on the page is not in the text.
 - `pictures`: the page was read, but it has pictures of its own. A price table can be one of them.
@@ -15,16 +16,17 @@ from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
+from unicodedata import category
 
 import pypdfium2
 from pypdfium2.raw import FPDF_PAGEOBJ_IMAGE
 
-# The limits come from the 1,743 pages of the 43 documents saved in step 0.2.
+# The limits come from the 4,228 pages of the first 103 documents.
 DARK = 128  # of 255. Paler ink is a background
 UNREAD_INK = 500  # changes between paper and ink: some 7 words
 OWN_PICTURE = 0.03  # of the page. Smaller ones are icons and signatures
 REPEATED = 3  # a picture in the same place of three pages is a logo or a stamp
-VOWELS = (0.30, 0.60)  # of the letters. In every page that is read well, from 0.37 to 0.50
+GARBLED = 0.01  # of the characters. A page that is read well has no control characters
 LONGEST_SIDE = 1200  # points. A sheet can declare a size that would fill the memory
 
 _BINARY = bytes(1 if value < DARK else 0 for value in range(256))
@@ -100,9 +102,9 @@ def _place(box: Box) -> tuple[int, ...]:
 
 
 def _garbled(text: str) -> bool:
-    letters = [letter for letter in text.lower() if letter.isalpha()]
-    vowels = sum(letter in "aeiouáéíóúàèìòùüï" for letter in letters)
-    return len(letters) >= 100 and not VOWELS[0] <= vowels / len(letters) <= VOWELS[1]
+    """Some files do not say which letter each drawing is, and the text comes as control codes."""
+    printed = [letter for letter in text if not letter.isspace()]
+    return sum(category(letter) == "Cc" for letter in printed) > GARBLED * len(printed)
 
 
 def read_document(path: Path) -> list[Page]:

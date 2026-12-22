@@ -416,11 +416,11 @@ What it costs:
 - **Decision.** `pypdfium2` reads every page. A page that it cannot read carries a mark, and the report will say that it could not be read.
 - **Alternatives.** A program that rebuilds the tables. The same reader, with Qwen looking at a picture of the pages without text.
 - **Why.** Measured on the 43 documents saved until then, 1,743 pages. It gives the same words as `pdftotext` in 99.9 % of the cases, and 95 % of the table rows with figures come out whole and in order. It is free, it was already in the image, and all the pages take seconds. The program for tables was about 25 times slower, and in two documents it returned codes without any warning. Qwen would cost about 0.03 $ for each tender without text, which is the whole average of D-020, and it can invent a figure while it copies.
-- **When to look again.** In phase F4, with the share of pages without text of all the documents, and when it can be measured how many figures Qwen gets right.
+- **When to look again.** When all the documents of D-028 are downloaded. In the first 51 tenders, 5 have at least one document that cannot be read, 10 %, with four different causes. It was 1 of 21 when this was decided.
 
 The marks:
 
-- `unread`: there is more ink outside the text than under it. It finds photos of paper and also letters drawn as shapes, which a search for large pictures would miss (E-018). Text without a normal share of vowels is marked too, because some files give letters that mean nothing.
+- `unread`: there is more ink outside the text than under it. It finds photos of paper and also letters drawn as shapes, which a search for large pictures would miss (E-018). Text with control characters is marked too: some files do not say which letter each drawing is (E-019).
 - `pictures`: the page was read, but it has a picture of its own. One of the tenders has the price of each year in a table pasted as a picture.
 
 ## D-028. The documents are drawn by kind of buyer

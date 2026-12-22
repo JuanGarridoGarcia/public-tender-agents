@@ -22,6 +22,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-016](#e-016-the-number-of-some-companies-was-thrown-away) | 2026-12-22 | The number of some companies was thrown away | Solved, all the months were loaded again |
 | [E-017](#e-017-the-audit-said-that-competition-fell-twice-as-much-as-it-did) | 2026-12-22 | The audit said that competition fell twice as much as it did | Solved, the audit is corrected |
 | [E-018](#e-018-a-document-without-text-was-taken-for-a-scan) | 2026-12-22 | A document without text was taken for a scan | Solved |
+| [E-019](#e-019-a-document-full-of-codes-was-taken-for-good) | 2026-12-22 | A document full of codes was taken for good | Solved |
 
 ## E-001. Old document links are refused
 
@@ -154,3 +155,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** The first idea was to look for pages covered by a picture. It would have missed the only real case, and the report would have treated 33 full pages as empty.
 - **What was done.** The page is drawn and the ink outside the text is measured, wherever it comes from (D-027). It finds the 33 pages.
 - **What changed.** T2.14 tries both cases, a photo and drawn letters. A strange page is looked at before a rule is written about it.
+
+## E-019. A document full of codes was taken for good
+
+- **What happened.** On the first day of downloads, a tender came with 127 pages that a person reads well and the program reads as control codes, such as `\x04\x08\x17`. The first version of the marks did not notice it.
+- **Why.** The file has a font that does not say which letter each drawing is. There is text under all the ink, so the measure of ink was satisfied. The check of the letters counted the share of vowels, and only from 100 letters on, which these pages do not have.
+- **What it could have caused.** An agent reading 127 pages without meaning, and paying for them, without any warning in the report.
+- **What was done.** A page is marked when more than 1 % of its characters are control codes. All the pages of that tender have at least 2.6 %, and none of the other 4,101 pages has a single one. The rule of the vowels is gone.
+- **What changed.** T2.14 tries it. It was found because each page is compared with a second reader after each download, so that comparison stays as a step of its own (`audit/documents.py`).
