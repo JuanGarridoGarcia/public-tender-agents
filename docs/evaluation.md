@@ -51,6 +51,8 @@ A written guide will say what counts as one requirement and when two answers are
 
 ## 5. Metrics
 
+Chosen in D-011.
+
 | Metric | Question | Role |
 |---|---|---|
 | **Recall of requirements** | Of the requirements in the key, how many were found? | **Decides** |
