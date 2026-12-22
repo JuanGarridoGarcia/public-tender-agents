@@ -32,6 +32,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-022](#d-022-the-tenders-are-kept-in-parquet-files-read-with-duckdb) | 2026-12-22 | 2.1 | The tenders are kept in Parquet files, read with DuckDB | Active |
 | [D-023](#d-023-the-lasting-copy-of-the-originals-is-in-amazon-s3) | 2026-12-22 | 2.1 | The lasting copy of the originals is in Amazon S3 | Active |
 | [D-024](#d-024-a-broken-file-does-not-enter-and-a-strange-value-enters-with-a-mark) | 2026-12-22 | 2.2 | A broken file does not enter, and a strange value enters with a mark | Active |
+| [D-025](#d-025-the-past-is-seen-with-the-clock-of-the-files) | 2026-12-22 | 2.3 | The past is seen with the clock of the files | Active |
+| [D-026](#d-026-only-the-lots-are-completed-with-a-later-version) | 2026-12-22 | 2.3 | Only the lots are completed with a later version | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -379,3 +381,28 @@ The strange values since 2021 in the national platform, out of 907,764 tenders. 
 | Impossible deadline | 11 |
 
 A price outside the bids is not always an error. In about half of them, the bids include VAT and the price does not. In others, the bids are prices per unit and the price is a total.
+
+## D-025. The past is seen with the clock of the files
+
+2026-12-22 · Step 2.3 · Active
+
+- **Decision.** Something was known on a date if a file of the platform had already brought it by then. The time written in the record does not count.
+- **Alternatives.** The time of the record. The time of the record unless it is more than 5 days older than the file.
+- **Why.** The time of a record can be older than what it says (E-013). A tender for Adobe licences has a record of 1 September 2026 that already gives the award of the 22nd, with 8 bids and a price of 5,555.50 €. It arrived on the 23rd. Since September 2020 there are 2,393 tenders with an award later than the time of its own record. A model that saw them would learn from the answer, and its results would look good for the wrong reason. A limit of 5 days would still let shorter delays in.
+
+What it costs:
+
+- A tender is seen a little later than on the web: 71 % on the same day and 94 % within three days. After that, half of them still have 16 days or more to bid.
+- The files of January 2018 to July 2020 were made again between May and August 2020, so everything in them counts as known in 2020. Training starts in 2021, so this changes nothing.
+- When a file brings several versions of a tender, only the last one counts. A tender of October 2026 was published for 1,211,359 € and corrected to 12,113.59 € before the next file.
+
+## D-026. Only the lots are completed with a later version
+
+2026-12-22 · Step 2.3 · Active
+
+- **Decision.** The model learns from a tender as it was published. If that version does not say that there are lots, and it was seen before August 2022, the lots are copied from a later version and the tender is marked. A tender without a published version is left out of the training, and the report counts it.
+- **Alternatives.** Leave out everything that is incomplete. Complete everything with the next version.
+- **Why.** Until July 2022 the platform did not put the lots in the first version. That affects 16 % of the tenders of those months, about 17,000, and without the copy no lot of 2021 could be used. Copying them is safe: since August 2022, the lots changed after publication in only 2 of every 1,000 tenders that have them. Other fields change more. Between the published version and the next state, the deadline changes in 7.5 % of the tenders and the weights in 0.7 %.
+- **From which version.** The one with the most lots. In 2021 each lot appeared when it was awarded, so in 7 % of the tenders the next version has only some of them. With the longest list, the budgets add up to the one of the tender in 95 % of the cases, as in the tenders that had their lots from the start (96 %).
+- **What is copied.** Which lots there are, and their title, budget, codes, region and criteria. Never a bid, a price or a winner.
+- **What is left out.** 966 of the 423,633 open tenders published since 2021 and later awarded, 0.2 %. Most are from the end of August and September 2026, when the platform failed. They look like the others of those weeks: their median discount is 6 %, against 7 %.

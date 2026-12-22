@@ -47,6 +47,23 @@ And these look strange but are right, so they have no mark:
 | 20827688, machining services | A list of suppliers that is open until 2040 |
 | 20050284, the supervision of a construction site | The price is zero because nobody won it |
 
+`months/past/` has the life of twelve tenders, file by file, to ask what was known at each moment (T2.10 to T2.13):
+
+| Tender | Why it is here |
+|---|---|
+| 20417387, Adobe licences | The published version is missing, and a record with the time of 1 September 2026 has the award of the 22nd |
+| 9297953, a factory of mobile applications | It has three lots, and the first versions do not say it |
+| 6960404, maintenance of servers | Its two lots appeared one by one, as each was awarded |
+| 7750536, a campaign for tourism in the Costa del Sol | The same file brought it open and awarded |
+| 5603539, the helpline 016 | It was published again when its award was already known |
+| 9105488, an old school in Almería | Nobody won it, and it was published again |
+| 10875879, paints | One of the first tenders with its lots from the first version, in July 2022 |
+| 18812355, the roof of a sports court | It was closed and opened again |
+| 18849016, two vehicles | The lots came later, in 2026 |
+| 19957503, an old house for the police | The platform took it off after a day |
+| 20697652, cooling for an auditorium | Its budget of 1,211,359 € was corrected to 12,113.59 € before the next file |
+| 19965524, a demolition | It is only announced, not open |
+
 `months/history.json` is a summary of the 214 months from 2018 to 2026, made by `months/history.py`: how many records each one has and which share of them has each field, each strange value and each unknown code. It also has 13 ways of breaking a real month. There are only numbers, no tender can be told from them.
 
 Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público. The Ministry does not take part in this project or endorse it.

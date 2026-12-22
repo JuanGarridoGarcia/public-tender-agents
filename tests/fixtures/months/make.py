@@ -1,6 +1,6 @@
 """Cuts the excerpt of real monthly files that the tests use.
 
-Usage: python tests/fixtures/months/make.py FOLDER_WITH_202609_AND_202610
+Usage: python tests/fixtures/months/make.py FOLDER_WITH_THE_ORIGINALS
 
 The records are copied letter by letter, except for the contact persons, which are taken out.
 """
@@ -34,6 +34,36 @@ TAKEN = [
     ("202611", f"{NAME}_20261117_203011_3.atom", ["20934721"]),
     ("202611", f"{NAME}_20261127_201859_3.atom", ["20611690"]),
 ]
+# The life of twelve tenders, to ask what was known at each moment. They are in the folder `past`.
+PAST = [
+    ("202006", f"{NAME}_20200724_223932_10.atom", ["5603539"]),
+    ("202011", f"{NAME}_20201119_163503.atom", ["5603539"]),
+    ("202102", f"{NAME}_20210201_150016.atom", ["6960404"]),
+    ("202103", f"{NAME}_20210309_165226.atom", ["6960404"]),
+    ("202103", f"{NAME}_20210312_194638_1.atom", ["6960404"]),
+    ("202106", f"{NAME}_20210621_220229_2.atom", ["7750536"]),
+    ("202106", f"{NAME}_20210622_150037_1.atom", ["7750536"]),
+    ("202201", f"{NAME}_20220119_150036.atom", ["9105488"]),
+    ("202202", f"{NAME}_20220214_150022_1.atom", ["9297953"]),
+    ("202202", f"{NAME}_20220215_192430.atom", ["9297953"]),
+    ("202203", f"{NAME}_20220317_150024_2.atom", ["9105488"]),
+    ("202204", f"{NAME}_20220413_151733_2.atom", ["9297953"]),
+    ("202207", f"{NAME}_20220723_162556.atom", ["10875879"]),
+    ("202601", f"{NAME}_20260113_190539_4.atom", ["18812355"]),
+    ("202601", f"{NAME}_20260119_190607_2.atom", ["18849016"]),
+    ("202601", f"{NAME}_20260119_190607_4.atom", ["18812355"]),
+    ("202601", f"{NAME}_20260126_190520_1.atom", ["18812355"]),
+    ("202602", f"{NAME}_20260216_190514_4.atom", ["18849016"]),
+    ("202602", f"{NAME}_20260217_190517_1.atom", ["18849016"]),
+    ("202606", f"{NAME}_20260630_204120.atom", ["19957503"]),
+    ("202607", f"{NAME}_20260701_203440_5.atom", ["19957503", "19965524"]),
+    ("202609", f"{NAME}_20260914_204452_10.atom", ["20417387"]),
+    ("202609", f"{NAME}_20260923_092741.atom", ["20417387"]),
+    ("202609", f"{NAME}_20260923_211008_1.atom", ["20417387"]),
+    ("202609", f"{NAME}_20260928_205533_15.atom", ["20417387"]),
+    ("202610", f"{NAME}_20261016_201839_1.atom", ["20697652"]),
+    ("202610", f"{NAME}_20261016_201839_5.atom", ["20697652"]),
+]
 ENTRY = re.compile(r"[ \t]*<entry>.*?</entry>\n?", re.DOTALL)
 CONTACT = re.compile(r"[ \t]*<cac:Contact>.*?</cac:Contact>\n?", re.DOTALL)
 GONE = re.compile(r"[ \t]*<at:deleted-entry\b.*?</at:deleted-entry>\n?", re.DOTALL)
@@ -41,20 +71,22 @@ GONE = re.compile(r"[ \t]*<at:deleted-entry\b.*?</at:deleted-entry>\n?", re.DOTA
 
 def cut(page: str, tenders: list[str]) -> str:
     start = page[: page.index("<entry>")].rstrip(" \t")
-    # One of the tenders taken off the platform is enough.
+    # Of the tenders taken off the platform, the ones asked for, or one if there is none.
     gone = GONE.findall(start)
-    start = GONE.sub("", start) + "".join(gone[:1])
+    asked = [g for g in gone if any(f"/{t}" in g for t in tenders)]
+    start = GONE.sub("", start) + "".join(asked or gone[:1])
     kept = [e for e in ENTRY.findall(page) if any(f"/{t}</id>" in e for t in tenders)]
     return start + CONTACT.sub("", "".join(kept)) + "</feed>\n"
 
 
 def main(source: Path) -> None:
     here = Path(__file__).parent
-    for month, name, tenders in TAKEN:
-        with zipfile.ZipFile(source / f"{month}.zip") as z:
+    past = [(f"past/{month}", name, tenders) for month, name, tenders in PAST]
+    for folder, name, tenders in TAKEN + past:
+        with zipfile.ZipFile(source / f"{Path(folder).name}.zip") as z:
             page = z.read(name).decode()
-        (here / month).mkdir(exist_ok=True)
-        (here / month / name).write_text(cut(page, tenders))
+        (here / folder).mkdir(parents=True, exist_ok=True)
+        (here / folder / name).write_text(cut(page, tenders))
 
 
 if __name__ == "__main__":

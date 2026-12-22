@@ -66,6 +66,7 @@ select = [
 "tests/**" = ["S101", "S310", "S603", "S607", "S608"]
 # Their questions to the database are made of texts of the program, never of data.
 "src/tender_agents/checks.py" = ["S608"]
+"src/tender_agents/past.py" = ["S608"]
 "src/tender_agents/store.py" = ["S608"]
 # One-off analysis of phase F0. Its results are published, so only its layout is touched.
 "audit/**" = ["B905", "C408", "C420", "E501", "E731", "E741", "PTH", "SIM115"]
