@@ -38,6 +38,7 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 | T1.10 | CI checks the same as `make check`, for every pull request. No step hides a failure, no job can be left out, and each one stops after 5 minutes | `tests/repository/test_ci.py` |
 | T1.11 | Each of the two minimums of coverage stops a change by itself (D-016). It runs `make coverage` on a small made-up project: everything tried, half of the branches not tried, and new lines not tried | `tests/repository/test_coverage.py` |
 | T1.12 | A serious vulnerability with a fix stops a change (D-015), tried with a real one of PyYAML 5.3. A written exception lets it pass until its date, and not after | `tests/image/test_scan.py` |
+| T1.13 | The documents do not contradict each other. Every link between them arrives, every decision and every error is in its index, and every number that is mentioned exists, also in the code. Links to other sites are not visited | `tests/repository/test_documents.py` |
 
 ## History
 
@@ -47,3 +48,4 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 | 2026-12-22 | T1.5 to T1.8 | Written (step 1.2) | First version |
 | 2026-12-22 | T1.3 | One exact PDF is accepted, by its fingerprint | T1.5 needs a real document that can be published (D-014) |
 | 2026-12-22 | T1.9 to T1.12 | Written (step 1.3) | First version |
+| 2026-12-22 | T1.13 | Written (step 1.4) | In `credit-risk-mlops`, 7 of 1,061 links between documents lead nowhere |
