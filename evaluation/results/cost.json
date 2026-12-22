@@ -1,0 +1,230 @@
+[
+ {
+  "tender": "boe",
+  "way": "one call",
+  "pages": 3,
+  "characters": 5636,
+  "turns": 1,
+  "prompt_tokens": 2078,
+  "cached_tokens": 0,
+  "output_tokens": 2172,
+  "cost": 0.0004533,
+  "expected_cost": 0.0004533,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 8,
+  "pages_read": 3
+ },
+ {
+  "tender": "boe",
+  "way": "with a tool",
+  "pages": 3,
+  "characters": 5636,
+  "turns": 2,
+  "prompt_tokens": 2685,
+  "cached_tokens": 0,
+  "output_tokens": 742,
+  "cost": 0.00021411,
+  "expected_cost": 0.00021411,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 4,
+  "pages_read": 3
+ },
+ {
+  "tender": "20876891",
+  "way": "one call",
+  "pages": 56,
+  "characters": 130541,
+  "turns": 1,
+  "prompt_tokens": 30322,
+  "cached_tokens": 0,
+  "output_tokens": 7419,
+  "cost": 0.00224508,
+  "expected_cost": 0.00224508,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 32,
+  "pages_read": 56
+ },
+ {
+  "tender": "20876891",
+  "way": "with a tool",
+  "pages": 56,
+  "characters": 130541,
+  "turns": 1,
+  "prompt_tokens": 297,
+  "cached_tokens": 0,
+  "output_tokens": 572,
+  "cost": 0.00011187,
+  "expected_cost": 0.00011187,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 7,
+  "pages_read": 0
+ },
+ {
+  "tender": "20867219",
+  "way": "one call",
+  "pages": 75,
+  "characters": 248071,
+  "turns": 1,
+  "prompt_tokens": 64524,
+  "cached_tokens": 0,
+  "output_tokens": 7747,
+  "cost": 0.00333018,
+  "expected_cost": 0.00333018,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 28,
+  "pages_read": 75
+ },
+ {
+  "tender": "20867219",
+  "way": "with a tool",
+  "pages": 75,
+  "characters": 248071,
+  "turns": 4,
+  "prompt_tokens": 109036,
+  "cached_tokens": 56448,
+  "output_tokens": 4187,
+  "cost": 0.00241597,
+  "expected_cost": 0.00241597,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 19,
+  "pages_read": 56
+ },
+ {
+  "tender": "redes_038-26-IA",
+  "way": "one call",
+  "pages": 112,
+  "characters": 297347,
+  "turns": 1,
+  "prompt_tokens": 76945,
+  "cached_tokens": 0,
+  "output_tokens": 7964,
+  "cost": 0.00374187,
+  "expected_cost": 0.00374187,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 35,
+  "pages_read": 112
+ },
+ {
+  "tender": "redes_038-26-IA",
+  "way": "with a tool",
+  "pages": 112,
+  "characters": 297347,
+  "turns": 4,
+  "prompt_tokens": 158379,
+  "cached_tokens": 85248,
+  "output_tokens": 3799,
+  "cost": 0.00300562,
+  "expected_cost": 0.00300562,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 16,
+  "pages_read": 104
+ },
+ {
+  "tender": "20846195",
+  "way": "one call",
+  "pages": 69,
+  "characters": 319321,
+  "turns": 1,
+  "prompt_tokens": 95720,
+  "cached_tokens": 0,
+  "output_tokens": 6111,
+  "cost": 0.00397158,
+  "expected_cost": 0.00397158,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 22,
+  "pages_read": 69
+ },
+ {
+  "tender": "20846195",
+  "way": "with a tool",
+  "pages": 69,
+  "characters": 319321,
+  "turns": 3,
+  "prompt_tokens": 71346,
+  "cached_tokens": 27648,
+  "output_tokens": 3967,
+  "cost": 0.00206647,
+  "expected_cost": 0.00206647,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 18,
+  "pages_read": 37
+ },
+ {
+  "tender": "20957024",
+  "way": "one call",
+  "pages": 137,
+  "characters": 367676,
+  "turns": 1,
+  "prompt_tokens": 92731,
+  "cached_tokens": 0,
+  "output_tokens": 9335,
+  "cost": 0.00446223,
+  "expected_cost": 0.00446223,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 47,
+  "pages_read": 137
+ },
+ {
+  "tender": "20957024",
+  "way": "with a tool",
+  "pages": 137,
+  "characters": 367676,
+  "turns": 5,
+  "prompt_tokens": 145802,
+  "cached_tokens": 86400,
+  "output_tokens": 5746,
+  "cost": 0.00294594,
+  "expected_cost": 0.00294594,
+  "endpoints": [
+   "primeintellect/flex"
+  ],
+  "finish": "stop",
+  "problem": null,
+  "seconds": 28,
+  "pages_read": 76
+ }
+]

@@ -7,3 +7,5 @@
 Fuente de los datos: [Agencia Estatal Boletín Oficial del Estado](https://www.boe.es). The agency does not take part in this project or endorse it.
 
 It is the only PDF of the repository (D-014). T1.3 accepts it by its fingerprint and refuses any other.
+
+`answers/` has what the model answered about that announcement on 22 December 2026, without changes, and the configuration of that day. T1.17 repeats it without paying. The text was written by a model and can be wrong: it is not a source of anything.
