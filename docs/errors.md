@@ -21,6 +21,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-015](#e-015-a-damaged-file-could-lose-tenders-in-silence) | 2026-12-22 | A damaged file could lose tenders in silence | Solved, no file was affected |
 | [E-016](#e-016-the-number-of-some-companies-was-thrown-away) | 2026-12-22 | The number of some companies was thrown away | Solved, all the months were loaded again |
 | [E-017](#e-017-the-audit-said-that-competition-fell-twice-as-much-as-it-did) | 2026-12-22 | The audit said that competition fell twice as much as it did | Solved, the audit is corrected |
+| [E-018](#e-018-a-document-without-text-was-taken-for-a-scan) | 2026-12-22 | A document without text was taken for a scan | Solved |
 
 ## E-001. Old document links are refused
 
@@ -145,3 +146,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** A price model that learns from contracts without competition as if they had it, and the belief that the market had changed more than it did.
 - **What was done.** The reader keeps the field. [`audit/frameworks.py`](../audit/frameworks.py) computes the figures again, and it gives the old ones when the contracts are not taken out. Sections 1, 5, 7 and 10 of the [audit](data_audit.md) are corrected. The notebook stays as it was run.
 - **What changed.** T2.5 checks that field with a real contract. Whether the price model learns from these contracts is decided in phase F3 with numbers.
+
+## E-018. A document without text was taken for a scan
+
+- **What happened.** One of the documents saved in step 0.2 gives no text, and it was called a scan without opening it. It is a Word file printed with "Microsoft Print to PDF", which drew each letter as a shape. It has no photo.
+- **Why.** Nobody looked at the page. The programs only said that there was no text.
+- **What it could have caused.** The first idea was to look for pages covered by a picture. It would have missed the only real case, and the report would have treated 33 full pages as empty.
+- **What was done.** The page is drawn and the ink outside the text is measured, wherever it comes from (D-027). It finds the 33 pages.
+- **What changed.** T2.14 tries both cases, a photo and drawn letters. A strange page is looked at before a rule is written about it.

@@ -278,7 +278,7 @@ What the reading also showed:
 
 - **Lots.** The only tender with several lots has wrong lot budgets in the record: 73,000 € and 92,500 € instead of 29,000 € and 18,500 €. The record carries the estimated value of each lot.
 - **Where things are.** The price weight can be on page 4 or on page 80. The administrative document does not always have the basic facts.
-- **Scanned documents.** In 1 of 20 tenders both documents are images without text. They need character recognition (step 2.4).
+- **Documents without text.** In 1 of 20 tenders neither document gives any text, because each letter is drawn as a shape (E-018). The reader marks those pages (D-027).
 - **One file, two roles.** One tender uses the same PDF as administrative and technical document.
 - **Length.** The longest document has 151 pages.
 
