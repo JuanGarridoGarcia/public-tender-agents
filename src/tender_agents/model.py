@@ -6,6 +6,7 @@ is set aside before the call leaves (`budget.py`), and what happens when a call 
 
 import json
 import logging
+import math
 import os
 import time
 from collections.abc import Callable, Sequence
@@ -151,8 +152,8 @@ class Model:
         status = response.status_code
         if problem and status == 200:
             status = _number(problem.get("code"), 500)
-        charged = (answer.get("usage") or {}).get("cost")
-        if status == 200 and answer.get("choices") and charged is not None:
+        charged = _cost(answer)
+        if status == 200 and answer.get("choices"):
             self._settle(number, most, route, answer, charged)
             return answer
 
@@ -169,8 +170,11 @@ class Model:
         raise ModelError(reason)
 
     def _settle(
-        self, number: str, most: float, route: Route, answer: dict[str, Any], charged: float
+        self, number: str, most: float, route: Route, answer: dict[str, Any], charged: float | None
     ) -> None:
+        if charged is None:
+            self.budget.settle(number, most, failure="no cost")
+            raise ModelError("the answer does not say what it cost, so it counts as the most")
         read = _read(answer, route)
         details = {
             "endpoint": route.endpoint,
@@ -200,6 +204,17 @@ class Model:
             return known + _bytes(new) + AROUND_A_MESSAGE * len(new)
         size = _bytes([messages, question.get("tools", [])])
         return size + AROUND_A_MESSAGE * len(messages)
+
+
+def _cost(answer: dict[str, Any]) -> float | None:
+    """What was charged, or None when the answer does not say it in a way that can be added.
+
+    A cost of zero, or a strange one, would leave the limit of the report without effect.
+    """
+    cost = (answer.get("usage") or {}).get("cost")
+    if isinstance(cost, int | float) and math.isfinite(cost) and cost > 0:
+        return cost
+    return None
 
 
 def _bytes(value: Any) -> int:

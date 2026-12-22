@@ -71,7 +71,20 @@ class Budget:
         self.ledger.parent.mkdir(parents=True, exist_ok=True)
         with self.ledger.open("a+") as file:
             fcntl.flock(file, fcntl.LOCK_EX)
+            _drop_half_line(file)
             yield file
+
+
+def _drop_half_line(file: TextIO) -> None:
+    """Removes a last line that a dying program left half written.
+
+    It is safe: a call leaves only after its first line is complete, and without its second
+    line it counts as the most it can cost.
+    """
+    file.seek(0)
+    text = file.read()
+    if text and not text.endswith("\n"):
+        file.truncate(len(text[: text.rfind("\n") + 1].encode()))
 
 
 def _calls(file: TextIO) -> dict[str, dict[str, Any]]:
