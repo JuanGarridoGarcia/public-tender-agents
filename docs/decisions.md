@@ -257,7 +257,7 @@ Conditions:
 Conditions:
 
 - These figures suppose that 90 % of the repeated text comes from the cache. Step 1.5 measures it.
-- When a call is refused, it is tried up to 3 times at the flexible rate, after 5, 20 and 60 seconds, and then at the normal rate, which costs twice as much. If that fails too, the run stops, keeps what it has, and Juan is told.
+- When a call is refused, it is repeated up to 3 times at the flexible rate, after 5, 20 and 60 seconds, and then sent at the normal rate, which costs twice as much. If that fails too, the run stops, keeps what it has, and Juan is told.
 - A call that is cut halfway can be charged in full. It is repeated only once and counts as spent.
 - Moving to another company is done by hand, in the configuration, and never in the middle of an evaluation. Phase F6 decides whether the finished system may do it alone.
 - Every answer keeps which provider and which rate gave it.
