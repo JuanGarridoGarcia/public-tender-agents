@@ -22,6 +22,7 @@ HELLO = [{"role": "user", "content": "Hola"}]
 NETWORK = {
     "src/tender_agents/model.py": "the door to the paid model, with its limits",
     "src/tender_agents/download.py": "the public monthly files of tenders, which are free",
+    "src/tender_agents/documents.py": "the public documents of the tenders, which are free",
 }
 LIBRARIES = {
     *("httpx", "requests", "aiohttp", "urllib3", "http.client", "urllib.request", "socket"),

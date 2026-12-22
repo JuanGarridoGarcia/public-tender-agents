@@ -34,6 +34,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-024](#d-024-a-broken-file-does-not-enter-and-a-strange-value-enters-with-a-mark) | 2026-12-22 | 2.2 | A broken file does not enter, and a strange value enters with a mark | Active |
 | [D-025](#d-025-the-past-is-seen-with-the-clock-of-the-files) | 2026-12-22 | 2.3 | The past is seen with the clock of the files | Active |
 | [D-026](#d-026-only-the-lots-are-completed-with-a-later-version) | 2026-12-22 | 2.3 | Only the lots are completed with a later version | Active |
+| [D-027](#d-027-one-reader-for-every-page-and-a-mark-on-what-it-cannot-read) | 2026-12-22 | 2.4 | One reader for every page, and a mark on what it cannot read | Active |
+| [D-028](#d-028-the-documents-are-drawn-by-kind-of-buyer) | 2026-12-22 | 2.4 | The documents are drawn by kind of buyer | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -406,3 +408,33 @@ What it costs:
 - **From which version.** The one with the most lots. In 2021 each lot appeared when it was awarded, so in 7 % of the tenders the next version has only some of them. With the longest list, the budgets add up to the one of the tender in 95 % of the cases, as in the tenders that had their lots from the start (96 %).
 - **What is copied.** Which lots there are, and their title, budget, codes, region and criteria. Never a bid, a price or a winner.
 - **What is left out.** 966 of the 423,633 open tenders published since 2021 and later awarded, 0.2 %. Most are from the end of August and September 2026, when the platform failed. They look like the others of those weeks: their median discount is 6 %, against 7 %.
+
+## D-027. One reader for every page, and a mark on what it cannot read
+
+2026-12-22 · Step 2.4 · Active
+
+- **Decision.** `pypdfium2` reads every page. A page that it cannot read carries a mark, and the report will say that it could not be read.
+- **Alternatives.** A program that rebuilds the tables. The same reader, with Qwen looking at a picture of the pages without text.
+- **Why.** Measured on the 43 documents saved until then, 1,743 pages. It gives the same words as `pdftotext` in 99.9 % of the cases, and 95 % of the table rows with figures come out whole and in order. It is free, it was already in the image, and all the pages take seconds. The program for tables was about 25 times slower, and in two documents it returned codes without any warning. Qwen would cost about 0.03 $ for each tender without text, which is the whole average of D-020, and it can invent a figure while it copies.
+- **When to look again.** When all the documents of D-028 are downloaded. In the first 51 tenders, 5 have at least one document that cannot be read, 10 %, with four different causes. It was 1 of 21 when this was decided.
+
+The marks:
+
+- `unread`: there is more ink outside the text than under it. It finds photos of paper and also letters drawn as shapes, which a search for large pictures would miss (E-018). Text with control characters is marked too: some files do not say which letter each drawing is (E-019).
+- `pictures`: the page was read, but it has a picture of its own. One of the tenders has the price of each year in a table pasted as a picture.
+
+## D-028. The documents are drawn by kind of buyer
+
+2026-12-22 · Step 2.4 · Active
+
+- **Decision.** 220 new computing tenders, drawn at random: 20 for the exam and 200 for the automatic checks (D-010). Each kind of buyer has its real share, and no buyer is repeated.
+- **Alternatives.** At random without conditions. Only the tenders of the last months.
+- **Why.** Each buyer uses its own model of document, so repeating buyers would examine the same text several times: one of them has 235 of the candidates. In the last months, most tenders are not awarded yet and the price could not be compared.
+
+Conditions:
+
+- Candidates are open or simplified tenders published since December 2024, outside framework agreements, with both documents in PDF. There are 9,632.
+- The 20 of the exam were published from June to September 2026 and are already awarded. The price model has to learn only from what was known before them. The exact date is decided in phase F3.
+- The kinds of buyer are town and provincial councils, state bodies, the state, the regions, other public bodies, and the rest. Of 2,000 draws, the one closest to the real shares of procedure and size is kept.
+- With 20 tenders nothing can be said about each kind of buyer.
+- The draw is in [`evaluation/choose.py`](../evaluation/choose.py), with a fixed seed, and its result, with the link and the fingerprint of each document, in [`evaluation/tenders.csv`](../evaluation/tenders.csv).

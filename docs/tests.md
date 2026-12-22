@@ -64,8 +64,13 @@ T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client
 | T2.11 | Only what is allowed is seen. The price, the bids, the winner and the appeals are never in a tender, a field that the reader starts to keep is hidden, and no other program of `src/` reads the store | `tests/ingest/test_past.py` |
 | T2.12 | The lots are copied only when the platform did not give them, with a mark and without prices or winners, and all of them, not only the first one that was awarded. A tender of 2026 whose lots came later gets none (D-026) | `tests/ingest/test_past.py` |
 | T2.13 | The answer is always the same: loading the months in another order, or twice, changes nothing | `tests/ingest/test_past.py` |
+| T2.14 | A page that cannot be read never passes for good. The announcement of the gazette is turned into photos of paper, also with a stamp of text or with only a few lines, and into the three things seen in real documents: letters drawn as shapes, control codes and a table pasted as a picture. The announcement as it is, turned, trimmed, with a logo and a bar code on every page, or as a scan that already has its text, has no marks | `tests/documents/test_pdf.py` |
+| T2.15 | A file that is empty, cut or not a PDF gives an error and never an empty text, and a giant sheet does not fill the memory | `tests/documents/test_pdf.py` |
+| T2.16 | The platform is never asked too much (D-008): 10 seconds between requests, 100 in any 24 hours, 300 tenders, and a stop after three failures in a row until a person looks. Also when the program starts again, and with two programs at once | `tests/documents/test_download.py` |
+| T2.17 | A document is asked for once, and it is saved only if its fingerprint is the one that the platform publishes. Refused, moved, cut, changed, endless or interrupted, it does not enter and the request counts. No other site is asked | `tests/documents/test_download.py` |
+| T2.18 | The exam is clean (D-028): 20 tenders from June to September 2026 and 200 for the automatic checks, without repeated documents, and none of the 20 appears in another file of the repository | `tests/repository/test_exam.py` |
 
-They use real records of 2026, described in [the page of the fixtures](../tests/fixtures/README.md), and an imitation of the server of the platform on the same machine. `make recount MONTH=202611` does the comparison of T2.5 with a whole month. It needs the original and takes about a minute, so it is not part of CI.
+T2.1 to T2.13 use real records of 2026, described in [the page of the fixtures](../tests/fixtures/README.md), and an imitation of the server of the platform on the same machine. `make recount MONTH=202611` does the comparison of T2.5 with a whole month. It needs the original and takes about a minute, so it is not part of CI.
 
 ## History
 
@@ -84,3 +89,5 @@ They use real records of 2026, described in [the page of the fixtures](../tests/
 | 2026-12-22 | T2.5 | A contract under a framework agreement and five new fields | Without them, those contracts look like open tenders (E-017) |
 | 2026-12-22 | T2.6 | Company numbers with another label | They were thrown away (E-016) |
 | 2026-12-22 | T2.10 to T2.13 | Written (step 2.3) | First version. The review broke 27 things on purpose. Six were not noticed at first, and five real tenders were added for them. Looking for one of those tenders showed that in 2021 the lots appeared one by one, as each was awarded, so the longest list is copied and not the next one (D-026) |
+| 2026-12-22 | T2.14 to T2.18 | Written (step 2.4) | First version. The review broke 48 things on purpose. Seven were not noticed at first: the hyphen at the end of a line, small icons and scans with their text that would have been marked, failed requests left out of the 100 of a day, the stop after a person has looked (two ways), and the reason of a refusal |
+| 2026-12-22 | T1.16 | The download of the documents is allowed | It is the third file that uses the network. It is free and has no key |

@@ -8,7 +8,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 |---|---|---|
 | Data audit | Measures what the public data contains | Done, in `audit/` |
 | Evaluation protocol | Sets the rules before there is anything to judge | Written in [evaluation.md](evaluation.md) |
-| PDF reader | Gives the text of a document page by page | Provisional, in `src/tender_agents/pdf.py` |
+| Documents | Downloads them slowly and gives the text page by page, with a mark on what cannot be read | Works (step 2.4) |
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
 | Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). They are read as they were known on each date (step 2.3) |
@@ -26,9 +26,10 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/repository/` | Tests that do not need Docker |
 | `tests/client/` | Tests of the client of the model, with an imitation of OpenRouter |
 | `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
+| `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, and a few real records of tenders |
-| `audit/`, `evaluation/` | The analysis of phase F0 and the measurement of the cost. They are not part of the system |
+| `audit/`, `evaluation/` | The analysis of phase F0, the measurement of the cost and the draw of the tenders for the exam. They are not part of the system |
 | `docs/` | These documents |
 
 ## 3. Working on it
@@ -148,6 +149,23 @@ with open_past(Path("data/store/state")) as db:
 
 With the 107 months of the national platform, `published` has 599,309 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
 
-## 9. Private data
+## 9. The documents
+
+| File | What it does |
+|---|---|
+| `evaluation/choose.py` | Draws the tenders, with the conditions of D-028, and writes `evaluation/tenders.csv` |
+| `src/tender_agents/documents.py` | Downloads that list with the limits of D-008 |
+| `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
+| `audit/documents.py` | Compares every page with a second reader, `pdftotext` |
+
+`python -m tender_agents.documents evaluation/tenders.csv FOLDER` goes on where it stopped. The documents and `register.csv` stay in that folder, which is not published. Origen de los datos: Ministerio de Hacienda.
+
+- **The register.** It has a line for each request, also for the failed ones. The limits of each day and of the total are counted with it, so they hold when the program starts again. Two programs cannot download at the same time.
+- **Three failures in a row.** Everything stops, also the next time. A person looks at what happened and then uses `--after-stop`.
+- **The fingerprint.** The platform publishes the SHA-1 of each document. A file with another one is not saved, and a document that is already in the folder is not asked for again. The register adds its SHA-256.
+- **A page.** `read_document` gives its number, its text and its two marks, `unread` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text.
+- **What is not seen.** The stamps of electronic signatures are not part of the text. A table drawn with lines and letters as shapes, on a page that has more text than table, has no mark.
+
+## 10. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).
