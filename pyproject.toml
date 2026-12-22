@@ -77,5 +77,6 @@ ignore_missing_imports = true
 minversion = "9.0"
 testpaths = ["tests"]
 addopts = ["-ra", "--strict-markers", "--strict-config"]
+markers = ["image: needs Docker and the image of `make build`"]
 xfail_strict = true
 filterwarnings = ["error"]

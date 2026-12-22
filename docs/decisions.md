@@ -17,6 +17,7 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 | D-011 | 2026-12-22 | Two main metrics. Agents: recall of requirements, with minimums of precision (85 %), correct citations (95 %) and a maximum cost. Price model: mean absolute error of the winning discount | Agents only, leaving the price model without a metric. One weighted mark for everything | A missed requirement is the most expensive error, and a weighted mark can hide it. Reading a document and predicting a discount are different jobs |
 | D-012 | 2026-12-22 | Reuse `credit-risk-mlops` piece by piece: only what is needed, reviewed and adapted, with its origin written down | Copying the whole setup and deleting what is not needed. Starting from zero | Keeps what already works without inheriting what does not fit. That setup has 12 security exceptions for programs this project does not use, a weekly scan that only reports, and a coverage figure that mixes lines and branches |
 | D-013 | 2026-12-22 | The image is built on the official slim Python image (Debian) | The AWS image for Lambda. Alpine | 147 MB with everything inside, and it runs anywhere. The AWS image is 3.5 times larger and ties the system to one provider. Alpine has no ready-made scikit-learn or LightGBM |
+| D-014 | 2026-12-22 | CI reads a real tender announcement of the official gazette (BOE), saved in the repository | Downloading a tender document in CI. Reading documents only on the development machine | It is real and it may be copied when the source is cited. Downloading would ask for the same document many times (D-008) and depend on a web page. Without a document in CI, a change that breaks the reading would go unnoticed |
 
 ## Conditions attached to decisions
 
@@ -76,3 +77,7 @@ One entry per decision: date, decision, alternatives and reasons. Newest last.
 - The PDF reader inside, `pypdfium2`, is provisional. On the 43 documents saved from the audit it finds 99.87 % of the words that `pdftotext` finds. Step 2.4 chooses the final one.
 - LightGBM would need one more system library (`libgomp1`).
 - The `Dockerfile` starts from the one of `credit-risk-mlops`, without its database tools and its second image.
+
+**D-014**
+- It is the only PDF of the repository, accepted by its exact fingerprint (T1.3). The source is cited in `tests/fixtures/README.md`.
+- It has 3 pages and is simpler than a tender document. When the reader changes, it is also tried on the documents saved from the audit, which have tables and stamps.

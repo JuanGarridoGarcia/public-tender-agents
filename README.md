@@ -6,7 +6,7 @@ The project is being built. What it does and for whom is in [docs/problem.md](do
 
 ## Development
 
-It needs [uv](https://docs.astral.sh/uv/) 0.13.13.
+It needs [uv](https://docs.astral.sh/uv/) 0.13.13 and Docker.
 
 ```
 make install   # create the environment and install the git hooks
