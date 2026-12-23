@@ -143,3 +143,4 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.16 | It also reads the results of the exam, and the card has the figures of the exam | The exam was opened (D-043) |
 | 2026-12-23 | T3.21 to T3.23 | Written (step 3.4) | First version. The review broke the program of the exam in 22 ways, and four were not noticed: asking about later months, awards that were known late left out, the verdict taken from all the sectors, and a wrong count of the published tenders. Now T3.22 looks at them |
 | 2026-12-23 | T3.24 to T3.26 | Written (step 3.4) | First version. The review broke the check and the record in 15 ways, and all were noticed |
+| 2026-12-23 | T3.16, T3.25 | Changed (D-045) | They follow the second reading of the exam. T3.16 also checks that the first one is still told |

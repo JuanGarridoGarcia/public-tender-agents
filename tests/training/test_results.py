@@ -24,7 +24,9 @@ ROWS = {
 def test_the_figures_of_the_documents_are_the_measured_ones(title: str, results: Path) -> None:
     found = json.loads(results.read_text())
     text = (ROOT / "docs/evaluation.md").read_text()
-    [part] = re.findall(rf"^\*\*{title}\.\*\*.*?(?=^## |^\*\*Before)", text, re.M | re.S)
+    [part] = re.findall(
+        rf"^\*\*{title}\.\*\*.*?(?=^## |^\*\*The first|^\*\*Before)", text, re.M | re.S
+    )
     for who_says, name in ROWS.items():
         [row] = [line for line in part.splitlines() if line.startswith(f"| {who_says} |")]
         expected = [
@@ -46,6 +48,17 @@ def test_the_figures_of_the_documents_are_the_measured_ones(title: str, results:
         "{} awards of IT and {} in total".format(*awards),
     ):
         assert sentence in part, sentence
+
+
+# T3.16
+def test_the_first_reading_of_the_exam_is_still_told() -> None:
+    first = json.loads(exam.RESULTS.with_name("exam.json").read_text())
+    text = (ROOT / "docs/evaluation.md").read_text().split("**The first reading.**")[1]
+    marks = [first[who]["model"][name] for who in ("IT", "all") for name in ("discount", "single")]
+    assert (
+        "| **The model** | " + " | ".join(f"**{mark:.2f}**" for mark in marks) + " |"
+        in (text.split("**Before the exam.**")[0])
+    )
 
 
 # T3.16

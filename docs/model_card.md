@@ -1,8 +1,8 @@
 # Card of the price model
 
-Step 3.4. Version 2, 23 December 2026, with the results of the exam. Status: draft for review.
+Step 3.4. Version 3, 23 December 2026, with the results of the second reading of the exam. Status: draft for review.
 
-This page says what the price model is for, how much it misses and when it should not be used. How it is built is in the [technical document](technical.md#the-price-model), and why, in the [decisions](decisions.md) D-030 to D-041.
+This page says what the price model is for, how much it misses and when it should not be used. How it is built is in the [technical document](technical.md#the-price-model), and why, in the [decisions](decisions.md) D-030 to D-045.
 
 ## 1. What it says
 
@@ -39,7 +39,7 @@ In the end two companies bid, and the winner offered 2 %. The example comes from
 
 ## 4. How much it misses
 
-The exam: the tenders published from June 2025 to May 2026, which it had never seen. It was opened once, and nothing was changed after it (D-043). In IT, the discount is missed by 11.95 points on average, and by 13.65 when nothing is known. It beats the two simple rivals in both answers. The table is in the [evaluation](evaluation.md#6-the-price-model).
+The exam: the tenders published from June 2025 to May 2026, which it had never learnt from. It was opened twice: the settings of the first model were older than one of its facts, so they were searched again and the exam was repeated, with rules written before (D-045). The two readings are practically the same, and both are published. Nothing was changed after the second one. In IT, the discount is missed by 11.95 points on average, and by 13.65 when nothing is known. It beats the two simple rivals in both answers. The table is in the [evaluation](evaluation.md#6-the-price-model).
 
 ## 5. Where it can be trusted less
 
@@ -49,27 +49,27 @@ Every kind of IT tender with 150 awards or more, in the exam. The discount is in
 |---|---|---|---|---|---|
 | Town halls and other local bodies | 1,751 | 14.1 | 77 % | 39 % | 32 % |
 | The rest of the buyers | 3,571 | 10.9 | 76 % | 47 % | 42 % |
-| Budget under 40,000 € | 2,017 | 13.0 | 77 % | 43 % | 40 % |
-| Budget from 40,000 to 140,000 € | 1,705 | 11.6 | 77 % | 47 % | 39 % |
+| Budget under 40,000 € | 2,017 | 13.0 | 77 % | 44 % | 40 % |
+| Budget from 40,000 to 140,000 € | 1,705 | 11.6 | 77 % | 46 % | 39 % |
 | Budget from 140,000 to 500,000 € | 960 | 10.9 | 76 % | 47 % | 41 % |
 | Budget from 500,000 to 2 million € | 443 | 12.0 | 71 % | 39 % | 32 % |
-| Budget over 2 million € | 197 | 10.0 | 81 % | 33 % | 25 % |
-| With lots | 1,054 | 13.2 | 75 % | 38 % | 33 % |
+| Budget over 2 million € | 197 | 10.0 | 81 % | 34 % | 25 % |
+| With lots | 1,054 | 13.2 | 75 % | 39 % | 33 % |
 | Without lots | 4,268 | 11.6 | 77 % | 46 % | 40 % |
 | Without an earlier contract | 1,742 | 13.4 | 75 % | 41 % | 33 % |
-| Earlier contract with fewer than 2 bids | 1,614 | 10.6 | 77 % | 55 % | 51 % |
-| Earlier contract with 2 or 3 bids | 1,085 | 11.6 | 76 % | 42 % | 36 % |
+| Earlier contract with fewer than 2 bids | 1,614 | 10.6 | 77 % | 56 % | 51 % |
+| Earlier contract with 2 or 3 bids | 1,085 | 11.6 | 76 % | 41 % | 36 % |
 | Earlier contract with 4 bids or more | 881 | 11.9 | 79 % | 34 % | 32 % |
-| The whole of Spain | 328 | 11.3 | 73 % | 48 % | 39 % |
+| The whole of Spain | 328 | 11.3 | 73 % | 49 % | 39 % |
 | Asturias | 228 | 12.0 | 78 % | 41 % | 33 % |
-| Aragón | 197 | 11.7 | 77 % | 50 % | 40 % |
+| Aragón | 197 | 11.7 | 77 % | 49 % | 40 % |
 | Madrid | 1,417 | 11.2 | 79 % | 43 % | 39 % |
-| Castilla y León | 266 | 11.8 | 79 % | 43 % | 34 % |
+| Castilla y León | 266 | 11.8 | 79 % | 42 % | 34 % |
 | Castilla-La Mancha | 153 | 13.2 | 73 % | 42 % | 37 % |
-| Extremadura | 155 | 12.1 | 73 % | 38 % | 39 % |
-| Comunidad Valenciana | 607 | 13.0 | 75 % | 44 % | 39 % |
-| Balearic Islands | 237 | 12.5 | 72 % | 46 % | 40 % |
-| Andalucía | 724 | 13.3 | 74 % | 44 % | 39 % |
+| Extremadura | 155 | 12.1 | 73 % | 37 % | 39 % |
+| Comunidad Valenciana | 607 | 13.0 | 75 % | 45 % | 39 % |
+| Balearic Islands | 237 | 12.5 | 72 % | 45 % | 40 % |
+| Andalucía | 724 | 13.3 | 74 % | 43 % | 39 % |
 | Canary Islands | 317 | 11.6 | 80 % | 42 % | 38 % |
 
 - **The range is short in IT.** It is right 76 % of the times and not 80 %, in almost every group. The worst one is the budgets from 500,000 to 2 million €, with 71 %. In all the sectors it is 82 %.
@@ -86,4 +86,4 @@ Every kind of IT tender with 150 awards or more, in the exam. The discount is in
 
 ## 7. How to check it
 
-`python -m training.model data/store/state MODEL` trains it for the months of adjustment. `training/exam.py` made the exam, and the errors of this page are in [`training/results/exam.json`](../training/results/exam.json). A test fails if the tables of the documents say anything else.
+`python -m training.model data/store/state MODEL` trains it for the months of adjustment. `training/exam.py` made the exam, and the errors of this page are in [`training/results/exam_2.json`](../training/results/exam_2.json). A test fails if the tables of the documents say anything else.

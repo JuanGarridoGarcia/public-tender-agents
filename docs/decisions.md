@@ -750,3 +750,7 @@ These rules were written before opening the exam again:
 - It is judged as D-032 says. If an answer does not win, it comes from the linear regression.
 - The result is published whatever it is, in `training/results/exam_2.json`. The first one stays in `training/results/exam.json`.
 - **What has to be said.** These months had been seen once when the exam was repeated. They were not used to choose anything, but the second reading is not as clean as a first one. The next clean test is the one with future tenders.
+
+What it found, in IT: 11.95 in the discount, as before, and 20.57 in the single bid, where the first reading had 20.56. With all the sectors, 18.78 and 18.75. The model beats both rivals in both answers. The gain seen in the months of adjustment did not show, and the new recipe stays, as the rules say.
+
+The new model takes 143 MB and not 184. It would fit in the image, but its largest file still has more than the 100 MB that the repository admits, so D-044 does not change. Its record is version 2.

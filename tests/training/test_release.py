@@ -88,7 +88,7 @@ def test_the_record_says_the_truth(folder: Path, record: Path) -> None:
     for one in (found, written):
         assert one["learnt from"] == marks["learnt"]
         assert one["marks"] == {
-            "from": "exam.json",
+            "from": exam.RESULTS.name,
             "IT": marks["IT"]["model"],
             "all": marks["all"]["model"],
         }
