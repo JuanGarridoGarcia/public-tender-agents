@@ -26,6 +26,7 @@ dev = [
 ]
 # To train and compare the price model. The image does not carry it.
 training = [
+    "lightgbm>=4.7",
     "numpy>=2",
     "scikit-learn>=1.8",
 ]

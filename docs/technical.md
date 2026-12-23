@@ -27,7 +27,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/repository/` | Tests that do not need Docker |
 | `tests/client/` | Tests of the client of the model, with an imitation of OpenRouter |
 | `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
-| `tests/training/` | Tests of the rivals of the price model, the score, and the locks of its exam |
+| `tests/training/` | Tests of the price model, its rivals, the score, and the locks of its exam |
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, a few real records of tenders, and a draw of real awards |
@@ -172,6 +172,24 @@ An award has no answer when it cannot be paired: two winners with a price each, 
 
 - **The exam.** It refuses the months from June 2025 on (D-034).
 - **The day of learning.** It asks for the moment, and `compare` refuses to learn from an award that was not known on the first day it is asked about (E-023).
+
+### The price model
+
+`python -m training.model data/store/state MODEL` trains the model (D-036), compares it with the rivals and writes `training/results/model.json`. With a second name, it also saves the trees in that file. It takes about two minutes, and the same data always gives the same file.
+
+It has five groups of trees: the chance of a single bid, the middle of the discount, and the ends that one winner in ten does not reach, that one in five passes and that one in ten passes. The two high ends go up by what was missing in the last twelve months of the learning, measured with trees that had not seen them (D-035).
+
+`tender_agents.forecast` uses that file without LightGBM (D-037):
+
+```python
+from pathlib import Path
+from tender_agents.forecast import PriceModel
+
+model = PriceModel(Path("model.gz"))
+print(model.forecast(example))  # a row of the table `examples`, as a dictionary
+```
+
+An empty value is `None`. A tender without a budget has no forecast. Where the file of the model is kept is decided in step 3.4.
 
 ## 9. The documents
 
