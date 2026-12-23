@@ -242,4 +242,5 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** A question of the author about which settings a new version would use.
 - **What was done.** The whole search again, with the title: 40 variants for the discount, 24 for the range, 40 for the single bid, and the settings of the regression. They were chosen with the months of adjustment, and the best ones were measured again, with several seeds, in the year before. The months of the exam were not used.
 - **What was found.** In IT, no variant won with the whole 95 % interval on its side in both years. The gains were 0.01 and 0.05 points in the discount, 0.05 and 0.00 in the score of the range, and 0.08 and 0.07 in the single bid, where the interval of the year before went from -0.01 to 0.16.
+- **What was decided.** The new settings of the single bid are used, and the exam is repeated (D-045).
 - **What changed.** When a fact is added to the model, the settings are searched again before its exam.

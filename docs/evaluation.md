@@ -100,16 +100,16 @@ There are 5,322 awards of IT and 97,927 in total. In IT the regression misses mo
 - **The doubtful zeros.** Without the 1,859 discounts of zero that have five bids or more, the discount in IT is missed by 11.97 points, and the model still wins.
 - **Nothing was changed after it.** A new version of the model cannot be examined with these months. It would need the second exam (D-034).
 
-**Before the exam.** With the twelve months of adjustment, from June 2024 to May 2025. The settings of the model were chosen with these same months.
+**Before the exam.** With the twelve months of adjustment, from June 2024 to May 2025. The settings of the model were chosen with these same months, and all the facts it uses (D-045).
 
 | | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
 |---|---|---|---|---|
 | Nothing known | 12.94 | 25.71 | 12.25 | 21.73 |
 | Rule of three | 12.34 | 23.35 | 10.81 | 19.55 |
 | Linear regression | 11.83 | 21.28 | 10.34 | 18.36 |
-| **The model** | **11.41** | **20.83** | **9.91** | **18.05** |
+| **The model** | **11.41** | **20.75** | **9.91** | **18.05** |
 
-There are 5,183 awards of IT and 100,320 in total. The model is LightGBM for the discount and CatBoost for the single bid (D-040). The regression also gets the hints of the title (D-039): without them it was 12.30 and 22.90. In IT it misses more than the model by 0.30 to 0.55 points in the discount, and by 0.21 to 0.66 in the single bid, so the model wins both answers. Its range has the real discount 80 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
+There are 5,183 awards of IT and 100,320 in total. The model is LightGBM for the discount and CatBoost for the single bid (D-040). The regression also gets the hints of the title (D-039): without them it was 12.30 and 22.90. In IT it misses more than the model by 0.30 to 0.55 points in the discount, and by 0.33 to 0.72 in the single bid, so the model wins both answers. Its range has the real discount 80 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
 
 ## 7. Repetitions and noise
 

@@ -55,13 +55,14 @@ NAMES = {
 }  # fmt: skip
 
 ALWAYS = {"seed": 1, "deterministic": True, "force_row_wise": True, "verbose": -1}
-# The best of 40 variants for each answer, chosen with the twelve months of adjustment.
+# The best of 40 variants for each answer, chosen with the twelve months of adjustment. They were
+# searched again with the hints of the title, and only the single bid changed (D-045).
 # The chance of a single bid comes from CatBoost (D-040). Joining four names instead of three
 # made a file twice as large that was right as many times.
 SINGLE = {
-    "iterations": 732, "depth": 9, "learning_rate": 0.06, "l2_leaf_reg": 30, "rsm": 0.8,
-    "random_strength": 1, "bagging_temperature": 1, "max_ctr_complexity": 2,
-    "one_hot_max_size": 25, "border_count": 128,
+    "iterations": 660, "depth": 7, "learning_rate": 0.06, "l2_leaf_reg": 30, "rsm": 0.8,
+    "random_strength": 1, "bagging_temperature": 0, "max_ctr_complexity": 2,
+    "one_hot_max_size": 25, "border_count": 64,
     "random_seed": 1, "verbose": False, "allow_writing_files": False,
 }  # fmt: skip
 MIDDLE = {

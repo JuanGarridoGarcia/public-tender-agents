@@ -1,4 +1,7 @@
-"""The exam of the price model, which is opened only once (D-034).
+"""The exam of the price model, which is opened only once for each recipe (D-034).
+
+It has been opened twice. The settings of the first recipe were older than the words of the title,
+so they were searched again and the exam was repeated, with rules written before (D-045).
 
 Usage: python -m training.exam STORE/state MODEL            a rehearsal, with the year before
        python -m training.exam STORE/state MODEL --open     the exam
@@ -9,7 +12,8 @@ the tenders published in the twelve months after it. Nothing is chosen here.
 The rehearsal does the same one year earlier, with the months that were used to adjust the model,
 so it has to find what `training/results/model.json` says. It only prints it.
 
-training/results/exam.json   what the exam found. If the file exists, the exam cannot be opened
+training/results/exam_2.json   what the exam found. If the file exists, the exam cannot be opened
+training/results/exam.json     what the first one had found
 """
 
 import json
@@ -24,7 +28,7 @@ from tender_agents.prices import NOW, prepare
 from training.model import Model, advantage, measure
 from training.rivals import AFTER, EXAM, LEARN, RIVALS, TUNE, Guess, Table, published, read
 
-RESULTS = Path(__file__).parent / "results" / "exam.json"
+RESULTS = Path(__file__).parent / "results" / "exam_2.json"
 
 
 def verdict(margins: dict[str, dict[str, Any]]) -> dict[str, bool]:

@@ -52,6 +52,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-042](#d-042-the-checks-of-a-pull-request-can-take-10-minutes) | 2026-12-23 | 3.3 | The checks of a pull request can take 10 minutes | Active |
 | [D-043](#d-043-the-exam-of-the-price-model-is-opened-before-the-agents-are-built) | 2026-12-23 | 3.4 | The exam of the price model is opened before the agents are built | Active |
 | [D-044](#d-044-the-price-model-is-kept-in-s3-and-its-fingerprint-in-the-repository) | 2026-12-23 | 3.4 | The price model is kept in S3, and its fingerprint in the repository | Active |
+| [D-045](#d-045-the-settings-are-searched-again-with-the-title-and-the-exam-is-repeated) | 2026-12-23 | 3.4 | The settings are searched again with the title, and the exam is repeated | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -723,3 +724,29 @@ These rules were written before opening it:
 - **What it costs.** Less than one cent a month. Checking the fingerprints takes 0.3 seconds each time the system starts, and downloading the files some more, which is measured in phase F6.
 - **What is left for phase F6.** The download from the bucket. Until then the files are copied by hand to the bucket, and training again with the same data gives the same files, byte by byte.
 - **A new version** is a new record, written by `python -m training.release`. The old ones stay in the history of the repository.
+
+## D-045. The settings are searched again with the title, and the exam is repeated
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** The settings of every model are searched again with the hints of the title, and the best variant of CatBoost for the single bid is used. The exam is repeated once with the new recipe, and its result is the one that counts, better or worse. Both readings are published. This changes D-034 and D-043, which allowed one opening.
+- **Alternatives.** Keeping the old settings and the first exam, which was the proposal: the gain is very small, and in the year before its interval touches zero.
+- **Why.** The settings had been chosen before the model had the words of the title (E-028). The right method is to search them with all the facts that the model uses, and then to examine that model. It is not done to get a better figure.
+
+The search: 40 variants for the discount, 24 for the range and 40 for the single bid. They were chosen with the months of adjustment, and the best ones were measured again in the year before, with two or three seeds. This is how much the best one of each gains in IT, with its interval:
+
+| | June 2024 to May 2025 | June 2023 to May 2024 | |
+|---|---|---|---|
+| Discount | 0.01 (-0.04 to 0.06) | 0.05 (0.00 to 0.11) | Not changed |
+| Range, its score | 0.05 (0.02 to 0.07) | 0.00 (-0.02 to 0.03) | Not changed |
+| **Single bid** | 0.08 (0.01 to 0.16) | 0.07 (-0.01 to 0.16) | Changed |
+
+The settings of the regression were searched too. None was better in both years, so they stay.
+
+These rules were written before opening the exam again:
+
+- The recipe is the one of `training/model.py` in the commit that adds this decision. Nothing in it changes after the exam.
+- The model and its rivals learn again from nothing, with what was known on 1 June 2025, and answer about the same twelve months.
+- It is judged as D-032 says. If an answer does not win, it comes from the linear regression.
+- The result is published whatever it is, in `training/results/exam_2.json`. The first one stays in `training/results/exam.json`.
+- **What has to be said.** These months had been seen once when the exam was repeated. They were not used to choose anything, but the second reading is not as clean as a first one. The next clean test is the one with future tenders.
