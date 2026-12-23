@@ -53,6 +53,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-043](#d-043-the-exam-of-the-price-model-is-opened-before-the-agents-are-built) | 2026-12-23 | 3.4 | The exam of the price model is opened before the agents are built | Active |
 | [D-044](#d-044-the-price-model-is-kept-in-s3-and-its-fingerprint-in-the-repository) | 2026-12-23 | 3.4 | The price model is kept in S3, and its fingerprint in the repository | Active |
 | [D-045](#d-045-the-settings-are-searched-again-with-the-title-and-the-exam-is-repeated) | 2026-12-23 | 3.4 | The settings are searched again with the title, and the exam is repeated | Active |
+| [D-046](#d-046-the-model-that-is-used-learns-until-today-and-the-one-of-the-exam-is-kept) | 2026-12-23 | 3.4 | The model that is used learns until today, and the one of the exam is kept | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -754,3 +755,14 @@ These rules were written before opening the exam again:
 What it found, in IT: 11.95 in the discount, as before, and 20.57 in the single bid, where the first reading had 20.56. With all the sectors, 18.78 and 18.75. The model beats both rivals in both answers. The gain seen in the months of adjustment did not show, and the new recipe stays, as the rules say.
 
 The new model takes 143 MB and not 184. It would fit in the image, but its largest file still has more than the 100 MB that the repository admits, so D-044 does not change. Its record is version 2.
+
+## D-046. The model that is used learns until today, and the one of the exam is kept
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** Version 3 has the recipe of the exam and learns from everything known on 1 December 2026: 534,718 awards. It is the one that will be asked about future tenders. Version 2, which knows nothing after 1 June 2025, is kept.
+- **Alternatives.** Version 2 for everything. Both versions asked about the same future tenders.
+- **Why.** A model gets old. In the months of adjustment, one that had not learnt for a year missed 11.66 points in the discount of IT and 21.61 in the single bid, against 11.41 and 20.83 of one that had just learnt. In the single bid it was worse than a regression that had just learnt (21.28). Part of it comes from learning from fewer awards. It was measured with the settings before D-045.
+- **Why version 2 is kept.** The tenders that test the agents are from June to September 2026 and already have a winner. Version 3 has seen those answers.
+- **What is lost.** Version 3 has no marks of its own until future tenders are awarded. Its record says it, and it is never given the marks of version 2.
+- **How.** `training/latest.py` trains it and measures nothing, because its months include the ones of the exam. It refuses to learn if the store lacks a month or ends before the day it is asked for: without August 2026, for example, it learnt from 7,314 fewer awards and said nothing.
