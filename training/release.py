@@ -12,30 +12,33 @@ import json
 import sys
 from datetime import date
 from pathlib import Path
+from typing import Any
 
 from tender_agents.release import FILES, RECORD, fingerprint
 
 
-def main(model: str, version: str, until: str, results: str) -> None:
-    marks = json.loads(Path(results).read_text())
-    record = {
-        "version": int(version),
-        "learnt until": date.fromisoformat(until).isoformat(),
-        "learnt from": marks["learnt"],
+def write(
+    record: Path, model: Path, version: int, until: date, learnt: int, marks: dict[str, Any] | None
+) -> None:
+    """Without marks, the record says so: a model is never given the ones of another."""
+    content = {
+        "version": version,
+        "learnt until": until.isoformat(),
+        "learnt from": learnt,
         "source": "Origen de los datos: Ministerio de Hacienda",
-        "marks": {
-            "from": Path(results).name,
-            **{who: marks[who]["model"] for who in ("IT", "all")},
-        },
+        "marks": marks,
         "files": {
-            name: {
-                "bytes": (Path(model) / name).stat().st_size,
-                "sha256": fingerprint(Path(model) / name),
-            }
+            name: {"bytes": (model / name).stat().st_size, "sha256": fingerprint(model / name)}
             for name in FILES
         },
     }
-    RECORD.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
+    record.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n")
+
+
+def main(model: str, version: str, until: str, results: str) -> None:
+    found = json.loads(Path(results).read_text())
+    marks = {"from": Path(results).name} | {who: found[who]["model"] for who in ("IT", "all")}
+    write(RECORD, Path(model), int(version), date.fromisoformat(until), found["learnt"], marks)
 
 
 if __name__ == "__main__":

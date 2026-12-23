@@ -1,0 +1,17 @@
+{
+ "version": 3,
+ "learnt until": "2026-12-01",
+ "learnt from": 534718,
+ "source": "Origen de los datos: Ministerio de Hacienda",
+ "marks": null,
+ "files": {
+  "discount.json.gz": {
+   "bytes": 6772621,
+   "sha256": "7832c7389236db685b5b23158e07e8ea967f8da3d3e86b0cbc42e71a59a1b274"
+  },
+  "single.cbm": {
+   "bytes": 171171236,
+   "sha256": "65b4687ebddebae07cf7677b1723a78db0350614f255e8766d46fc47eb13a7ef"
+  }
+ }
+}

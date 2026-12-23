@@ -54,7 +54,7 @@ def read(
 ) -> Table:
     """The awards of the tenders published in those months, as they were known at a moment.
 
-    Only `training/exam.py` changes the last day.
+    Only `training/exam.py` and `training/latest.py` change the last day.
     """
     if until > last:
         raise ValueError("these months are the exam, which is opened once and at the end (D-034)")
@@ -71,6 +71,16 @@ def read(
         else:
             table[name] = np.where(empty, np.nan, np.ma.getdata(column).astype(float))
     return table
+
+
+def newest(db: Database) -> datetime:
+    """When the last tender or award of the store was known."""
+    [[found]] = db.execute(
+        "SELECT greatest((SELECT max(known_from) FROM questions),"
+        " (SELECT max(known_from) FROM answers))"
+    ).fetchall()
+    day: datetime = found
+    return day
 
 
 def published(db: Database, since: datetime, until: datetime) -> int:
