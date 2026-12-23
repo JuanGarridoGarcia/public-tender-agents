@@ -42,6 +42,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-032](#d-032-the-price-model-has-to-beat-two-simple-rivals) | 2026-12-22 | 3.1 | The price model has to beat two simple rivals | Active |
 | [D-033](#d-033-framework-agreements-get-an-answer-of-their-own-and-impossible-discounts-are-left-out) | 2026-12-22 | 3.1 | Framework agreements get an answer of their own, and impossible discounts are left out | Active |
 | [D-034](#d-034-the-exam-of-the-price-model-is-one-whole-year-opened-once) | 2026-12-22 | 3.1 | The exam of the price model is one whole year, opened once | Active |
+| [D-035](#d-035-the-range-is-the-shortest-one-that-is-right-eight-times-in-ten) | 2026-12-23 | 3.2 | The range is the shortest one that is right eight times in ten | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -513,7 +514,7 @@ What F3 has to take into account:
 
 2026-12-22 · Step 3.1 · Active
 
-- **Decision.** The model gives the chance that only one company bids, and a range for the winning discount: the value that one winner in ten does not reach, the middle one, and the one that one in ten passes. They are two separate models.
+- **Decision.** The model gives the chance that only one company bids, and a range for the winning discount: the value that one winner in ten does not reach, the middle one, and the one that one in ten passes. They are two separate models. The two ends of the range changed later (D-035).
 - **Alternatives.** Only the range of the discount. A chain: first the chance of each number of bids, then a discount for each number, then the mix of all of them.
 - **Why.** The discount depends a lot on how many companies bid. In IT, from 2021 to 2024, the middle discount was 3 % with one bid and 20 % with four. But the number of bids is not known when a tender is published. In a quick test (it learnt until 2023 and was checked with 98,796 awards of 2024), the chain missed the discount by the same as the separate models: 10.5 points on average. Knowing the real number of bids would lower it to 9.2, so the chain does not guess that number well enough to take advantage of it. The first alternative would leave the report without its block on competition (D-005).
 - **When to look again.** Only in IT, the chain missed by 0.10 points less (95 % interval from 0.04 to 0.16, with 5,009 awards), and its range was worse. The two are compared again in step 3.2, with both models adjusted. The chain replaces the separate models only if it clearly wins.
@@ -561,3 +562,20 @@ Two limits:
 
 - About 8 % of the tenders of the first exam are still open. In a quarter of the awards, the slowest, 22 % had a single bid. In the fastest quarter it was 40 %. So the exam leans a little to the fast ones.
 - Step 2.6 looked at those months with rules of one single field, to choose what the model learns from (D-030). The model has not seen them, but they are not completely new. The second exam is.
+
+## D-035. The range is the shortest one that is right eight times in ten
+
+2026-12-23 · Step 3.2 · Active
+
+- **Decision.** The range of the winning discount is written in whole points and has to contain the real one eight times in ten. When its low end is 0 %, all the misses are left above: one winner in five passes the high end. When it is not, one in ten stays out at each side, as before. How much the high end has to move is measured with the year before the one that is asked, never with the same one. The middle value does not change.
+- **Alternatives.** The range of D-031, from the value that one in ten does not reach to the one that one in ten passes, with the high end corrected. The same range only written in whole points.
+- **Why.** The first range was right 73 % of the times in IT, and not 80 %. There were two reasons. Many tenders are won without any discount, and a range that started at 0.07 % counted as a miss. In whole points it was right 84 % of the times. And the high end was too sure of itself: 16 % of the winners passed it, and not 10 %. With whole points, the low end is 0 % in 96 % of the awards of IT, so the high end is what helps to set a price.
+- **What is lost.** The high end is passed more often. A tender of IT of 1,637,306 € was won with a discount of 21.8 %. This range said from 0 to 19 %, and the wider one from 0 to 31 %.
+
+The three ranges in IT, with the twelve months of adjustment (D-034). They are the figures of a draft, and the program enters the repository in step 3.2.
+
+| | Right | Winners over the high end | Width, in points |
+|---|---|---|---|
+| The shortest | 79 % | 20 % | 27 |
+| The one of D-031, corrected | 89 % | 10 % | 37 |
+| Only in whole points | 84 % | 16 % | 32 |
