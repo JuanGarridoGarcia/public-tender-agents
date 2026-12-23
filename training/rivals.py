@@ -73,6 +73,14 @@ def read(
     return table
 
 
+def published(db: Database, since: datetime, until: datetime) -> int:
+    """How many tenders or lots were published in those months, also without an award."""
+    [[found]] = db.execute(
+        "SELECT count(*) FROM questions WHERE known_from >= ? AND known_from < ?", [since, until]
+    ).fetchall()
+    return int(found)
+
+
 def rule_of_three(learn: Table, ask: Table) -> Guess:
     """The mean of the kind of purchase, the buyer and its earlier contract for the same thing."""
 

@@ -50,6 +50,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-040](#d-040-catboost-gives-the-chance-of-a-single-bid) | 2026-12-23 | 3.3 | CatBoost gives the chance of a single bid | Active |
 | [D-041](#d-041-each-forecast-is-explained-as-a-sum-of-six-groups-of-facts) | 2026-12-23 | 3.3 | Each forecast is explained as a sum of six groups of facts | Active |
 | [D-042](#d-042-the-checks-of-a-pull-request-can-take-10-minutes) | 2026-12-23 | 3.3 | The checks of a pull request can take 10 minutes | Active |
+| [D-043](#d-043-the-exam-of-the-price-model-is-opened-before-the-agents-are-built) | 2026-12-23 | 3.4 | The exam of the price model is opened before the agents are built | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -693,3 +694,19 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **Alternatives.** Sharing the tests among the four cores of the machine. Moving the tests of the image to another job.
 - **Why.** The limit is only there so that a job that hangs does not run for hours, and 10 minutes still do that. With 5, a slow machine of GitHub stopped a pull request without any failure (E-027). It costs nothing, because these machines are free for a public repository.
 - **What is left for later.** Sharing the tests takes them from 4:45 to 2:00 on our machine, with one core for each model that is trained (`OMP_NUM_THREADS=1`). It needs one more library, `pytest-xdist`. It can be done if waiting becomes a problem.
+
+## D-043. The exam of the price model is opened before the agents are built
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** The exam of D-034 is opened now, with the model of step 3.3 and without changing anything in it.
+- **Alternatives.** Another round of improvements first, for example with the Canary Islands. Opening it at the end of the project.
+- **Why.** The report of the agents will use these figures, so a failure is cheap now and expensive at the end. The test with future tenders also needs a model that does not change.
+- **What is lost.** If the agents show how to improve the model, the new version cannot be examined with these months. It would wait for the second exam, about March 2027.
+
+These rules were written before opening it:
+
+- The model learns again from what was known on 1 June 2025, with the same settings. The high end of the range is corrected with the twelve months before that day.
+- It is judged as D-032 says: in IT, each answer apart, against both rivals, with the whole 95 % interval on its side. If it does not win an answer, that answer comes from the linear regression.
+- All the sectors, each kind of IT tender, and the discount without the doubtful zeros are published too, whatever they say.
+- The program is [`training/exam.py`](../training/exam.py). Its rehearsal with the year before gave exactly the figures and the files of step 3.3. Once the results exist, it refuses to open the exam again.

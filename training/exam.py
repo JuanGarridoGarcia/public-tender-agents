@@ -22,7 +22,7 @@ import numpy as np
 from tender_agents.past import open_past
 from tender_agents.prices import NOW, prepare
 from training.model import Model, advantage, measure
-from training.rivals import AFTER, EXAM, LEARN, RIVALS, TUNE, Guess, Table, read
+from training.rivals import AFTER, EXAM, LEARN, RIVALS, TUNE, Guess, Table, published, read
 
 RESULTS = Path(__file__).parent / "results" / "exam.json"
 
@@ -69,14 +69,12 @@ def main(store: str, model: str, really: str = "") -> None:
         prepare(db)
         learn = read(db, LEARN, start, start)
         ask = read(db, start, end, NOW, last=end)
-        [[published]] = db.execute(
-            "SELECT count(*) FROM questions WHERE known_from >= ? AND known_from < ?", [start, end]
-        ).fetchall()
+        asked = published(db, start, end)
     trained = Model.learn(learn, start)
     # The model is kept before anything is known about how well it does.
     trained.save(Path(model))
     guesses, found = measure(trained, learn, ask)
-    found["asked"] = published  # also the ones that nobody has won yet
+    found["asked"] = asked  # also the ones that nobody has won yet
     found["stays"] = verdict(found["advantage"]["IT"])
     found["without doubtful zeros"] = without_doubtful(ask, guesses)
     text = json.dumps(found, indent=1, default=float) + "\n"
