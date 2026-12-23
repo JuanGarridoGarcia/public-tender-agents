@@ -83,7 +83,24 @@ The price model has its own metric: the mean absolute error of the winning disco
 - **The interval.** It comes from a bootstrap over tenders, not over awards, because the lots of a tender look like each other. Between two models that are the same it is wrong 6 % of the times, close to the 5 % expected.
 - **What is given too.** The results with all the sectors, and the exam with and without the discounts of zero that have five bids or more (D-033).
 
-**Where it is now.** With the twelve months of adjustment, from June 2024 to May 2025. The exam has not been opened, and the settings of the model were chosen with these same months, so its real error can be a little higher.
+**The exam.** It was opened on 23 December 2026, once, with rules written before (D-043). The model learnt again from everything known on 1 June 2025, and answered about the tenders published from June 2025 to May 2026.
+
+| | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
+|---|---|---|---|---|
+| Nothing known | 13.65 | 24.21 | 12.03 | 22.50 |
+| Rule of three | 12.94 | 22.58 | 10.61 | 20.55 |
+| Linear regression | 12.27 | 20.89 | 10.10 | 19.24 |
+| **The model** | **11.95** | **20.56** | **9.59** | **18.75** |
+
+There are 5,322 awards of IT and 97,927 in total. In IT the regression misses more than the model by 0.20 to 0.43 points in the discount, and by 0.11 to 0.54 in the single bid, so the model stays for both answers. Its range has the real discount 76 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/exam.json`](../training/results/exam.json).
+
+- **The range is not right eight times in ten in IT.** It is a little more than three times in four. The report has to say so.
+- **It says "only one bid" too often in IT**: 44 % on average, and it was 39 %.
+- **The likely reason.** That year was different: in the months before, 43 % of the IT awards had a single bid. Even the guess that knows nothing missed more than before. The model learnt from the past and did not know it.
+- **The doubtful zeros.** Without the 1,859 discounts of zero that have five bids or more, the discount in IT is missed by 11.97 points, and the model still wins.
+- **Nothing was changed after it.** A new version of the model cannot be examined with these months. It would need the second exam (D-034).
+
+**Before the exam.** With the twelve months of adjustment, from June 2024 to May 2025. The settings of the model were chosen with these same months.
 
 | | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
 |---|---|---|---|---|

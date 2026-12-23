@@ -2,9 +2,12 @@
 
 import json
 import re
+from pathlib import Path
+
+import pytest
 
 from tests.repository.files import ROOT
-from training.model import RESULTS
+from training import exam, model
 
 ROWS = {
     "Nothing known": "nothing",
@@ -15,18 +18,23 @@ ROWS = {
 
 
 # T3.16
-def test_the_figures_of_the_documents_are_the_measured_ones() -> None:
-    found = json.loads(RESULTS.read_text())
+@pytest.mark.parametrize(
+    ("title", "results"), [("The exam", exam.RESULTS), ("Before the exam", model.RESULTS)]
+)
+def test_the_figures_of_the_documents_are_the_measured_ones(title: str, results: Path) -> None:
+    found = json.loads(results.read_text())
     text = (ROOT / "docs/evaluation.md").read_text()
-    [part] = re.findall(r"^\*\*Where it is now\.\*\*.*?(?=^## )", text, re.M | re.S)
-    for title, name in ROWS.items():
-        [row] = [line for line in part.splitlines() if line.startswith(f"| {title} |")]
+    [part] = re.findall(rf"^\*\*{title}\.\*\*.*?(?=^## |^\*\*Before)", text, re.M | re.S)
+    for who_says, name in ROWS.items():
+        [row] = [line for line in part.splitlines() if line.startswith(f"| {who_says} |")]
         expected = [
             f"{found[who][name][answer]:.2f}"
             for who in ("IT", "all")
             for answer in ("discount", "single")
         ]
-        assert row.replace("*", "").split(" | ")[1:] == [*expected[:-1], f"{expected[-1]} |"], title
+        assert row.replace("*", "").split(" | ")[1:] == [*expected[:-1], f"{expected[-1]} |"], (
+            who_says
+        )
 
     margins = found["advantage"]["IT"]["linear regression"]
     ranges = [f"{100 * found[who]['model']['inside the range']:.0f} %" for who in ("IT", "all")]
@@ -41,8 +49,8 @@ def test_the_figures_of_the_documents_are_the_measured_ones() -> None:
 
 
 # T3.16
-def test_the_card_of_the_model_has_the_measured_figures() -> None:
-    found = json.loads(RESULTS.read_text())
+def test_the_card_of_the_model_has_the_figures_of_the_exam() -> None:
+    found = json.loads(exam.RESULTS.read_text())
     text = (ROOT / "docs/model_card.md").read_text()
     for name, words in (("model", "points on average"), ("nothing", "when nothing is known")):
         assert f"by {found['IT'][name]['discount']:.2f} {words}" in text
