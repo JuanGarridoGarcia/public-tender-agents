@@ -109,6 +109,10 @@ T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the
 | T3.27 | The model that is used learns from everything known until the day asked, and nothing else (D-046). If the store lacks a month or ends early, or the day is before the end of the exam, it refuses and writes nothing | `tests/training/test_latest.py` |
 | T3.28 | Its record says that it has no marks, never takes the ones of the exam, and has the fingerprints of its files | `tests/training/test_latest.py` |
 | T3.29 | Only two programs can read the months of the exam: the exam, and the model that is used, which measures nothing | `tests/training/test_latest.py` |
+| T3.30 | The model is only asked about IT tenders and lots that nobody has won, and no answer reaches the file (D-047). A lot waits although another one of its tender has a winner. A tender that nobody bid for does not wait | `tests/training/test_future.py` |
+| T3.31 | What is kept is what the model and its rivals said. The rivals learn from the same awards as the model, and nothing is measured | `tests/training/test_future.py` |
+| T3.32 | A month that was kept, is not complete, was already known to the model or is badly written is refused, and another model too. A run that stops halfway leaves no month behind | `tests/training/test_future.py` |
+| T3.33 | A month that is in main never changes: it is compared with main and with its whole history. New months can enter | `tests/repository/test_future.py` |
 
 T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none. T3.7 to T3.15 and T3.17 to T3.19 train small models, because the real ones need hundreds of thousands of awards. T3.20 draws its forecasts at random, because it only checks how they are counted.
 
@@ -148,3 +152,4 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.24 to T3.26 | Written (step 3.4) | First version. The review broke the check and the record in 15 ways, and all were noticed |
 | 2026-12-23 | T3.16, T3.25 | Changed (D-045) | They follow the second reading of the exam. T3.16 also checks that the first one is still told |
 | 2026-12-23 | T3.27 to T3.29 | Written (step 3.4) | First version. The review broke the program and the record in 25 ways, and all were noticed. It also made the tests ten times faster |
+| 2026-12-23 | T3.30 to T3.33 | Written (step 3.4) | First version. The review broke the program and the guard in 32 ways. Four were not noticed: an award of a whole tender with lots, what the rivals knew (two ways) and the last day of the data. All of them are now |
