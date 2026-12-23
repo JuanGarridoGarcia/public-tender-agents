@@ -22,7 +22,7 @@ from sklearn.linear_model import LogisticRegression, SGDRegressor
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 from tender_agents.past import Database, open_past
-from tender_agents.prices import MOST, answered, prepare
+from tender_agents.prices import MOST, NOW, answered, prepare
 
 LEARN = datetime(2021, 1, 1, tzinfo=UTC)
 TUNE = datetime(2024, 6, 1, tzinfo=UTC)
@@ -47,10 +47,11 @@ class Guess:
     high: Numbers  # and one in ten a larger one
 
 
-def read(db: Database, since: datetime, until: datetime, moment: datetime | None = None) -> Table:
+def read(db: Database, since: datetime, until: datetime, moment: datetime) -> Table:
+    """The awards of the tenders published in those months, as they were known at a moment."""
     if until > EXAM:
         raise ValueError("these months are the exam, which is opened once and at the end (D-034)")
-    found = answered(db, since, until, moment) if moment else answered(db, since, until)
+    found = answered(db, since, until, moment)
     table: Table = {}
     for name, column in found.fetchnumpy().items():
         empty = np.ma.getmaskarray(column)
@@ -159,6 +160,8 @@ def margin(difference: Numbers, tender: npt.NDArray[Any], times: int = 1000) -> 
 
 
 def compare(learn: Table, ask: Table) -> dict[str, Any]:
+    if learn["day"].max() >= ask["known_from"].min():
+        raise ValueError("it would learn from awards that were not known on the first day asked")
     nothing = Guess(
         np.full(len(ask["single"]), np.mean(learn["single"])),
         *(
@@ -183,7 +186,7 @@ def compare(learn: Table, ask: Table) -> dict[str, Any]:
 def main(store: str) -> None:
     with open_past(Path(store)) as db:
         prepare(db)
-        found = compare(read(db, LEARN, TUNE, TUNE), read(db, TUNE, EXAM))
+        found = compare(read(db, LEARN, TUNE, TUNE), read(db, TUNE, EXAM, NOW))
     RESULTS.parent.mkdir(exist_ok=True)
     RESULTS.write_text(json.dumps(found, indent=1, default=float) + "\n")
 

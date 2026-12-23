@@ -155,6 +155,7 @@ With the 107 months of the national platform, `published` has 599,309 tenders si
 | File | What it does |
 |---|---|
 | `evaluation/choose.py` | Draws the tenders, with the conditions of D-028, and writes `evaluation/tenders.csv` |
+| `evaluation/frameworks.py` | Adds ten framework agreements to the list, in groups of their own (D-028) |
 | `src/tender_agents/documents.py` | Downloads that list with the limits of D-008 |
 | `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
 | `audit/documents.py` | Compares every page with a second reader, `pdftotext` |

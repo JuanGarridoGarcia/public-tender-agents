@@ -34,7 +34,7 @@ SELECT tender, known_from, known_from >= $from AND known_from < $until
     coalesce(buyer_nif, buyer_name) AS buyer, buyer_type, procedure, budget
 FROM published
 WHERE known_from >= $start AND substr(cpv[1], 1, 2) IN ('48', '72')
-    AND procedure IN ('1', '9') AND system = '0'"""
+    AND procedure IN ('1', '9') AND system = $system"""
 DOCUMENTS = """
 SELECT tender, known_from, documents FROM tenders
 WHERE known_from >= $start AND substr(cpv[1], 1, 2) IN ('48', '72') AND state = 'PUB'"""
@@ -90,8 +90,11 @@ def draw(
     return best
 
 
-def candidates(store: Path) -> list[Tender]:
-    """The computing tenders with both documents in PDF and in the address that works."""
+def candidates(store: Path, system: str = "0") -> list[Tender]:
+    """The computing tenders with both documents in PDF and in the address that works.
+
+    `system` is 0 for a normal contract and 1 to set up a framework agreement.
+    """
     db = open_past(store)
     db.execute("SET memory_limit = '8GB'")
     papers = {
@@ -102,10 +105,10 @@ def candidates(store: Path) -> list[Tender]:
         }
         for tender, moment, documents in db.execute(DOCUMENTS, {"start": START}).fetchall()
     }
-    dates = {"start": START, "from": EXAM[0], "until": EXAM[1]}
+    conditions = {"start": START, "from": EXAM[0], "until": EXAM[1], "system": system}
     found = []
     for tender, moment, exam, buyer, kind, procedure, budget in db.execute(
-        TENDERS, dates
+        TENDERS, conditions
     ).fetchall():
         papers_now = papers[tender, moment]
         both = {name: papers_now[name] for name in PAPERS if name in papers_now}
@@ -132,10 +135,11 @@ def choose(everyone: list[Tender], saved: set[int]) -> dict[str, list[Tender]]:
     return {"test": test, "automatic": draw(everyone, everyone, AUTOMATIC, used)}
 
 
-def write(file: Path, groups: dict[str, list[Tender]]) -> None:
-    with file.open("w", newline="") as text:
+def write(file: Path, groups: dict[str, list[Tender]], *, more: bool = False) -> None:
+    with file.open("a" if more else "w", newline="") as text:
         writer = csv.writer(text, lineterminator="\n")
-        writer.writerow(["tender", "group", "published", "kind", "address", "hash"])
+        if not more:
+            writer.writerow(["tender", "group", "published", "kind", "address", "hash"])
         for group, tenders in groups.items():
             for tender in tenders:
                 for kind, address, digest in tender.documents:

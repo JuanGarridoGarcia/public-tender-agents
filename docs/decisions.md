@@ -443,6 +443,7 @@ Conditions:
 - The 20 of the exam were published from June to September 2026 and are already awarded. The price model has to learn only from what was known before them. The exact date is decided in phase F3.
 - The kinds of buyer are town and provincial councils, state bodies, the state, the regions, other public bodies, and the rest. Of 2,000 draws, the one closest to the real shares of procedure and size is kept.
 - With 20 tenders nothing can be said about each kind of buyer.
+- **Ten framework agreements, added the same day.** They are two groups of their own: the 2 that can be in the exam, and 8 for the automatic checks. In an agreement the budget is a maximum, and winning only gives the right to later orders. The report has to say so. Their marks are given apart, and ten are too few for a reliable percentage: they are there to find clear mistakes. The alternatives were only the 2 of the exam, or to decide it in phase F4. They follow the same conditions as the others, and 35 meet them. No buyer has two agreements, but one can also have a normal contract in the automatic group. They are drawn by [`evaluation/frameworks.py`](../evaluation/frameworks.py). With them, 250 of the 300 tenders of D-008 are used.
 - The draw is in [`evaluation/choose.py`](../evaluation/choose.py), with a fixed seed, and its result, with the link and the fingerprint of each document, in [`evaluation/tenders.csv`](../evaluation/tenders.csv).
 
 ## D-029. The company is the real one that won, with what it had won before
