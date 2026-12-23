@@ -30,6 +30,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-024](#e-024-the-same-data-did-not-give-the-same-model) | 2026-12-23 | The same data did not give the same model | Solved |
 | [E-025](#e-025-the-documents-had-the-figures-of-an-earlier-model) | 2026-12-23 | The documents had the figures of an earlier model | Solved |
 | [E-026](#e-026-the-engine-of-catboost-could-not-be-opened-in-the-image) | 2026-12-23 | The engine of CatBoost could not be opened in the image | Solved |
+| [E-027](#e-027-a-slow-machine-stopped-the-checks-of-a-pull-request) | 2026-12-23 | A slow machine stopped the checks of a pull request | Solved |
 
 ## E-001. Old document links are refused
 
@@ -225,3 +226,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** `COPY --chmod=444` gives that permission to the file and also to the folder it creates. A folder needs one more permission to be entered.
 - **What was done.** Both have 555 now.
 - **How it was seen.** T3.11, which runs the image with the user and the limits of AWS Lambda.
+
+## E-027. A slow machine stopped the checks of a pull request
+
+- **What happened.** The `tests` job of pull request 20 was cancelled after 5 minutes. No test had failed.
+- **Why.** That machine of GitHub was slower than the usual ones. The tests without Docker took 4:17, and on the next one 3:07. The ones of the image needed 40 seconds more, and there was no time left.
+- **What was done.** The job was run again and passed. The limit is now 10 minutes (D-042).
+- **How it was seen.** Looking at the times of each step of the cancelled job.

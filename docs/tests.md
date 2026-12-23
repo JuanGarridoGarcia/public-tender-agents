@@ -35,7 +35,7 @@ A test has a number such as T1.1, written in a comment just above each of its fu
 | T1.7 | No forgotten secret enters the image. Made-up keys and data are left in the main folder and inside `src`, the image is built, and they must not be in any of its layers or its history (E-007) | `tests/image/test_image.py` |
 | T1.8 | The image carries only what it needs: no development tools and at most 400 MB (241 MB today, without the price model, D-040). A higher limit needs its reason in the decisions | `tests/image/test_image.py` |
 | T1.9 | No test can spend money. A call to OpenRouter is refused while the tests run, also from a program that a test starts, and other addresses still work. No workflow of CI reads a key (E-008) | `tests/conftest.py`, `tests/repository/test_money.py` |
-| T1.10 | CI checks the same as `make check`, for every pull request. No step hides a failure, no job can be left out, and each one stops after 5 minutes | `tests/repository/test_ci.py` |
+| T1.10 | CI checks the same as `make check`, for every pull request. No step hides a failure, no job can be left out, and each one stops after 10 minutes | `tests/repository/test_ci.py` |
 | T1.11 | Each of the two minimums of coverage stops a change by itself (D-016). It runs `make coverage` on a small made-up project: everything tried, half of the branches not tried, and new lines not tried | `tests/repository/test_coverage.py` |
 | T1.12 | A serious vulnerability with a fix stops a change (D-015), tried with a real one of PyYAML 5.3. A written exception lets it pass until its date, and not after | `tests/image/test_scan.py` |
 | T1.13 | The documents do not contradict each other. Every link between them arrives, every decision and every error is in its index, and every number that is mentioned exists, also in the code. Links to other sites are not visited | `tests/repository/test_documents.py` |
@@ -131,3 +131,4 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.7, T3.11 | CatBoost and absurd titles | It gives the chance of a single bid (D-040) |
 | 2026-12-23 | T1.8 | The limit goes from 250 to 400 MB | The engine of CatBoost and its model (D-040) |
 | 2026-12-23 | T3.17 to T3.19 | Written (step 3.3) | First version. The review broke the explanations in 20 ways, and two were not noticed: a file with fewer tenders to compare with, both when it is written and when it is read. Now T3.17 looks at them |
+| 2026-12-23 | T1.10 | The longest time of a job goes from 5 to 10 minutes | A slow machine of GitHub needed more than 5 (D-042, E-027) |

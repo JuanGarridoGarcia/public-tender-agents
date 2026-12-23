@@ -9,7 +9,7 @@ import yaml
 from tests.repository.files import ROOT
 
 WORKFLOWS = sorted((ROOT / ".github/workflows").glob("*.y*ml"))
-LONGEST = 5  # minutes for each job
+LONGEST = 10  # minutes for each job
 
 
 def load(path: Any) -> dict[Any, Any]:

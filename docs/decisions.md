@@ -49,6 +49,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-039](#d-039-the-price-model-reads-the-words-of-the-title) | 2026-12-23 | 3.3 | The price model reads the words of the title | Active |
 | [D-040](#d-040-catboost-gives-the-chance-of-a-single-bid) | 2026-12-23 | 3.3 | CatBoost gives the chance of a single bid | Active |
 | [D-041](#d-041-each-forecast-is-explained-as-a-sum-of-six-groups-of-facts) | 2026-12-23 | 3.3 | Each forecast is explained as a sum of six groups of facts | Active |
+| [D-042](#d-042-the-checks-of-a-pull-request-can-take-10-minutes) | 2026-12-23 | 3.3 | The checks of a pull request can take 10 minutes | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -683,3 +684,12 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **Why not an agent.** It could make up the reasons. It may write the text, but only from this sum.
 - **What is lost.** Inside a group the facts are not told apart, except the words of the title, which show what each one adds to its hint.
 - **What the report has to say.** It explains why the model says a number, and not why the market is like that.
+
+## D-042. The checks of a pull request can take 10 minutes
+
+2026-12-23 · Step 3.3 · Active
+
+- **Decision.** Each job of the continuous integration stops after 10 minutes, and not after 5.
+- **Alternatives.** Sharing the tests among the four cores of the machine. Moving the tests of the image to another job.
+- **Why.** The limit is only there so that a job that hangs does not run for hours, and 10 minutes still do that. With 5, a slow machine of GitHub stopped a pull request without any failure (E-027). It costs nothing, because these machines are free for a public repository.
+- **What is left for later.** Sharing the tests takes them from 4:45 to 2:00 on our machine, with one core for each model that is trained (`OMP_NUM_THREADS=1`). It needs one more library, `pytest-xdist`. It can be done if waiting becomes a problem.
