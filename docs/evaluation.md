@@ -119,6 +119,8 @@ The discount and the rivals are identical, because nothing changed in them. The 
 
 There are 5,183 awards of IT and 100,320 in total. The model is LightGBM for the discount and CatBoost for the single bid (D-040). The regression also gets the hints of the title (D-039): without them it was 12.30 and 22.90. In IT it misses more than the model by 0.30 to 0.55 points in the discount, and by 0.33 to 0.72 in the single bid, so the model wins both answers. Its range has the real discount 80 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
 
+**After the exam.** What version 3 and its rivals say of future tenders is kept each month in [`training/future/`](../training/future/), before anybody knows who wins (D-047). There is one look on 1 June 2027, which decides nothing, and the verdict is on 1 May 2028. Version 2 has a second exam before, about March 2027, with the tenders published from June 2026 on (D-034).
+
 ## 7. Repetitions and noise
 
 The same agent can give two different answers to the same tender. Each tender is therefore run 3 times by each system, and systems are always compared on the same tenders. The 95 % interval of the difference comes from a bootstrap over tenders, not over requirements, because the requirements of one tender are not independent.

@@ -2,6 +2,8 @@
 
 Step 3.4. Version 3, 23 December 2026, with the results of the second reading of the exam. Status: draft for review.
 
+The figures of this page are the ones of version 2 of the model, which knows nothing after 1 June 2025. Version 3 has the same recipe, learnt until 1 December 2026 and has no marks yet: the ones of future tenders will be the first (D-046, D-047).
+
 This page says what the price model is for, how much it misses and when it should not be used. How it is built is in the [technical document](technical.md#the-price-model), and why, in the [decisions](decisions.md) D-030 to D-045.
 
 ## 1. What it says

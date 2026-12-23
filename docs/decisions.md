@@ -780,3 +780,12 @@ The new model takes 143 MB and not 184. It would fit in the image, but its large
 - **What is lost.** The few that are decided so soon have a single bid more often: 54 %, and 43 % in general. They are counted in each file.
 - **When it is read.** An award that was already known when the answers were kept does not count, even if the file of the month did not have it yet.
 - **Why in the repository.** They are results, 47 kB a month, without names. The date of the commit shows that they were written before the awards.
+- **Who runs it.** A scheduled task on the 2nd of each month opens a pull request with the new month. The platform publishes each file on the 1st. The task runs with the account that builds the project, not in the final system. In phase F6 it moves to GitHub Actions, once the data can be read from the bucket.
+
+When it ends was fixed on 24 December 2026, before any answer was known:
+
+- **Twelve months of tenders**, the ones published from November 2026 to October 2027.
+- **The verdict is on 1 May 2028**, with the awards known that day. With the same dates two years earlier there would have been about 5,200 awards, and almost none would be missing.
+- **One look before, on 1 June 2027**, with about 1,800. It is published, but it decides nothing and nothing is changed after it.
+- **Why not earlier.** With the advantage of the exam, about 2,000 awards are needed to see it in the discount and about 4,700 in the single bid. Stopping when the figures look good, or with the awards that arrive first, would favour the model or the tenders that are decided quickly.
+- **How it is judged.** As D-032 says: in IT, each answer apart, against both rivals, with the whole 95 % interval on its side. The range is compared with its eight times in ten.
