@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "learnt until": "2025-06-01",
+ "learnt from": 382532,
+ "source": "Origen de los datos: Ministerio de Hacienda",
+ "marks": {
+  "from": "exam.json",
+  "IT": {
+   "discount": 11.953980597474722,
+   "single": 20.560508790103267,
+   "inside the range": 0.7634799235181644
+  },
+  "all": {
+   "discount": 9.588245654939907,
+   "single": 18.74795214763279,
+   "inside the range": 0.8210361895916666
+  }
+ },
+ "files": {
+  "discount.json.gz": {
+   "bytes": 6093027,
+   "sha256": "7afa8898ee177fac7bc3e7ed614c039e538c0b417693f06fbeb44ecc91da1e45"
+  },
+  "single.cbm": {
+   "bytes": 177993752,
+   "sha256": "ae1d200278dace3198ba7a14ce035cf78171c86493f976c23582ffd0d869fb03"
+  }
+ }
+}

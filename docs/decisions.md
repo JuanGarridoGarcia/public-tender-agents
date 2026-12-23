@@ -51,6 +51,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-041](#d-041-each-forecast-is-explained-as-a-sum-of-six-groups-of-facts) | 2026-12-23 | 3.3 | Each forecast is explained as a sum of six groups of facts | Active |
 | [D-042](#d-042-the-checks-of-a-pull-request-can-take-10-minutes) | 2026-12-23 | 3.3 | The checks of a pull request can take 10 minutes | Active |
 | [D-043](#d-043-the-exam-of-the-price-model-is-opened-before-the-agents-are-built) | 2026-12-23 | 3.4 | The exam of the price model is opened before the agents are built | Active |
+| [D-044](#d-044-the-price-model-is-kept-in-s3-and-its-fingerprint-in-the-repository) | 2026-12-23 | 3.4 | The price model is kept in S3, and its fingerprint in the repository | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -710,3 +711,15 @@ These rules were written before opening it:
 - It is judged as D-032 says: in IT, each answer apart, against both rivals, with the whole 95 % interval on its side. If it does not win an answer, that answer comes from the linear regression.
 - All the sectors, each kind of IT tender, and the discount without the doubtful zeros are published too, whatever they say.
 - The program is [`training/exam.py`](../training/exam.py). Its rehearsal with the year before gave exactly the figures and the files of step 3.3. Once the results exist, it refuses to open the exam again.
+
+## D-044. The price model is kept in S3, and its fingerprint in the repository
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** The two files of the model go to the private bucket of the project (D-023). The repository has the record of the version: until when it learnt, from how many awards, its marks in the exam, and the size and fingerprint of each file. The system uses a model only if its files have those fingerprints.
+- **Alternatives.** The model inside the image. The model registry of MLflow.
+- **Why not in the image.** After learning until June 2025 the model takes 184 MB, and the image would go over its limit of 400 MB. The image is built from the repository, where a file of more than 100 MB does not fit, so the model would have to come from the bucket anyway.
+- **Why not MLflow.** It is useful when many models are changed by many people. Here there will be two or three in the whole project, and each change goes through a pull request. It would also need a place for the files. Whether it is used for the agents is decided in step 4.2.
+- **What it costs.** Less than one cent a month. Checking the fingerprints takes 0.3 seconds each time the system starts, and downloading the files some more, which is measured in phase F6.
+- **What is left for phase F6.** The download from the bucket. Until then the files are copied by hand to the bucket, and training again with the same data gives the same files, byte by byte.
+- **A new version** is a new record, written by `python -m training.release`. The old ones stay in the history of the repository.
