@@ -24,10 +24,16 @@ dev = [
     "types-pyyaml>=6",
     "zizmor>=1",
 ]
+# To train and compare the price model. The image does not carry it.
+training = [
+    "numpy>=2",
+    "scikit-learn>=1.8",
+]
 
 [tool.uv]
 # One version of uv everywhere: any other refuses to run.
 required-version = "==0.13.13"
+default-groups = ["dev", "training"]
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14"]
@@ -39,7 +45,7 @@ module-name = "tender_agents"
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-src = ["src", "tests", "ci"]
+src = ["src", "tests", "ci", "training"]
 extend-include = ["*.ipynb"]
 
 [tool.ruff.lint]
@@ -60,6 +66,9 @@ select = [
     "TID",      # tidy imports
 ]
 
+[tool.ruff.lint.isort]
+known-first-party = ["training"]  # tests/training has the same name
+
 [tool.ruff.lint.per-file-ignores]
 # assert is the point of a test, and some run git and Docker or open addresses written there.
 # The questions they ask to the database are written there too, never by a person (S608).
@@ -67,6 +76,7 @@ select = [
 # Their questions to the database are made of texts of the program, never of data.
 "src/tender_agents/checks.py" = ["S608"]
 "src/tender_agents/past.py" = ["S608"]
+"src/tender_agents/prices.py" = ["S608"]
 "src/tender_agents/store.py" = ["S608"]
 # One-off analysis of phase F0. Its results are published, so only its layout is touched.
 "audit/**" = ["B905", "C408", "C420", "E501", "E731", "E741", "PTH", "SIM115", "S608"]
@@ -75,13 +85,13 @@ select = [
 [tool.mypy]
 python_version = "3.12"
 # audit/ and evaluation/sample_size.py stay out: one-off analysis of phase F0, without types.
-files = ["src", "tests", "ci", "evaluation/choose.py", "evaluation/frameworks.py", "evaluation/measure_cost.py"]
+files = ["src", "tests", "ci", "training", "evaluation/choose.py", "evaluation/frameworks.py", "evaluation/measure_cost.py"]
 strict = true
 warn_unreachable = true
 
 [[tool.mypy.overrides]]
 # Libraries without type information.
-module = ["pypdfium2.*"]
+module = ["pypdfium2.*", "scipy.*", "sklearn.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
@@ -94,7 +104,7 @@ filterwarnings = ["error"]
 
 [tool.coverage.run]
 # The analysis of phase F0 (audit/, evaluation/) is not part of the system.
-source = ["tender_agents", "ci"]
+source = ["tender_agents", "ci", "training"]
 branch = true
 
 [tool.coverage.report]

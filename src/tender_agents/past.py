@@ -37,6 +37,8 @@ ABOUT = "title cpv budget region buyer_name buyer_dir3 buyer_nif procedure syste
 # Before this day the first version did not say that a tender had lots (D-026).
 LOTS_SINCE = "2022-08-01"
 
+type Database = duckdb.DuckDBPyConnection
+
 _ONE = "tender, updated, content"  # what tells a version apart
 
 
@@ -75,6 +77,7 @@ _VIEWS = {
             {_columns(ABOUT, "t")}
         FROM timeline t JOIN results r USING ({_ONE})""",
     # In 2021 the lots appeared as each one was awarded, so the longest list is the whole one.
+    # If several are as long, the first of them: a later one can bring codes that were changed.
     # When a version stopped being known is hidden here, because it was not known then. A tender
     # that nobody won can be published again, but one with a winner has already shown its price.
     "published": f"""
@@ -82,7 +85,7 @@ _VIEWS = {
             SELECT * EXCLUDE known_until FROM tenders WHERE state = 'PUB'
             QUALIFY row_number() OVER (PARTITION BY tender ORDER BY known_from) = 1
         ), later AS (
-            SELECT tender, max_by(lots, (len(lots), known_from)) AS lots
+            SELECT tender, max_by(lots, (len(lots), -epoch_us(known_from))) AS lots
             FROM timeline JOIN own_lots USING ({_ONE}) GROUP BY tender
         ), joined AS (
             SELECT first.*, later.lots AS later_lots, len(first.lots) = 0

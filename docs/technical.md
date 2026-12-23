@@ -12,7 +12,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
 | Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). They are read as they were known on each date (step 2.3) |
-| Model of competition and price | Estimates a single bid and the winning discount | Planned, phase F3 |
+| Model of competition and price | Estimates a single bid and the winning discount | What it learns from and its two rivals are ready (step 3.1). The model comes in step 3.2 |
 | Agents | Read the documents and write the report | Planned, phases F4 and F5 |
 | Cloud | Runs the system on AWS without servers | Planned, phase F6 |
 
@@ -22,13 +22,15 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 |---|---|
 | `src/tender_agents/` | The system. The only code that enters the image |
 | `ci/` | Small programs that check the project and are not part of the system |
+| `training/` | The programs that train and compare the price model, and their results. They are not part of the system and do not enter the image |
 | `infra/` | The programs that create the private bucket and copy the originals to it (D-023) |
 | `tests/repository/` | Tests that do not need Docker |
 | `tests/client/` | Tests of the client of the model, with an imitation of OpenRouter |
 | `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
+| `tests/training/` | Tests of the rivals of the price model, the score, and the locks of its exam |
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/image/` | Tests that build the image and use it |
-| `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, and a few real records of tenders |
+| `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, a few real records of tenders, and a draw of real awards |
 | `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost and the draw of the tenders for the exam. They are not part of the system |
 | `docs/` | These documents |
 
@@ -100,6 +102,7 @@ The accounts also keep the provider, the rate and the tokens of each call. They 
 | `store.py` | Writes the month in Parquet and opens all the months with DuckDB (D-022) |
 | `ingest.py` | The command that joins the others |
 | `past.py` | Says what was known at each moment. The model and the tools only read from here (D-025) |
+| `prices.py` | Joins each tender with what had happened before it and with its own answer, for the price model |
 
 There are six tables. `versions` has one row for each version of the record of a tender, and `lots`, `results`, `documents` and `notices` hang from it. `deletions` has the tenders that the platform withdrew.
 
@@ -149,6 +152,26 @@ with open_past(Path("data/store/state")) as db:
 - **A company.** `contracts_at(db, "B99344319", moment)` gives the public contracts that a company had won at a moment: date, title, lots, codes, buyer and price. What counts and what cannot be seen is in D-029. The national platform and the regions are two stores, so it is asked twice. It takes about 10 seconds and 600 MB with all the months.
 
 With the 107 months of the national platform, `published` has 599,309 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
+
+### What the price model learns from
+
+`prepare(db)` of `prices.py` adds four tables to a database of `open_past`. With all the months it takes about half a minute.
+
+| Table | What it has |
+|---|---|
+| `questions` | One row for each tender without lots, or for each lot, with what was known the day it was published. Open and simplified tenders for works, supplies and services, without framework agreements (D-033) |
+| `answers` | The number of bids and the winning discount, and from when and until when that was known. The discount is on the last budget before the award. An impossible one is left empty, but its bids count |
+| `history` | The usual discount and the share of single bids of each kind of purchase and of each buyer, on the first day of each month. A group with few awards is pulled to the general value, as if it had 20 more |
+| `examples` | Each question with its history and the earlier contract of the same buyer for the same thing |
+
+`answered(db, since, until, moment)` joins the examples with their answers, as they were known at a moment. An award that was corrected or withdrawn later counts as it was that day.
+
+An award has no answer when it cannot be paired: two winners with a price each, or one lot of a tender that was published without lots.
+
+`python -m training.rivals data/store/state` trains the two rivals (D-032) and writes their errors in `training/results/rivals.json`. It takes about a minute. Every program of `training/` reads with `training.rivals.read`, which has two locks:
+
+- **The exam.** It refuses the months from June 2025 on (D-034).
+- **The day of learning.** It asks for the moment, and `compare` refuses to learn from an award that was not known on the first day it is asked about (E-023).
 
 ## 9. The documents
 

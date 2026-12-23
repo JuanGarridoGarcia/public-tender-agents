@@ -1,0 +1,41 @@
+{
+ "learnt": 283013,
+ "all": {
+  "awards": 100320,
+  "tenders": 73444,
+  "nothing": {
+   "discount": 12.245441780578147,
+   "single": 21.730353201630344,
+   "inside the range": 0.895286018584262
+  },
+  "rule of three": {
+   "discount": 10.80929546350041,
+   "single": 19.553288505717966,
+   "inside the range": 0.8196009425904773
+  },
+  "linear regression": {
+   "discount": 10.606835650042274,
+   "single": 19.037348296917962,
+   "inside the range": 0.7874334990069871
+  }
+ },
+ "IT": {
+  "awards": 5183,
+  "tenders": 4616,
+  "nothing": {
+   "discount": 12.937604682229892,
+   "single": 25.711895053751956,
+   "inside the range": 0.8886274509803922
+  },
+  "rule of three": {
+   "discount": 12.344273971845897,
+   "single": 23.352337253437813,
+   "inside the range": 0.7850980392156863
+  },
+  "linear regression": {
+   "discount": 12.299268621674884,
+   "single": 22.898755593774457,
+   "inside the range": 0.7415686274509804
+  }
+ }
+}

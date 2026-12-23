@@ -70,7 +70,18 @@ The minimums of 85 % and 95 % are choices, not findings. They are not lowered af
 
 ## 6. The price model
 
-The price model has its own metric: the mean absolute error of the winning discount, in points. If the winner offered 27 % and the model said 20 %, the error is 7 points. It has to beat a simple rule, such as the usual discount in similar tenders. It only uses what was known on the day the tender was published. The details, including the check of the ranges and the model of competition, are decided in phase F3.
+The price model has its own metric: the mean absolute error of the winning discount, in points. If the winner offered 27 % and the model said 20 %, the error is 7 points. It only uses what was known on the day the tender was published.
+
+| What is judged | How | Decided in |
+|---|---|---|
+| The discount | The mean absolute error, in points | D-011 |
+| The chance of a single bid | The squared distance between what was said and what happened, from 0 to 100. Always saying 50 % gives 25 | D-031 |
+| The range of the discount | It has to contain the real one eight times in ten. Its width is given too | D-035 |
+
+- **Against whom.** Two rivals that were fixed before the model: the mean of three usual discounts, and a linear regression. The model stays only if it beats both in IT, with the whole 95 % interval on its side. Each answer is judged apart, and with a tie the simple rival is used (D-032).
+- **With which tenders.** It learns until May 2024, is adjusted with the twelve months after, and the exam has the ones published from June 2025 to May 2026. The exam is opened once (D-034).
+- **The interval.** It comes from a bootstrap over tenders, not over awards, because the lots of a tender look like each other. Between two models that are the same it is wrong 6 % of the times, close to the 5 % expected.
+- **What is given too.** The results with all the sectors, and the exam with and without the discounts of zero that have five bids or more (D-033).
 
 ## 7. Repetitions and noise
 

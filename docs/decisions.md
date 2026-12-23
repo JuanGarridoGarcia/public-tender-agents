@@ -38,6 +38,12 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-028](#d-028-the-documents-are-drawn-by-kind-of-buyer) | 2026-12-22 | 2.4 | The documents are drawn by kind of buyer | Active |
 | [D-029](#d-029-the-company-is-the-real-one-that-won-with-what-it-had-won-before) | 2026-12-22 | 2.5 | The company is the real one that won, with what it had won before | Active |
 | [D-030](#d-030-the-price-model-gets-everything-known-at-publication-and-the-earlier-contract) | 2026-12-22 | 2.6 | The price model gets everything known at publication, and the earlier contract | Active |
+| [D-031](#d-031-the-price-model-gives-two-answers) | 2026-12-22 | 3.1 | The price model gives two answers | Active |
+| [D-032](#d-032-the-price-model-has-to-beat-two-simple-rivals) | 2026-12-22 | 3.1 | The price model has to beat two simple rivals | Active |
+| [D-033](#d-033-framework-agreements-get-an-answer-of-their-own-and-impossible-discounts-are-left-out) | 2026-12-22 | 3.1 | Framework agreements get an answer of their own, and impossible discounts are left out | Active |
+| [D-034](#d-034-the-exam-of-the-price-model-is-one-whole-year-opened-once) | 2026-12-22 | 3.1 | The exam of the price model is one whole year, opened once | Active |
+| [D-035](#d-035-the-range-is-the-shortest-one-that-is-right-eight-times-in-ten) | 2026-12-23 | 3.2 | The range is the shortest one that is right eight times in ten | Active |
+| [D-036](#d-036-lightgbm-gives-the-two-answers-and-learns-from-all-the-sectors) | 2026-12-23 | 3.2 | LightGBM gives the two answers, and learns from all the sectors | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -407,7 +413,7 @@ What it costs:
 - **Decision.** The model learns from a tender as it was published. If that version does not say that there are lots, and it was seen before August 2022, the lots are copied from a later version and the tender is marked. A tender without a published version is left out of the training, and the report counts it.
 - **Alternatives.** Leave out everything that is incomplete. Complete everything with the next version.
 - **Why.** Until July 2022 the platform did not put the lots in the first version. That affects 16 % of the tenders of those months, about 17,000, and without the copy no lot of 2021 could be used. Copying them is safe: since August 2022, the lots changed after publication in only 2 of every 1,000 tenders that have them. Other fields change more. Between the published version and the next state, the deadline changes in 7.5 % of the tenders and the weights in 0.7 %.
-- **From which version.** The one with the most lots. In 2021 each lot appeared when it was awarded, so in 7 % of the tenders the next version has only some of them. With the longest list, the budgets add up to the one of the tender in 95 % of the cases, as in the tenders that had their lots from the start (96 %).
+- **From which version.** The one with the most lots. In 2021 each lot appeared when it was awarded, so in 7 % of the tenders the next version has only some of them. With the longest list, the budgets add up to the one of the tender in 95 % of the cases, as in the tenders that had their lots from the start (96 %). If several versions have as many, the first of them, because a later one can bring codes that were changed (E-022).
 - **What is copied.** Which lots there are, and their title, budget, codes, region and criteria. Never a bid, a price or a winner.
 - **What is left out.** 966 of the 423,633 open tenders published since 2021 and later awarded, 0.2 %. Most are from the end of August and September 2026, when the platform failed. They look like the others of those weeks: their median discount is 6 %, against 7 %.
 
@@ -504,3 +510,99 @@ What F3 has to take into account:
 - **The weight of the price is missing in the old years.** In 2021, 83 % of the records do not say which criterion is the price, and in 2022, 44 %.
 - **Framework agreements.** Setting one up has no price of its own. The contracts under one are almost never published first: 1,302 of 547,624 tenders. The proposal is to leave both out, and it is decided in F3.
 - **Leases and concessions** are not in these figures. A discount does not mean the same there.
+
+## D-031. The price model gives two answers
+
+2026-12-22 · Step 3.1 · Active
+
+- **Decision.** The model gives the chance that only one company bids, and a range for the winning discount: the value that one winner in ten does not reach, the middle one, and the one that one in ten passes. They are two separate models. The two ends of the range changed later (D-035).
+- **Alternatives.** Only the range of the discount. A chain: first the chance of each number of bids, then a discount for each number, then the mix of all of them.
+- **Why.** The discount depends a lot on how many companies bid. In IT, from 2021 to 2024, the middle discount was 3 % with one bid and 20 % with four. But the number of bids is not known when a tender is published. In a quick test (it learnt until 2023 and was checked with 98,796 awards of 2024), the chain missed the discount by the same as the separate models: 10.5 points on average. Knowing the real number of bids would lower it to 9.2, so the chain does not guess that number well enough to take advantage of it. The first alternative would leave the report without its block on competition (D-005).
+- **When to look again.** Only in IT, the chain missed by 0.10 points less (95 % interval from 0.04 to 0.16, with 5,009 awards), and its range was worse. The two are compared again in step 3.2, with both models adjusted. The chain replaces the separate models only if it clearly wins. It did not (D-036).
+- **What it does not say.** The range is wide, about 30 points on average. It describes the discount that won in similar tenders, and not the one that will win.
+
+## D-032. The price model has to beat two simple rivals
+
+2026-12-22 · Step 3.1 · Active
+
+- **Decision.** The two rivals are fixed before the model is adjusted. The first one is the mean of three figures: the usual discount for the same purchase, the usual one of the buyer, and the one of its earlier contract for the same thing. The second one is a linear regression, which adds or takes a fixed amount for each fact of the tender. The model stays only if it beats both in IT and the whole 95 % interval of the difference is on its side. Each answer is judged apart. With a tie, the simple rival is used for that answer.
+- **Alternatives.** Only the usual discount of each purchase. Only the mean of three.
+- **Why.** An error of 12 points means nothing without a reference, and a weak rival makes any model look good. The strongest rival was not always the same one, so both stay. A tie for the simpler option is the same rule as for the agents (D-011).
+- **Why IT.** It is what the agents read (D-006). The results with all the sectors are published too.
+
+The error of each one with the twelve months of adjustment (D-034), learning from 283,013 awards. The program is [`training/rivals.py`](../training/rivals.py). For a single bid, the error is the squared distance between what was said and what happened, from 0 to 100. Always saying 50 % gives 25.
+
+| | Discount, all | Discount, IT | Single bid, all | Single bid, IT |
+|---|---|---|---|---|
+| Without any fact | 12.25 | 12.94 | 21.73 | 25.71 |
+| Mean of three | 10.81 | 12.34 | 19.55 | 23.35 |
+| Linear regression | 10.61 | 12.30 | 19.04 | 22.90 |
+
+## D-033. Framework agreements get an answer of their own, and impossible discounts are left out
+
+2026-12-22 · Step 3.1 · Active
+
+- **Decision.** The model learns from open and simplified tenders for works, supplies and services, since 2021. Framework agreements are out of the model and of the history of the buyers. When one arrives, the report gives the competition with a simple rule by kind of purchase, learnt only from framework agreements, and explains the price without a percentage. A discount over 95 %, or a price over the budget, is left out of the discount, but the tender still counts for the number of bids.
+- **Alternatives.** Framework agreements inside the model with a mark, or only as history. No answer for them. A model only for them. Leaving out every discount of zero with five bids or more.
+- **Why.** A framework agreement for the water company of Málaga has a budget of 100,000 € and a price of 1 € for each of its five winners. A contract under one for the website of Aragón has the same price as its budget, 83,823.84 €, and one bid, because the price was already agreed. In a test with 2024, learning from them or using them as history improved nothing, and marked inside the model they made the chance of a single bid worse in IT. In four years there are only 239 lots of new framework agreements in IT, too few for a model.
+- **What the report can say of a new one.** From 2021 to 2024, 19 % of their lots had a single bid, against 32 % in the other tenders, so the general figure is not valid for them. Learnt until 2023 and checked with 3,309 lots of 2024, the rule has an error of 16.2. With the figure of the other tenders it would be 17.6. The rule is written with the rest of the report, in phase F5.
+- **Discounts of zero.** They stay. With five bids or more, 9 % have no discount. Some are false: a tender of 3,299,075.20 € has that same price, with bids from 19 to 45 €, which are prices per hour. Others are real: in one of Elche the lowest of five bids was the budget. Leaving them out changes the error by 0.05 points at most. The final exam is given with and without them.
+
+Impossible discounts are 3.2 % of the awards from 2021 to 2024, and 1.9 % in IT.
+
+## D-034. The exam of the price model is one whole year, opened once
+
+2026-12-22 · Step 3.1 · Active
+
+- **Decision.** The model learns from what was known until the end of May 2024. It is adjusted with the tenders published from June 2024 to May 2025. The exam has the ones published from June 2025 to May 2026. It is opened once, at the end, after learning again from everything known the day it starts. The program refuses to read those months until then.
+- **Alternatives.** An exam of five months, from January to May 2026. Drawing the tenders at random.
+- **Why.** Drawn at random, the model looks better than it is: 11.2 points of error in IT, against 11.9 by dates. It would see other tenders of the same months, and other lots of the same tender. Five months have 1,993 awards in IT and one year has 5,324. With the small exam the interval would be about 0.18 points to each side, which is as large as the advantage that was expected.
+- **The second exam.** Tenders published since June 2026 are not in the first one because many are not awarded yet: 13 % of June, 40 % of September and 67 % of October are open. The ones that are awarded quickly have fewer rivals. When they are almost all resolved, the same model is examined with them, without changes. The 20 tenders of the exam of the agents are from those months (D-028).
+
+Two limits:
+
+- About 8 % of the tenders of the first exam are still open. In a quarter of the awards, the slowest, 22 % had a single bid. In the fastest quarter it was 40 %. So the exam leans a little to the fast ones.
+- Step 2.6 looked at those months with rules of one single field, to choose what the model learns from (D-030). The model has not seen them, but they are not completely new. The second exam is.
+
+## D-035. The range is the shortest one that is right eight times in ten
+
+2026-12-23 · Step 3.2 · Active
+
+- **Decision.** The range of the winning discount is written in whole points and has to contain the real one eight times in ten. When its low end is 0 %, all the misses are left above: one winner in five passes the high end. When it is not, one in ten stays out at each side, as before. How much the high end has to move is measured with the year before the one that is asked, never with the same one. The middle value does not change.
+- **Alternatives.** The range of D-031, from the value that one in ten does not reach to the one that one in ten passes, with the high end corrected. The same range only written in whole points.
+- **Why.** The first range was right 73 % of the times in IT, and not 80 %. There were two reasons. Many tenders are won without any discount, and a range that started at 0.07 % counted as a miss. In whole points it was right 84 % of the times. And the high end was too sure of itself: 16 % of the winners passed it, and not 10 %. With whole points, the low end is 0 % in 96 % of the awards of IT, so the high end is what helps to set a price.
+- **What is lost.** The high end is passed more often. A tender of IT of 1,637,306 € was won with a discount of 21.8 %. This range said from 0 to 19 %, and the wider one from 0 to 31 %.
+
+The three ranges in IT, with the twelve months of adjustment (D-034). They are the figures of a draft, and the program enters the repository in step 3.2.
+
+| | Right | Winners over the high end | Width, in points |
+|---|---|---|---|
+| The shortest | 79 % | 20 % | 27 |
+| The one of D-031, corrected | 89 % | 10 % | 37 |
+| Only in whole points | 84 % | 16 % | 32 |
+
+## D-036. LightGBM gives the two answers, and learns from all the sectors
+
+2026-12-23 · Step 3.2 · Active
+
+- **Decision.** The chance of a single bid and the discount are given by two models of LightGBM, which learn from the awards of all the sectors. The exam (D-034) has not been opened, so this is the candidate and not the final result. It still has to beat the two rivals there (D-032).
+- **Alternatives.** CatBoost for the chance of a single bid. The mean of LightGBM and CatBoost for that answer. XGBoost, a random forest and a small neural network. A model that learns only from IT. The chain of D-031.
+- **Why not CatBoost.** With 40 variants of each one, and the best of each repeated with three seeds, they tie in the discount. In the chance of a single bid CatBoost is better in IT by 0.24, with an interval from 0.02 to 0.46, and with all the sectors they tie. The rule was to change only if another one won beyond the noise, and read to the letter it asks for CatBoost there. It was not followed: the advantage is 1 % of the error, it almost touches zero after several comparisons, and CatBoost takes about 570 MB installed, against 190 MB. The image has a limit of 250 MB (T1.8).
+- **Why not the mean of both.** Its advantage is the same and firmer, from 0.13 to 0.35, but there would be two models to keep and to explain for 1 % of the error.
+- **Why all the sectors.** Learning only from IT, the chance of a single bid was worse by 0.40 to 0.59. The discount was worse or tied.
+- **Why not the chain.** With both adjusted, it was worse in IT by 0.13 points in the discount and by 0.15 in the chance of a single bid.
+
+The error of each one in IT, with the twelve months of adjustment. Less is better. They are the figures of a draft, and the program enters the repository in step 3.2.
+
+| | Discount | Single bid | Variants tried |
+|---|---|---|---|
+| Mean of three (rival) | 12.34 | 23.35 | |
+| Linear regression (rival) | 12.30 | 22.90 | |
+| Random forest | 12.04 | 22.78 | 2 |
+| Neural network | 11.90 | 22.46 | 2 |
+| XGBoost | 11.87 | 22.51 | 3 |
+| CatBoost | 11.79 | 22.12 | 40 |
+| Mean of LightGBM and CatBoost | 11.72 | 22.12 | |
+| **LightGBM** | **11.77** | **22.35** | 40 |
+
+Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed.
