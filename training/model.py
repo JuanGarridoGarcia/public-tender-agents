@@ -14,7 +14,7 @@ import gzip
 import json
 import sys
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import datetime
 from itertools import pairwise
 from pathlib import Path
 from typing import Any
@@ -43,8 +43,6 @@ from training.rivals import (
 from training.titles import learn_titles
 
 RESULTS = Path(__file__).parent / "results" / "model.json"
-# The high end is corrected with the last twelve months of what is learnt (D-035).
-YEAR_BEFORE = datetime(2023, 6, 1, tzinfo=UTC)
 # How many tenders each explanation is compared with (D-041).
 USUAL = 40
 # A group with fewer awards says too little about whether the range is right.
@@ -57,13 +55,14 @@ NAMES = {
 }  # fmt: skip
 
 ALWAYS = {"seed": 1, "deterministic": True, "force_row_wise": True, "verbose": -1}
-# The best of 40 variants for each answer, chosen with the twelve months of adjustment.
+# The best of 40 variants for each answer, chosen with the twelve months of adjustment. They were
+# searched again with the hints of the title, and only the single bid changed (D-045).
 # The chance of a single bid comes from CatBoost (D-040). Joining four names instead of three
 # made a file twice as large that was right as many times.
 SINGLE = {
-    "iterations": 732, "depth": 9, "learning_rate": 0.06, "l2_leaf_reg": 30, "rsm": 0.8,
-    "random_strength": 1, "bagging_temperature": 1, "max_ctr_complexity": 2,
-    "one_hot_max_size": 25, "border_count": 128,
+    "iterations": 660, "depth": 7, "learning_rate": 0.06, "l2_leaf_reg": 30, "rsm": 0.8,
+    "random_strength": 1, "bagging_temperature": 0, "max_ctr_complexity": 2,
+    "one_hot_max_size": 25, "border_count": 64,
     "random_seed": 1, "verbose": False, "allow_writing_files": False,
 }  # fmt: skip
 MIDDLE = {
@@ -157,9 +156,11 @@ class Model:
     usual: tuple[tuple[list[float], list[str]], ...] = ()
 
     @classmethod
-    def learn(cls, table: Table) -> "Model":
-        # The correction is measured with a model that had not seen that year.
-        cut = np.datetime64(YEAR_BEFORE.replace(tzinfo=None))
+    def learn(cls, table: Table, until: datetime = TUNE) -> "Model":
+        """From what was known on a day, which is the first one that will be asked about."""
+        # The high end is corrected with the last twelve months (D-035). It is measured with a
+        # model that had not seen that year.
+        cut = np.datetime64(until.replace(year=until.year - 1, tzinfo=None))
         before, after = (
             {name: column[rows] for name, column in table.items()}
             for rows in (table["day"] < cut, table["known_from"] >= cut)
@@ -332,15 +333,20 @@ def groups(real: Table, guess: Guess) -> dict[str, dict[str, dict[str, Any]]]:
     return found
 
 
+def measure(trained: Model, learn: Table, ask: Table) -> tuple[dict[str, Guess], dict[str, Any]]:
+    """What the model and its rivals say of some tenders, and how much each one misses."""
+    guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
+    guesses["model"] = trained.guess(ask)
+    found = compare(learn, ask, guesses) | {"advantage": advantage(ask, guesses)}
+    return guesses, found | {"groups": groups(ask, guesses["model"])}
+
+
 def main(store: str, model: str | None = None) -> None:
     with open_past(Path(store)) as db:
         prepare(db)
         learn, ask = read(db, LEARN, TUNE, TUNE), read(db, TUNE, EXAM, NOW)
     trained = Model.learn(learn)
-    guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
-    guesses["model"] = trained.guess(ask)
-    found = compare(learn, ask, guesses) | {"advantage": advantage(ask, guesses)}
-    found["groups"] = groups(ask, guesses["model"])
+    _, found = measure(trained, learn, ask)
     RESULTS.write_text(json.dumps(found, indent=1, default=float) + "\n")
     if model:
         trained.save(Path(model))

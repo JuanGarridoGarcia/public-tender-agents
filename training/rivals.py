@@ -28,6 +28,7 @@ from training.titles import learn_titles
 LEARN = datetime(2021, 1, 1, tzinfo=UTC)
 TUNE = datetime(2024, 6, 1, tzinfo=UTC)
 EXAM = datetime(2025, 6, 1, tzinfo=UTC)
+AFTER = datetime(2026, 6, 1, tzinfo=UTC)  # the second exam, with a model that is already fixed
 RESULTS = Path(__file__).parent / "results" / "rivals.json"
 
 type Numbers = npt.NDArray[np.float64]
@@ -48,11 +49,35 @@ class Guess:
     high: Numbers  # and one in ten a larger one
 
 
-def read(db: Database, since: datetime, until: datetime, moment: datetime) -> Table:
-    """The awards of the tenders published in those months, as they were known at a moment."""
-    if until > EXAM:
+def read(
+    db: Database, since: datetime, until: datetime, moment: datetime, last: datetime = EXAM
+) -> Table:
+    """The awards of the tenders published in those months, as they were known at a moment.
+
+    Only `training/exam.py` and `training/latest.py` change the last day.
+    """
+    if until > last:
         raise ValueError("these months are the exam, which is opened once and at the end (D-034)")
-    found = answered(db, since, until, moment)
+    return _table(answered(db, since, until, moment))
+
+
+def waiting(db: Database, since: datetime, until: datetime) -> tuple[Table, int]:
+    """The IT tenders and lots of those months that have no winner yet, and how many have one.
+
+    An award counts even if it is not used to learn, for example with several winners.
+    """
+    asked = "FROM examples e WHERE it AND e.known_from >= $since AND e.known_from < $until"
+    won = """(SELECT 1 FROM awards a WHERE a.tender = e.tender
+        AND (coalesce(len(a.lots), 0) = 0 OR e.lot IS NULL OR list_contains(a.lots, e.lot)))"""
+    days = {"since": since, "until": until}
+    [[known]] = db.execute(f"SELECT count(*) {asked} AND EXISTS {won}", days).fetchall()
+    found = db.execute(
+        f"SELECT e.* {asked} AND NOT EXISTS {won} ORDER BY e.known_from, e.tender, e.lot", days
+    )
+    return _table(found), int(known)
+
+
+def _table(found: Database) -> Table:
     table: Table = {}
     for name, column in found.fetchnumpy().items():
         empty = np.ma.getmaskarray(column)
@@ -65,6 +90,24 @@ def read(db: Database, since: datetime, until: datetime, moment: datetime) -> Ta
         else:
             table[name] = np.where(empty, np.nan, np.ma.getdata(column).astype(float))
     return table
+
+
+def newest(db: Database) -> datetime:
+    """When the last tender or award of the store was known."""
+    [[found]] = db.execute(
+        "SELECT greatest((SELECT max(known_from) FROM questions),"
+        " (SELECT max(known_from) FROM answers))"
+    ).fetchall()
+    day: datetime = found
+    return day
+
+
+def published(db: Database, since: datetime, until: datetime) -> int:
+    """How many tenders or lots were published in those months, also without an award."""
+    [[found]] = db.execute(
+        "SELECT count(*) FROM questions WHERE known_from >= ? AND known_from < ?", [since, until]
+    ).fetchall()
+    return int(found)
 
 
 def rule_of_three(learn: Table, ask: Table) -> Guess:

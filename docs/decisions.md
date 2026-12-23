@@ -50,6 +50,11 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-040](#d-040-catboost-gives-the-chance-of-a-single-bid) | 2026-12-23 | 3.3 | CatBoost gives the chance of a single bid | Active |
 | [D-041](#d-041-each-forecast-is-explained-as-a-sum-of-six-groups-of-facts) | 2026-12-23 | 3.3 | Each forecast is explained as a sum of six groups of facts | Active |
 | [D-042](#d-042-the-checks-of-a-pull-request-can-take-10-minutes) | 2026-12-23 | 3.3 | The checks of a pull request can take 10 minutes | Active |
+| [D-043](#d-043-the-exam-of-the-price-model-is-opened-before-the-agents-are-built) | 2026-12-23 | 3.4 | The exam of the price model is opened before the agents are built | Active |
+| [D-044](#d-044-the-price-model-is-kept-in-s3-and-its-fingerprint-in-the-repository) | 2026-12-23 | 3.4 | The price model is kept in S3, and its fingerprint in the repository | Active |
+| [D-045](#d-045-the-settings-are-searched-again-with-the-title-and-the-exam-is-repeated) | 2026-12-23 | 3.4 | The settings are searched again with the title, and the exam is repeated | Active |
+| [D-046](#d-046-the-model-that-is-used-learns-until-today-and-the-one-of-the-exam-is-kept) | 2026-12-23 | 3.4 | The model that is used learns until today, and the one of the exam is kept | Active |
+| [D-047](#d-047-what-the-model-says-of-future-tenders-is-kept-once-a-month) | 2026-12-23 | 3.4 | What the model says of future tenders is kept once a month | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -693,3 +698,94 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **Alternatives.** Sharing the tests among the four cores of the machine. Moving the tests of the image to another job.
 - **Why.** The limit is only there so that a job that hangs does not run for hours, and 10 minutes still do that. With 5, a slow machine of GitHub stopped a pull request without any failure (E-027). It costs nothing, because these machines are free for a public repository.
 - **What is left for later.** Sharing the tests takes them from 4:45 to 2:00 on our machine, with one core for each model that is trained (`OMP_NUM_THREADS=1`). It needs one more library, `pytest-xdist`. It can be done if waiting becomes a problem.
+
+## D-043. The exam of the price model is opened before the agents are built
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** The exam of D-034 is opened now, with the model of step 3.3 and without changing anything in it.
+- **Alternatives.** Another round of improvements first, for example with the Canary Islands. Opening it at the end of the project.
+- **Why.** The report of the agents will use these figures, so a failure is cheap now and expensive at the end. The test with future tenders also needs a model that does not change.
+- **What is lost.** If the agents show how to improve the model, the new version cannot be examined with these months. It would wait for the second exam, about March 2027.
+
+These rules were written before opening it:
+
+- The model learns again from what was known on 1 June 2025, with the same settings. The high end of the range is corrected with the twelve months before that day.
+- It is judged as D-032 says: in IT, each answer apart, against both rivals, with the whole 95 % interval on its side. If it does not win an answer, that answer comes from the linear regression.
+- All the sectors, each kind of IT tender, and the discount without the doubtful zeros are published too, whatever they say.
+- The program is [`training/exam.py`](../training/exam.py). Its rehearsal with the year before gave exactly the figures and the files of step 3.3. Once the results exist, it refuses to open the exam again.
+
+## D-044. The price model is kept in S3, and its fingerprint in the repository
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** The two files of the model go to the private bucket of the project (D-023). The repository has the record of the version: until when it learnt, from how many awards, its marks in the exam, and the size and fingerprint of each file. The system uses a model only if its files have those fingerprints.
+- **Alternatives.** The model inside the image. The model registry of MLflow.
+- **Why not in the image.** After learning until June 2025 the model takes 184 MB, and the image would go over its limit of 400 MB. The image is built from the repository, where a file of more than 100 MB does not fit, so the model would have to come from the bucket anyway.
+- **Why not MLflow.** It is useful when many models are changed by many people. Here there will be two or three in the whole project, and each change goes through a pull request. It would also need a place for the files. Whether it is used for the agents is decided in step 4.2.
+- **What it costs.** Less than one cent a month. Checking the fingerprints takes 0.3 seconds each time the system starts, and downloading the files some more, which is measured in phase F6.
+- **What is left for phase F6.** The download from the bucket. Until then the files are copied by hand to the bucket, and training again with the same data gives the same files, byte by byte.
+- **A new version** is a new record, written by `python -m training.release`. The old ones stay in the history of the repository.
+
+## D-045. The settings are searched again with the title, and the exam is repeated
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** The settings of every model are searched again with the hints of the title, and the best variant of CatBoost for the single bid is used. The exam is repeated once with the new recipe, and its result is the one that counts, better or worse. Both readings are published. This changes D-034 and D-043, which allowed one opening.
+- **Alternatives.** Keeping the old settings and the first exam, which was the proposal: the gain is very small, and in the year before its interval touches zero.
+- **Why.** The settings had been chosen before the model had the words of the title (E-028). The right method is to search them with all the facts that the model uses, and then to examine that model. It is not done to get a better figure.
+
+The search: 40 variants for the discount, 24 for the range and 40 for the single bid. They were chosen with the months of adjustment, and the best ones were measured again in the year before, with two or three seeds. This is how much the best one of each gains in IT, with its interval:
+
+| | June 2024 to May 2025 | June 2023 to May 2024 | |
+|---|---|---|---|
+| Discount | 0.01 (-0.04 to 0.06) | 0.05 (0.00 to 0.11) | Not changed |
+| Range, its score | 0.05 (0.02 to 0.07) | 0.00 (-0.02 to 0.03) | Not changed |
+| **Single bid** | 0.08 (0.01 to 0.16) | 0.07 (-0.01 to 0.16) | Changed |
+
+The settings of the regression were searched too. None was better in both years, so they stay.
+
+These rules were written before opening the exam again:
+
+- The recipe is the one of `training/model.py` in the commit that adds this decision. Nothing in it changes after the exam.
+- The model and its rivals learn again from nothing, with what was known on 1 June 2025, and answer about the same twelve months.
+- It is judged as D-032 says. If an answer does not win, it comes from the linear regression.
+- The result is published whatever it is, in `training/results/exam_2.json`. The first one stays in `training/results/exam.json`.
+- **What has to be said.** These months had been seen once when the exam was repeated. They were not used to choose anything, but the second reading is not as clean as a first one. The next clean test is the one with future tenders.
+
+What it found, in IT: 11.95 in the discount, as before, and 20.57 in the single bid, where the first reading had 20.56. With all the sectors, 18.78 and 18.75. The model beats both rivals in both answers. The gain seen in the months of adjustment did not show, and the new recipe stays, as the rules say.
+
+The new model takes 143 MB and not 184. It would fit in the image, but its largest file still has more than the 100 MB that the repository admits, so D-044 does not change. Its record is version 2.
+
+## D-046. The model that is used learns until today, and the one of the exam is kept
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** Version 3 has the recipe of the exam and learns from everything known on 1 December 2026: 534,718 awards. It is the one that will be asked about future tenders. Version 2, which knows nothing after 1 June 2025, is kept.
+- **Alternatives.** Version 2 for everything. Both versions asked about the same future tenders.
+- **Why.** A model gets old. In the months of adjustment, one that had not learnt for a year missed 11.66 points in the discount of IT and 21.61 in the single bid, against 11.41 and 20.83 of one that had just learnt. In the single bid it was worse than a regression that had just learnt (21.28). Part of it comes from learning from fewer awards. It was measured with the settings before D-045.
+- **Why version 2 is kept.** The tenders that test the agents are from June to September 2026 and already have a winner. Version 3 has seen those answers.
+- **What is lost.** Version 3 has no marks of its own until future tenders are awarded. Its record says it, and it is never given the marks of version 2.
+- **How.** `training/latest.py` trains it and measures nothing, because its months include the ones of the exam. It refuses to learn if the store lacks a month or ends before the day it is asked for: without August 2026, for example, it learnt from 7,314 fewer awards and said nothing.
+- **When the settings are searched again.** When a fact is added to the model, or once a year when it learns again. That search uses a new year of adjustment and another year for the exam. Version 3 does not have a search of its own: the exam judged the recipe, and with other settings its marks would say nothing of this model.
+
+## D-047. What the model says of future tenders is kept once a month
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** When the file of a month comes out, `training/future.py` asks version 3 and its two rivals about the IT tenders published that month that nobody has won, and keeps the answers in `training/future/`. They are never changed. They will be compared with the awards when these arrive.
+- **Alternatives.** Once a week. Only one large batch now.
+- **Why once a month.** Of 5,183 IT awards, 1.8 % were known five days after the end of the month in which the tender was published, and less than 0.1 % one or two weeks after it was published. Once a week means four times more runs that can fail, and depends on the file of the latest changes, which was eight days late on 22 December. One batch has too few tenders to confirm anything.
+- **Why the rivals too.** To know if the model beats them without anybody having to believe that they were calculated in the same way.
+- **What is lost.** The few that are decided so soon have a single bid more often: 54 %, and 43 % in general. They are counted in each file.
+- **When it is read.** An award that was already known when the answers were kept does not count, even if the file of the month did not have it yet.
+- **Why in the repository.** They are results, 47 kB a month, without names. The date of the commit shows that they were written before the awards.
+- **Who runs it.** A scheduled task on the 2nd of each month opens a pull request with the new month. The platform publishes each file on the 1st. The task runs with the account that builds the project, not in the final system. In phase F6 it moves to GitHub Actions, once the data can be read from the bucket.
+
+When it ends was fixed on 24 December 2026, before any answer was known:
+
+- **Twelve months of tenders**, the ones published from November 2026 to October 2027.
+- **The verdict is on 1 May 2028**, with the awards known that day. With the same dates two years earlier there would have been about 5,200 awards, and almost none would be missing.
+- **One look before, on 1 June 2027**, with about 1,800. It is published, but it decides nothing and nothing is changed after it.
+- **Why not earlier.** With the advantage of the exam, about 2,000 awards are needed to see it in the discount and about 4,700 in the single bid. Stopping when the figures look good, or with the awards that arrive first, would favour the model or the tenders that are decided quickly.
+- **How it is judged.** As D-032 says: in IT, each answer apart, against both rivals, with the whole 95 % interval on its side. The range is compared with its eight times in ten.

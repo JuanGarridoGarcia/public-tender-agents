@@ -1,0 +1,14 @@
+{
+ "month": "202611",
+ "version": 3,
+ "model": {
+  "discount.json.gz": "7832c7389236db685b5b23158e07e8ea967f8da3d3e86b0cbc42e71a59a1b274",
+  "single.cbm": "65b4687ebddebae07cf7677b1723a78db0350614f255e8766d46fc47eb13a7ef"
+ },
+ "kept": "2026-12-23T22:29:50+00:00",
+ "the data ends": "2026-11-30T19:15:26+00:00",
+ "asked": 440,
+ "left out, already decided": 14,
+ "source": "Origen de los datos: Ministerio de Hacienda",
+ "sha256": "e41727105e029ff9429acbfa399bd4af7bd6989eab4903e942b0ba4841773897"
+}

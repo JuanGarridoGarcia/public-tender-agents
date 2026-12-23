@@ -170,7 +170,7 @@ An award has no answer when it cannot be paired: two winners with a price each, 
 
 `python -m training.rivals data/store/state` trains the two rivals (D-032) and writes their errors in `training/results/rivals.json`. It takes about a minute. Every program of `training/` reads with `training.rivals.read`, which has two locks:
 
-- **The exam.** It refuses the months from June 2025 on (D-034).
+- **The exam.** It refuses the months from June 2025 on (D-034). Only `training/exam.py` and `training/latest.py` can open it (T3.29).
 - **The day of learning.** It asks for the moment, and `compare` refuses to learn from an award that was not known on the first day it is asked about (E-023).
 
 ### The price model
@@ -191,7 +191,19 @@ model = PriceModel(Path("MODEL"))
 print(model.forecast(example))  # a row of the table `examples`, as a dictionary
 ```
 
-An empty value is `None`. A tender without a budget has no forecast. Outside the image, the second argument of `PriceModel` is the file `libcatboostmodel.so`. Where the model is kept is decided in step 3.4.
+An empty value is `None`. A tender without a budget has no forecast. Outside the image, the second argument of `PriceModel` is the file `libcatboostmodel.so`.
+
+The system does not open a folder like that. It calls `released(folder)` of `tender_agents.release`, which first checks that the files are the ones of [`price_model.json`](../src/tender_agents/price_model.json), the record of the version in use (D-044). `python -m training.release MODEL VERSION LEARNT_UNTIL RESULTS` writes that record. The files are kept in the private bucket.
+
+There are two versions (D-046):
+
+| Version | What it knows | What it is for | Record |
+|---|---|---|---|
+| 2 | Until 1 June 2025 | The marks of the exam, and testing the agents | `price_model.json` |
+| 3 | Until 1 December 2026 | Asking about future tenders | `price_model_latest.json`, without marks |
+
+- `python -m training.latest data/store/state MODEL VERSION LEARNT_UNTIL` trains the model that knows everything until a day. It measures nothing.
+- `python -m training.future data/store/state MODEL MONTH` keeps in `training/future/` what version 3 and the two rivals say of the IT tenders of a month that nobody has won (D-047). It takes about three minutes. A month that is in main never changes.
 
 `explain(model, example)` of `tender_agents.explain` says why (D-041). It gives a start, which is what the model says on average of 40 real tenders of IT, and what each of six groups of facts adds to it: `title`, `buyer`, `purchase`, `earlier contract`, `size and dates` and `rules`. The sum is the forecast. It also gives what each word adds to the hints of the title. It takes about 7 seconds for each tender.
 

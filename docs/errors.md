@@ -31,6 +31,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-025](#e-025-the-documents-had-the-figures-of-an-earlier-model) | 2026-12-23 | The documents had the figures of an earlier model | Solved |
 | [E-026](#e-026-the-engine-of-catboost-could-not-be-opened-in-the-image) | 2026-12-23 | The engine of CatBoost could not be opened in the image | Solved |
 | [E-027](#e-027-a-slow-machine-stopped-the-checks-of-a-pull-request) | 2026-12-23 | A slow machine stopped the checks of a pull request | Solved |
+| [E-028](#e-028-the-settings-of-the-model-were-older-than-one-of-its-facts) | 2026-12-23 | The settings of the model were older than one of its facts | Solved |
 
 ## E-001. Old document links are refused
 
@@ -233,3 +234,13 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** That machine of GitHub was slower than the usual ones. The tests without Docker took 4:17, and on the next one 3:07. The ones of the image needed 40 seconds more, and there was no time left.
 - **What was done.** The job was run again and passed. The limit is now 10 minutes (D-042).
 - **How it was seen.** Looking at the times of each step of the cancelled job.
+
+## E-028. The settings of the model were older than one of its facts
+
+- **What happened.** The settings of LightGBM and CatBoost were chosen in step 3.2. In step 3.3 the words of the title were added (D-039), and the search was not repeated for the models that stayed. The exam was opened with the old settings.
+- **Why.** Only the settings that change the size of the file of CatBoost were looked at again. The settings of LightGBM were searched again for the single bid, which it no longer answers.
+- **How it was seen.** A question of the author about which settings a new version would use.
+- **What was done.** The whole search again, with the title: 40 variants for the discount, 24 for the range, 40 for the single bid, and the settings of the regression. They were chosen with the months of adjustment, and the best ones were measured again, with several seeds, in the year before. The months of the exam were not used.
+- **What was found.** In IT, no variant won with the whole 95 % interval on its side in both years. The gains were 0.01 and 0.05 points in the discount, 0.05 and 0.00 in the score of the range, and 0.08 and 0.07 in the single bid, where the interval of the year before went from -0.01 to 0.16.
+- **What was decided.** The new settings of the single bid are used, and the exam is repeated (D-045).
+- **What changed.** When a fact is added to the model, the settings are searched again before its exam.

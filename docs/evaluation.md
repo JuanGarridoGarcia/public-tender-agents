@@ -79,20 +79,47 @@ The price model has its own metric: the mean absolute error of the winning disco
 | The range of the discount | It has to contain the real one eight times in ten. Its width is given too | D-035 |
 
 - **Against whom.** Two rivals that were fixed before the model: the mean of three usual discounts, and a linear regression. The model stays only if it beats both in IT, with the whole 95 % interval on its side. Each answer is judged apart, and with a tie the simple rival is used (D-032).
-- **With which tenders.** It learns until May 2024, is adjusted with the twelve months after, and the exam has the ones published from June 2025 to May 2026. The exam is opened once (D-034).
+- **With which tenders.** It learns until May 2024, is adjusted with the twelve months after, and the exam has the ones published from June 2025 to May 2026. The exam is opened once for each recipe, and it was opened twice (D-034, D-045).
 - **The interval.** It comes from a bootstrap over tenders, not over awards, because the lots of a tender look like each other. Between two models that are the same it is wrong 6 % of the times, close to the 5 % expected.
 - **What is given too.** The results with all the sectors, and the exam with and without the discounts of zero that have five bids or more (D-033).
 
-**Where it is now.** With the twelve months of adjustment, from June 2024 to May 2025. The exam has not been opened, and the settings of the model were chosen with these same months, so its real error can be a little higher.
+**The exam.** It was opened on 23 December 2026 with rules written before (D-043), and repeated the same day after searching the settings again (D-045). This is the second reading, the one that counts. The model learnt again from everything known on 1 June 2025, and answered about the tenders published from June 2025 to May 2026.
+
+| | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
+|---|---|---|---|---|
+| Nothing known | 13.65 | 24.21 | 12.03 | 22.50 |
+| Rule of three | 12.94 | 22.58 | 10.61 | 20.55 |
+| Linear regression | 12.27 | 20.89 | 10.10 | 19.24 |
+| **The model** | **11.95** | **20.57** | **9.59** | **18.78** |
+
+There are 5,322 awards of IT and 97,927 in total. In IT the regression misses more than the model by 0.20 to 0.43 points in the discount, and by 0.11 to 0.54 in the single bid, so the model stays for both answers. Its range has the real discount 76 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/exam_2.json`](../training/results/exam_2.json).
+
+- **The range is not right eight times in ten in IT.** It is a little more than three times in four. The report has to say so.
+- **It says "only one bid" too often in IT**: 44 % on average, and it was 39 %.
+- **The likely reason.** That year was different: in the months before, 43 % of the IT awards had a single bid. Even the guess that knows nothing missed more than before. The model learnt from the past and did not know it.
+- **The doubtful zeros.** Without the 1,859 discounts of zero that have five bids or more, the discount in IT is missed by 11.97 points, and the model still wins.
+- **Nothing was changed after the second reading.** Another recipe cannot be examined with these months. It would need the exam with future tenders (D-034).
+
+**The first reading.** The same exam a few hours before, with the settings that had been chosen without the title (E-028).
+
+| | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
+|---|---|---|---|---|
+| **The model** | **11.95** | **20.56** | **9.59** | **18.75** |
+
+The discount and the rivals are identical, because nothing changed in them. The single bid ties: the small gain of the new settings in the months of adjustment did not show here. The new ones stay, because that was decided before opening it. These months had been seen once, so the second reading is not as clean as a first one. The figures are in [`training/results/exam.json`](../training/results/exam.json).
+
+**Before the exam.** With the twelve months of adjustment, from June 2024 to May 2025. The settings of the model were chosen with these same months, and all the facts it uses (D-045).
 
 | | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
 |---|---|---|---|---|
 | Nothing known | 12.94 | 25.71 | 12.25 | 21.73 |
 | Rule of three | 12.34 | 23.35 | 10.81 | 19.55 |
 | Linear regression | 11.83 | 21.28 | 10.34 | 18.36 |
-| **The model** | **11.41** | **20.83** | **9.91** | **18.05** |
+| **The model** | **11.41** | **20.75** | **9.91** | **18.05** |
 
-There are 5,183 awards of IT and 100,320 in total. The model is LightGBM for the discount and CatBoost for the single bid (D-040). The regression also gets the hints of the title (D-039): without them it was 12.30 and 22.90. In IT it misses more than the model by 0.30 to 0.55 points in the discount, and by 0.21 to 0.66 in the single bid, so the model wins both answers. Its range has the real discount 80 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
+There are 5,183 awards of IT and 100,320 in total. The model is LightGBM for the discount and CatBoost for the single bid (D-040). The regression also gets the hints of the title (D-039): without them it was 12.30 and 22.90. In IT it misses more than the model by 0.30 to 0.55 points in the discount, and by 0.33 to 0.72 in the single bid, so the model wins both answers. Its range has the real discount 80 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
+
+**After the exam.** What version 3 and its rivals say of future tenders is kept each month in [`training/future/`](../training/future/), before anybody knows who wins (D-047). There is one look on 1 June 2027, which decides nothing, and the verdict is on 1 May 2028. Version 2 has a second exam before, about March 2027, with the tenders published from June 2026 on (D-034).
 
 ## 7. Repetitions and noise
 
