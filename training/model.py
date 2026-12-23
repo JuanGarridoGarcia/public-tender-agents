@@ -45,6 +45,8 @@ from training.titles import learn_titles
 RESULTS = Path(__file__).parent / "results" / "model.json"
 # The high end is corrected with the last twelve months of what is learnt (D-035).
 YEAR_BEFORE = datetime(2023, 6, 1, tzinfo=UTC)
+# How many tenders each explanation is compared with (D-041).
+USUAL = 40
 
 # How many awards a value needs to be told apart. The rest count as unknown.
 NAMES = {
@@ -150,6 +152,7 @@ class Model:
     trees: dict[str, lgb.Booster]  # of the discount
     # How much each high end goes up: when the low end is 0 %, and when it is not.
     move: tuple[float, float] = (0, 0)
+    usual: tuple[tuple[list[float], list[str]], ...] = ()
 
     @classmethod
     def learn(cls, table: Table) -> "Model":
@@ -167,7 +170,7 @@ class Model:
         discount = table["discount"]
         middle = {"middle": grow(MIDDLE, numbers[:, :ANSWERS_USE], discount)}
         single = grow_single(table, numbers)
-        return cls(facts, single, middle | _ends(numbers, discount), move)
+        return cls(facts, single, middle | _ends(numbers, discount), move, _usual(facts, table))
 
     def guess(self, table: Table) -> Guess:
         numbers = self.facts.numbers(table)
@@ -214,6 +217,7 @@ class Model:
             "codes": self.facts.codes,
             "titles": vars(self.facts.titles),
             "move": self.move,
+            "usual": self.usual,
             "trees": {name: _flat(trees) for name, trees in self.trees.items()},
         }
         # Without the date, the same model is always the same file.
@@ -224,6 +228,15 @@ class Model:
     def _say(self, name: str, numbers: Numbers) -> Numbers:
         trees = self.trees[name]
         return np.asarray(trees.predict(numbers[:, : trees.num_feature()]))
+
+
+def _usual(facts: Facts, table: Table) -> tuple[tuple[list[float], list[str]], ...]:
+    """Some tenders of IT, drawn from what was learnt, as `tender_agents.forecast.Facts`."""
+    computing = np.flatnonzero(table["it"] == 1)
+    chosen = np.random.default_rng(0).permutation(computing)[:USUAL]
+    some = {name: column[chosen] for name, column in table.items()}
+    names = np.column_stack([some[name] for name in NAMES if name != TOGETHER])
+    return tuple(zip(facts.numbers(some).tolist(), names.tolist(), strict=True))
 
 
 def _ends(numbers: Numbers, discount: Numbers) -> dict[str, lgb.Booster]:

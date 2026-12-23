@@ -39,11 +39,13 @@ class Titles:
         self.words: dict[str, list[float]] = saved["words"]
 
     def hints(self, title: str | None, lot_title: str | None) -> list[float]:
-        known = [self.words[word] for word in words(title, lot_title) if word in self.words]
-        # A long title does not say more than a short one: its words share the same weight.
-        size = math.sqrt(sum(rare * rare for rare, *_ in known)) or 1
+        added = list(self.weights(title, lot_title).values())
         # Rounded, so that the order of the sum does not matter.
-        return [
-            round(base + sum(rare * adds[i] for rare, *adds in known) / size, 4)
-            for i, base in enumerate(self.base)
-        ]
+        return [round(base + sum(adds[i] for adds in added), 4) for i, base in enumerate(self.base)]
+
+    def weights(self, title: str | None, lot_title: str | None) -> dict[str, list[float]]:
+        """How much each known word of a title adds to each hint."""
+        known = {word: self.words[word] for word in words(title, lot_title) if word in self.words}
+        # A long title does not say more than a short one: its words share the same weight.
+        size = math.sqrt(sum(rare * rare for rare, *_ in known.values()))
+        return {word: [rare * x / size for x in adds] for word, (rare, *adds) in known.items()}

@@ -48,6 +48,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-038](#d-038-the-range-knows-the-kind-of-buyer-and-the-sector-together) | 2026-12-23 | 3.3 | The range knows the kind of buyer and the sector together | Active |
 | [D-039](#d-039-the-price-model-reads-the-words-of-the-title) | 2026-12-23 | 3.3 | The price model reads the words of the title | Active |
 | [D-040](#d-040-catboost-gives-the-chance-of-a-single-bid) | 2026-12-23 | 3.3 | CatBoost gives the chance of a single bid | Active |
+| [D-041](#d-041-each-forecast-is-explained-as-a-sum-of-six-groups-of-facts) | 2026-12-23 | 3.3 | Each forecast is explained as a sum of six groups of facts | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -670,3 +671,15 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **What it costs.** The final model takes 127 MB, and the image about 373 MB with it. Inside the image, with the limits of AWS Lambda, both models load in 0.4 seconds, the program takes 242 MB of the 512 MB, and each forecast takes 6 milliseconds.
 - **What is lost.** Dependabot does not see that file, so it is updated by hand. It does not explain its answers either: the project calculates that by itself.
 - **Money.** AWS charges about 0.10 dollars for each GB of images in a month, and 500 MB are free the first year. That would be about two cents a month from the second year on. The price is confirmed before phase F6, where the image is stored for the first time.
+
+## D-041. Each forecast is explained as a sum of six groups of facts
+
+2026-12-23 · Step 3.3 · Active
+
+- **Decision.** The facts of a tender go in six groups: its title, who buys, what is bought, the earlier contract, its size and dates, and its rules. The explanation starts in what the model says on average of 40 real tenders of IT, and each group adds or takes something until it reaches what the model says of this one. The project calculates it by itself, in the same way for the two models (`src/tender_agents/explain.py`).
+- **Alternatives.** SHAP fact by fact, as the libraries give it. An agent that writes the reasons on its own.
+- **How it is calculated.** Each group is changed for the one of the other tenders, in the 64 combinations of the six groups, and what the answer moves is shared among them (Shapley values). The sum is always exact.
+- **Why not fact by fact.** There are 28 facts, and many say almost the same, such as the three codes of what is bought. It also needs the whole CatBoost inside the image (D-040).
+- **Why not an agent.** It could make up the reasons. It may write the text, but only from this sum.
+- **What is lost.** Inside a group the facts are not told apart, except the words of the title, which show what each one adds to its hint.
+- **What the report has to say.** It explains why the model says a number, and not why the market is like that.

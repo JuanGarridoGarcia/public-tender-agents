@@ -12,7 +12,8 @@ from typing import Any
 import numpy as np
 import pytest
 
-from tender_agents.forecast import NUMBERS, PriceModel
+from tender_agents.engine import Engine
+from tender_agents.forecast import NUMBERS, TOGETHER, PriceModel
 from tender_agents.past import open_past
 from tender_agents.prices import MOST, prepare
 from tests.image.test_image import AS_LAMBDA, IMAGE, docker
@@ -73,6 +74,56 @@ def test_without_a_budget_there_is_no_forecast(
     reader = read_back(trained, tmp_path, engine)
     with pytest.raises(ValueError, match="budget"):
         reader.forecast(examples(ask)[0] | {"budget": budget})
+
+
+# T3.14
+@pytest.mark.parametrize("broken", ["missing", "empty", "cut", "another thing"])
+def test_a_broken_model_gives_an_error_and_never_a_number(
+    broken: str, trained: Model, tmp_path: Path, engine: Path
+) -> None:
+    trained.save(tmp_path)
+    path = tmp_path / "single.cbm"
+    whole = path.read_bytes()
+    assert Engine(path, engine)
+    if broken == "missing":
+        path.unlink()
+    else:
+        content = {"empty": b"", "cut": whole[: len(whole) // 2], "another thing": b"x" * 999}
+        path.write_bytes(content[broken])
+    with pytest.raises(RuntimeError, match=r"\w"):
+        PriceModel(tmp_path, engine)
+
+
+# T3.14
+def test_a_model_that_learnt_with_other_facts_is_not_asked(
+    trained: Model, ask: Table, tmp_path: Path, engine: Path
+) -> None:
+    reader = read_back(trained, tmp_path, engine)
+    facts = reader.facts(examples(ask)[0])
+    numbers = facts.numbers[len(facts.names) : -1]
+    assert 0 < reader.single(facts) < 1
+    for wrong in (
+        (numbers[1:], facts.names),
+        ([*numbers, 0], facts.names),
+        (numbers, facts.names[1:]),
+        (numbers, [*facts.names, "none"]),
+    ):
+        with pytest.raises(ValueError, match="other facts"):
+            reader.engine.ask(*wrong)
+
+
+# T3.15
+def test_the_buyer_with_the_sector_only_moves_the_range(trained: Model, learn: Table) -> None:
+    whole = trained.guess(learn)
+    other = np.random.default_rng(0).permutation(learn[TOGETHER])
+    changed = trained.guess(learn | {TOGETHER: other})
+    assert np.array_equal(changed.single, whole.single)
+    assert np.mean(changed.high != whole.high) > 0.1
+    # The middle only moves when the new range leaves it out.
+    inside = (whole.middle > changed.low) & (whole.middle < changed.high)
+    assert inside.mean() > 0.8
+    kept = (whole.middle > whole.low) & (whole.middle < whole.high) & inside
+    assert np.array_equal(changed.middle[kept], whole.middle[kept])
 
 
 # T3.8

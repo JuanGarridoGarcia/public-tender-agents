@@ -20,7 +20,11 @@ from tender_agents.engine import LIBRARY, Engine
 from tender_agents.prices import MOST
 from tender_agents.titles import Titles
 
-# The numbers, in the order in which the model learns them, after the names.
+# The names, in the order in which the model learns them, and the numbers, which go after them.
+NAMES = (
+    "cpv2", "cpv3", "cpv5", "buyer", "buyer_type", "region", "contract_type", "procedure",
+    "funding", "urgency",
+)  # fmt: skip
 NUMBERS = (
     "budget", "days", "has_lots", "over_threshold", "month", "price_weight",
     "sector_discount", "sector_single", "sector_awards",
@@ -85,45 +89,58 @@ def whole_points(share: float, up: bool) -> float:
     return (math.ceil(points - 1e-6) if up else math.floor(points + 1e-6)) / 100
 
 
+@dataclass(frozen=True)
+class Facts:
+    """What the models look at. CatBoost takes the names as they are written."""
+
+    numbers: list[float]  # the code of each name, the numbers, the hints of the title, TOGETHER
+    names: list[str]
+
+
 class PriceModel:
     def __init__(self, folder: Path, library: Path = LIBRARY) -> None:
-        self.single = Engine(folder / "single.cbm", library)
+        self.engine = Engine(folder / "single.cbm", library)
         saved = json.loads(gzip.decompress((folder / "discount.json.gz").read_bytes()))
         self.codes: dict[str, dict[str, int]] = saved["codes"]
         self.titles = Titles(saved["titles"])
         self.move: list[float] = saved["move"]
         self.trees = {name: Trees(trees) for name, trees in saved["trees"].items()}
+        # Some real tenders of IT, which every explanation is compared with (D-041).
+        self.usual = [Facts(numbers, names) for numbers, names in saved["usual"]]
 
-    def facts(self, example: Mapping[str, Any]) -> list[float]:
+    def facts(self, example: Mapping[str, Any]) -> Facts:
         """The numbers of a row of the table `examples` (`prices.py`)."""
         if not example["budget"] or not 0 < example["budget"] < math.inf:
             raise ValueError("the price model needs a budget over zero")
         names = {
-            name: float(codes.get(written, math.nan))
-            for (name, codes), written in zip(self.codes.items(), self._names(example), strict=True)
+            name: str(EMPTY if example[name] is None else example[name]) for name in self.codes
         }
-        together = names.pop(TOGETHER)
-        found = list(names.values())
+        found = {name: float(self.codes[name].get(x, math.nan)) for name, x in names.items()}
+        together = found.pop(TOGETHER)
+        numbers = list(found.values())
         for name in NUMBERS:
             value = math.nan if example[name] is None else float(example[name])
-            found.append(math.log(value) if name == "budget" else value)
-        return [*found, *self.titles.hints(example["title"], example["lot_title"]), together]
+            numbers.append(math.log(value) if name == "budget" else value)
+        numbers += [*self.titles.hints(example["title"], example["lot_title"]), together]
+        return Facts(numbers, [names[name] for name in found])
 
-    def _names(self, example: Mapping[str, Any]) -> list[str]:
-        return [str(EMPTY if example[name] is None else example[name]) for name in self.codes]
+    def single(self, facts: Facts) -> float:
+        """The chance of a single bid."""
+        # It does not look at the last number, which is only for the range.
+        added = self.engine.ask(facts.numbers[len(facts.names) : -1], facts.names)
+        return 1 / (1 + math.exp(-added))
+
+    def middle(self, facts: Facts) -> float:
+        """The middle of the discount, which can still be out of its range."""
+        return self.trees["middle"].add(facts.numbers)
 
     def forecast(self, example: Mapping[str, Any]) -> Forecast:
         facts = self.facts(example)
-        # CatBoost takes the names as they are written, and none of the two uses the last fact.
-        names = [
-            x for name, x in zip(self.codes, self._names(example), strict=True) if name != TOGETHER
-        ]
-        single = self.single.ask(facts[len(names) : -1], names)
-        said = {name: trees.add(facts) for name, trees in self.trees.items()}
+        said = {name: self.trees[name].add(facts.numbers) for name in self.trees}
         low = whole_points(said["low"], up=False)
         # When the low end is 0 %, all the misses are left above.
         end = said["one_in_five"] + self.move[0] if low == 0 else said["one_in_ten"] + self.move[1]
         high = whole_points(end, up=True)
         # They are different trees, and one time in 1,600 the middle fell outside the range.
         middle = min(max(said["middle"], low), high)
-        return Forecast(1 / (1 + math.exp(-single)), low, middle, high)
+        return Forecast(self.single(facts), low, middle, high)
