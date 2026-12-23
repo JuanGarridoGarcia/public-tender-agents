@@ -32,6 +32,13 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     if [ -f /run/secrets/extra_ca ]; then export SSL_CERT_FILE=/run/secrets/extra_ca; fi; \
     uv sync --frozen --no-default-groups --no-editable
 
+# ---------------------------------------------------------------- the engine of CatBoost
+# Only the part that predicts (D-040). It is updated by hand: Dependabot does not read this line.
+FROM scratch AS engine
+ADD --checksum=sha256:de32f8e147ee8f969599a00b7145e8561b943e916b0132b811037f8f71952a0e \
+    https://github.com/catboost/catboost/releases/download/v1.2.10/libcatboostmodel-linux-x86_64-1.2.10.so \
+    /libcatboostmodel.so
+
 # ---------------------------------------------------------------- final image
 FROM python-base AS runtime
 LABEL org.opencontainers.image.source="https://github.com/JuanGarridoGarcia/public-tender-agents"
@@ -43,6 +50,7 @@ ENV PATH="/opt/venv/bin:${PATH}" \
     PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
 COPY --from=builder /opt/venv /opt/venv
+COPY --from=engine --chmod=555 /libcatboostmodel.so /opt/catboost/
 WORKDIR /app
 USER app
 # Lambda starts this connector, which passes each request to the handler. Any other command

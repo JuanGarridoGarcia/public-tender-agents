@@ -30,6 +30,7 @@ If the team does not beat the single agent, the single agent is kept and the res
 | [Data audit](docs/data_audit.md) | What the public data contains and which defects it has |
 | [Evaluation](docs/evaluation.md) | How it will be judged, written before any agent exists |
 | [Technical document](docs/technical.md) | How it is built, and where each thing is |
+| [Card of the price model](docs/model_card.md) | What it is for, how much it misses and when not to use it |
 | [Decisions](docs/decisions.md) | What was chosen, what was discarded and why |
 | [Errors](docs/errors.md) | What failed, why and what changed |
 | [Tests](docs/tests.md) | Every test, what it protects and its history |

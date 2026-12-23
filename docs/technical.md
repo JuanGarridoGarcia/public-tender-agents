@@ -44,7 +44,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 
 ## 4. What a pull request must pass
 
-Three jobs run in parallel, and each one stops after 5 minutes. The rules of main ask for the three, for a branch that is up to date with main, and for a pull request. Nobody can skip them.
+Three jobs run in parallel, and each one stops after 10 minutes (D-042). The rules of main ask for the three, for a branch that is up to date with main, and for a pull request. Nobody can skip them.
 
 | Job | What it checks | The same on your machine |
 |---|---|---|
@@ -175,21 +175,27 @@ An award has no answer when it cannot be paired: two winners with a price each, 
 
 ### The price model
 
-`python -m training.model data/store/state MODEL` trains the model (D-036), compares it with the rivals and writes `training/results/model.json`. With a second name, it also saves the trees in that file. It takes about two minutes, and the same data always gives the same file.
+`python -m training.model data/store/state MODEL` trains the model (D-036, D-040), compares it with the rivals and writes `training/results/model.json`. `MODEL` is a folder, and there it leaves the two files of the model. It takes about six minutes, and the same data always gives the same files.
 
-It has five groups of trees: the chance of a single bid, the middle of the discount, and the ends that one winner in ten does not reach, that one in five passes and that one in ten passes. The two high ends go up by what was missing in the last twelve months of the learning, measured with trees that had not seen them (D-035).
+Before the trees, a linear regression turns the words of each title into three hints (D-039). `tender_agents.titles` adds the words, and `training/titles.py` learns how much each one weighs.
 
-`tender_agents.forecast` uses that file without LightGBM (D-037):
+CatBoost gives the chance of a single bid. LightGBM has four groups of trees: the middle of the discount, and the ends that one winner in ten does not reach, that one in five passes and that one in ten passes. The two high ends go up by what was missing in the last twelve months of the learning, measured with trees that had not seen them (D-035).
+
+`tender_agents.forecast` uses those files without LightGBM (D-037), and with the engine of CatBoost that the image carries (D-040):
 
 ```python
 from pathlib import Path
 from tender_agents.forecast import PriceModel
 
-model = PriceModel(Path("model.gz"))
+model = PriceModel(Path("MODEL"))
 print(model.forecast(example))  # a row of the table `examples`, as a dictionary
 ```
 
-An empty value is `None`. A tender without a budget has no forecast. Where the file of the model is kept is decided in step 3.4.
+An empty value is `None`. A tender without a budget has no forecast. Outside the image, the second argument of `PriceModel` is the file `libcatboostmodel.so`. Where the model is kept is decided in step 3.4.
+
+`explain(model, example)` of `tender_agents.explain` says why (D-041). It gives a start, which is what the model says on average of 40 real tenders of IT, and what each of six groups of facts adds to it: `title`, `buyer`, `purchase`, `earlier contract`, `size and dates` and `rules`. The sum is the forecast. It also gives what each word adds to the hints of the title. It takes about 7 seconds for each tender.
+
+What the model is for, how much it misses in each kind of tender and where it should not be used is in [its card](model_card.md).
 
 ## 9. The documents
 

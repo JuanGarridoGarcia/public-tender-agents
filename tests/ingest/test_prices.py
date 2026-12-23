@@ -146,6 +146,14 @@ def test_the_answers_are_what_happened(store: Path, clock: str) -> None:
     assert day.astimezone(UTC).isoformat() == "2025-01-25T10:38:10.997000+00:00"
     assert [row["tender"] for row in between] == [15667375]
 
+    # The title of the tender and the one of the lot. Without lots, there is only the first.
+    titles = {(row["tender"], row["lot"]): (row["title"], row["lot_title"]) for row in asked}
+    assert titles[14870356, "2"] == (
+        "Escuela de Verano y Jornadas Deportivas 2024",
+        "Jornadas Deportivas",
+    )
+    assert all((lot is None) == (title[1] is None) for (_, lot), title in titles.items())
+
     tenders = {row["tender"] for row in asked}
     assert tenders > WITHOUT_ANSWER
     assert not OUT & tenders

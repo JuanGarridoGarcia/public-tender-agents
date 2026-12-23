@@ -30,8 +30,8 @@ NOW = datetime(9000, 1, 1, tzinfo=UTC)
 _AWARDED = "code IN ('8', '9')"
 _VERSION = "tender, updated, content"
 _FIELDS = (
-    "cpv, budget, region, contract_type, buyer_dir3, buyer_nif, buyer_name, buyer_type, procedure,"
-    " system, over_threshold, funding, urgency, deadline_date, criteria"
+    "title, cpv, budget, region, contract_type, buyer_dir3, buyer_nif, buyer_name, buyer_type,"
+    " procedure, system, over_threshold, funding, urgency, deadline_date, criteria"
 )
 _TABLES = {
     # The view `published` with only these fields: with all of them it fills the memory.
@@ -54,8 +54,8 @@ _TABLES = {
     "questions": """
         WITH each_lot AS (SELECT tender, unnest(lots) AS x FROM their_lots), whole AS (
             SELECT o.tender, x.lot AS lot, x.lot IS NOT NULL AS has_lots, o.known_from,
-                coalesce(x.cpv[1], o.cpv[1]) AS cpv, if(x.lot IS NULL, o.budget, x.budget)
-                    ::DOUBLE AS budget,
+                o.title, x.title AS lot_title, coalesce(x.cpv[1], o.cpv[1]) AS cpv,
+                if(x.lot IS NULL, o.budget, x.budget)::DOUBLE AS budget,
                 coalesce(o.buyer_nif, o.buyer_dir3, o.buyer_name) AS buyer,
                 o.region, o.contract_type, o.buyer_type, o.procedure, o.over_threshold, o.funding,
                 o.urgency, date_diff('day', o.known_from::DATE, try_cast(deadline_date AS DATE))
@@ -65,6 +65,7 @@ _TABLES = {
         )
         SELECT * EXCLUDE (criteria), cpv[:2] AS cpv2, cpv[:3] AS cpv3, cpv[:5] AS cpv5,
             cpv[:2] IN ('72', '48') AS it, month(known_from) AS month,
+            coalesce(buyer_type, 'none') || '-' || cpv[:2] AS buyer_and_sector,
             list_sum(list_transform(list_filter(criteria, lambda k: k.type = 'OBJ'
                 AND k.subtype = '1'), lambda k: k.weight))::DOUBLE AS price_weight
         FROM whole WHERE cpv IS NOT NULL AND budget > 0""",
