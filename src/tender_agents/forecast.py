@@ -1,9 +1,10 @@
-"""What the price model says about a tender, without the library that trained it (D-037).
+"""What the price model says about a tender, without the libraries that trained it.
 
-LightGBM learns outside the image (`training/model.py`) and leaves a file with its trees. Each
-tree is a chain of questions that ends in a number, and the answer of a model is the sum of all of
-them. So here it is enough to follow the questions and add. A test checks that the result is the
-same as the one of LightGBM.
+The chance of a single bid is asked to the engine of CatBoost (`engine.py`, D-040). The discount
+and its range are read here (D-037): LightGBM learns
+outside the image (`training/model.py`) and leaves a file with its trees. Each tree is a chain of
+questions that ends in a number, and the answer of a model is the sum of all of them. So here it
+is enough to follow the questions and add. A test checks that both say the same as the libraries.
 """
 
 import gzip
@@ -15,7 +16,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from tender_agents.engine import LIBRARY, Engine
 from tender_agents.prices import MOST
+from tender_agents.titles import Titles
 
 # The numbers, in the order in which the model learns them, after the names.
 NUMBERS = (
@@ -83,9 +86,11 @@ def whole_points(share: float, up: bool) -> float:
 
 
 class PriceModel:
-    def __init__(self, path: Path) -> None:
-        saved = json.loads(gzip.decompress(path.read_bytes()))
+    def __init__(self, folder: Path, library: Path = LIBRARY) -> None:
+        self.single = Engine(folder / "single.cbm", library)
+        saved = json.loads(gzip.decompress((folder / "discount.json.gz").read_bytes()))
         self.codes: dict[str, dict[str, int]] = saved["codes"]
+        self.titles = Titles(saved["titles"])
         self.move: list[float] = saved["move"]
         self.trees = {name: Trees(trees) for name, trees in saved["trees"].items()}
 
@@ -94,18 +99,26 @@ class PriceModel:
         if not example["budget"] or not 0 < example["budget"] < math.inf:
             raise ValueError("the price model needs a budget over zero")
         names = {
-            name: float(codes.get(str(EMPTY if example[name] is None else example[name]), math.nan))
-            for name, codes in self.codes.items()
+            name: float(codes.get(written, math.nan))
+            for (name, codes), written in zip(self.codes.items(), self._names(example), strict=True)
         }
         together = names.pop(TOGETHER)
         found = list(names.values())
         for name in NUMBERS:
             value = math.nan if example[name] is None else float(example[name])
             found.append(math.log(value) if name == "budget" else value)
-        return [*found, together]
+        return [*found, *self.titles.hints(example["title"], example["lot_title"]), together]
+
+    def _names(self, example: Mapping[str, Any]) -> list[str]:
+        return [str(EMPTY if example[name] is None else example[name]) for name in self.codes]
 
     def forecast(self, example: Mapping[str, Any]) -> Forecast:
         facts = self.facts(example)
+        # CatBoost takes the names as they are written, and none of the two uses the last fact.
+        names = [
+            x for name, x in zip(self.codes, self._names(example), strict=True) if name != TOGETHER
+        ]
+        single = self.single.ask(facts[len(names) : -1], names)
         said = {name: trees.add(facts) for name, trees in self.trees.items()}
         low = whole_points(said["low"], up=False)
         # When the low end is 0 %, all the misses are left above.
@@ -113,4 +126,4 @@ class PriceModel:
         high = whole_points(end, up=True)
         # They are different trees, and one time in 1,600 the middle fell outside the range.
         middle = min(max(said["middle"], low), high)
-        return Forecast(1 / (1 + math.exp(-said["single"])), low, middle, high)
+        return Forecast(1 / (1 + math.exp(-single)), low, middle, high)

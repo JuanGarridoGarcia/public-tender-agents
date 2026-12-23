@@ -1,11 +1,13 @@
-"""The price model (D-036): what LightGBM learns, and whether it beats the two rivals.
+"""The price model (D-036, D-040): what it learns, and whether it beats the two rivals.
+
+CatBoost gives the chance of a single bid, and LightGBM the discount and its range.
 
 Usage: python -m training.model STORE/state [MODEL]
 
 It learns and checks with the same months as training/rivals.py. The exam is not read (D-034).
 
 training/results/model.json   its error, and the margin of its advantage over each rival
-MODEL                         the file with the trees that `tender_agents.forecast` reads
+MODEL                         the folder with the two files that `tender_agents.forecast` reads
 """
 
 import gzip
@@ -19,10 +21,12 @@ from typing import Any
 
 import lightgbm as lgb
 import numpy as np
+from catboost import CatBoostClassifier, FeaturesData, Pool
 
 from tender_agents.forecast import NUMBERS, TOGETHER
 from tender_agents.past import open_past
 from tender_agents.prices import MOST, NOW, prepare
+from tender_agents.titles import HINTS, Titles
 from training.rivals import (
     EXAM,
     LEARN,
@@ -36,6 +40,7 @@ from training.rivals import (
     margin,
     read,
 )
+from training.titles import learn_titles
 
 RESULTS = Path(__file__).parent / "results" / "model.json"
 # The high end is corrected with the last twelve months of what is learnt (D-035).
@@ -49,10 +54,13 @@ NAMES = {
 
 ALWAYS = {"seed": 1, "deterministic": True, "force_row_wise": True, "verbose": -1}
 # The best of 40 variants for each answer, chosen with the twelve months of adjustment.
+# The chance of a single bid comes from CatBoost (D-040). Joining four names instead of three
+# made a file twice as large that was right as many times.
 SINGLE = {
-    "objective": "binary", "num_iterations": 215, "num_leaves": 127, "min_data_in_leaf": 300,
-    "learning_rate": 0.08, "feature_fraction": 0.8, "bagging_fraction": 0.8, "bagging_freq": 1,
-    "lambda_l2": 50, "cat_smooth": 200, "cat_l2": 50, "max_cat_threshold": 32,
+    "iterations": 732, "depth": 9, "learning_rate": 0.06, "l2_leaf_reg": 30, "rsm": 0.8,
+    "random_strength": 1, "bagging_temperature": 1, "max_ctr_complexity": 2,
+    "one_hot_max_size": 25, "border_count": 128,
+    "random_seed": 1, "verbose": False, "allow_writing_files": False,
 }  # fmt: skip
 MIDDLE = {
     "objective": "quantile", "alpha": 0.5, "num_iterations": 812, "num_leaves": 127,
@@ -71,27 +79,53 @@ class Facts:
     """How the facts of a tender become numbers. The names seen when learning get a code."""
 
     codes: dict[str, dict[str, int]]
+    titles: Titles
 
     @classmethod
-    def learn(cls, table: Table) -> "Facts":
+    def learn(cls, table: Table) -> tuple["Facts", Numbers]:
+        """Also the numbers to learn from: there, no award has a hint that knew how it ended."""
         codes = {}
         for name, least in NAMES.items():
             values, times = np.unique(table[name], return_counts=True)
             codes[name] = {str(value): code for code, value in enumerate(values[times >= least])}
-        return cls(codes)
+        titles, hints = learn_titles(table)
+        facts = cls(codes, titles)
+        return facts, facts._join(table, hints)
 
     def numbers(self, table: Table) -> Numbers:
+        both = zip(table["title"], table["lot_title"], strict=True)
+        return self._join(table, np.array([self.titles.hints(*titles) for titles in both]))
+
+    def _join(self, table: Table, hints: Numbers) -> Numbers:
         names = {
             name: np.array([codes.get(value, np.nan) for value in table[name].tolist()], float)
             for name, codes in self.codes.items()
         }
         together = names.pop(TOGETHER)
         numbers = [np.log(table[n]) if n == "budget" else table[n] for n in NUMBERS]
-        return np.column_stack([*names.values(), *numbers, together])
+        return np.column_stack([*names.values(), *numbers, hints, together])
 
 
 # Only the range looks at the last fact. It did not help the two answers (D-038).
-ANSWERS_USE = len(NAMES) - 1 + len(NUMBERS)
+ANSWERS_USE = len(NAMES) - 1 + len(NUMBERS) + len(HINTS)
+
+
+def as_written(table: Table, numbers: Numbers) -> FeaturesData:
+    """The facts of the two answers for CatBoost, which takes the names without a code."""
+    names = [table[name] for name in NAMES if name != TOGETHER]
+    return FeaturesData(
+        numbers[:, len(names) : ANSWERS_USE].astype(np.float32),
+        np.char.encode(np.column_stack(names), "utf-8").astype(object),
+    )
+
+
+def grow_single(table: Table, numbers: Numbers) -> CatBoostClassifier:
+    found = CatBoostClassifier(**SINGLE).fit(Pool(as_written(table, numbers), table["single"]))
+    # It writes the date and a random name. Without them, the same model is the same file.
+    written = found.get_metadata()
+    for name in list(written.keys()):
+        del written[name]
+    return found
 
 
 def grow(settings: dict[str, Any], facts: Numbers, answer: Numbers) -> lgb.Booster:
@@ -112,29 +146,33 @@ class Model:
     """The two answers, and the range that is right eight times in ten (D-035)."""
 
     facts: Facts
-    trees: dict[str, lgb.Booster]
+    single: CatBoostClassifier  # None in the model that only corrects the range
+    trees: dict[str, lgb.Booster]  # of the discount
     # How much each high end goes up: when the low end is 0 %, and when it is not.
     move: tuple[float, float] = (0, 0)
 
     @classmethod
     def learn(cls, table: Table) -> "Model":
-        facts = Facts.learn(table)
-        numbers, discount = facts.numbers(table), table["discount"]
-        # The correction is measured with trees that had not seen that year.
+        # The correction is measured with a model that had not seen that year.
         cut = np.datetime64(YEAR_BEFORE.replace(tzinfo=None))
-        before, after = table["day"] < cut, table["known_from"] >= cut
-        move = cls(facts, _ends(numbers[before], discount[before])).missing(
-            numbers[after], discount[after]
+        before, after = (
+            {name: column[rows] for name, column in table.items()}
+            for rows in (table["day"] < cut, table["known_from"] >= cut)
         )
-        answers = {
-            "single": grow(SINGLE, numbers[:, :ANSWERS_USE], table["single"]),
-            "middle": grow(MIDDLE, numbers[:, :ANSWERS_USE], discount),
-        }
-        return cls(facts, answers | _ends(numbers, discount), move)
+        old, numbers = Facts.learn(before)
+        move = cls(old, None, _ends(numbers, before["discount"])).missing(
+            old.numbers(after), after["discount"]
+        )
+        facts, numbers = Facts.learn(table)
+        discount = table["discount"]
+        middle = {"middle": grow(MIDDLE, numbers[:, :ANSWERS_USE], discount)}
+        single = grow_single(table, numbers)
+        return cls(facts, single, middle | _ends(numbers, discount), move)
 
     def guess(self, table: Table) -> Guess:
         numbers = self.facts.numbers(table)
-        single, middle = self._say("single", numbers), self._say("middle", numbers)
+        single = self.single.predict_proba(as_written(table, numbers))[:, 1]
+        middle = self._say("middle", numbers)
         low, high = self.ends(numbers, self.move)
         # They are different trees, and one time in 1,600 the middle fell outside the range.
         return Guess(single, low, np.clip(middle, low, high), high)
@@ -169,14 +207,19 @@ class Model:
                 raise ValueError(f"{name} is too far from what happened")
         return found[0], found[1]
 
-    def save(self, path: Path) -> None:
+    def save(self, folder: Path) -> None:
+        folder.mkdir(exist_ok=True)
+        self.single.save_model(str(folder / "single.cbm"))
         saved = {
             "codes": self.facts.codes,
+            "titles": vars(self.facts.titles),
             "move": self.move,
             "trees": {name: _flat(trees) for name, trees in self.trees.items()},
         }
         # Without the date, the same model is always the same file.
-        path.write_bytes(gzip.compress(json.dumps(saved).encode(), mtime=0))
+        (folder / "discount.json.gz").write_bytes(
+            gzip.compress(json.dumps(saved).encode(), mtime=0)
+        )
 
     def _say(self, name: str, numbers: Numbers) -> Numbers:
         trees = self.trees[name]
@@ -222,9 +265,9 @@ def _flat(trees: lgb.Booster) -> dict[str, list[Any]]:
 
 
 def advantage(real: Table, guesses: dict[str, Guess]) -> dict[str, dict[str, Any]]:
-    """How much more each rival misses than LightGBM, with 95 % of confidence."""
+    """How much more each rival misses than the model, with 95 % of confidence."""
     found: dict[str, dict[str, Any]] = {}
-    ours = errors(real, guesses["lightgbm"])
+    ours = errors(real, guesses["model"])
     for who, chosen in {"all": np.ones(len(real["it"]), bool), "IT": real["it"] == 1}.items():
         found[who] = {
             name: {
@@ -242,7 +285,7 @@ def main(store: str, model: str | None = None) -> None:
         learn, ask = read(db, LEARN, TUNE, TUNE), read(db, TUNE, EXAM, NOW)
     trained = Model.learn(learn)
     guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
-    guesses["lightgbm"] = trained.guess(ask)
+    guesses["model"] = trained.guess(ask)
     found = compare(learn, ask, guesses) | {"advantage": advantage(ask, guesses)}
     RESULTS.write_text(json.dumps(found, indent=1, default=float) + "\n")
     if model:

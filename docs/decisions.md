@@ -46,6 +46,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-036](#d-036-lightgbm-gives-the-two-answers-and-learns-from-all-the-sectors) | 2026-12-23 | 3.2 | LightGBM gives the two answers, and learns from all the sectors | Active |
 | [D-037](#d-037-the-system-reads-the-trees-of-the-price-model-by-itself) | 2026-12-23 | 3.2 | The system reads the trees of the price model by itself | Active |
 | [D-038](#d-038-the-range-knows-the-kind-of-buyer-and-the-sector-together) | 2026-12-23 | 3.3 | The range knows the kind of buyer and the sector together | Active |
+| [D-039](#d-039-the-price-model-reads-the-words-of-the-title) | 2026-12-23 | 3.3 | The price model reads the words of the title | Active |
+| [D-040](#d-040-catboost-gives-the-chance-of-a-single-bid) | 2026-12-23 | 3.3 | CatBoost gives the chance of a single bid | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -491,7 +493,7 @@ What cannot be seen:
 
 - **Decision.** The model of phase F3 starts with all that the record says when a tender is published, the history of its buyer, and the earlier contract of that buyer for the same thing: how many bids it had and its discount. What does not help is taken out in F3, with numbers.
 - **Alternatives.** Only what is bought and who buys it. Everything, and also the words of the title.
-- **Why.** What is bought and who buys it are the only fields that help much alone, but a field that does nothing alone can help together with another one. The title is left for later: it may add something, and it makes the model harder to explain.
+- **Why.** What is bought and who buys it are the only fields that help much alone, but a field that does nothing alone can help together with another one. The title is left for later: it may add something, and it makes the model harder to explain. It was added in step 3.3 (D-039).
 
 It was measured with 506,681 awards of tenders published from January 2021 to May 2026. A guess is made with one field at a time, learnt from the awards known before 2025, and checked with 138,141 later ones. Without any field, the discount is missed by 12.1 points on average ([notebook](../audit/exploration.ipynb)).
 
@@ -587,6 +589,7 @@ The three ranges in IT, with the twelve months of adjustment (D-034). They are t
 
 2026-12-23 · Step 3.2 · Active
 
+- **Changed.** Since step 3.3 the chance of a single bid comes from CatBoost (D-040). The discount and its range stay as they are here.
 - **Decision.** The chance of a single bid and the discount are given by two models of LightGBM, which learn from the awards of all the sectors. The exam (D-034) has not been opened, so this is the candidate and not the final result. It still has to beat the two rivals there (D-032).
 - **Alternatives.** CatBoost for the chance of a single bid. The mean of LightGBM and CatBoost for that answer. XGBoost, a random forest and a small neural network. A model that learns only from IT. The chain of D-031.
 - **Why not CatBoost.** With 40 variants of each one, and the best of each repeated with three seeds, they tie in the discount. In the chance of a single bid CatBoost is better in IT by 0.24, with an interval from 0.02 to 0.46, and with all the sectors they tie. The rule was to change only if another one won beyond the noise, and read to the letter it asks for CatBoost there. It was not followed: the advantage is 1 % of the error, it almost touches zero after several comparisons, and CatBoost takes about 570 MB installed, against 190 MB. The image has a limit of 250 MB (T1.8).
@@ -628,3 +631,42 @@ Not all of them had the same effort: XGBoost, the random forest and the neural n
 - **Why.** The range has to be right 8 times out of 10 (D-035). In the IT tenders of local administrations it was right 74 % of the time, because very high discounts are more common there every year, and the model did not join the two facts. With the new one it is right 78 % of the time, and 81 % in the rest of IT. It was repeated with another year and another seed. The spread of the earlier discounts only added half a point.
 - **What it costs.** The range in IT is wider: 27.7 points on average instead of 27.4. At the same width, the old range is right almost as often (77.7 % against 78.0 %). So the gain comes from giving more room where it was missing, not from knowing more.
 - **What it does not fix.** In IT in the Canary Islands the range is right 74 % of the time, with 359 awards.
+
+## D-039. The price model reads the words of the title
+
+2026-12-23 · Step 3.3 · Active
+
+- **Decision.** A linear regression learns how much each word of a title adds or takes, and gives the price model three hints: the discount, the chance of a single bid and the number of bids. It changes D-030, which had left the title out.
+- **Alternatives.** Trying first a language model that reads the title. Leaving the title out.
+- **Why.** The discount depends a lot on how many companies bid: in IT the median goes from 3.5 % with one bid to 13.5 % with two and 36.7 % with 16 or more. That number is not known when a tender is published, and with the other facts only 12 % of its variation in IT could be predicted. The title says something new: many shops sell Adobe licences, but often only one company can maintain a program made to measure.
+- **What it gives.** In IT, the discount was missed by 11.41 points instead of 11.80, and the single bid by 21.09 instead of 22.38, both with LightGBM. It was repeated with the year before (10.86 instead of 11.38, and 22.02 instead of 23.32) and it also holds for titles that the buyer had never used.
+- **How it is kept honest.** The title is the first one published. The regression only learns from awards that were already known. And an old award cannot get its hint from a regression that has seen how that same award ended: the awards are cut in four periods, and each one gets its hints from the other three.
+- **What it costs.** 42,574 words and pairs of words, about 0.6 MB. Nothing new is installed. It does not understand synonyms, nor words seen in fewer than 20 awards.
+- **What it does not fix.** The range of the Canary Islands (D-038) does not improve.
+
+## D-040. CatBoost gives the chance of a single bid
+
+2026-12-23 · Step 3.3 · Active
+
+- **Decision.** CatBoost gives the chance of a single bid. LightGBM stays for the discount and its range. The limit of the image goes from 250 to 400 MB (T1.8).
+- **Alternatives.** The linear regression, which was the proposal. Staying with LightGBM.
+- **Why it was looked at again.** With the title, LightGBM no longer wins clearly. The hints help the regression most, and in IT both tie in the single bid in two different years, also with another 29 settings of LightGBM. D-032 asks for a clear win or the simple rival. CatBoost does win, against both and in both years.
+- **Why not the regression.** It is easier to explain, but it misses 2 % more. The best result is worth a larger image.
+
+The error of the single bid in IT, all of them with the title. Less is better.
+
+| | June 2023 to May 2024 | June 2024 to May 2025 | Size of the model |
+|---|---|---|---|
+| Linear regression | 22.17 | 21.26 | |
+| LightGBM | 22.02 | 21.09 | |
+| CatBoost, joining up to four names | 21.65 | 20.80 | 270 MB |
+| **CatBoost, joining up to three** | **21.74** | **20.79** | 137 MB |
+| CatBoost, without joining | 21.88 | 21.02 | 7 MB |
+
+In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing changes there.
+
+- **A lighter one.** CatBoost joins names to look for patterns, such as a buyer with a sector. Joining three instead of four gives a file half as large that is right as many times.
+- **How it enters the image.** Its authors publish apart the part that only predicts: one file of 12 MB without other libraries. The whole CatBoost needs about 500 MB. Both said exactly the same about 5,000 real awards. The Dockerfile fixes its version and its fingerprint.
+- **What it costs.** The final model takes 127 MB, and the image about 373 MB with it. Inside the image, with the limits of AWS Lambda, both models load in 0.4 seconds, the program takes 242 MB of the 512 MB, and each forecast takes 6 milliseconds.
+- **What is lost.** Dependabot does not see that file, so it is updated by hand. It does not explain its answers either: the project calculates that by itself.
+- **Money.** AWS charges about 0.10 dollars for each GB of images in a month, and 500 MB are free the first year. That would be about two cents a month from the second year on. The price is confirmed before phase F6, where the image is stored for the first time.

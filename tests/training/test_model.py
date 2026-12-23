@@ -7,6 +7,7 @@ mark: whether the model beats its rivals is in `training/results/model.json`.
 import json
 from dataclasses import astuple
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 import pytest
@@ -22,9 +23,9 @@ from training.model import NAMES, Model, advantage, grow
 from training.rivals import EXAM, RIVALS, TUNE, Guess, Numbers, Table, errors
 
 
-def read_back(trained: Model, folder: Path) -> PriceModel:
-    trained.save(folder / "model.gz")
-    return PriceModel(folder / "model.gz")
+def read_back(trained: Model, folder: Path, engine: Path) -> PriceModel:
+    trained.save(folder / "model")
+    return PriceModel(folder / "model", engine)
 
 
 def forecasts(reader: PriceModel, rows: Table) -> Numbers:
@@ -34,8 +35,12 @@ def forecasts(reader: PriceModel, rows: Table) -> Numbers:
 def absurd(rows: Table) -> Table:
     """In each award, some facts are empty, or have a value that nobody has seen."""
     draw = np.random.default_rng(0)
+    titles = ["", "|", "ñ" * 9999, "服务器 🚀", "xqzt 2025 \x00", "SUMINISTRO suministro " * 99]
     found = {name: column.copy() for name, column in rows.items()}
     for i in range(len(rows["tender"])):
+        for name in ("title", "lot_title"):
+            if draw.random() < 0.5:
+                found[name][i] = draw.choice(titles)
         for name in draw.choice([*NAMES, *NUMBERS], 8, replace=False):
             if name in NAMES:
                 found[name][i] = draw.choice(["none", "?"])
@@ -47,8 +52,10 @@ def absurd(rows: Table) -> Table:
 
 
 # T3.7
-def test_the_reader_says_the_same_as_lightgbm(trained: Model, ask: Table, tmp_path: Path) -> None:
-    reader = read_back(trained, tmp_path)
+def test_the_system_says_the_same_as_the_libraries(
+    trained: Model, ask: Table, tmp_path: Path, engine: Path
+) -> None:
+    reader = read_back(trained, tmp_path, engine)
     assert all(trees.lists for trees in reader.trees.values()), "no question about a name"
     for rows in (ask, absurd(ask)):
         expected = said(trained.guess(rows))
@@ -61,9 +68,9 @@ def test_the_reader_says_the_same_as_lightgbm(trained: Model, ask: Table, tmp_pa
 # T3.7
 @pytest.mark.parametrize("budget", [None, 0, -5, float("nan"), float("inf")])
 def test_without_a_budget_there_is_no_forecast(
-    budget: float | None, trained: Model, ask: Table, tmp_path: Path
+    budget: float | None, trained: Model, ask: Table, tmp_path: Path, engine: Path
 ) -> None:
-    reader = read_back(trained, tmp_path)
+    reader = read_back(trained, tmp_path, engine)
     with pytest.raises(ValueError, match="budget"):
         reader.forecast(examples(ask)[0] | {"budget": budget})
 
@@ -92,12 +99,12 @@ def test_the_correction_does_not_use_what_was_not_known(learn: Table) -> None:
         assert Model.learn(changed).move == Model.learn(learn).move
 
 
-def always(learn: Table, **values: float) -> Model:
+def always(learn: Table, single: Any, **values: float) -> Model:
     """A model whose trees have no questions: they say the same about every tender."""
-    facts = model.Facts.learn(learn)
-    numbers = facts.numbers(learn)
+    facts, numbers = model.Facts.learn(learn)
     return Model(
         facts,
+        single,
         {
             name: grow(model.END | {"num_iterations": 1}, numbers, np.full(len(numbers), value))
             for name, value in values.items()
@@ -107,10 +114,10 @@ def always(learn: Table, **values: float) -> Model:
 
 # T3.8
 def test_the_high_end_is_passed_as_many_times_as_it_says(learn: Table) -> None:
-    numbers = model.Facts.learn(learn).numbers(learn)
+    _, numbers = model.Facts.learn(learn)
     real = learn["discount"][~np.isnan(learn["discount"])]
     for low, goal in ((0.004, 0.2), (0.02, 0.1)):
-        fixed = always(learn, low=low, one_in_five=0.2, one_in_ten=0.3)
+        fixed = always(learn, None, low=low, one_in_five=0.2, one_in_ten=0.3)
         _, high = fixed.ends(numbers, fixed.missing(numbers, learn["discount"]))
         [end] = np.unique(high)
         assert np.mean(real > end) <= goal
@@ -138,11 +145,11 @@ def test_the_high_end_is_passed_as_many_times_as_it_says(learn: Table) -> None:
 )
 def test_the_range_is_written_in_whole_points(
     low: float, five: float, ten: float, middle: float, expected: tuple[float, ...],
-    learn: Table, ask: Table, tmp_path: Path,
+    learn: Table, ask: Table, trained: Model, tmp_path: Path, engine: Path,
 ) -> None:  # fmt: skip
-    fixed = always(learn, single=0, low=low, one_in_five=five, one_in_ten=ten, middle=middle)
+    fixed = always(learn, trained.single, low=low, one_in_five=five, one_in_ten=ten, middle=middle)
     few = some(ask, slice(3))
-    for found in (said(fixed.guess(few)), forecasts(read_back(fixed, tmp_path), few)):
+    for found in (said(fixed.guess(few)), forecasts(read_back(fixed, tmp_path, engine), few)):
         assert found[:, 1:] == pytest.approx(np.array([expected] * 3))
 
 
@@ -154,10 +161,11 @@ def test_the_same_awards_give_the_same_file(
     for threads in (None, 1, 3):
         if threads:
             monkeypatch.setitem(model.ALWAYS, "num_threads", threads)
+            monkeypatch.setitem(model.SINGLE, "thread_count", threads)
         with small_trees():
             again = Model.learn(learn) if threads else trained
-        again.save(tmp_path / "model.gz")
-        files.append((tmp_path / "model.gz").read_bytes())
+        again.save(tmp_path)
+        files.append(tuple(file.read_bytes() for file in sorted(tmp_path.iterdir())))
     assert len(set(files)) == 1
 
 
@@ -176,7 +184,7 @@ def test_the_model_uses_every_fact(trained: Model, learn: Table) -> None:
     draw = np.random.default_rng(0).permutation(len(whole))
     # The first five digits of `cpv` are a fact, and `it` comes from the first two.
     facts = set(learn) - {"tender", "lot", "known_from", "cpv", "it", *ANSWERS}
-    assert len(facts) == 25
+    assert len(facts) == 27
     for fact in facts:
         moved = np.abs(said(trained.guess(learn | {fact: learn[fact][draw]})) - whole)
         assert moved.max() > 0.001, f"{fact} does not count"
@@ -233,8 +241,8 @@ def test_the_advantage_is_to_miss_less(ask: Table) -> None:
     it = ask["it"]
     right = Guess(ask["single"], real, real, real)
     wrong = Guess(np.abs(it - ask["single"]), real, real + 0.1 * it, real)
-    ours = advantage(ask, dict.fromkeys(RIVALS, wrong) | {"lightgbm": right})
-    theirs = advantage(ask, dict.fromkeys(RIVALS, right) | {"lightgbm": wrong})
+    ours = advantage(ask, dict.fromkeys(RIVALS, wrong) | {"model": right})
+    theirs = advantage(ask, dict.fromkeys(RIVALS, right) | {"model": wrong})
     for name in RIVALS:
         for answer, size in (("discount", 10), ("single", 100)):
             assert ours["IT"][name][answer] == pytest.approx((size, size))
@@ -244,7 +252,7 @@ def test_the_advantage_is_to_miss_less(ask: Table) -> None:
 
 # T3.10
 def test_the_whole_program_saves_what_it_measures(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, engine: Path
 ) -> None:
     monkeypatch.setattr("tender_agents.store.check", lambda *_: ([], []))
     monkeypatch.setattr(model, "RESULTS", tmp_path / "model.json")
@@ -252,13 +260,13 @@ def test_the_whole_program_saves_what_it_measures(
     pages = sorted(page for name in folders for page in MONTHS.glob(f"{name}/*/*"))
     store = load_pages(pages, tmp_path / "store")
     with small_trees(awards=1, trees=5):
-        model.main(str(store), str(tmp_path / "model.gz"))
+        model.main(str(store), str(tmp_path / "model"))
     found = json.loads((tmp_path / "model.json").read_text())
     # The same awards as the rivals: they are counted by hand in T3.6.
     assert (found["learnt"], found["all"]["awards"], found["IT"]["awards"]) == (12, 6, 5)
 
     # The file, with the tenders as the system will find them, misses the same.
-    reader = PriceModel(tmp_path / "model.gz")
+    reader = PriceModel(tmp_path / "model", engine)
     with open_past(store) as db:
         prepare(db)
         asked = db.execute(
@@ -277,21 +285,23 @@ def test_the_whole_program_saves_what_it_measures(
         for row, f in zip(rows, said_now, strict=True)
         if row["discount"] is not None
     ]
-    assert found["all"]["lightgbm"]["single"] == pytest.approx(np.mean(single))
-    assert found["all"]["lightgbm"]["discount"] == pytest.approx(np.mean(discount))
+    assert found["all"]["model"]["single"] == pytest.approx(np.mean(single))
+    assert found["all"]["model"]["discount"] == pytest.approx(np.mean(discount))
     assert len({f.single for f in said_now}) > 1
 
 
 # T3.11
 @pytest.mark.image
-def test_the_price_model_works_without_lightgbm(trained: Model, ask: Table, tmp_path: Path) -> None:
-    trained.save(tmp_path / "model.gz")
+def test_the_price_model_works_without_the_libraries(
+    trained: Model, ask: Table, tmp_path: Path
+) -> None:
+    trained.save(tmp_path / "model")
     asked = examples(some(ask, slice(20)))
     (tmp_path / "asked.json").write_text(json.dumps(asked))
     tmp_path.chmod(0o755)
     program = (
         "import json, pathlib, dataclasses, tender_agents.forecast as f;"
-        "model = f.PriceModel(pathlib.Path('/model/model.gz'));"
+        "model = f.PriceModel(pathlib.Path('/model/model'));"
         "asked = json.loads(pathlib.Path('/model/asked.json').read_text());"
         "print(json.dumps([dataclasses.astuple(model.forecast(one)) for one in asked]))"
     )

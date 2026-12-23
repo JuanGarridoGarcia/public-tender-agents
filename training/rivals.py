@@ -23,6 +23,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 from tender_agents.past import Database, open_past
 from tender_agents.prices import MOST, NOW, answered, prepare
+from training.titles import learn_titles
 
 LEARN = datetime(2021, 1, 1, tzinfo=UTC)
 TUNE = datetime(2024, 6, 1, tzinfo=UTC)
@@ -55,7 +56,9 @@ def read(db: Database, since: datetime, until: datetime, moment: datetime) -> Ta
     table: Table = {}
     for name, column in found.fetchnumpy().items():
         empty = np.ma.getmaskarray(column)
-        if column.dtype == object:
+        if name in ("title", "lot_title"):  # some are very long: each one with its own size
+            table[name] = np.where(empty, "", np.ma.getdata(column))
+        elif column.dtype == object:
             table[name] = np.where(empty, "none", np.ma.getdata(column)).astype(str)
         elif column.dtype.kind == "M":
             table[name] = np.ma.getdata(column)
@@ -78,17 +81,22 @@ def rule_of_three(learn: Table, ask: Table) -> Guess:
 
 
 def regression(learn: Table, ask: Table) -> Guess:
-    """A sum: each fact of the tender adds or takes a fixed amount."""
+    """A sum: each fact of the tender adds or takes a fixed amount. Also the hints of its title."""
+    titles, own = learn_titles(learn)
+    both = zip(ask["title"], ask["lot_title"], strict=True)
+    hints = np.array([titles.hints(*one) for one in both])
     encoder = OneHotEncoder(handle_unknown="infrequent_if_exist", min_frequency=20)
     scaler = StandardScaler()
     encoder.fit(_names(learn))
-    scaler.fit(_numbers(learn))
+    known_numbers = np.column_stack([_numbers(learn), own])
+    asked_numbers = np.column_stack([_numbers(ask), hints])
+    scaler.fit(known_numbers)
 
-    def facts(table: Table) -> Any:
-        parts = [encoder.transform(_names(table)), scaler.transform(_numbers(table))]
+    def facts(table: Table, numbers: Numbers) -> Any:
+        parts = [encoder.transform(_names(table)), scaler.transform(numbers)]
         return sparse.hstack(parts).tocsr()
 
-    known, asked = facts(learn), facts(ask)
+    known, asked = facts(learn, known_numbers), facts(ask, asked_numbers)
     real = ~np.isnan(learn["discount"])
     # Without a margin (epsilon) it looks for the median, which is what makes the error smallest.
     # The mean of all its steps: the last one alone depends on the order of the awards (E-022).

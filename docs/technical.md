@@ -175,21 +175,23 @@ An award has no answer when it cannot be paired: two winners with a price each, 
 
 ### The price model
 
-`python -m training.model data/store/state MODEL` trains the model (D-036), compares it with the rivals and writes `training/results/model.json`. With a second name, it also saves the trees in that file. It takes about two minutes, and the same data always gives the same file.
+`python -m training.model data/store/state MODEL` trains the model (D-036, D-040), compares it with the rivals and writes `training/results/model.json`. `MODEL` is a folder, and there it leaves the two files of the model. It takes about six minutes, and the same data always gives the same files.
 
-It has five groups of trees: the chance of a single bid, the middle of the discount, and the ends that one winner in ten does not reach, that one in five passes and that one in ten passes. The two high ends go up by what was missing in the last twelve months of the learning, measured with trees that had not seen them (D-035).
+Before the trees, a linear regression turns the words of each title into three hints (D-039). `tender_agents.titles` adds the words, and `training/titles.py` learns how much each one weighs.
 
-`tender_agents.forecast` uses that file without LightGBM (D-037):
+CatBoost gives the chance of a single bid. LightGBM has four groups of trees: the middle of the discount, and the ends that one winner in ten does not reach, that one in five passes and that one in ten passes. The two high ends go up by what was missing in the last twelve months of the learning, measured with trees that had not seen them (D-035).
+
+`tender_agents.forecast` uses those files without LightGBM (D-037), and with the engine of CatBoost that the image carries (D-040):
 
 ```python
 from pathlib import Path
 from tender_agents.forecast import PriceModel
 
-model = PriceModel(Path("model.gz"))
+model = PriceModel(Path("MODEL"))
 print(model.forecast(example))  # a row of the table `examples`, as a dictionary
 ```
 
-An empty value is `None`. A tender without a budget has no forecast. Where the file of the model is kept is decided in step 3.4.
+An empty value is `None`. A tender without a budget has no forecast. Outside the image, the second argument of `PriceModel` is the file `libcatboostmodel.so`. Where the model is kept is decided in step 3.4.
 
 ## 9. The documents
 

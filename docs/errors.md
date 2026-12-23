@@ -29,6 +29,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-023](#e-023-forgetting-a-date-would-let-the-model-see-the-future) | 2026-12-23 | Forgetting a date would let the model see the future | Solved |
 | [E-024](#e-024-the-same-data-did-not-give-the-same-model) | 2026-12-23 | The same data did not give the same model | Solved |
 | [E-025](#e-025-the-documents-had-the-figures-of-an-earlier-model) | 2026-12-23 | The documents had the figures of an earlier model | Solved |
+| [E-026](#e-026-the-engine-of-catboost-could-not-be-opened-in-the-image) | 2026-12-23 | The engine of CatBoost could not be opened in the image | Solved |
 
 ## E-001. Old document links are refused
 
@@ -217,3 +218,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it changes.** Nothing in the conclusion: the model beats both rivals outside the noise. It also shows how much a model moves without any real change: 0.12 in the single bid of IT.
 - **What was done.** The figures of the documents are now the ones of `training/results/model.json`.
 - **How it was seen.** Measuring again for step 3.3.
+
+## E-026. The engine of CatBoost could not be opened in the image
+
+- **What happened.** The price model worked outside the image. Inside, with the user of AWS Lambda, it stopped with `Permission denied`.
+- **Why.** `COPY --chmod=444` gives that permission to the file and also to the folder it creates. A folder needs one more permission to be entered.
+- **What was done.** Both have 555 now.
+- **How it was seen.** T3.11, which runs the image with the user and the limits of AWS Lambda.

@@ -83,16 +83,16 @@ The price model has its own metric: the mean absolute error of the winning disco
 - **The interval.** It comes from a bootstrap over tenders, not over awards, because the lots of a tender look like each other. Between two models that are the same it is wrong 6 % of the times, close to the 5 % expected.
 - **What is given too.** The results with all the sectors, and the exam with and without the discounts of zero that have five bids or more (D-033).
 
-**Where it is now.** With the twelve months of adjustment, from June 2024 to May 2025. The exam has not been opened, and the settings of LightGBM were chosen with these same months, so its real error can be a little higher.
+**Where it is now.** With the twelve months of adjustment, from June 2024 to May 2025. The exam has not been opened, and the settings of the model were chosen with these same months, so its real error can be a little higher.
 
 | | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
 |---|---|---|---|---|
 | Nothing known | 12.94 | 25.71 | 12.25 | 21.73 |
 | Rule of three | 12.34 | 23.35 | 10.81 | 19.55 |
-| Linear regression | 12.30 | 22.90 | 10.61 | 19.04 |
-| **LightGBM** | **11.79** | **22.50** | **10.11** | **18.58** |
+| Linear regression | 11.83 | 21.28 | 10.34 | 18.36 |
+| **The model** | **11.41** | **20.83** | **9.91** | **18.05** |
 
-There are 5,183 awards of IT and 100,320 in total. In IT the regression misses more than LightGBM by 0.40 to 0.64 points in the discount, and by 0.18 to 0.60 in the single bid, so the model wins both answers. Its range has the real discount 79 % of the times in IT and 81 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
+There are 5,183 awards of IT and 100,320 in total. The model is LightGBM for the discount and CatBoost for the single bid (D-040). The regression also gets the hints of the title (D-039): without them it was 12.30 and 22.90. In IT it misses more than the model by 0.30 to 0.55 points in the discount, and by 0.21 to 0.66 in the single bid, so the model wins both answers. Its range has the real discount 80 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
 
 ## 7. Repetitions and noise
 

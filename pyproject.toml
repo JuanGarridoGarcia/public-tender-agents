@@ -26,6 +26,7 @@ dev = [
 ]
 # To train and compare the price model. The image does not carry it.
 training = [
+    "catboost>=1.2.10",
     "lightgbm>=4.7",
     "numpy>=2",
     "scikit-learn>=1.8",
@@ -92,7 +93,7 @@ warn_unreachable = true
 
 [[tool.mypy.overrides]]
 # Libraries without type information.
-module = ["pypdfium2.*", "scipy.*", "sklearn.*"]
+module = ["catboost.*", "pypdfium2.*", "scipy.*", "sklearn.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

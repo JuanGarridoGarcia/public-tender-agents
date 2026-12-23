@@ -34,8 +34,8 @@ EMULATOR = (
     "v1.38/aws-lambda-rie"
 )
 EMULATOR_SHA256 = "5ccd1df155e92aa3eb055e60fba492afdebf424626a7983b13a39aa5c2b71616"
-# Today it takes 147 MB. A higher limit needs its reason in docs/decisions.md.
-LARGEST = 250_000_000
+# A higher limit needs its reason in docs/decisions.md. This one is for CatBoost (D-040).
+LARGEST = 400_000_000
 
 
 def docker(*arguments: str) -> str:
