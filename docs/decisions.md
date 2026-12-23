@@ -606,3 +606,13 @@ The error of each one in IT, with the twelve months of adjustment. Less is bette
 | **LightGBM** | **11.77** | **22.35** | 40 |
 
 Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed.
+
+## D-037. The system reads the trees of the price model by itself
+
+2026-12-23 · Step 3.2 · Active
+
+- **Decision.** LightGBM trains outside the image and leaves a file with its trees. The system follows them with its own code, `src/tender_agents/forecast.py`, without any new library.
+- **Alternatives.** Installing LightGBM in the image and raising its limit. Carrying only the part of LightGBM written in C, and calling it from Python.
+- **Why.** LightGBM and the libraries it needs take about 190 MB. The image has 228 MB and its limit is 250 MB (T1.8). Predicting does not need them: each tree is a chain of questions that ends in a number, and the answer is the sum. With 1,500 real awards, and with the same ones full of absurd values, the difference with LightGBM is zero.
+- **What it costs.** The file of the model takes 5.4 MB, loading it takes 0.3 seconds and 64 MB of memory, and each forecast takes 6 milliseconds.
+- **What is lost.** This code is ours to keep. If LightGBM changes how it writes its trees, it has to change too.

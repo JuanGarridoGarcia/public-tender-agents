@@ -1,22 +1,26 @@
 """The price model (D-036): what LightGBM learns, and whether it beats the two rivals.
 
-Usage: python -m training.model STORE/state
+Usage: python -m training.model STORE/state [MODEL]
 
 It learns and checks with the same months as training/rivals.py. The exam is not read (D-034).
 
 training/results/model.json   its error, and the margin of its advantage over each rival
+MODEL                         the file with the trees that `tender_agents.forecast` reads
 """
 
+import gzip
 import json
 import sys
 from dataclasses import dataclass
 from datetime import UTC, datetime
+from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
 import lightgbm as lgb
 import numpy as np
 
+from tender_agents.forecast import NUMBERS
 from tender_agents.past import open_past
 from tender_agents.prices import MOST, NOW, prepare
 from training.rivals import (
@@ -42,11 +46,6 @@ NAMES = {
     "cpv2": 30, "cpv3": 30, "cpv5": 30, "buyer": 100, "buyer_type": 30, "region": 30,
     "contract_type": 30, "procedure": 30, "funding": 30, "urgency": 30,
 }  # fmt: skip
-NUMBERS = (
-    "budget", "days", "has_lots", "over_threshold", "month", "price_weight",
-    "sector_discount", "sector_single", "sector_awards",
-    "buyer_discount", "buyer_single", "buyer_awards", "earlier_bids", "earlier_discount",
-)  # fmt: skip
 
 ALWAYS = {"seed": 1, "deterministic": True, "force_row_wise": True, "verbose": -1}
 # The best of 40 variants for each answer, chosen with the twelve months of adjustment.
@@ -103,62 +102,125 @@ def whole_points(share: Numbers, up: bool) -> Numbers:
 
 
 @dataclass(frozen=True)
-class Ends:
-    """The range that is right eight times in ten (D-035)."""
+class Model:
+    """The two answers, and the range that is right eight times in ten (D-035)."""
 
-    low: lgb.Booster  # one winner in ten has a smaller discount
-    one_in_five: lgb.Booster  # one in five has a larger one
-    one_in_ten: lgb.Booster
+    facts: Facts
+    trees: dict[str, lgb.Booster]
+    # How much each high end goes up: when the low end is 0 %, and when it is not.
+    move: tuple[float, float] = (0, 0)
 
     @classmethod
-    def learn(cls, facts: Numbers, discount: Numbers) -> "Ends":
-        return cls(*(grow(END | {"alpha": part}, facts, discount) for part in (0.1, 0.8, 0.9)))
+    def learn(cls, table: Table) -> "Model":
+        facts = Facts.learn(table)
+        numbers, discount = facts.numbers(table), table["discount"]
+        # The correction is measured with trees that had not seen that year.
+        cut = np.datetime64(YEAR_BEFORE.replace(tzinfo=None))
+        before, after = table["day"] < cut, table["known_from"] >= cut
+        move = cls(facts, _ends(numbers[before], discount[before])).missing(
+            numbers[after], discount[after]
+        )
+        answers = {
+            "single": grow(SINGLE, numbers, table["single"]),
+            "middle": grow(MIDDLE, numbers, discount),
+        }
+        return cls(facts, answers | _ends(numbers, discount), move)
 
-    def of(self, facts: Numbers, move: tuple[float, float] = (0, 0)) -> tuple[Numbers, Numbers]:
+    def guess(self, table: Table) -> Guess:
+        numbers = self.facts.numbers(table)
+        single, middle = self._say("single", numbers), self._say("middle", numbers)
+        low, high = self.ends(numbers, self.move)
+        # They are different trees, and one time in 1,600 the middle fell outside the range.
+        return Guess(single, low, np.clip(middle, low, high), high)
+
+    def ends(self, numbers: Numbers, move: tuple[float, float]) -> tuple[Numbers, Numbers]:
         """When the low end is 0 %, all the misses are left above."""
-        low = whole_points(np.asarray(self.low.predict(facts)), up=False)
-        five = whole_points(np.asarray(self.one_in_five.predict(facts)) + move[0], up=True)
-        ten = whole_points(np.asarray(self.one_in_ten.predict(facts)) + move[1], up=True)
+        low = whole_points(self._say("low", numbers), up=False)
+        five = whole_points(self._say("one_in_five", numbers) + move[0], up=True)
+        ten = whole_points(self._say("one_in_ten", numbers) + move[1], up=True)
         return low, np.where(low == 0, five, ten)
 
-    def missing(self, facts: Numbers, discount: Numbers) -> tuple[float, float]:
+    def missing(self, numbers: Numbers, discount: Numbers) -> tuple[float, float]:
         """How much each high end has to go up to be passed as many times as it says."""
         real = ~np.isnan(discount)
-        facts, discount = facts[real], discount[real]
+        numbers, discount = numbers[real], discount[real]
+        low = whole_points(self._say("low", numbers), up=False)
         found = []
-        for from_zero, goal in ((True, 0.2), (False, 0.1)):
+        for name, chosen, goal in (
+            ("one_in_five", low == 0, 0.2),
+            ("one_in_ten", low > 0, 0.1),
+        ):
+            if not chosen.any():
+                found.append(0.0)  # no award to measure it with
+                continue
+            said = self._say(name, numbers)[chosen]
             for move in np.arange(-0.05, 0.2, 0.0025):
-                low, high = self.of(facts, (move, move))
-                chosen = (low == 0) == from_zero
-                if np.mean(discount[chosen] > high[chosen] + 1e-9) <= goal:
+                over = discount[chosen] > whole_points(said + move, up=True) + 1e-9
+                if np.mean(over) <= goal:
                     found.append(float(move))
                     break
             else:
-                raise ValueError("the high end is too far from what happened")
+                raise ValueError(f"{name} is too far from what happened")
         return found[0], found[1]
 
+    def save(self, path: Path) -> None:
+        saved = {
+            "codes": self.facts.codes,
+            "move": self.move,
+            "trees": {name: _flat(trees) for name, trees in self.trees.items()},
+        }
+        # Without the date, the same model is always the same file.
+        path.write_bytes(gzip.compress(json.dumps(saved).encode(), mtime=0))
 
-def lightgbm(learn: Table, ask: Table) -> Guess:
-    coder = Facts.learn(learn)
-    known, asked = coder.numbers(learn), coder.numbers(ask)
-    # The correction is measured with a model that had not seen that year.
-    cut = np.datetime64(YEAR_BEFORE.replace(tzinfo=None))
-    before, after = learn["day"] < cut, learn["known_from"] >= cut
-    move = Ends.learn(known[before], learn["discount"][before]).missing(
-        known[after], learn["discount"][after]
-    )
-    low, high = Ends.learn(known, learn["discount"]).of(asked, move)
-    single = np.asarray(grow(SINGLE, known, learn["single"]).predict(asked))
-    middle = np.asarray(grow(MIDDLE, known, learn["discount"]).predict(asked))
-    return Guess(single, low, np.clip(middle, 0, MOST), high)
+    def _say(self, name: str, numbers: Numbers) -> Numbers:
+        return np.asarray(self.trees[name].predict(numbers))
 
 
-def main(store: str) -> None:
+def _ends(numbers: Numbers, discount: Numbers) -> dict[str, lgb.Booster]:
+    """One winner in ten has a smaller discount than the first, and so on."""
+    parts = {"low": 0.1, "one_in_five": 0.8, "one_in_ten": 0.9}
+    return {name: grow(END | {"alpha": x}, numbers, discount) for name, x in parts.items()}
+
+
+def _flat(trees: lgb.Booster) -> dict[str, list[Any]]:
+    """The trees one after another, as `tender_agents.forecast.Trees` reads them."""
+    flat: dict[str, list[Any]] = {
+        name: [] for name in ("starts", "fact", "kind", "limit", "left", "right", "ends", "lists")
+    }
+    for text in trees.model_to_string().split("\nTree=")[1:]:
+        lines = text.split("end of trees")[0].splitlines()
+        tree = dict(line.split("=", 1) for line in lines if "=" in line)
+
+        def numbers(name: str, tree: dict[str, str] = tree) -> list[float]:
+            return [float(x) for x in tree.get(name, "").split()]
+
+        first, end, lists = len(flat["fact"]), len(flat["ends"]), len(flat["lists"])
+        kinds = [int(x) for x in numbers("decision_type")]
+        flat["starts"].append(first if kinds else ~end)  # a tree can have no questions
+        flat["fact"] += [int(x) for x in numbers("split_feature")]
+        flat["kind"] += kinds
+        flat["limit"] += [
+            x + lists if kind & 1 else x
+            for x, kind in zip(numbers("threshold"), kinds, strict=True)
+        ]
+        for side in ("left", "right"):
+            places = [int(x) for x in numbers(f"{side}_child")]
+            flat[side] += [x + first if x >= 0 else x - end for x in places]
+        flat["ends"] += numbers("leaf_value")
+        words = [int(x) for x in numbers("cat_threshold")]
+        limits = [int(x) for x in numbers("cat_boundaries")]
+        for start, stop in pairwise(limits):
+            flat["lists"].append(f"{sum(w << 32 * i for i, w in enumerate(words[start:stop])):x}")
+    return flat
+
+
+def main(store: str, model: str | None = None) -> None:
     with open_past(Path(store)) as db:
         prepare(db)
         learn, ask = read(db, LEARN, TUNE, TUNE), read(db, TUNE, EXAM, NOW)
     guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
-    guesses["lightgbm"] = lightgbm(learn, ask)
+    trained = Model.learn(learn)
+    guesses["lightgbm"] = trained.guess(ask)
     found = compare(learn, ask, guesses)
     ours = errors(ask, guesses["lightgbm"])
     for who, chosen in {"all": np.ones(len(ask["it"]), bool), "IT": ask["it"] == 1}.items():
@@ -170,7 +232,9 @@ def main(store: str) -> None:
             for name in RIVALS
         }
     RESULTS.write_text(json.dumps(found, indent=1, default=float) + "\n")
+    if model:
+        trained.save(Path(model))
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:2])
+    main(*sys.argv[1:3])
