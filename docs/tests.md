@@ -96,8 +96,11 @@ T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the
 | T3.14 | A broken model gives an error and never a number: a file that is missing, empty, cut or another thing, and a model that learnt with other facts (D-040) | `tests/training/test_model.py` |
 | T3.15 | The buyer with the sector only moves the range, and neither the chance of a single bid nor the middle of the discount (D-038) | `tests/training/test_model.py` |
 | T3.16 | The figures of the price model in the documents are the ones of the saved results (E-025) | `tests/training/test_results.py` |
+| T3.17 | The reasons of a forecast add up to it (D-041), in 20 real tenders, whole and without title, buyer, days or earlier contract. The words add up to the hints of the title, and the tenders it is compared with are 40 different real ones of IT | `tests/training/test_explain.py` |
+| T3.18 | Each group of facts gets its fair part: the mean of what the answer moves when it enters, in the 720 orders. A group that is the same in all the tenders gets zero | `tests/training/test_explain.py` |
+| T3.19 | Each fact of the model is in one group of the explanation, and only in one | `tests/training/test_explain.py` |
 
-T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none. T3.7 to T3.15 train small models, because the real ones need hundreds of thousands of awards.
+T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none. T3.7 to T3.15 and T3.17 to T3.19 train small models, because the real ones need hundreds of thousands of awards.
 
 ## History
 
@@ -127,3 +130,4 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.2 | The titles of the lots are read too | The price model reads them (D-039) |
 | 2026-12-23 | T3.7, T3.11 | CatBoost and absurd titles | It gives the chance of a single bid (D-040) |
 | 2026-12-23 | T1.8 | The limit goes from 250 to 400 MB | The engine of CatBoost and its model (D-040) |
+| 2026-12-23 | T3.17 to T3.19 | Written (step 3.3) | First version. The review broke the explanations in 20 ways, and two were not noticed: a file with fewer tenders to compare with, both when it is written and when it is read. Now T3.17 looks at them |

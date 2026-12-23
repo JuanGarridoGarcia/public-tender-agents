@@ -193,6 +193,10 @@ print(model.forecast(example))  # a row of the table `examples`, as a dictionary
 
 An empty value is `None`. A tender without a budget has no forecast. Outside the image, the second argument of `PriceModel` is the file `libcatboostmodel.so`. Where the model is kept is decided in step 3.4.
 
+`explain(model, example)` of `tender_agents.explain` says why (D-041). It gives a start, which is what the model says on average of 40 real tenders of IT, and what each of six groups of facts adds to it: `title`, `buyer`, `purchase`, `earlier contract`, `size and dates` and `rules`. The sum is the forecast. It also gives what each word adds to the hints of the title. It takes about 7 seconds for each tender.
+
+What the model is for, how much it misses in each kind of tender and where it should not be used is in [its card](model_card.md).
+
 ## 9. The documents
 
 | File | What it does |

@@ -47,6 +47,8 @@ RESULTS = Path(__file__).parent / "results" / "model.json"
 YEAR_BEFORE = datetime(2023, 6, 1, tzinfo=UTC)
 # How many tenders each explanation is compared with (D-041).
 USUAL = 40
+# A group with fewer awards says too little about whether the range is right.
+ENOUGH = 150
 
 # How many awards a value needs to be told apart. The rest count as unknown.
 NAMES = {
@@ -292,6 +294,44 @@ def advantage(real: Table, guesses: dict[str, Guess]) -> dict[str, dict[str, Any
     return found
 
 
+def groups(real: Table, guess: Guess) -> dict[str, dict[str, dict[str, Any]]]:
+    """Whether the model is right in each kind of IT tender, and not only on average."""
+    earlier = np.digitize(real["earlier_bids"], (2, 4))  # a mean, if it had lots
+    budget = np.digitize(real["budget"], (40_000, 140_000, 500_000, 2_000_000))
+    limits = ("under 40,000", "40,000 to 140,000", "140,000 to 500,000", "500,000 to 2 million")
+    kinds = {
+        "buyer": np.where(real["buyer_type"] == "3", "local", "not local"),
+        "region": np.array([region[:4] for region in real["region"]]),
+        "budget": np.array([*limits, "over 2 million"])[budget],
+        "lots": np.where(real["has_lots"] == 1, "with lots", "without lots"),
+        "earlier contract": np.where(
+            np.isnan(real["earlier_bids"]),
+            "none",
+            np.array(["under 2 bids", "2 to 4 bids", "4 bids or more"])[earlier],
+        ),
+    }
+    inside = np.where(
+        np.isnan(real["discount"]),
+        np.nan,
+        (real["discount"] >= guess.low) & (real["discount"] <= guess.high),
+    )
+    found: dict[str, dict[str, dict[str, Any]]] = {kind: {} for kind in kinds}
+    for kind, values in kinds.items():
+        for value in np.unique(values):
+            chosen = (values == value) & (real["it"] == 1)
+            if (~np.isnan(real["discount"][chosen])).sum() < ENOUGH:
+                continue
+            found[kind][str(value)] = {
+                "awards": int(chosen.sum()),
+                "discount": float(np.nanmean(errors(real, guess)["discount"][chosen])),
+                "inside the range": float(np.nanmean(inside[chosen])),
+                "margin": margin(inside[chosen], real["tender"][chosen]),
+                "single said": float(guess.single[chosen].mean()),
+                "single real": float(real["single"][chosen].mean()),
+            }
+    return found
+
+
 def main(store: str, model: str | None = None) -> None:
     with open_past(Path(store)) as db:
         prepare(db)
@@ -300,6 +340,7 @@ def main(store: str, model: str | None = None) -> None:
     guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
     guesses["model"] = trained.guess(ask)
     found = compare(learn, ask, guesses) | {"advantage": advantage(ask, guesses)}
+    found["groups"] = groups(ask, guesses["model"])
     RESULTS.write_text(json.dumps(found, indent=1, default=float) + "\n")
     if model:
         trained.save(Path(model))

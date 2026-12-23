@@ -38,3 +38,23 @@ def test_the_figures_of_the_documents_are_the_measured_ones() -> None:
         "{} awards of IT and {} in total".format(*awards),
     ):
         assert sentence in part, sentence
+
+
+# T3.16
+def test_the_card_of_the_model_has_the_measured_figures() -> None:
+    found = json.loads(RESULTS.read_text())
+    text = (ROOT / "docs/model_card.md").read_text()
+    for name, words in (("model", "points on average"), ("nothing", "when nothing is known")):
+        assert f"by {found['IT'][name]['discount']:.2f} {words}" in text
+    rows = [line for line in text.splitlines() if re.search(r"^\|.* % \|.* % \|.* % \|$", line)]
+    expected = [
+        "| {:,} | {:.1f} | {:.0f} % | {:.0f} % | {:.0f} % |".format(
+            group["awards"],
+            group["discount"],
+            *(100 * group[name] for name in ("inside the range", "single said", "single real")),
+        )
+        for kind in found["groups"].values()
+        for group in kind.values()
+    ]
+    # All the groups are in the table, also the bad ones.
+    assert sorted(line[line.index(" | ") + 1 :] for line in rows) == sorted(expected)
