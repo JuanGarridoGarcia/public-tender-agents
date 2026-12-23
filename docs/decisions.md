@@ -606,7 +606,7 @@ The error of each one in IT, with the twelve months of adjustment. Less is bette
 | Mean of LightGBM and CatBoost | 11.72 | 22.12 | |
 | **LightGBM** | **11.77** | **22.35** | 40 |
 
-Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed. The final program trains LightGBM once, and not three times: 11.80 and 22.38.
+Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed. The final program trains LightGBM once, and not three times: 11.79 and 22.50.
 
 ## D-037. The system reads the trees of the price model by itself
 

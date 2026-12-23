@@ -28,6 +28,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-022](#e-022-the-linear-rival-depended-on-luck) | 2026-12-22 | The linear rival depended on luck | Solved |
 | [E-023](#e-023-forgetting-a-date-would-let-the-model-see-the-future) | 2026-12-23 | Forgetting a date would let the model see the future | Solved |
 | [E-024](#e-024-the-same-data-did-not-give-the-same-model) | 2026-12-23 | The same data did not give the same model | Solved |
+| [E-025](#e-025-the-documents-had-the-figures-of-an-earlier-model) | 2026-12-23 | The documents had the figures of an earlier model | Solved |
 
 ## E-001. Old document links are refused
 
@@ -208,3 +209,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** That mean is rounded to twelve decimals. After it, three readings gave the same awards, and training twice gave the same file, byte by byte.
 - **What the tests see.** T3.9 checks that the same awards give the same file. The order of DuckDB only changes with many awards, so the reading was checked by hand with all the data.
 - **How it was seen.** Comparing the file of the final program with the one of the draft.
+
+## E-025. The documents had the figures of an earlier model
+
+- **What happened.** The error of the model in IT was written as 11.80 and 22.38. The saved results said 11.79 and 22.50.
+- **Why.** The documents were written with the figures of a run from before E-024 was solved. Rounding that mean changed some trees, the program was run again, and only the file of results was updated.
+- **What it changes.** Nothing in the conclusion: the model beats both rivals outside the noise. It also shows how much a model moves without any real change: 0.12 in the single bid of IT.
+- **What was done.** The figures of the documents are now the ones of `training/results/model.json`.
+- **How it was seen.** Measuring again for step 3.3.

@@ -90,9 +90,9 @@ The price model has its own metric: the mean absolute error of the winning disco
 | Nothing known | 12.94 | 25.71 | 12.25 | 21.73 |
 | Rule of three | 12.34 | 23.35 | 10.81 | 19.55 |
 | Linear regression | 12.30 | 22.90 | 10.61 | 19.04 |
-| **LightGBM** | **11.80** | **22.38** | **10.10** | **18.56** |
+| **LightGBM** | **11.79** | **22.50** | **10.11** | **18.58** |
 
-There are 5,183 awards of IT and 100,320 in total. In IT the regression misses more than LightGBM by 0.38 to 0.62 points in the discount, and by 0.28 to 0.74 in the single bid, so the model wins both answers. Its range has the real discount 79 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
+There are 5,183 awards of IT and 100,320 in total. In IT the regression misses more than LightGBM by 0.40 to 0.64 points in the discount, and by 0.18 to 0.60 in the single bid, so the model wins both answers. Its range has the real discount 79 % of the times in IT and 81 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
 
 ## 7. Repetitions and noise
 
