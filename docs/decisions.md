@@ -43,6 +43,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-033](#d-033-framework-agreements-get-an-answer-of-their-own-and-impossible-discounts-are-left-out) | 2026-12-22 | 3.1 | Framework agreements get an answer of their own, and impossible discounts are left out | Active |
 | [D-034](#d-034-the-exam-of-the-price-model-is-one-whole-year-opened-once) | 2026-12-22 | 3.1 | The exam of the price model is one whole year, opened once | Active |
 | [D-035](#d-035-the-range-is-the-shortest-one-that-is-right-eight-times-in-ten) | 2026-12-23 | 3.2 | The range is the shortest one that is right eight times in ten | Active |
+| [D-036](#d-036-lightgbm-gives-the-two-answers-and-learns-from-all-the-sectors) | 2026-12-23 | 3.2 | LightGBM gives the two answers, and learns from all the sectors | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -517,7 +518,7 @@ What F3 has to take into account:
 - **Decision.** The model gives the chance that only one company bids, and a range for the winning discount: the value that one winner in ten does not reach, the middle one, and the one that one in ten passes. They are two separate models. The two ends of the range changed later (D-035).
 - **Alternatives.** Only the range of the discount. A chain: first the chance of each number of bids, then a discount for each number, then the mix of all of them.
 - **Why.** The discount depends a lot on how many companies bid. In IT, from 2021 to 2024, the middle discount was 3 % with one bid and 20 % with four. But the number of bids is not known when a tender is published. In a quick test (it learnt until 2023 and was checked with 98,796 awards of 2024), the chain missed the discount by the same as the separate models: 10.5 points on average. Knowing the real number of bids would lower it to 9.2, so the chain does not guess that number well enough to take advantage of it. The first alternative would leave the report without its block on competition (D-005).
-- **When to look again.** Only in IT, the chain missed by 0.10 points less (95 % interval from 0.04 to 0.16, with 5,009 awards), and its range was worse. The two are compared again in step 3.2, with both models adjusted. The chain replaces the separate models only if it clearly wins.
+- **When to look again.** Only in IT, the chain missed by 0.10 points less (95 % interval from 0.04 to 0.16, with 5,009 awards), and its range was worse. The two are compared again in step 3.2, with both models adjusted. The chain replaces the separate models only if it clearly wins. It did not (D-036).
 - **What it does not say.** The range is wide, about 30 points on average. It describes the discount that won in similar tenders, and not the one that will win.
 
 ## D-032. The price model has to beat two simple rivals
@@ -579,3 +580,29 @@ The three ranges in IT, with the twelve months of adjustment (D-034). They are t
 | The shortest | 79 % | 20 % | 27 |
 | The one of D-031, corrected | 89 % | 10 % | 37 |
 | Only in whole points | 84 % | 16 % | 32 |
+
+## D-036. LightGBM gives the two answers, and learns from all the sectors
+
+2026-12-23 · Step 3.2 · Active
+
+- **Decision.** The chance of a single bid and the discount are given by two models of LightGBM, which learn from the awards of all the sectors. The exam (D-034) has not been opened, so this is the candidate and not the final result. It still has to beat the two rivals there (D-032).
+- **Alternatives.** CatBoost for the chance of a single bid. The mean of LightGBM and CatBoost for that answer. XGBoost, a random forest and a small neural network. A model that learns only from IT. The chain of D-031.
+- **Why not CatBoost.** With 40 variants of each one, and the best of each repeated with three seeds, they tie in the discount. In the chance of a single bid CatBoost is better in IT by 0.24, with an interval from 0.02 to 0.46, and with all the sectors they tie. The rule was to change only if another one won beyond the noise, and read to the letter it asks for CatBoost there. It was not followed: the advantage is 1 % of the error, it almost touches zero after several comparisons, and CatBoost takes about 570 MB installed, against 190 MB. The image has a limit of 250 MB (T1.8).
+- **Why not the mean of both.** Its advantage is the same and firmer, from 0.13 to 0.35, but there would be two models to keep and to explain for 1 % of the error.
+- **Why all the sectors.** Learning only from IT, the chance of a single bid was worse by 0.40 to 0.59. The discount was worse or tied.
+- **Why not the chain.** With both adjusted, it was worse in IT by 0.13 points in the discount and by 0.15 in the chance of a single bid.
+
+The error of each one in IT, with the twelve months of adjustment. Less is better. They are the figures of a draft, and the program enters the repository in step 3.2.
+
+| | Discount | Single bid | Variants tried |
+|---|---|---|---|
+| Mean of three (rival) | 12.34 | 23.35 | |
+| Linear regression (rival) | 12.30 | 22.90 | |
+| Random forest | 12.04 | 22.78 | 2 |
+| Neural network | 11.90 | 22.46 | 2 |
+| XGBoost | 11.87 | 22.51 | 3 |
+| CatBoost | 11.79 | 22.12 | 40 |
+| Mean of LightGBM and CatBoost | 11.72 | 22.12 | |
+| **LightGBM** | **11.77** | **22.35** | 40 |
+
+Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed.
