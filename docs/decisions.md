@@ -45,6 +45,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-035](#d-035-the-range-is-the-shortest-one-that-is-right-eight-times-in-ten) | 2026-12-23 | 3.2 | The range is the shortest one that is right eight times in ten | Active |
 | [D-036](#d-036-lightgbm-gives-the-two-answers-and-learns-from-all-the-sectors) | 2026-12-23 | 3.2 | LightGBM gives the two answers, and learns from all the sectors | Active |
 | [D-037](#d-037-the-system-reads-the-trees-of-the-price-model-by-itself) | 2026-12-23 | 3.2 | The system reads the trees of the price model by itself | Active |
+| [D-038](#d-038-the-range-knows-the-kind-of-buyer-and-the-sector-together) | 2026-12-23 | 3.3 | The range knows the kind of buyer and the sector together | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -617,3 +618,13 @@ Not all of them had the same effort: XGBoost, the random forest and the neural n
 - **Why.** LightGBM and the libraries it needs take about 190 MB. The image has 228 MB and its limit is 250 MB (T1.8). Predicting does not need them: each tree is a chain of questions that ends in a number, and the answer is the sum. With 1,500 real awards, and with the same ones full of absurd values, the difference with LightGBM is zero.
 - **What it costs.** The file of the model takes 5.4 MB, loading it takes 0.3 seconds and 64 MB of memory, and each forecast takes 6 milliseconds.
 - **What is lost.** This code is ours to keep. If LightGBM changes how it writes its trees, it has to change too.
+
+## D-038. The range knows the kind of buyer and the sector together
+
+2026-12-23 · Step 3.3 · Active
+
+- **Decision.** The trees of the range get one more fact, which joins the kind of buyer and the sector (`buyer_and_sector`). The most likely discount and the chance of a single bid do not use it.
+- **Alternatives.** Adding also how spread the earlier discounts were. Leaving the range as it was and warning about it.
+- **Why.** The range has to be right 8 times out of 10 (D-035). In the IT tenders of local administrations it was right 74 % of the time, because very high discounts are more common there every year, and the model did not join the two facts. With the new one it is right 78 % of the time, and 81 % in the rest of IT. It was repeated with another year and another seed. The spread of the earlier discounts only added half a point.
+- **What it costs.** The range in IT is wider: 27.7 points on average instead of 27.4. At the same width, the old range is right almost as often (77.7 % against 78.0 %). So the gain comes from giving more room where it was missing, not from knowing more.
+- **What it does not fix.** In IT in the Canary Islands the range is right 74 % of the time, with 359 awards.

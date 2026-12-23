@@ -65,6 +65,7 @@ _TABLES = {
         )
         SELECT * EXCLUDE (criteria), cpv[:2] AS cpv2, cpv[:3] AS cpv3, cpv[:5] AS cpv5,
             cpv[:2] IN ('72', '48') AS it, month(known_from) AS month,
+            coalesce(buyer_type, 'none') || '-' || cpv[:2] AS buyer_and_sector,
             list_sum(list_transform(list_filter(criteria, lambda k: k.type = 'OBJ'
                 AND k.subtype = '1'), lambda k: k.weight))::DOUBLE AS price_weight
         FROM whole WHERE cpv IS NOT NULL AND budget > 0""",

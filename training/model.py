@@ -20,7 +20,7 @@ from typing import Any
 import lightgbm as lgb
 import numpy as np
 
-from tender_agents.forecast import NUMBERS
+from tender_agents.forecast import NUMBERS, TOGETHER
 from tender_agents.past import open_past
 from tender_agents.prices import MOST, NOW, prepare
 from training.rivals import (
@@ -44,7 +44,7 @@ YEAR_BEFORE = datetime(2023, 6, 1, tzinfo=UTC)
 # How many awards a value needs to be told apart. The rest count as unknown.
 NAMES = {
     "cpv2": 30, "cpv3": 30, "cpv5": 30, "buyer": 100, "buyer_type": 30, "region": 30,
-    "contract_type": 30, "procedure": 30, "funding": 30, "urgency": 30,
+    "contract_type": 30, "procedure": 30, "funding": 30, "urgency": 30, TOGETHER: 30,
 }  # fmt: skip
 
 ALWAYS = {"seed": 1, "deterministic": True, "force_row_wise": True, "verbose": -1}
@@ -81,17 +81,23 @@ class Facts:
         return cls(codes)
 
     def numbers(self, table: Table) -> Numbers:
-        columns = [
-            np.array([codes.get(value, np.nan) for value in table[name].tolist()], float)
+        names = {
+            name: np.array([codes.get(value, np.nan) for value in table[name].tolist()], float)
             for name, codes in self.codes.items()
-        ]
-        columns += [np.log(table[n]) if n == "budget" else table[n] for n in NUMBERS]
-        return np.column_stack(columns)
+        }
+        together = names.pop(TOGETHER)
+        numbers = [np.log(table[n]) if n == "budget" else table[n] for n in NUMBERS]
+        return np.column_stack([*names.values(), *numbers, together])
+
+
+# Only the range looks at the last fact. It did not help the two answers (D-038).
+ANSWERS_USE = len(NAMES) - 1 + len(NUMBERS)
 
 
 def grow(settings: dict[str, Any], facts: Numbers, answer: Numbers) -> lgb.Booster:
     known = ~np.isnan(answer)
-    data = lgb.Dataset(facts[known], answer[known], categorical_feature=list(range(len(NAMES))))
+    names = [*range(len(NAMES) - 1), *range(ANSWERS_USE, facts.shape[1])]
+    data = lgb.Dataset(facts[known], answer[known], categorical_feature=names)
     return lgb.train(ALWAYS | settings, data)
 
 
@@ -121,8 +127,8 @@ class Model:
             numbers[after], discount[after]
         )
         answers = {
-            "single": grow(SINGLE, numbers, table["single"]),
-            "middle": grow(MIDDLE, numbers, discount),
+            "single": grow(SINGLE, numbers[:, :ANSWERS_USE], table["single"]),
+            "middle": grow(MIDDLE, numbers[:, :ANSWERS_USE], discount),
         }
         return cls(facts, answers | _ends(numbers, discount), move)
 
@@ -154,7 +160,7 @@ class Model:
                 found.append(0.0)  # no award to measure it with
                 continue
             said = self._say(name, numbers)[chosen]
-            for move in np.arange(-0.05, 0.2, 0.0025):
+            for move in np.arange(-0.05, 0.5, 0.0025):
                 over = discount[chosen] > whole_points(said + move, up=True) + 1e-9
                 if np.mean(over) <= goal:
                     found.append(float(move))
@@ -173,7 +179,8 @@ class Model:
         path.write_bytes(gzip.compress(json.dumps(saved).encode(), mtime=0))
 
     def _say(self, name: str, numbers: Numbers) -> Numbers:
-        return np.asarray(self.trees[name].predict(numbers))
+        trees = self.trees[name]
+        return np.asarray(trees.predict(numbers[:, : trees.num_feature()]))
 
 
 def _ends(numbers: Numbers, discount: Numbers) -> dict[str, lgb.Booster]:

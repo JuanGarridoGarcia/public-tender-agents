@@ -17,7 +17,7 @@ from training.rivals import Guess, Table
 AWARDS = Path(__file__).parents[1] / "fixtures" / "awards"
 TEXTS = {
     "lot", "cpv", "cpv2", "cpv3", "cpv5", "buyer", "region", "contract_type", "buyer_type",
-    "procedure", "funding", "urgency",
+    "procedure", "funding", "urgency", "buyer_and_sector",
 }  # fmt: skip
 ANSWERS = ("bids", "single", "discount", "day")
 

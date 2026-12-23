@@ -23,6 +23,8 @@ NUMBERS = (
     "sector_discount", "sector_single", "sector_awards",
     "buyer_discount", "buyer_single", "buyer_awards", "earlier_bids", "earlier_discount",
 )  # fmt: skip
+# What only the range uses (D-038). It goes after all the others.
+TOGETHER = "buyer_and_sector"
 # How the file writes an empty name: it is one more value, and the model learns from it.
 EMPTY = "none"
 
@@ -91,14 +93,16 @@ class PriceModel:
         """The numbers of a row of the table `examples` (`prices.py`)."""
         if not example["budget"] or not 0 < example["budget"] < math.inf:
             raise ValueError("the price model needs a budget over zero")
-        found = [
-            float(codes.get(str(EMPTY if example[name] is None else example[name]), math.nan))
+        names = {
+            name: float(codes.get(str(EMPTY if example[name] is None else example[name]), math.nan))
             for name, codes in self.codes.items()
-        ]
+        }
+        together = names.pop(TOGETHER)
+        found = list(names.values())
         for name in NUMBERS:
             value = math.nan if example[name] is None else float(example[name])
             found.append(math.log(value) if name == "budget" else value)
-        return found
+        return [*found, together]
 
     def forecast(self, example: Mapping[str, Any]) -> Forecast:
         facts = self.facts(example)

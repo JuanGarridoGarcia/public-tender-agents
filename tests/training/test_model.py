@@ -176,7 +176,7 @@ def test_the_model_uses_every_fact(trained: Model, learn: Table) -> None:
     draw = np.random.default_rng(0).permutation(len(whole))
     # The first five digits of `cpv` are a fact, and `it` comes from the first two.
     facts = set(learn) - {"tender", "lot", "known_from", "cpv", "it", *ANSWERS}
-    assert len(facts) == 24
+    assert len(facts) == 25
     for fact in facts:
         moved = np.abs(said(trained.guess(learn | {fact: learn[fact][draw]})) - whole)
         assert moved.max() > 0.001, f"{fact} does not count"
