@@ -103,6 +103,9 @@ T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the
 | T3.21 | The exam of the price model is opened only once (D-043). The second time it is refused before reading anything and the results stay as they were, and a rehearsal never writes them | `tests/training/test_exam.py` |
 | T3.22 | The exam is clean: with real records read by hand, it learns only from what was known on the first day, asks only about its twelve months, and keeps the model before knowing its marks | `tests/training/test_exam.py` |
 | T3.23 | The model stays only if it beats both rivals in IT with the whole interval, and a tie is not enough (D-032). The doubtful zeros are left out only of the discount | `tests/training/test_exam.py` |
+| T3.24 | Only the model of the record answers (D-044). With one bit changed, a file missing, a file of another version, or a record without a file, there is an error and never a number | `tests/training/test_release.py` |
+| T3.25 | The record of the version in use says the truth: until when it learnt, from how many awards, and its marks in the exam | `tests/training/test_release.py` |
+| T3.26 | No program of the system opens the price model without checking its fingerprint, and the record is inside the image | `tests/training/test_release.py` |
 
 T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none. T3.7 to T3.15 and T3.17 to T3.19 train small models, because the real ones need hundreds of thousands of awards. T3.20 draws its forecasts at random, because it only checks how they are counted.
 
@@ -139,3 +142,4 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.20 | Written (step 3.3) | First version. The review broke the count in 18 ways. One was not noticed: a group whose awards are enough only if the ones without a discount are counted too. Now it is tried with ten different minimums |
 | 2026-12-23 | T3.16 | It also reads the results of the exam, and the card has the figures of the exam | The exam was opened (D-043) |
 | 2026-12-23 | T3.21 to T3.23 | Written (step 3.4) | First version. The review broke the program of the exam in 22 ways, and four were not noticed: asking about later months, awards that were known late left out, the verdict taken from all the sectors, and a wrong count of the published tenders. Now T3.22 looks at them |
+| 2026-12-23 | T3.24 to T3.26 | Written (step 3.4) | First version. The review broke the check and the record in 15 ways, and all were noticed |
