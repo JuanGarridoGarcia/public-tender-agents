@@ -28,6 +28,7 @@ from training.titles import learn_titles
 LEARN = datetime(2021, 1, 1, tzinfo=UTC)
 TUNE = datetime(2024, 6, 1, tzinfo=UTC)
 EXAM = datetime(2025, 6, 1, tzinfo=UTC)
+AFTER = datetime(2026, 6, 1, tzinfo=UTC)  # the second exam, with a model that is already fixed
 RESULTS = Path(__file__).parent / "results" / "rivals.json"
 
 type Numbers = npt.NDArray[np.float64]
@@ -48,9 +49,14 @@ class Guess:
     high: Numbers  # and one in ten a larger one
 
 
-def read(db: Database, since: datetime, until: datetime, moment: datetime) -> Table:
-    """The awards of the tenders published in those months, as they were known at a moment."""
-    if until > EXAM:
+def read(
+    db: Database, since: datetime, until: datetime, moment: datetime, last: datetime = EXAM
+) -> Table:
+    """The awards of the tenders published in those months, as they were known at a moment.
+
+    Only `training/exam.py` changes the last day.
+    """
+    if until > last:
         raise ValueError("these months are the exam, which is opened once and at the end (D-034)")
     found = answered(db, since, until, moment)
     table: Table = {}
