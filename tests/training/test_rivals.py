@@ -4,12 +4,10 @@ They use real awards, drawn by `tests/fixtures/awards/make.py`.
 """
 
 import ast
-import csv
 import json
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from statistics import fmean
-from typing import Any
 
 import duckdb
 import numpy as np
@@ -17,47 +15,9 @@ import pytest
 
 from tender_agents.prices import NOW
 from tests.ingest.conftest import MONTHS, load_pages
+from tests.training.conftest import ANSWERS, said, some
 from training import rivals
-from training.rivals import EXAM, LEARN, RIVALS, TUNE, Guess, Table, compare, errors, margin, read
-
-AWARDS = Path(__file__).parents[1] / "fixtures" / "awards"
-TEXTS = {
-    "lot", "cpv", "cpv2", "cpv3", "cpv5", "buyer", "region", "contract_type", "buyer_type",
-    "procedure", "funding", "urgency",
-}  # fmt: skip
-ANSWERS = ("bids", "single", "discount", "day")
-
-
-def table(name: str) -> Table:
-    with (AWARDS / f"{name}.csv").open() as file:
-        lines = list(csv.DictReader(file))
-    found: Table = {}
-    for column in lines[0]:
-        values = [line[column] for line in lines]
-        if column in TEXTS:
-            found[column] = np.array(values)
-        else:
-            kind = "datetime64[us]" if column in ("known_from", "day") else "float64"
-            found[column] = np.array(values, dtype=kind)
-    return found
-
-
-@pytest.fixture(scope="module")
-def learn() -> Table:
-    return table("learn")
-
-
-@pytest.fixture(scope="module")
-def ask() -> Table:
-    return table("ask")
-
-
-def some(rows: Table, which: Any) -> Table:
-    return {name: column[which] for name, column in rows.items()}
-
-
-def said(guess: Guess) -> np.ndarray[Any, np.dtype[np.float64]]:
-    return np.column_stack([guess.single, guess.low, guess.middle, guess.high])
+from training.rivals import EXAM, LEARN, RIVALS, TUNE, Table, compare, errors, margin, read
 
 
 # T3.4

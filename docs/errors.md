@@ -27,6 +27,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-021](#e-021-three-mistakes-in-the-figures-of-the-exploration) | 2026-12-22 | Three mistakes in the figures of the exploration | Solved |
 | [E-022](#e-022-the-linear-rival-depended-on-luck) | 2026-12-22 | The linear rival depended on luck | Solved |
 | [E-023](#e-023-forgetting-a-date-would-let-the-model-see-the-future) | 2026-12-23 | Forgetting a date would let the model see the future | Solved |
+| [E-024](#e-024-the-same-data-did-not-give-the-same-model) | 2026-12-23 | The same data did not give the same model | Solved |
 
 ## E-001. Old document links are refused
 
@@ -199,3 +200,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** In the months to learn there are 283,013 awards that were known at the end of May 2024. Without the date there are 308,426: 25,413 more that nobody knew yet, some of them awarded in 2026. The model would look better than it is, and nothing would say so.
 - **What was done.** The date is now compulsory, and the comparison refuses to start if an award was not known on the first day that is asked about. T3.6 checks both, and that no other program of `training/` reads the data in another way.
 - **How it was seen.** Attacking the code before proposing its tests, by forgetting each argument.
+
+## E-024. The same data did not give the same model
+
+- **What happened.** The whole program was run twice with the same data, and the file of the model was not the same. The errors were equal until the third decimal.
+- **Why.** The earlier contract of a buyer can have several lots, and its discount is the mean of them. DuckDB adds them in an order that changes each time, and with decimals that changes the last digit. About 1,000 of the 283,013 awards to learn from moved by 0.0000000000000001, and that is enough for a tree to ask another question.
+- **What was done.** That mean is rounded to twelve decimals. After it, three readings gave the same awards, and training twice gave the same file, byte by byte.
+- **What the tests see.** T3.9 checks that the same awards give the same file. The order of DuckDB only changes with many awards, so the reading was checked by hand with all the data.
+- **How it was seen.** Comparing the file of the final program with the one of the draft.

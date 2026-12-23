@@ -214,23 +214,29 @@ def _flat(trees: lgb.Booster) -> dict[str, list[Any]]:
     return flat
 
 
+def advantage(real: Table, guesses: dict[str, Guess]) -> dict[str, dict[str, Any]]:
+    """How much more each rival misses than LightGBM, with 95 % of confidence."""
+    found: dict[str, dict[str, Any]] = {}
+    ours = errors(real, guesses["lightgbm"])
+    for who, chosen in {"all": np.ones(len(real["it"]), bool), "IT": real["it"] == 1}.items():
+        found[who] = {
+            name: {
+                answer: margin((error - ours[answer])[chosen], real["tender"][chosen])
+                for answer, error in errors(real, guesses[name]).items()
+            }
+            for name in RIVALS
+        }
+    return found
+
+
 def main(store: str, model: str | None = None) -> None:
     with open_past(Path(store)) as db:
         prepare(db)
         learn, ask = read(db, LEARN, TUNE, TUNE), read(db, TUNE, EXAM, NOW)
-    guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
     trained = Model.learn(learn)
+    guesses = {name: rival(learn, ask) for name, rival in RIVALS.items()}
     guesses["lightgbm"] = trained.guess(ask)
-    found = compare(learn, ask, guesses)
-    ours = errors(ask, guesses["lightgbm"])
-    for who, chosen in {"all": np.ones(len(ask["it"]), bool), "IT": ask["it"] == 1}.items():
-        found[who]["advantage"] = {
-            name: {
-                answer: margin((error - ours[answer])[chosen], ask["tender"][chosen])
-                for answer, error in errors(ask, guesses[name]).items()
-            }
-            for name in RIVALS
-        }
+    found = compare(learn, ask, guesses) | {"advantage": advantage(ask, guesses)}
     RESULTS.write_text(json.dumps(found, indent=1, default=float) + "\n")
     if model:
         trained.save(Path(model))

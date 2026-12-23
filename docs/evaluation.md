@@ -83,6 +83,17 @@ The price model has its own metric: the mean absolute error of the winning disco
 - **The interval.** It comes from a bootstrap over tenders, not over awards, because the lots of a tender look like each other. Between two models that are the same it is wrong 6 % of the times, close to the 5 % expected.
 - **What is given too.** The results with all the sectors, and the exam with and without the discounts of zero that have five bids or more (D-033).
 
+**Where it is now.** With the twelve months of adjustment, from June 2024 to May 2025. The exam has not been opened, and the settings of LightGBM were chosen with these same months, so its real error can be a little higher.
+
+| | Discount, IT | Single bid, IT | Discount, all | Single bid, all |
+|---|---|---|---|---|
+| Nothing known | 12.94 | 25.71 | 12.25 | 21.73 |
+| Rule of three | 12.34 | 23.35 | 10.81 | 19.55 |
+| Linear regression | 12.30 | 22.90 | 10.61 | 19.04 |
+| **LightGBM** | **11.80** | **22.38** | **10.10** | **18.56** |
+
+There are 5,183 awards of IT and 100,320 in total. In IT the regression misses more than LightGBM by 0.38 to 0.62 points in the discount, and by 0.28 to 0.74 in the single bid, so the model wins both answers. Its range has the real discount 79 % of the times in IT and 82 % with all the sectors. The figures are in [`training/results/model.json`](../training/results/model.json).
+
 ## 7. Repetitions and noise
 
 The same agent can give two different answers to the same tender. Each tender is therefore run 3 times by each system, and systems are always compared on the same tenders. The 95 % interval of the difference comes from a bootstrap over tenders, not over requirements, because the requirements of one tender are not independent.

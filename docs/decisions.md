@@ -44,6 +44,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-034](#d-034-the-exam-of-the-price-model-is-one-whole-year-opened-once) | 2026-12-22 | 3.1 | The exam of the price model is one whole year, opened once | Active |
 | [D-035](#d-035-the-range-is-the-shortest-one-that-is-right-eight-times-in-ten) | 2026-12-23 | 3.2 | The range is the shortest one that is right eight times in ten | Active |
 | [D-036](#d-036-lightgbm-gives-the-two-answers-and-learns-from-all-the-sectors) | 2026-12-23 | 3.2 | LightGBM gives the two answers, and learns from all the sectors | Active |
+| [D-037](#d-037-the-system-reads-the-trees-of-the-price-model-by-itself) | 2026-12-23 | 3.2 | The system reads the trees of the price model by itself | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -605,7 +606,7 @@ The error of each one in IT, with the twelve months of adjustment. Less is bette
 | Mean of LightGBM and CatBoost | 11.72 | 22.12 | |
 | **LightGBM** | **11.77** | **22.35** | 40 |
 
-Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed.
+Not all of them had the same effort: XGBoost, the random forest and the neural network had two or three variants and one seed. The final program trains LightGBM once, and not three times: 11.80 and 22.38.
 
 ## D-037. The system reads the trees of the price model by itself
 

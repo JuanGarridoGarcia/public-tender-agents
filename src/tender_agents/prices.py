@@ -123,8 +123,9 @@ _TABLES = {
         FROM groups JOIN general USING (start) WHERE buyer IS NOT NULL OR cpv5 IS NOT NULL""",
     "examples": """
         WITH days AS (
+            -- Rounded: the last digit of a mean depends on the order of the lots (E-024).
             SELECT buyer, cpv5, tender, day, known_from, known_until, avg(bids) AS bids,
-                avg(discount) AS discount
+                round(avg(discount), 12) AS discount
             FROM answers WHERE buyer IS NOT NULL GROUP BY ALL
         ), asked AS (SELECT DISTINCT tender, buyer, cpv5, known_from FROM questions
         ), earlier AS (
