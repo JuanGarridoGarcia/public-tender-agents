@@ -131,8 +131,7 @@ _TABLES = {
             SELECT q.tender, q.buyer, q.cpv5, max_by({'bids': d.bids, 'discount': d.discount},
                 (d.day, d.tender)) AS last
             FROM asked q JOIN days d ON d.buyer = q.buyer AND d.cpv5 = q.cpv5
-                AND d.tender <> q.tender AND d.known_from <= q.known_from
-                AND q.known_from < d.known_until
+                AND d.known_from <= q.known_from AND q.known_from < d.known_until
             GROUP BY ALL
         ), general AS (SELECT DISTINCT start, any_discount, any_single FROM history)
         SELECT q.*, coalesce(s.discount, g.any_discount) AS sector_discount,

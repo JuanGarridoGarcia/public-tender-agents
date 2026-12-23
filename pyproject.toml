@@ -66,6 +66,9 @@ select = [
     "TID",      # tidy imports
 ]
 
+[tool.ruff.lint.isort]
+known-first-party = ["training"]  # tests/training has the same name
+
 [tool.ruff.lint.per-file-ignores]
 # assert is the point of a test, and some run git and Docker or open addresses written there.
 # The questions they ask to the database are written there too, never by a person (S608).

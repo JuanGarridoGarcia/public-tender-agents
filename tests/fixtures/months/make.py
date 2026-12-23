@@ -105,8 +105,52 @@ EXPLORATION = [
     ("202505", f"{NAME}_20250516_204640_1.atom", ["17275270"]),
     ("202508", f"{NAME}_20250807_181115_1.atom", ["17275270"]),
 ]
+# Awards that the price model has to pair well, or to leave out. They are in the folder `prices`.
+PRICES = [
+    ("202007", f"{NAME}_20200725_155546_10.atom", ["6142194"]),
+    ("202008", f"{NAME}_20200819_151720_1.atom", ["6142194"]),
+    ("202009", f"{NAME}_20200922_151650.atom", ["6352985"]),
+    ("202012", f"{NAME}_20201223_170013.atom", ["6352985"]),
+    ("202101", f"{NAME}_20210121_170015.atom", ["6352985"]),
+    ("202105", f"{NAME}_20210514_150019_1.atom", ["7542539"]),
+    ("202107", f"{NAME}_20210728_165920_1.atom", ["8027306"]),
+    ("202108", f"{NAME}_20210805_154217_1.atom", ["8027306"]),
+    ("202110", f"{NAME}_20211013_150017_2.atom", ["6142194"]),
+    ("202110", f"{NAME}_20211028_161350_1.atom", ["7542539"]),
+    ("202111", f"{NAME}_20211105_150031_1.atom", ["8619205"]),
+    ("202111", f"{NAME}_20211122_130031.atom", ["8619205"]),
+    ("202111", f"{NAME}_20211129_125248_4.atom", ["8027306"]),
+    ("202210", f"{NAME}_20221003_170016.atom", ["11284743"]),
+    ("202212", f"{NAME}_20221212_120043_1.atom", ["11284743"]),
+    ("202212", f"{NAME}_20221215_103611_1.atom", ["11284743"]),
+    ("202306", f"{NAME}_20230606_170026_4.atom", ["12870425"]),
+    ("202308", f"{NAME}_20230808_173447_2.atom", ["12870425"]),
+    ("202309", f"{NAME}_20230908_173812_3.atom", ["13327482"]),
+    ("202311", f"{NAME}_20231110_184446_7.atom", ["13689504"]),
+    ("202311", f"{NAME}_20231130_175457.atom", ["13689504"]),
+    ("202312", f"{NAME}_20231215_175327_3.atom", ["13943943"]),
+    ("202401", f"{NAME}_20240116_131206_1.atom", ["14133026"]),
+    ("202402", f"{NAME}_20240221_175003_1.atom", ["14395403"]),
+    ("202403", f"{NAME}_20240322_175657_1.atom", ["13327482"]),
+    ("202404", f"{NAME}_20240403_175306.atom", ["14395403"]),
+    ("202404", f"{NAME}_20240411_180329_4.atom", ["14133026"]),
+    ("202405", f"{NAME}_20240506_175857_2.atom", ["14860932"]),
+    ("202405", f"{NAME}_20240507_180519.atom", ["14870356"]),
+    ("202405", f"{NAME}_20240510_180752_5.atom", ["14799321"]),
+    ("202405", f"{NAME}_20240520_175712_4.atom", ["14870356"]),
+    ("202405", f"{NAME}_20240524_175613_1.atom", ["14989563"]),
+    ("202406", f"{NAME}_20240613_180120_1.atom", ["14870356"]),
+    ("202408", f"{NAME}_20240805_175908_1.atom", ["14860932"]),
+    ("202408", f"{NAME}_20240812_175448_4.atom", ["15481118"]),
+    ("202411", f"{NAME}_20241120_130434_4.atom", ["15481118"]),
+    ("202412", f"{NAME}_20241217_132123_1.atom", ["15481118"]),
+    ("202503", f"{NAME}_20250327_134315_4.atom", ["13943943"]),
+    ("202504", f"{NAME}_20250401_152235.atom", ["14395403"]),
+]
 ENTRY = re.compile(r"[ \t]*<entry>.*?</entry>\n?", re.DOTALL)
 CONTACT = re.compile(r"[ \t]*<cac:Contact>.*?</cac:Contact>\n?", re.DOTALL)
+# The number of a person. A tender won by one cannot be published here.
+PERSON = re.compile(r">\s*(\d{8}|[XYZKLM]\d{7})[A-Z]\s*<")
 GONE = re.compile(r"[ \t]*<at:deleted-entry\b.*?</at:deleted-entry>\n?", re.DOTALL)
 
 
@@ -117,7 +161,10 @@ def cut(page: str, tenders: list[str]) -> str:
     asked = [g for g in gone if any(f"/{t}" in g for t in tenders)]
     start = GONE.sub("", start) + "".join(asked or gone[:1])
     kept = [e for e in ENTRY.findall(page) if any(f"/{t}</id>" in e for t in tenders)]
-    return start + CONTACT.sub("", "".join(kept)) + "</feed>\n"
+    records = CONTACT.sub("", "".join(kept))
+    if PERSON.search(records):
+        raise ValueError(f"a person won one of these, so choose another: {tenders}")
+    return start + records + "</feed>\n"
 
 
 def main(national: Path, regions: Path) -> None:
@@ -125,7 +172,8 @@ def main(national: Path, regions: Path) -> None:
     past = [(f"past/{month}", name, tenders) for month, name, tenders in PAST]
     company = [(f"company/{month}", name, tenders) for month, name, tenders in COMPANY]
     explored = [(f"exploration/{month}", name, tenders) for month, name, tenders in EXPLORATION]
-    for folder, name, tenders in TAKEN + past + company + explored:
+    priced = [(f"prices/{month}", name, tenders) for month, name, tenders in PRICES]
+    for folder, name, tenders in TAKEN + past + company + explored + priced:
         source = regions if name.startswith(REGIONS) else national
         with zipfile.ZipFile(source / f"{Path(folder).name}.zip") as z:
             page = z.read(name).decode()

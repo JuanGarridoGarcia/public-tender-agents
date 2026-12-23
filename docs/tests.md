@@ -76,6 +76,19 @@ T1.14 to T1.18 use an imitation of OpenRouter on the same machine, `tests/client
 
 T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the fixtures](../tests/fixtures/README.md), and an imitation of the server of the platform on the same machine. `make recount MONTH=202611` does the comparison of T2.5 with a whole month. It needs the original and takes about a minute, so it is not part of CI.
 
+### Phase F3. The price model
+
+| ID | What it protects | Where |
+|---|---|---|
+| T3.1 | Nobody sees the future. The files of 24 real tenders arrive one by one, and after each one the price model knows the same, with only them, as with all the data asked about that moment. The only thing copied from later are the lots of the old tenders, and the first whole list counts (D-026) | `tests/ingest/test_prices.py` |
+| T3.2 | The answers are what happened. The values were read by hand. The discount is on the last budget before the award, an impossible one is empty but its bids count, and the tenders that cannot be paired or that the model does not learn from are out (D-033). The clock of the machine changes nothing | `tests/ingest/test_prices.py` |
+| T3.3 | What was usual before is well calculated. The figures of every kind of purchase and every buyer in every month, and the earlier contract, are the same when they are calculated apart in Python. An award that was corrected counts as it was that day | `tests/ingest/test_prices.py` |
+| T3.4 | The rivals play fair (D-032). The rule is the one written by hand. The answers and the other tenders that are asked change nothing. The regression does not depend on the order of the awards (E-022) and uses every fact it is given | `tests/training/test_rivals.py` |
+| T3.5 | The score and the margin are right. The score is the one calculated apart. More lots of the same tenders do not make a result look safer, and between two models that are the same the margin gives a false alarm about 5 % of the times | `tests/training/test_rivals.py` |
+| T3.6 | Nobody cheats by accident. The months of the exam are refused (D-034), and so is learning from awards that were not known yet (E-023). No other program of `training/` reads the data by itself | `tests/training/test_rivals.py` |
+
+T3.1 to T3.3 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none.
+
 ## History
 
 | Date | Tests | Change | Why |
@@ -98,3 +111,4 @@ T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the
 | 2026-12-22 | T2.19 to T2.21 | Written (step 2.5) | First version. The review broke 23 things on purpose. Four were not noticed at first: a contract under a framework agreement marked as the agreement, a date refused on the day it was known, the vote of the board counted as an award, and a line of code that was not needed and is gone. Three real tenders were added, for the vote and for two impossible dates. Asking all the data about a made-up company showed the filler numbers (E-020), and two more tenders were added |
 | 2026-12-22 | T2.22 | Written (step 2.6) | First version. The review broke 20 things on purpose. Five were not noticed at first: how much a small group is pulled to the general value, an earlier contract of another buyer or for another thing, and two that change nothing with these tenders. Other tenders were chosen for the first three, and 18 are noticed. Choosing them found E-021 |
 | 2026-12-23 | T2.18 | Two more groups, with ten framework agreements | The agents have to be tried with them too (D-028). Seven lists broken on purpose are noticed |
+| 2026-12-23 | T3.1 to T3.6 | Written (step 3.1) | First version. The review broke 77 things on purpose. Seventeen were not noticed at first. For fifteen of them, the tests were made stronger and six real tenders were added. One was a condition that was never needed, and it is gone. The last one is that only the budgets from before the award count: in all the data no tender has another one after it, so nothing real can try it, and it stays as a precaution. A test was added to T3.4, because a regression that ignores a fact, or learns almost nothing, was not noticed |

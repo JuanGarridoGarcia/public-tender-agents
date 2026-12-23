@@ -26,6 +26,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-020](#e-020-a-made-up-number-had-116-contracts) | 2026-12-22 | A made-up number had 116 contracts | Solved |
 | [E-021](#e-021-three-mistakes-in-the-figures-of-the-exploration) | 2026-12-22 | Three mistakes in the figures of the exploration | Solved |
 | [E-022](#e-022-the-linear-rival-depended-on-luck) | 2026-12-22 | The linear rival depended on luck | Solved |
+| [E-023](#e-023-forgetting-a-date-would-let-the-model-see-the-future) | 2026-12-23 | Forgetting a date would let the model see the future | Solved |
 
 ## E-001. Old document links are refused
 
@@ -191,3 +192,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** The mean of all the steps is kept. The three orders now give 12.30, 12.30 and 12.30, and the rival is also stronger.
 - **Two more things found in the same review.** In the tenders whose lots came later (D-026), when several lists had the same length the last one was copied. In 1,146 lots that brought codes changed later. Now the first of them is copied, and 3 are left. And in 8 awards the price of one lot was compared with the budget of the whole tender, because the lots had appeared after the publication. They are not paired any more.
 - **How it was seen.** All the data was prepared twice: with every month, and only with the months until May 2024. What the model learns from has to be the same. No bid and no discount came from the future.
+
+## E-023. Forgetting a date would let the model see the future
+
+- **What happened.** The program that reads the awards to learn from had the date of learning as an option. Without it, it gave the awards as they are known today. No result was affected, because the date was always given.
+- **What it could have caused.** In the months to learn there are 283,013 awards that were known at the end of May 2024. Without the date there are 308,426: 25,413 more that nobody knew yet, some of them awarded in 2026. The model would look better than it is, and nothing would say so.
+- **What was done.** The date is now compulsory, and the comparison refuses to start if an award was not known on the first day that is asked about. T3.6 checks both, and that no other program of `training/` reads the data in another way.
+- **How it was seen.** Attacking the code before proposing its tests, by forgetting each argument.

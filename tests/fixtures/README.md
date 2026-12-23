@@ -90,6 +90,33 @@ And these look strange but are right, so they have no mark:
 | 17275270, a project office for the government of Asturias | Its earlier contract had a single bid |
 | 16264501, repairs in the dock of Ribadesella, also of Asturias | It is not for the same thing, so it is not the earlier contract of 17275270 |
 
+`months/prices/` has awards that the price model has to pair well or to leave out, to check what it learns from together with the folders above (T3.1 to T3.3):
+
+| Tender | Why it is here |
+|---|---|
+| 6142194, the administration of SAP for a public company | Its award came with 4 bids, and a year later they were corrected to 2 |
+| 8027306, software that writes down court hearings | It has the same buyer and code. It was published between both, and nobody won it |
+| 6352985, fire protection in two Paradores | The lots came with the award. A month later their codes were changed |
+| 7542539, licences for a public company | Two lots, with 2 and 6 bids |
+| 8619205, other licences for the same company | Its earlier contract is the one above, with 4 bids on average |
+| 11284743, material for the marines | It was published without lots, and the only award is of one of them |
+| 12870425, kits to diagnose bluetongue in cattle | The price is 0.38 €, the one of a unit, and the budget is 44,160 € |
+| 13327482, dampers for trains | Two winners, each with its price |
+| 13689504, a bus for the staff of a foundation in Asturias | Its budget is zero |
+| 13943943, a laboratory to study vibrations | A later version of its award lost the number of bids |
+| 14133026, fuel for a town hall | The first lot has the price of a litre, and the second one has two winners |
+| 14395403, technical help to change the lights of a Parador | The award was withdrawn a year later |
+| 14860932, paving in Los Hinojosos | The price is zero |
+| 14870356, a summer school and sports days | The budgets of the lots were corrected while it was open |
+| 14799321 and 14989563 | The sale of the wood of a forest, and a concert agreed with only one company. The model does not learn from them |
+| 15481118, the maintenance of optical fibre in ships | A framework agreement. The model does not learn from it either (D-033) |
+
+`make.py` refuses to copy a tender that was won by a person.
+
 `months/history.json` is a summary of the 214 months from 2018 to 2026, made by `months/history.py`: how many records each one has and which share of them has each field, each strange value and each unknown code. It also has 13 ways of breaking a real month. There are only numbers, no tender can be told from them.
+
+## Awards of the price model
+
+`awards/learn.csv` and `awards/ask.csv` have 1,266 and 399 real awards, of 900 and 300 tenders drawn at random by `awards/make.py`. Each row has what the price model knows of a tender, the number of bids and the discount. The first file is from the months to learn and the second one from the months to adjust. None is from the exam (D-034). T3.4 to T3.6 use them.
 
 Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público. The Ministry does not take part in this project or endorse it.
