@@ -1,0 +1,95 @@
+{
+ "learnt": 283013,
+ "all": {
+  "awards": 100320,
+  "tenders": 73444,
+  "nothing": {
+   "discount": 12.245441780578147,
+   "single": 21.730353201630344,
+   "inside the range": 0.895286018584262
+  },
+  "rule of three": {
+   "discount": 10.80929546350041,
+   "single": 19.553288505717966,
+   "inside the range": 0.8196009425904773
+  },
+  "linear regression": {
+   "discount": 10.606835650042274,
+   "single": 19.037348296917507,
+   "inside the range": 0.7874334990069871
+  },
+  "lightgbm": {
+   "discount": 10.096342419585747,
+   "single": 18.56420261680814,
+   "inside the range": 0.8152687308986509
+  },
+  "advantage": {
+   "rule of three": {
+    "discount": [
+     0.6729505442219118,
+     0.7532842310242698
+    ],
+    "single": [
+     0.8864362078246298,
+     1.092544768978434
+    ]
+   },
+   "linear regression": {
+    "discount": [
+     0.4735560120268287,
+     0.5510537028348845
+    ],
+    "single": [
+     0.40900675168688816,
+     0.5281719239645499
+    ]
+   }
+  }
+ },
+ "IT": {
+  "awards": 5183,
+  "tenders": 4616,
+  "nothing": {
+   "discount": 12.937604682229892,
+   "single": 25.711895053751956,
+   "inside the range": 0.8886274509803922
+  },
+  "rule of three": {
+   "discount": 12.344273971845897,
+   "single": 23.352337253437813,
+   "inside the range": 0.7850980392156863
+  },
+  "linear regression": {
+   "discount": 12.299268621674884,
+   "single": 22.89875559377376,
+   "inside the range": 0.7415686274509804
+  },
+  "lightgbm": {
+   "discount": 11.798849636487416,
+   "single": 22.37921163557607,
+   "inside the range": 0.7911764705882353
+  },
+  "advantage": {
+   "rule of three": {
+    "discount": [
+     0.4058974467621391,
+     0.6899325333043034
+    ],
+    "single": [
+     0.6218976685534818,
+     1.3182152289389053
+    ]
+   },
+   "linear regression": {
+    "discount": [
+     0.3780117501010363,
+     0.6213883458265107
+    ],
+    "single": [
+     0.2831647733921417,
+     0.7363683124976419
+    ]
+   }
+  }
+ }
+}

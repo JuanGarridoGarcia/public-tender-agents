@@ -159,7 +159,8 @@ def margin(difference: Numbers, tender: npt.NDArray[Any], times: int = 1000) -> 
     return float(low), float(high)
 
 
-def compare(learn: Table, ask: Table) -> dict[str, Any]:
+def compare(learn: Table, ask: Table, made: dict[str, Guess] | None = None) -> dict[str, Any]:
+    """The error of each guess. Without any, the ones of the two rivals."""
     if learn["day"].max() >= ask["known_from"].min():
         raise ValueError("it would learn from awards that were not known on the first day asked")
     nothing = Guess(
@@ -169,7 +170,8 @@ def compare(learn: Table, ask: Table) -> dict[str, Any]:
             for q in (0.1, 0.5, 0.9)
         ),
     )
-    guesses = {"nothing": nothing} | {name: rival(learn, ask) for name, rival in RIVALS.items()}
+    made = made or {name: rival(learn, ask) for name, rival in RIVALS.items()}
+    guesses = {"nothing": nothing} | made
     found: dict[str, Any] = {"learnt": len(learn["single"])}
     for who, chosen in {"all": np.ones(len(ask["it"]), bool), "IT": ask["it"] == 1}.items():
         some = {name: column[chosen] for name, column in ask.items()}
