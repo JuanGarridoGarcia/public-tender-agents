@@ -100,6 +100,9 @@ T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the
 | T3.18 | Each group of facts gets its fair part: the mean of what the answer moves when it enters, in the 720 orders. A group that is the same in all the tenders gets zero | `tests/training/test_explain.py` |
 | T3.19 | Each fact of the model is in one group of the explanation, and only in one | `tests/training/test_explain.py` |
 | T3.20 | Each kind of IT tender is well counted for the card of the model: the awards are counted again one by one, also the ones at the limit of a group. The ones without a discount count only for the bids, other sectors do not count, and small groups are left out | `tests/training/test_groups.py` |
+| T3.21 | The exam of the price model is opened only once (D-043). The second time it is refused before reading anything and the results stay as they were, and a rehearsal never writes them | `tests/training/test_exam.py` |
+| T3.22 | The exam is clean: with real records read by hand, it learns only from what was known on the first day, asks only about its twelve months, and keeps the model before knowing its marks | `tests/training/test_exam.py` |
+| T3.23 | The model stays only if it beats both rivals in IT with the whole interval, and a tie is not enough (D-032). The doubtful zeros are left out only of the discount | `tests/training/test_exam.py` |
 
 T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none. T3.7 to T3.15 and T3.17 to T3.19 train small models, because the real ones need hundreds of thousands of awards. T3.20 draws its forecasts at random, because it only checks how they are counted.
 
@@ -134,3 +137,5 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.17 to T3.19 | Written (step 3.3) | First version. The review broke the explanations in 20 ways, and two were not noticed: a file with fewer tenders to compare with, both when it is written and when it is read. Now T3.17 looks at them |
 | 2026-12-23 | T1.10 | The longest time of a job goes from 5 to 10 minutes | A slow machine of GitHub needed more than 5 (D-042, E-027) |
 | 2026-12-23 | T3.20 | Written (step 3.3) | First version. The review broke the count in 18 ways. One was not noticed: a group whose awards are enough only if the ones without a discount are counted too. Now it is tried with ten different minimums |
+| 2026-12-23 | T3.16 | It also reads the results of the exam, and the card has the figures of the exam | The exam was opened (D-043) |
+| 2026-12-23 | T3.21 to T3.23 | Written (step 3.4) | First version. The review broke the program of the exam in 22 ways, and four were not noticed: asking about later months, awards that were known late left out, the verdict taken from all the sectors, and a wrong count of the published tenders. Now T3.22 looks at them |
