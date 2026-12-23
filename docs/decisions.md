@@ -54,6 +54,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-044](#d-044-the-price-model-is-kept-in-s3-and-its-fingerprint-in-the-repository) | 2026-12-23 | 3.4 | The price model is kept in S3, and its fingerprint in the repository | Active |
 | [D-045](#d-045-the-settings-are-searched-again-with-the-title-and-the-exam-is-repeated) | 2026-12-23 | 3.4 | The settings are searched again with the title, and the exam is repeated | Active |
 | [D-046](#d-046-the-model-that-is-used-learns-until-today-and-the-one-of-the-exam-is-kept) | 2026-12-23 | 3.4 | The model that is used learns until today, and the one of the exam is kept | Active |
+| [D-047](#d-047-what-the-model-says-of-future-tenders-is-kept-once-a-month) | 2026-12-23 | 3.4 | What the model says of future tenders is kept once a month | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -767,3 +768,15 @@ The new model takes 143 MB and not 184. It would fit in the image, but its large
 - **What is lost.** Version 3 has no marks of its own until future tenders are awarded. Its record says it, and it is never given the marks of version 2.
 - **How.** `training/latest.py` trains it and measures nothing, because its months include the ones of the exam. It refuses to learn if the store lacks a month or ends before the day it is asked for: without August 2026, for example, it learnt from 7,314 fewer awards and said nothing.
 - **When the settings are searched again.** When a fact is added to the model, or once a year when it learns again. That search uses a new year of adjustment and another year for the exam. Version 3 does not have a search of its own: the exam judged the recipe, and with other settings its marks would say nothing of this model.
+
+## D-047. What the model says of future tenders is kept once a month
+
+2026-12-23 · Step 3.4 · Active
+
+- **Decision.** When the file of a month comes out, `training/future.py` asks version 3 and its two rivals about the IT tenders published that month that nobody has won, and keeps the answers in `training/future/`. They are never changed. They will be compared with the awards when these arrive.
+- **Alternatives.** Once a week. Only one large batch now.
+- **Why once a month.** Of 5,183 IT awards, 1.8 % were known five days after the end of the month in which the tender was published, and less than 0.1 % one or two weeks after it was published. Once a week means four times more runs that can fail, and depends on the file of the latest changes, which was eight days late on 22 December. One batch has too few tenders to confirm anything.
+- **Why the rivals too.** To know if the model beats them without anybody having to believe that they were calculated in the same way.
+- **What is lost.** The few that are decided so soon have a single bid more often: 54 %, and 43 % in general. They are counted in each file.
+- **When it is read.** An award that was already known when the answers were kept does not count, even if the file of the month did not have it yet.
+- **Why in the repository.** They are results, 47 kB a month, without names. The date of the commit shows that they were written before the awards.

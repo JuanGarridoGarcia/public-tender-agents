@@ -14,12 +14,12 @@ import sys
 from datetime import UTC, date, datetime, time, timedelta
 from pathlib import Path
 
-from tender_agents.past import open_past
+from tender_agents.past import Database, open_past
 from tender_agents.prices import prepare
 from tender_agents.release import RECORD
 from training.model import Model
 from training.release import write
-from training.rivals import AFTER, LEARN, newest, read
+from training.rivals import AFTER, LEARN, Table, newest, read
 
 LATEST = RECORD.with_name("price_model_latest.json")
 HISTORY = 2018  # the first year of the store
@@ -34,19 +34,30 @@ def _months(until: datetime) -> list[str]:
     return [f"{HISTORY + i // 12}{i % 12 + 1:02}" for i in range(count)]
 
 
+def complete(store: Path, db: Database, day: datetime) -> datetime:
+    """Prepares the store, if it has everything until a day, and says until when it goes."""
+    here = {folder.name for folder in store.iterdir()}
+    if missing := [month for month in _months(day) if month not in here]:
+        raise ValueError(f"the store does not have {', '.join(missing)}")
+    prepare(db)
+    last = newest(db)
+    if last < day - LATE:
+        raise ValueError(f"the store ends on {last:%Y-%m-%d}, before {day:%Y-%m-%d}")
+    return last
+
+
+def known(db: Database, day: datetime) -> Table:
+    """All the awards known on a day, also the ones of the months of the exam."""
+    return read(db, LEARN, day, day, last=day)
+
+
 def main(store: str, model: str, version: str, until: str) -> None:
     day = datetime.combine(date.fromisoformat(until), time(), UTC)
     if day < AFTER:
         raise ValueError(f"{until} is before the end of the exam: use training/exam.py")
-    here = {folder.name for folder in Path(store).iterdir()}
-    if missing := [month for month in _months(day) if month not in here]:
-        raise ValueError(f"the store does not have {', '.join(missing)}")
     with open_past(Path(store)) as db:
-        prepare(db)
-        last = newest(db)
-        if last < day - LATE:
-            raise ValueError(f"the store ends on {last:%Y-%m-%d}, so it cannot learn until {until}")
-        learn = read(db, LEARN, day, day, last=day)
+        complete(Path(store), db, day)
+        learn = known(db, day)
     Model.learn(learn, day).save(Path(model))
     write(LATEST, Path(model), int(version), day.date(), len(learn["single"]), marks=None)
 
