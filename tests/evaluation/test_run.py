@@ -145,14 +145,14 @@ def _notes(question: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def _answer_notes(openrouter: Imitation) -> None:
+def _answer_notes(openrouter: Imitation, report: str = GOOD[TEXT]) -> None:
     """Each group gets its own notes, and the last call gets the whole report."""
     real = openrouter.answer
 
     def answer(question: dict[str, Any]) -> dict[str, Any]:
         found = real(question)
         alone = _marks(question["messages"][1]["content"])
-        content = json.dumps(_notes(question), ensure_ascii=False) if alone else GOOD[TEXT]
+        content = json.dumps(_notes(question), ensure_ascii=False) if alone else report
         found["choices"][0]["message"]["content"] = content
         return found
 
@@ -547,6 +547,32 @@ def test_the_tenders_of_the_exam_are_refused(
             launch("whole", "--spend", tenders=(tender,))
     assert "invalid choice" in capsys.readouterr().err
     assert openrouter.questions == []
+
+
+# T4.29
+@pytest.mark.parametrize("way", WAYS)
+def test_the_page_of_each_sentence_is_checked_in_every_way(
+    way: str, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    # The sentence is only on the first page of the technical document, which has three.
+    place = VALUE["where"][0] | {"document": "technical"}
+    lost = PRICE["where"][0] | {"quote": "una frase que nadie ha escrito"}
+    said = KEY | {
+        "requirements": [VALUE | {"where": [place | {"page": 3}]}, SENT],
+        "price": [PRICE | {"where": [lost]}],
+        "absent": ABSENT,
+    }
+    answer = {TEXT: json.dumps(said, ensure_ascii=False)}
+    if way == "groups":
+        _answer_notes(openrouter, answer[TEXT])
+    else:
+        opens = [_asks(_open("technical", 1, 3))] if way == "searching" else []
+        openrouter.plan = [*opens, answer]
+    launch(way, "--spend")
+    good = VALUE | {"where": [place]}
+    assert _done(desk, way)["report"] == said | {"requirements": [good, SENT]}
+    [step] = [one for one in _steps(desk, way)["steps"] if one["step"] == "check the pages"]
+    assert step["moved"] == [{"document": "technical", "from": 3, "to": 1}]
 
 
 # T4.22
