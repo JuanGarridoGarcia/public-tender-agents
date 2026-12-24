@@ -29,6 +29,7 @@ If the team does not beat the single agent, the single agent is kept and the res
 | [Problem](docs/problem.md) | Who uses it, what they receive and what it does not do |
 | [Data audit](docs/data_audit.md) | What the public data contains and which defects it has |
 | [Evaluation](docs/evaluation.md) | How it will be judged, written before any agent exists |
+| [Labelling guide](docs/labelling_guide.md) | How the correct answers are written and marked |
 | [Technical document](docs/technical.md) | How it is built, and where each thing is |
 | [Card of the price model](docs/model_card.md) | What it is for, how much it misses and when not to use it |
 | [Decisions](docs/decisions.md) | What was chosen, what was discarded and why |

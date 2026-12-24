@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-Version 1, 22 December 2026. Written before any agent or model exists, so that the results cannot shape the rules.
+Version 1, 22 December 2026. Written before any agent or model exists, so that the results cannot shape the rules. On 24 December 2026, still before any agent, the [labelling guide](labelling_guide.md) fixed how the requirements are counted and marked (D-048 to D-050).
 
 Data source: "Origen de los datos: Ministerio de Hacienda". The Ministry does not endorse this project.
 
@@ -47,7 +47,7 @@ Who writes them, and the limits on cost, are in D-010. In short:
 
 **Known limits.** Something that all three readers miss is not in the key, so recall can look better than it is. This affects every system in the same way, and point 5 measures it. With only 3 tenders, that measure is rough. When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
 
-A written guide will say what counts as one requirement and when two answers are the same. It is part of step 4.1, before the first key.
+The [labelling guide](labelling_guide.md) says what counts as one requirement, which ones go in and how each one is marked. It was written before the first key.
 
 ## 5. Metrics
 
@@ -55,7 +55,7 @@ Chosen in D-011.
 
 | Metric | Question | Role |
 |---|---|---|
-| **Recall of requirements** | Of the requirements in the key, how many were found? | **Decides** |
+| **Recall of requirements** | Of the requirements in the key, how many were found, and with the right data? (D-049) | **Decides** |
 | Precision | Of the requirements given, how many are true? | Minimum 85 % |
 | Correct citations | Does the cited page say it? | Minimum 95 % |
 | Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |

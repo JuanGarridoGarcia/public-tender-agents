@@ -55,6 +55,9 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-045](#d-045-the-settings-are-searched-again-with-the-title-and-the-exam-is-repeated) | 2026-12-23 | 3.4 | The settings are searched again with the title, and the exam is repeated | Active |
 | [D-046](#d-046-the-model-that-is-used-learns-until-today-and-the-one-of-the-exam-is-kept) | 2026-12-23 | 3.4 | The model that is used learns until today, and the one of the exam is kept | Active |
 | [D-047](#d-047-what-the-model-says-of-future-tenders-is-kept-once-a-month) | 2026-12-23 | 3.4 | What the model says of future tenders is kept once a month | Active |
+| [D-048](#d-048-one-requirement-is-one-thing-that-the-company-has-to-prove) | 2026-12-24 | 4.1 | One requirement is one thing that the company has to prove | Active |
+| [D-049](#d-049-half-the-mark-for-seeing-a-requirement-and-half-for-its-data) | 2026-12-24 | 4.1 | Half the mark for seeing a requirement, and half for its data | Active |
+| [D-050](#d-050-only-what-is-asked-of-the-company-is-marked) | 2026-12-24 | 4.1 | Only what is asked of the company is marked | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -789,3 +792,33 @@ When it ends was fixed on 24 December 2026, before any answer was known:
 - **One look before, on 1 June 2027**, with about 1,800. It is published, but it decides nothing and nothing is changed after it.
 - **Why not earlier.** With the advantage of the exam, about 2,000 awards are needed to see it in the discount and about 4,700 in the single bid. Stopping when the figures look good, or with the awards that arrive first, would favour the model or the tenders that are decided quickly.
 - **How it is judged.** As D-032 says: in IT, each answer apart, against both rivals, with the whole 95 % interval on its side. The range is compared with its eight times in ten.
+
+## D-048. One requirement is one thing that the company has to prove
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** The answer keys have one line for each thing that the company has to prove and could fail on its own. Its figures and conditions go inside the line. A profile of the team is one line, with its degree, its years and its number of people.
+- **Alternatives.** One line for each section, such as "the team". One line for each datum.
+- **Why.** In the tender of Red.es (038/26-IA) the three ways give 9, 5 and 19 lines. By sections, an agent can forget a profile and nobody notices. By data, the team takes 15 of the 19 lines, so forgetting the turnover costs only 5 points although it leaves the company out just the same. With one line for each thing to prove, both mistakes cost the same, and each line is what the report has to answer: it is met or it is not.
+- **How.** The rules and the doubtful cases are in the [labelling guide](labelling_guide.md).
+
+## D-049. Half the mark for seeing a requirement, and half for its data
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** All the lines are worth the same. Half of the mark is for seeing the requirement. The other half is given in proportion to how many of its data are right. Recall (D-011) is calculated with these marks. The idea is Juan's.
+- **Alternatives.** A wrong datum is a complete failure. A wrong datum is a success, with the data marked apart. The second half depends on how far the figure is from the right one.
+- **Why.** Not seeing a requirement and copying it wrong are different mistakes and are fixed in different ways. The distance does not count because a copied figure is right or wrong: with 90,560 € instead of 135,840 € the error is 33 % and the line would get 0.83, but the company would bid and be left out. A degree does not have a distance either.
+- **What stops an agent that copies everything wrong.** It would get 50 %. A line with a wrong datum counts as not true, and at least 85 % of the lines have to be true (D-011).
+- **The annex.** Each mistake is listed with what the document says, what the agent said, the page and the distance.
+
+## D-050. Only what is asked of the company is marked
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** The main list has what is asked of the company and has to be true before signing. What is asked of the product is not marked: the report says on which pages it is, for a technician to check it.
+- **Alternatives.** Company and product in one mark. Company and product with two marks.
+- **Why.** It decides whether the company can bid, and the system knows the past contracts of a company but not its products. In the tender of Badajoz (21025398) there are 6 things for the company and about 40 for the product: in one mark, an agent could miss the turnover and get 98 %. Two marks mean many more lines to review and more spending.
+- **What is lost.** The system does not check whether the product meets the minimums, and the report has to say so.
+- **Left out too.** What every tender asks for and what is done after signing. Finding them does not show that the agent has read well.
+- **It can grow.** The second mark can be added later without changing the first one.
