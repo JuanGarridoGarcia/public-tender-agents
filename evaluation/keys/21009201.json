@@ -218,7 +218,8 @@
    "data": {
     "points": "80 of 100, and this part is 40 % of the total",
     "formula": "55 * (budget - bid) / (budget - lowest) + 25",
-    "abnormal": "with five bids or more, more than 4 points over the reference discount; with fewer than five, more than 4 over the average discount"
+    "abnormal": "with five bids or more, more than 4 points over the reference discount; with fewer than five, more than 4 over the average discount",
+    "minimum": "50 of 100 in the technical mark"
    },
    "where": [
     {
@@ -245,6 +246,11 @@
      "document": "administrative",
      "page": 11,
      "quote": "mayor o Igual que cinco (5): BO > BR+4 b) Para un número n de ofertas económicas \"contemplables\" menor que cinco (5): BO > BM+4"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Ofertas con calidad técnica inaceptable: aquellas cuya valoración técnica (VT) sea inferior a 50 puntos sobre 100"
     }
    ]
   }

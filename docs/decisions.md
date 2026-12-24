@@ -62,6 +62,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-052](#d-052-a-free-program-reads-the-pages-that-come-out-empty-and-they-carry-a-mark) | 2026-12-24 | 4.1 | A free program reads the pages that come out empty, and they carry a mark | Active |
 | [D-053](#d-053-the-paid-readers-are-tried-first-with-three-development-tenders) | 2026-12-24 | 4.1 | The paid readers are tried first with three development tenders | Active |
 | [D-054](#d-054-the-keys-of-the-exam-stay-out-of-the-repository-until-the-exam) | 2026-12-24 | 4.1 | The keys of the exam stay out of the repository until the exam | Active |
+| [D-055](#d-055-the-minimum-score-to-continue-is-marked-with-the-price) | 2026-12-24 | 4.1 | The minimum score to continue is marked with the price | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -890,3 +891,14 @@ What came out, after checking every doubt in the documents:
 - **What the fingerprint proves.** It changes if a single letter of a key changes. Once the keys are published, anyone can check that they are the ones of that date, with `sha256sum *.json | cut -c1-64`, and the history of the file shows how many times each one was corrected.
 - **When a key is corrected.** The first version is written by Claude. The other readers and Juan can still change it (D-010). Each correction updates the fingerprint in a pull request that says why, without giving the answer away.
 - **Limit.** Nothing stops someone with access to the files of the project from opening the keys. The rule is that whoever builds the agents does not.
+
+## D-055. The minimum score to continue is marked with the price
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** When a tender leaves out the bids whose technical part does not reach a minimum, that minimum is a fourth datum of the price line. It is only there if the document sets one.
+- **Alternatives.** A sixth kind of risk. Not marking it.
+- **Why.** The minimum can leave a company out even with the best price, and whoever decides if it is worth bidding has to know. The guide did not have it, and it appeared in 8 of the 20 test tenders and in 2 of the 20 development ones. The risks are about what costs money after winning (D-051), and this happens before. As a datum it is checked with one figure.
+- **What it costs.** It is a rule of the award and not of the price, so the price line now says a little more than its name.
+- **When.** Before the paid readers get the guide, because changing it later means paying again.
+- **What changed.** The keys of 20845616 and 21009201, the keys of the test tenders that have a minimum, and their fingerprints. The main metric, the recall of requirements, does not change (D-011).
