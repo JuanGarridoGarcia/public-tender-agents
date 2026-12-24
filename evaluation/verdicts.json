@@ -5884,5 +5884,317 @@
   "line": "",
   "why": "It is the same datum, in another box.",
   "by": "a person"
+ },
+ "aa317fcbf7aaeb1e": {
+  "tender": "20867219",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Statement on belonging to a business group, with the list of group companies that bid",
+   "data": {
+    "envelope": "Único"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Pertenece al grupo empresarial ___________________________________________ y de las empresas que componen dicho grupo (se adjunta relación)"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It is a part of the declaration of annex IIIA, which the key already has.",
+  "by": "a person"
+ },
+ "893981e2d09f333c": {
+  "tender": "20876891",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Copy of the registration of the equality plan in the labour register",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "same",
+  "line": "Declaration about workers with a disability and the equality plan, annex Aj, with the registration of the plan",
+  "why": "It is the registration that goes with annex Aj.",
+  "by": "a person"
+ },
+ "a4668cb388284dc9": {
+  "tender": "20876891",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Copy of the inscription of the equality plan in the corresponding labour register",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "same",
+  "line": "Declaration about workers with a disability and the equality plan, annex Aj, with the registration of the plan",
+  "why": "It is the registration that goes with annex Aj.",
+  "by": "a person"
+ },
+ "96bea8a88366a334": {
+  "tender": "20876933",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "termination",
+   "what": "Failure to restore or increase the final guarantee after penalties is a cause of resolution",
+   "data": {
+    "figure": "QUINCE (15) DÍAS NATURALES",
+    "name": "reposición de la garantía"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En el plazo de QUINCE (15) DÍAS NATURALES, contado desde la fecha en que se hagan efectivas, en su caso, las penalidades o indemnizaciones, el adjudicatario deberá reponer o ampliar la garantía constituida"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Igualmente, se considerará causa de resolución el incumplimiento de lo señalado en la cláusula 18.4 del presente pliego respecto a la obligación de reponer o ampliar la garantía constituida."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It is the law (article 109.2): the guarantee is restored in 15 days, or the contract can be ended.",
+  "by": "a person"
+ },
+ "35ba6cbc22458d9b": {
+  "tender": "20906039",
+  "list": "documents",
+  "question": "datum",
+  "datum": "envelope",
+  "said": {
+   "kind": "document",
+   "what": "Economic proposal (Annex II) with acceptance of the award criteria",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "DOCUMENTACIÓN ADMINISTRATIVA, PROPOSICIÓN ECONÓMICA Y DOCUMENTACIÓN CUANTIFICABLE DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la apertura del Sobre «A», que contienen la documentación administrativa, la proposición económica y documentación cuantificable de forma automática."
+    }
+   ]
+  },
+  "key": {
+   "what": "Price and the two commitments, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO II: OFERTA ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se compromete a cumplir con los siguientes criterios de adjudicación"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It is the only envelope of this tender, and the document calls it A.",
+  "by": "a person"
+ },
+ "ddcc95d0a996e1ac": {
+  "tender": "20867499",
+  "list": "price",
+  "question": "datum",
+  "datum": "abnormal",
+  "said": {
+   "kind": "price",
+   "lot": "2",
+   "what": "Price is the only award criterion, scored with the minimise function",
+   "data": {
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas. Si, por el contrario, han concurrido menos de cuatro licitadores, resultarán de aplicación las previsiones del artículo 85 apartados 1 a 3 del Reglamento 1098/2001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio (se puede utilizar si sólo se utilizan criterios automáticos)"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas."
+    }
+   ]
+  },
+  "key": {
+   "what": "Price",
+   "data": {
+    "points": "100, it is the only criterion",
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "with four bids or more, more than 20 points below the average; with fewer, article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la cual deberá ser como mínimo de 40 puntos sobre 100"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "artículo 85 apartados 1 a 3 del Reglamento 1098/2001"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "The case with four bids or more is the same, and the one with fewer is the regulation.",
+  "by": "a person"
+ },
+ "2a462755073763d0": {
+  "tender": "21009201",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Technical offer structured as clause 14: technical memorandum, project management plan, maintenance plan, assigned human and technical resources, transition and return plan, optional improvements",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El licitador presentará una propuesta técnica de los trabajos a realizar de conformidad con la cláusula 14, apartado “ESTRUCTURA DE LA OFERTA TÉCNICA”, del Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "El documento de oferta técnica no podrá exceder de 180 páginas con una tipografía Arial 10 y espaciado sencillo (sin incluir la portada y el índice)."
+    }
+   ]
+  },
+  "key": {
+   "what": "Technical offer, 180 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "El documento de oferta técnica no podrá exceder de 180 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE Nº 2: Documentación técnica"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "same",
+  "line": "Technical offer, 180 pages at most",
+  "why": "It is the whole technical offer, with its limit of 180 pages.",
+  "where": {
+   "document": "technical",
+   "page": 34,
+   "quote": "se estructurará necesariamente según el esquema definido en esta cláusula e incluirá los siguientes apartados:"
+  },
+  "by": "a person"
  }
 }
