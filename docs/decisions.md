@@ -75,6 +75,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
 | [D-066](#d-066-the-tests-are-shared-among-the-cores) | 2026-12-24 | 4.3 | The tests are shared among the cores | Active |
 | [D-067](#d-067-a-program-checks-the-page-of-each-sentence) | 2026-12-24 | 4.3 | A program checks the page of each sentence | Active |
+| [D-068](#d-068-the-second-look-does-not-see-the-first-report) | 2026-12-24 | 4.3 | The second look does not see the first report | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1062,3 +1063,13 @@ What came out, after checking every doubt in the documents:
 - **Why.** 75 of the 121 wrong citations of the second version had the right sentence with the number of another page (E-043). Finding a sentence is exact and free for a program. Whoever reads the report finds the sentence where it says.
 - **What it never does.** It does not touch a sentence that is on no page, on several ones or in the other document. The first one was made up, and it has to be seen. In the others, choosing would be a guess.
 - **What was measured.** 747 sentences of the 20 development keys were given a wrong page on purpose, with the real documents. 643 went back to theirs, 104 stayed as they were because they are on several pages, and none went to a wrong one.
+
+## D-068. The second look does not see the first report
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** To find more contradictions, the agent reads the whole tender again with only that task. This second call gets the documents and its own instructions, and nothing of what the first one said. A program joins the two lists and takes out what is repeated.
+- **Alternatives.** Going on with the same conversation. It would not repeat what it already found, and it could be a bit cheaper. But a reader that sees its own notes tends to accept them, and it would still have the instructions of the other four lists. This was reasoned, not measured.
+- **Why.** The first look saw a third of the 22 serious contradictions, and they were almost half of what it lost in the risks. It looks for them while it fills in four other lists.
+- **What it cannot do.** It only adds contradictions, so the requirements, the documents and the price stay as they were. If it fails, the first report is still good.
+- **Why it could be measured cheaply.** The question of the first look did not change, so its 60 answers were used again without paying (T4.30).

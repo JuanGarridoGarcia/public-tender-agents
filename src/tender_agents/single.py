@@ -1,7 +1,8 @@
 """One agent reads the tender alone. The team of phase F5 has to beat it with the same budget.
 
 There are three ways of giving it the documents (L-09): the whole tender in one call, looking for
-pages with tools, or a few pages at a time and then joining the notes.
+pages with tools, or a few pages at a time and then joining the notes. The first one can have a
+second look, only for contradictions (D-068).
 """
 
 import json
@@ -17,6 +18,7 @@ from tender_agents.report import (
     Report,
     ReportError,
     all_pages,
+    read_contradictions,
     read_object,
     read_report,
     shown,
@@ -182,10 +184,40 @@ def read_in_groups(trace: Trace, documents: Documents) -> Report:
     return _whole(trace, "report", messages, trace.ask("report", messages), read_report)
 
 
+def read_twice(trace: Trace, documents: Documents) -> Report:
+    """The whole tender in one call, and then again only to find where it contradicts itself."""
+    report = read_whole(trace, documents)
+    messages = _asked(prompt("contradictions"), shown(documents, all_pages(documents)))
+    name = "contradictions"
+    try:
+        found = _whole(trace, name, messages, trace.ask(name, messages), read_contradictions)
+    except ReportError as error:  # the first report is still good
+        trace.note("lost look", lost=name, why=str(error))
+        return report
+    risks = report.lists["risks"]
+    before = len(risks)
+    for line in found.lists["risks"]:
+        if not any(_is_same(line, known) for known in risks):
+            risks.append(line)
+    trace.note("join", found=len(found.lists["risks"]), new=len(risks) - before)
+    report.refused += found.refused
+    return report
+
+
+def _is_same(some: dict[str, Any], other: dict[str, Any]) -> bool:
+    """Whether two contradictions are the same: the same values, in any order, and a common page."""
+    values, pages = [], []
+    for line in (some, other):
+        values.append(sorted(pieces(value) for value in line["data"].values()))
+        pages.append({(place["document"], place["page"]) for place in line["where"]})
+    return some["kind"] == other["kind"] and values[0] == values[1] and bool(pages[0] & pages[1])
+
+
 WAYS: dict[str, Callable[[Trace, Documents], Report]] = {
     "whole": read_whole,
     "searching": read_searching,
     "groups": read_in_groups,
+    "twice": read_twice,
 }
 
 
