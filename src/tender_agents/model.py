@@ -138,6 +138,7 @@ class Model:
         }
         # On a machine whose network adds the key, any text works here.
         key = os.environ.get("OPENROUTER_API_KEY", "added-by-the-network")
+        start = time.monotonic()
         try:
             response = httpx.post(
                 self.settings.address,
@@ -160,7 +161,7 @@ class Model:
             status = _number(problem.get("code"), 500)
         charged = _cost(answer)
         if status == 200 and answer.get("choices"):
-            self._settle(number, most, route, answer, charged)
+            self._settle(number, most, route, answer, charged, time.monotonic() - start)
             return answer
 
         reason = f"{status} {str(problem or 'no answer')[:300]}".replace(key, "***")
@@ -176,7 +177,13 @@ class Model:
         raise ModelError(reason)
 
     def _settle(
-        self, number: str, most: float, route: Route, answer: dict[str, Any], charged: float | None
+        self,
+        number: str,
+        most: float,
+        route: Route,
+        answer: dict[str, Any],
+        charged: float | None,
+        seconds: float,
     ) -> None:
         if charged is None:
             self.budget.settle(number, most, failure="no cost")
@@ -188,6 +195,7 @@ class Model:
             "prompt_tokens": read.prompt_tokens,
             "cached_tokens": read.cached_tokens,
             "output_tokens": read.output_tokens,
+            "seconds": round(seconds, 1),
         }
         self.budget.settle(number, charged, **details)
         log.info("%s: %.6f $ %s", self.budget.report, charged, details)

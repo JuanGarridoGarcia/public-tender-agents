@@ -1,0 +1,143 @@
+"""Runs the single agent over the development tenders. THIS SPENDS MONEY.
+
+Usage: python -m evaluation.run PDF_FOLDER --work FOLDER --limit DOLLARS [--ways whole ...]
+       [--tenders 20846195 ...] [--times 3] [--workers 4] [--spend]
+
+Without `--spend` it only shows the most that it could cost. Each run leaves two files in
+WORK/runs/<way>: its report, which `evaluation.score` marks, and its steps, in `traces/`.
+Nothing is paid twice: a run that is done is not repeated, and one that was cut goes on.
+"""
+
+import argparse
+import json
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, replace
+from pathlib import Path
+from threading import Event
+from typing import Any
+
+from evaluation.keys import KEYS, pages_of
+from tender_agents.budget import Budget, LimitReachedError, RoundLimitError
+from tender_agents.model import Model, ModelError
+from tender_agents.recordings import Recordings
+from tender_agents.report import Documents, Report, ReportError
+from tender_agents.settings import Settings, read_settings
+from tender_agents.single import WAYS
+from tender_agents.trace import Trace
+
+REPOSITORY = Path(__file__).resolve().parents[1]
+MOST_FAILURES = 3  # more than these, and the fault is not of one tender
+
+
+@dataclass(frozen=True)
+class Job:
+    way: str
+    tender: str
+    time: int
+
+    @property
+    def name(self) -> str:
+        return f"{self.tender}.{self.time}"
+
+
+def new_model(settings: Settings, job: Job, work: Path, limit: float) -> Model:
+    name = f"{job.way}, {job.name}"
+    budget = Budget(
+        work / "ledger.jsonl", name, settings.report_limit, settings.report_calls, limit
+    )
+    answers = Recordings(work / "answers" / job.way / job.tender)
+    return Model(settings, budget, answers, repetition=job.time)
+
+
+def run(job: Job, documents: Documents, model: Model, folder: Path) -> str:
+    """One run, with its two files. A report that fails is an empty one, and says why."""
+    trace, problem = Trace(model), ""
+    try:
+        report = WAYS[job.way](trace, documents)
+    except RoundLimitError:
+        raise
+    except (ReportError, LimitReachedError) as error:
+        report, problem = Report(), f"{type(error).__name__}: {error}"
+    pages = {name: len(texts) for name, texts in documents.items()}
+    steps = {
+        "problem": problem,
+        "refused": report.refused,
+        "pages": pages,
+        "pages read": trace.pages(),
+        "steps": trace.steps,
+    }
+    done: dict[str, Any] = {
+        "report": report.content(),
+        "cost": model.budget.spent(),
+        "seconds": model.budget.seconds(),
+        "problem": problem,
+    }
+    _write(folder / "traces" / f"{job.name}.json", steps)
+    _write(folder / f"{job.name}.json", done)  # the last one: with it, the run is done
+    return problem
+
+
+def _write(path: Path, content: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    half = path.with_suffix(".half")
+    half.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    half.replace(path)
+
+
+def main(arguments: list[str]) -> int:
+    known = sorted(path.stem for path in KEYS.glob("*.json"))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("documents", type=Path)
+    parser.add_argument("--work", type=Path, required=True)
+    parser.add_argument("--limit", type=float, required=True, help="dollars, for all the runs")
+    parser.add_argument("--ways", nargs="+", choices=WAYS, default=list(WAYS))
+    parser.add_argument("--tenders", nargs="+", choices=known, default=known)
+    parser.add_argument("--times", type=int, default=3)
+    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--spend", action="store_true")
+    parser.add_argument("--address", help="another address, to rehearse with an imitation")
+    options = parser.parse_args(arguments)
+    if options.work.resolve().is_relative_to(REPOSITORY):
+        parser.error("--work has to be out of the repository: it will have texts of the tenders")
+    settings = read_settings()
+    if options.address:
+        settings = replace(settings, address=options.address)
+    jobs = [
+        Job(way, tender, time)
+        for time in range(1, options.times + 1)
+        for tender in options.tenders
+        for way in options.ways
+    ]
+    runs = options.work / "runs"
+    left = [job for job in jobs if not (runs / job.way / f"{job.name}.json").exists()]
+    most = min(len(left) * settings.report_limit, options.limit)
+    print(f"{len(jobs)} runs, {len(left)} left, {most:.2f} $ at most")
+    if not options.spend or not left:
+        return 0
+    documents = {one: pages_of(options.documents / one) for one in {job.tender for job in left}}
+    stop, failures = Event(), []
+
+    def attend(job: Job) -> None:
+        if stop.is_set():
+            return
+        model = new_model(settings, job, options.work, options.limit)
+        try:
+            problem = run(job, documents[job.tender], model, runs / job.way)
+        except (RoundLimitError, ModelError) as error:
+            stop.set()
+            problem = f"stopped: {error}"
+        if problem:
+            failures.append(problem)
+            if len(failures) > MOST_FAILURES:
+                stop.set()
+        print(f"{job.way} {job.name}: {model.budget.spent():.4f} $ {problem}", flush=True)
+
+    with ThreadPoolExecutor(options.workers) as pool:
+        list(pool.map(attend, left))
+    print(f"{Budget(options.work / 'ledger.jsonl', '', 0, 0, 0).round_spent():.4f} $ in total")
+    return 1 if stop.is_set() else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

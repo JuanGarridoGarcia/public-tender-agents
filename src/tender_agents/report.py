@@ -28,16 +28,21 @@ class Report:
         return {**self.lists, "absent": self.absent}
 
 
-def shown(documents: Documents) -> str:
-    """Every page of the documents, each one with its mark."""
+def shown(documents: Documents, places: dict[str, list[int]]) -> str:
+    """The text of some pages, each one with its mark."""
     return "\n\n".join(
-        f"[{name} document, page {number}]\n{text}"
-        for name, pages in documents.items()
-        for number, text in enumerate(pages, 1)
+        f"[{name} document, page {number}]\n{documents[name][number - 1]}"
+        for name, numbers in places.items()
+        for number in numbers
     )
 
 
-def read_report(text: str) -> Report:
+def all_pages(documents: Documents) -> dict[str, list[int]]:
+    return {name: list(range(1, len(pages) + 1)) for name, pages in documents.items()}
+
+
+def read_object(text: str) -> dict[str, Any]:
+    """The JSON object that has the lists of a report, even with some words around it."""
     start, end = text.find("{"), text.rfind("}")
     try:
         content = json.loads(text[start : end + 1])
@@ -47,6 +52,11 @@ def read_report(text: str) -> Report:
         isinstance(content.get(one), list) for one in LISTS
     ):
         raise ReportError(f"the answer does not have its lists: {', '.join(LISTS)}")
+    return content
+
+
+def read_report(text: str) -> Report:
+    content = read_object(text)
     report = Report({name: [] for name in LISTS})
     for name in LISTS:
         for line in content[name]:

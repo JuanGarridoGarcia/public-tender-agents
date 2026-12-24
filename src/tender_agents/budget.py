@@ -20,6 +20,10 @@ class LimitReachedError(RuntimeError):
     """The next call does not fit in what is left, so it was not made."""
 
 
+class RoundLimitError(LimitReachedError):
+    """The money of the whole round is over, which is not the fault of this report."""
+
+
 @dataclass(frozen=True)
 class Budget:
     """The money of one report inside a round. The reports of a round share the file."""
@@ -44,7 +48,8 @@ class Budget:
                 ("the round", _total(calls.values()), self.round_limit),
             ):
                 if spent + most > limit:
-                    raise LimitReachedError(
+                    kind = LimitReachedError if name == self.report else RoundLimitError
+                    raise kind(
                         f"{name}: {spent:.4f} $ spent of {limit} $, and the next call "
                         f"can cost {most:.4f} $"
                     )
@@ -61,6 +66,12 @@ class Budget:
         """What this report has cost so far."""
         with self._open() as file:
             return _total(call for call in _calls(file).values() if call["report"] == self.report)
+
+    def seconds(self) -> float:
+        """How long the provider took with this report, also in the runs that were cut."""
+        with self._open() as file:
+            mine = [call for call in _calls(file).values() if call["report"] == self.report]
+        return float(sum(call.get("seconds", 0) for call in mine))
 
     def round_spent(self) -> float:
         """What the whole round has cost so far."""
