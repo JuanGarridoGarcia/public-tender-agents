@@ -1,8 +1,8 @@
 """Gives the mark of a report: compares its lines with the answer key of the tender.
 
-The program only decides what is clear. Everything else is a doubt: a person settles it once, with
-the document, and the answer is kept for every system (D-057). While there are doubts, the mark is
-a range. The rules are in docs/labelling_guide.md.
+The program only decides what is clear. Everything else is a doubt. It is settled once, with the
+document, by a person or by another AI (D-057, D-064), and the answer is kept for every system.
+While there are doubts, the mark is a range. The rules are in docs/labelling_guide.md.
 """
 
 import ast
@@ -19,8 +19,9 @@ from evaluation.keys import KINDS, Line, Pages
 from tender_agents.quotes import is_on_page, pieces
 
 RIGHT, WRONG, MISSING, IN_DOUBT = "right", "wrong", "missing", "in doubt"
-SAME, IGNORED, FALSE = "same", "ignored", "false"
-ANSWERS = {"line": {SAME, IGNORED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
+# MISSED is true and should be in the key. It does not change the mark until the key is corrected.
+SAME, IGNORED, MISSED, FALSE = "same", "ignored", "missed", "false"
+ANSWERS = {"line": {SAME, IGNORED, MISSED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
 
 # What a value says besides its figures. These words do not change it.
 FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel"))
@@ -33,13 +34,15 @@ ENVELOPE = re.compile(r"\b(\d+|I{1,3}|IV|V|[A-D])\b")
 ROMAN = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5"}
 NOWHERE = "the document does not say"
 
-# Answers a doubt, or None if nobody has settled it.
+# Answers a doubt, or None if nobody has settled it. A line that is the same as another one of the
+# key, and not as the one that the program thought, is SAME_AS and what that one says.
 type Settle = Callable[["Doubt"], str | None]
+SAME_AS = "same as "
 
 
 @dataclass(frozen=True)
 class Doubt:
-    """A question for a person. It does not say which system wrote the line."""
+    """A question for whoever settles it. It does not say which system wrote the line."""
 
     tender: str
     part: str
@@ -114,6 +117,49 @@ def same_value(known: str, said: str) -> bool:
     if not figures and not (words and more):
         return False
     return words <= more or more <= words
+
+
+def _within(part: list[str], whole: list[str]) -> bool:
+    size = len(part)
+    return any(whole[at : at + size] == part for at in range(len(whole) - size + 1))
+
+
+def copies_more(known: str, said: str, line: Line, pages: Pages | None) -> bool:
+    """The value of the key with more words around it, all of them copied from the document.
+
+    "Igual o superior a 90.560 €" is 90.560 € if the page says so. The words are not of the agent.
+    """
+    value = pieces(said)
+    return (
+        _within(pieces(known), value)
+        and _numbers(known)[0] == _numbers(said)[0]
+        and any(
+            _within(value, pieces(place["quote"]))
+            for place in line["where"]
+            if pages is None or on_its_page(place, pages)
+        )
+    )
+
+
+def one_person(known: str, said: str, line: Line, pages: Pages | None) -> bool:
+    """The key says one, "un perfil", and the report copied who: "consultor" in "un perfil de
+    consultor", or "ingeniero de redes" if the key says "un ingeniero".
+    """
+    who, one = pieces(said), {"un", "una", "1"}
+    noun = [word for word in pieces(known) if word not in one and word not in {"al", "menos"}]
+    if not who or not noun:
+        return False
+    for place in line["where"]:
+        if pages is not None and not on_its_page(place, pages):
+            continue
+        quote = [word for word in pieces(place["quote"]) if word != "1"]
+        for at in range(1, len(quote) - len(who) + 1):
+            before = quote[:at]
+            named = who[: len(noun)] == noun
+            profile = before[-len(noun) - 2 :] in ([word, *noun, "de"] for word in ("un", "una"))
+            if quote[at : at + len(who)] == who and (named or profile):
+                return True
+    return False
 
 
 def how_far(known: str, said: str) -> float | None:
@@ -201,9 +247,13 @@ def _same_formula(known: Line, line: Line) -> str | None:
     return RIGHT if near else WRONG
 
 
-def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
+def _datum(known: Line, line: Line, name: str, part: str, pages: Pages | None) -> str | None:
     """Whether the line has this datum of the key. None is a doubt."""
     value, data = str(known["data"][name]), line["data"]
+
+    def right(said: str) -> bool:
+        return same_value(value, said) or copies_more(value, said, line, pages)
+
     if name in data and pieces(str(data[name])) == pieces(value):
         return RIGHT
     if part == "documents":
@@ -216,7 +266,7 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
     if part == "price" and name == "formula":
         return _same_formula(known, line)
     if known["kind"] == "contradiction":  # its two values have no order, and any name is good
-        if any(same_value(value, str(said)) for said in data.values()):
+        if any(right(str(said)) for said in data.values()):
             return RIGHT
         others = [str(other) for key, other in known["data"].items() if key != name]
         unclear = [v for v in data.values() if not any(same_value(o, str(v)) for o in others)]
@@ -226,9 +276,19 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
     if name in data:
         if article:
             return RIGHT if _cites(value, str(data[name])) else None
-        return RIGHT if same_value(value, str(data[name])) else None
+        said = str(data[name])
+        return RIGHT if right(said) or one_person(value, said, line, pages) else None
     # The name of a datum is free: "number" and "contracts" can be the same.
     free = {other: str(said) for other, said in data.items() if other not in known["data"]}
+    # What is another datum of the key is not this one: the turnover is not the insurance.
+    taken = [str(known["data"][other]) for other in known["data"] if other != name]
+    free = {
+        other: said
+        for other, said in free.items()
+        if right(said)
+        or not any(len(f) >= AMOUNT for f in _numbers(said)[0])
+        or not any(same_value(one, said) for one in taken)
+    }
     if article and free:
         return RIGHT if any(_cites(value, said) for said in free.values()) else None
     if not free:
@@ -237,7 +297,7 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
         return RIGHT if named else MISSING
     unnamed = [other for other in known["data"] if other not in data]
     clear = len(unnamed) == 1 or any(len(figure) >= AMOUNT for figure in _numbers(value)[0])
-    return RIGHT if clear and any(same_value(value, said) for said in free.values()) else None
+    return RIGHT if clear and any(right(said) for said in free.values()) else None
 
 
 def _is_same(line: Line, known: Line, rivals: list[Line]) -> bool:
@@ -265,6 +325,26 @@ def _is_same(line: Line, known: Line, rivals: list[Line]) -> bool:
         return len(names & theirs), len(names & theirs) / max(1, len(names | theirs))
 
     return not near or alike(ours) > max(alike(_names(one)) for one in near)
+
+
+def same_thing(one: Line, other: Line) -> bool:
+    """Whether two lines of the reports say the same, so that one answer is good for both.
+
+    It is strict, because nobody looks again: the same sentence, the same figures and values, and
+    names that share half of their words.
+    """
+    names, others = _names(one), _names(other)
+    values, more = (
+        {name: value for name, value in line["data"].items() if value} for line in (one, other)
+    )
+    return (
+        _is_same(one, other, [])
+        and same_sentence(one, other) >= SAME_SENTENCE
+        and figures_of(one) == figures_of(other)
+        and len(names & others) >= len(names | others) / 2
+        and all(same_value(str(values[name]), str(more[name])) for name in values.keys() & more)
+        and bool(values) == bool(more)
+    )
 
 
 def _names(line: Line) -> set[str]:
@@ -334,6 +414,9 @@ def grade(
             answer = settle(doubt)
             if answer is None:
                 result.doubts.append(doubt)
+            elif answer.startswith(SAME_AS):
+                mine = _number_of(answer.removeprefix(SAME_AS), key)
+                answer = SAME
         if answer == SAME and mine is not None:
             owners.setdefault(mine, []).append(line)
         elif answer == FALSE:
@@ -354,6 +437,13 @@ def grade(
     return result
 
 
+def _number_of(what: str, key: list[Line]) -> int:
+    for number, known in enumerate(key):
+        if known["what"] == what:
+            return number
+    raise ValueError(f"the key has no line {what!r}: it changed after the doubt was settled")
+
+
 def _data_of(
     tender: str,
     part: str,
@@ -366,7 +456,7 @@ def _data_of(
     states = {}
     for name in {**known["data"], **line["data"]}:
         if name in known["data"]:
-            state = _datum(known, line, name, part)
+            state = _datum(known, line, name, part, pages)
         elif part in {"price", "documents"} or _supported(line, name, pages):
             continue
         else:

@@ -1,12 +1,13 @@
 # Which model answers, who serves it and how much it may spend. Changing the model or the
-# provider is done here, not in the code. The reasons are in D-018 and D-019.
+# provider is done here, not in the code. The reasons are in D-018, D-019 and D-063.
 
 model = "qwen/qwen4-35b-a3b"
 address = "https://openrouter.ai/api/v1/chat/completions"
 
-# What the model may write in one answer, counting what it thinks.
-max_output_tokens = 16000
-reasoning = "high"
+# What the model may write in one answer, counting what it thinks. This model thinks with the
+# levels none, low, high and xhigh: any other is taken without a warning (E-035).
+max_output_tokens = 32000
+reasoning = "low"
 temperature = 1.0
 
 # The brakes of one report.

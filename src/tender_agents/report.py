@@ -74,7 +74,11 @@ def _line(line: Any) -> dict[str, Any]:
         **{name: str(line[name]) for name in OPTIONAL if line.get(name)},
         "kind": str(line["kind"]),
         "what": str(line["what"]),
-        "data": {str(name): str(value) for name, value in (line.get("data") or {}).items()},
+        "data": {
+            str(name): str(value)
+            for name, value in (line.get("data") or {}).items()
+            if value not in (None, "", [], {})  # "level": "" says nothing
+        },
         "where": [
             {
                 "document": str(place["document"]),

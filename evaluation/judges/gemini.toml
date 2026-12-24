@@ -1,0 +1,22 @@
+# The second reader of the sample that measures the judges. It reads the whole tender.
+# The keys mean the same as in src/tender_agents/model.toml, which also has the address.
+
+model = "google/gemini-4-hydrogen"
+max_output_tokens = 60000
+reasoning = "high"
+temperature = 1.0
+
+report_limit = 0.60 # dollars, for the doubts of one tender
+report_calls = 4
+
+waits = [30, 120, 300]
+timeout = 1800
+
+# Prices in dollars per million tokens, read on 24 December 2026. Half the price of the normal
+# route. If it is busy, the program waits and then stops: it never goes to the double price.
+[[routes]]
+endpoint = "google-ai-studio/flex"
+provider = "Google AI Studio"
+input = 0.75
+cached = 0.0375
+output = 3.75

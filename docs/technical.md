@@ -265,10 +265,12 @@ What the model is for, how much it misses in each kind of tender and where it sh
 The four lists have the same format as the keys, and `absent` has the kinds of requirement that are not asked for (D-061). It spends nothing.
 
 - **What it writes in RUNS.** For each system, `<system>.score.json` with the marks and `<system>.mistakes.json` with the annex of mistakes. For all of them, `doubts.json`.
-- **To settle a doubt,** its `answer` and `why` are filled in and it is copied to `evaluation/verdicts.json`. An answer without a reason is refused. The doubt does not say which system wrote the line. If two systems say the same, it is asked once.
+- **To settle a doubt,** its `answer` and `why` are filled in and it is copied to `evaluation/verdicts.json`. An answer without a reason is refused. If the line is the same as another one of the key, its `what` goes in `line`. `--verdicts` takes several files, and the first one wins: what a person says goes before the file of the judge. The doubt does not say which system wrote the line. If two systems say the same, it is asked once.
 - **When the program is sure.** It accepts another way of writing a value ("un (1) perfil" is 1), and never another figure. When it is not clear, it is a doubt and not a mistake.
 - **Formulas** are compared by what they calculate for three bids. The text is never run as a program: only the four operations are allowed.
 - **Who stays.** `python -m evaluation.score RUNS PDF --winner NEW OLD` applies the rule of section 9 of the [protocol](evaluation.md). It refuses if there are doubts, or if the two systems did not read the same tenders the same times.
+
+**Another AI settles the doubts** (D-064). [`evaluation/judge.py`](../evaluation/judge.py) asks it, with the files of [`evaluation/judges`](../evaluation/judges). **It spends money.** `python -m evaluation.judge NAME DOUBTS PDF --work FOLDER --limit DOLLARS` shows what it would send, and only pays with `--spend`. With `--against SAMPLE` it says how often the judge agrees with a sample that is already settled. The answers of all the judges are in the same folder, and the limit counts them together.
 
 ## 12. The single agent
 

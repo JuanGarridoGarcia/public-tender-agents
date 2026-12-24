@@ -27,6 +27,7 @@ from tender_agents.single import WAYS
 from tender_agents.trace import Trace
 
 REPOSITORY = Path(__file__).resolve().parents[1]
+EFFORTS = ("none", "low", "high")  # there is no "medium": it is taken in silence
 MOST_FAILURES = 3  # more than these, and the fault is not of one tender
 
 
@@ -35,18 +36,24 @@ class Job:
     way: str
     tender: str
     time: int
+    effort: str = ""  # how much the model thinks, only when it is not the usual
 
     @property
     def name(self) -> str:
         return f"{self.tender}.{self.time}"
 
+    @property
+    def system(self) -> str:
+        """Its reports have their own folder, so they are marked as another system."""
+        return f"{self.way}-{self.effort}" if self.effort else self.way
+
 
 def new_model(settings: Settings, job: Job, work: Path, limit: float) -> Model:
-    name = f"{job.way}, {job.name}"
+    name = f"{job.system}, {job.name}"
     budget = Budget(
         work / "ledger.jsonl", name, settings.report_limit, settings.report_calls, limit
     )
-    answers = Recordings(work / "answers" / job.way / job.tender)
+    answers = Recordings(work / "answers" / job.system / job.tender)
     return Model(settings, budget, answers, repetition=job.time)
 
 
@@ -97,6 +104,8 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("--ways", nargs="+", choices=WAYS, default=list(WAYS))
     parser.add_argument("--tenders", nargs="+", choices=known, default=known)
     parser.add_argument("--times", type=int, default=3)
+    parser.add_argument("--efforts", nargs="+", choices=EFFORTS, default=[""], help="to try them")
+    parser.add_argument("--room", type=int, help="tokens of an answer, with what it thinks")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--spend", action="store_true")
     parser.add_argument("--address", help="another address, to rehearse with an imitation")
@@ -106,14 +115,17 @@ def main(arguments: list[str]) -> int:
     settings = read_settings()
     if options.address:
         settings = replace(settings, address=options.address)
+    if options.room:
+        settings = replace(settings, max_output_tokens=options.room)
     jobs = [
-        Job(way, tender, time)
+        Job(way, tender, time, effort)
         for time in range(1, options.times + 1)
         for tender in options.tenders
         for way in options.ways
+        for effort in options.efforts
     ]
     runs = options.work / "runs"
-    left = [job for job in jobs if not (runs / job.way / f"{job.name}.json").exists()]
+    left = [job for job in jobs if not (runs / job.system / f"{job.name}.json").exists()]
     most = min(len(left) * settings.report_limit, options.limit)
     print(f"{len(jobs)} runs, {len(left)} left, {most:.2f} $ at most")
     if not options.spend or not left:
@@ -124,9 +136,10 @@ def main(arguments: list[str]) -> int:
     def attend(job: Job) -> None:
         if stop.is_set():
             return
-        model = new_model(settings, job, options.work, options.limit)
+        own = replace(settings, reasoning=job.effort or settings.reasoning)
+        model = new_model(own, job, options.work, options.limit)
         try:
-            problem = run(job, documents[job.tender], model, runs / job.way)
+            problem = run(job, documents[job.tender], model, runs / job.system)
         except (RoundLimitError, ModelError) as error:
             stop.set()
             problem = f"stopped: {error}"
@@ -134,7 +147,7 @@ def main(arguments: list[str]) -> int:
             failures.append(job)
             if len(failures) > MOST_FAILURES:
                 stop.set()
-        print(f"{job.way} {job.name}: {model.budget.spent():.4f} $ {problem}", flush=True)
+        print(f"{job.system} {job.name}: {model.budget.spent():.4f} $ {problem}", flush=True)
 
     with ThreadPoolExecutor(options.workers) as pool:
         list(pool.map(attend, left))

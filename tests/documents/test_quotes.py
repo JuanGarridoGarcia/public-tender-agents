@@ -6,7 +6,7 @@ import unicodedata
 import pytest
 
 from tender_agents.pdf import read_pages
-from tender_agents.quotes import is_on_page
+from tender_agents.quotes import is_across_columns, is_on_page
 from tests.documents.pages import ANNOUNCEMENT
 
 PAGES = read_pages(ANNOUNCEMENT)
@@ -94,3 +94,45 @@ def test_the_sign_and_the_zeros_of_a_figure_count() -> None:
     assert not is_on_page("Económico (Ponderación: 60 €)", PAGES[1])
     assert is_on_page("un máximo de 2.000", "Hasta un máximo de 2.000,00 euros")
     assert not is_on_page("un máximo de 2", "Hasta un máximo de 2.000 euros")
+
+
+# As the text of the page comes, with the second column of a table in the middle (20876933, page 4
+# of the technical document).
+TABLE = """Radio, televisión y medios | De manera continua y | La actualización del servicio
+digitales automática. deberá producirse de manera
+continua entre las 7:30 y las
+20:00 horas."""
+
+
+# T4.24
+@pytest.mark.parametrize(
+    ("copy", "accepted"),
+    [
+        ("La actualización del servicio deberá producirse de manera continua", True),
+        ("La actualización del servicio deberá producirse de manera continua entre las 7:30", True),
+        ("La actualización del servicio digitales automática deberá producirse", True),
+        ("La actualización del servicio deberá producirse de manera mensual", False),
+        ("La actualización del servicio entre las 7:30", False),  # too much is left out
+        ("continua entre las 20:00 horas", False),  # it leaves out a figure
+        ("deberá producirse la actualización", False),  # the order is another one
+        ("20:00 horas", False),  # too short
+    ],
+)
+def test_a_sentence_can_be_crossed_by_another_column(copy: str, accepted: bool) -> None:
+    assert is_across_columns(copy, TABLE) is accepted
+
+
+# T4.24
+def test_what_is_left_out_is_never_a_no() -> None:
+    page = "El adjudicatario no podrá en ningún caso subcontratar sin permiso los servicios"
+    assert is_across_columns("El adjudicatario podrá subcontratar", page) is False
+    assert is_across_columns("podrá en ningún caso subcontratar", page) is False
+    assert is_across_columns("subcontratar permiso los servicios", page) is False
+    assert is_across_columns("no podrá subcontratar", page) is True
+
+
+# T4.24
+def test_the_agents_still_need_the_whole_sentence() -> None:
+    copy = "La actualización del servicio deberá producirse de manera continua"
+    assert is_across_columns(copy, TABLE)
+    assert not is_on_page(copy, TABLE)

@@ -1,6 +1,7 @@
 """The program that gives the mark: a perfect report gets it all, and no mistake gets through."""
 
 import copy
+import json
 import random
 import re
 from collections.abc import Callable, Iterator
@@ -11,6 +12,7 @@ import pytest
 from evaluation.grade import (
     IN_DOUBT,
     MISSING,
+    NUMBERS,
     RIGHT,
     WRONG,
     Doubt,
@@ -18,11 +20,14 @@ from evaluation.grade import (
     Mark,
     envelope,
     grade,
+    one_person,
     points_of,
+    same_thing,
     same_value,
 )
-from evaluation.keys import KEYS, KINDS, Line, read_key
+from evaluation.keys import DOCUMENTS, KEYS, KINDS, Line, Pages, read_key
 from tender_agents.quotes import pieces
+from tender_agents.report import read_report
 
 REAL = {path.stem: read_key(path) for path in sorted(KEYS.glob("*.json"))}
 LISTS = [(tender, part) for tender in REAL for part in KINDS]
@@ -155,6 +160,138 @@ def test_a_line_said_in_two_parts_gets_what_both_say() -> None:
     del first["data"]["years"], second["data"]["degree"]
     graded = _grade("20897195", "requirements", [first, second])
     assert (graded.marks[3].value, graded.true, graded.false) == (1, 1, 0)
+
+
+def _only_page_of(line: Line) -> Pages:
+    """Pages with the sentences of this line, and nothing else."""
+    pages: Pages = {name: [""] * 200 for name in DOCUMENTS}
+    for place in line["where"]:
+        pages[place["document"]][place["page"] - 1] += f"\n{place['quote']}."
+    return pages
+
+
+def _whole_sentences(more_figures: bool) -> Iterator[tuple[str, str, Line, str, str]]:
+    """Each datum of the keys, with the whole sentence that has it as its value."""
+    for tender, part, _, line in _lines("requirements", "risks"):
+        for name, value in line["data"].items():
+            for place in line["where"]:
+                words, wanted = pieces(place["quote"].replace("por 100", "%")), pieces(value)
+                if NUMBERS.keys() & set(words) - {"un", "una", "uno"}:
+                    continue  # "los tres últimos" can be another figure or not
+                inside = any(words[at : at + len(wanted)] == wanted for at in range(len(words)))
+                others = {one for one in words if one[0].isdigit()} - set(wanted)
+                if inside and len(words) > len(wanted) and bool(others) == more_figures:
+                    yield tender, part, line, name, place["quote"]
+
+
+# T4.13
+def test_copying_more_of_the_sentence_is_right_if_the_page_says_it() -> None:
+    tried = 0
+    states = []
+    found = 0
+    for tender, part, line, name, sentence in _whole_sentences(more_figures=False):
+        report = copy.deepcopy(line)
+        report["data"][name] = sentence
+        pages = _only_page_of(line)
+        graded = grade(tender, part, [line], [report], lambda _: None, pages)
+        states.append(graded.marks[0].data[name])
+        assert states[-1] != WRONG, (tender, name, sentence)
+        renamed = copy.deepcopy(report)
+        renamed["data"] = {"another name": sentence}
+        only = line | {"data": {name: line["data"][name]}}
+        graded = grade(tender, part, [only], [renamed], lambda _: None, pages)
+        assert graded.marks[0].data.get(name) in (None, states[-1])
+        found += graded.marks[0].data.get(name) == RIGHT
+        # The words around it are of the agent if they are not on the page.
+        for place in report["where"]:
+            place["page"] = 199
+        graded = grade(tender, part, [line], [report], lambda _: None, pages)
+        if not same_value(line["data"][name], sentence):
+            assert graded.marks[0].data.get(name) != RIGHT, (tender, name, sentence)
+            tried += 1
+    assert tried > 20
+    assert found > 100
+    assert states.count(RIGHT) > 0.9 * len(states)  # the others are doubts, as "un plan"
+
+
+# T4.14
+def test_a_sentence_with_another_figure_is_not_the_value() -> None:
+    tried = 0
+    for tender, part, line, name, sentence in _whole_sentences(more_figures=True):
+        report = copy.deepcopy(line)
+        report["data"][name] = sentence
+        graded = grade(tender, part, [line], [report], lambda _: None, _only_page_of(line))
+        assert graded.marks[0].data[name] != RIGHT, (tender, name, sentence)
+        tried += 1
+    assert tried > 20
+
+
+# T4.13
+@pytest.mark.parametrize(
+    ("number", "who"),
+    [
+        (9, "Ingeniero de instalación y monitorización"),
+        (10, "Ingeniero de análisis de amenazas"),
+        (11, "Consultor de Formación On-site"),
+        (12, "jefe de proyecto/gerente del servicio"),
+    ],
+)
+def test_one_profile_can_be_said_with_its_name(number: int, who: str) -> None:
+    """The key of 20846195 says "un perfil", and Qwen copied which one."""
+    line = REAL["20846195"]["requirements"][number]
+
+    def state(said: str, known: str = line["data"]["people"], page: int = 0) -> str | None:
+        key, report = copy.deepcopy(line), copy.deepcopy(line)
+        key["data"]["people"], report["data"]["people"] = known, said
+        if page:
+            for place in report["where"]:
+                place["page"] = page
+        graded = grade(
+            "20846195", "requirements", [key], [report], lambda _: None, _only_page_of(line)
+        )
+        return graded.marks[0].data.get("people")
+
+    assert state(who) == RIGHT
+    assert state(who, page=199) != RIGHT  # its sentence is not there
+    assert state(who, known="dos perfiles") != RIGHT
+    assert state(f"dos {who}") != RIGHT
+    assert state("Arquitecto de sistemas") != RIGHT  # the sentence does not say it
+    assert state("dedicación exclusiva") != RIGHT
+    assert not one_person("un perfil", who, line, {name: [""] * 200 for name in DOCUMENTS})
+
+
+# T4.13
+def test_an_empty_datum_is_not_a_datum() -> None:
+    line = REAL["20846195"]["requirements"][0]
+    empty: dict[str, Any] = {"level": "", "lot": None, "years": [], "base": {}}
+    content: dict[str, Any] = {part: [] for part in KINDS} | {"absent": []}
+    content["requirements"] = [line | {"data": empty | line["data"] | {"zero": 0}}]
+    report = read_report(json.dumps(content))
+    assert report.lists["requirements"][0]["data"] == line["data"] | {"zero": "0"}
+
+
+# T4.13
+def test_an_amount_of_the_key_is_not_a_doubt_for_the_other_one() -> None:
+    """20876933 can be proved with the turnover or with the insurance."""
+    key = REAL["20876933"]["requirements"][:1]
+    turnover, insurance = (key[0]["data"][name] for name in ("turnover", "insurance"))
+
+    def got(**data: str) -> tuple[dict[str, str], int]:
+        report = [copy.deepcopy(key[0]) | {"data": data}]
+        graded = grade("20876933", "requirements", key, report, lambda _: None)
+        return graded.marks[0].data, len(graded.doubts)
+
+    assert got(volume=turnover, policy=insurance) == ({"turnover": RIGHT, "insurance": RIGHT}, 0)
+    assert got(amount=turnover) == ({"turnover": RIGHT, "insurance": MISSING}, 0)
+    assert got(volume=turnover, policy=f"seguro de {insurance}")[0]["turnover"] == RIGHT
+    same = [copy.deepcopy(key[0]) | {"data": {"turnover": turnover, "insurance": turnover}}]
+    said = [copy.deepcopy(key[0]) | {"data": {"amount": turnover}}]
+    graded = grade("20876933", "requirements", same, said, lambda _: None)
+    assert graded.marks[0].data == {"turnover": RIGHT, "insurance": RIGHT}
+    # With the names swapped, both are wrong or somebody has to look.
+    data, doubts = got(turnover=insurance, insurance=turnover)
+    assert RIGHT not in data.values()
+    assert doubts or WRONG in data.values()
 
 
 def _another_figure(value: str, chance: random.Random) -> str:
@@ -475,6 +612,42 @@ def test_the_same_doubt_is_asked_once_and_another_one_is_not_the_same() -> None:
         Doubt("20897195", "requirements", "line", line, line).id,
     ]
     assert len({asked.id, *others}) == len(others) + 1
+
+
+# T4.13
+def test_two_lines_say_the_same_only_if_everything_agrees() -> None:
+    """One answer is good for both, and nobody looks again."""
+    line = copy.deepcopy(REAL["20897195"]["requirements"][3])
+    line["what"] = "Service manager or coordinator"
+    quote = line["where"][-1]
+    assert same_thing(line, line | {"what": "Coordinator or service manager of the contract"})
+    assert same_thing(line, line | {"data": line["data"] | {"level": ""}})
+    first = next(iter(line["data"]))
+    different: list[dict[str, Any]] = [
+        {"what": "Insurance of the vans"},
+        {"kind": "guarantee"},
+        {"lot": "2"},
+        {"data": {}},
+        {"data": line["data"] | {"years": "cinco (5) años"}},
+        {"data": line["data"] | {first: "otra cosa distinta"}},
+        {"where": [quote | {"page": 90}]},
+        {"where": [quote | {"quote": "Una frase de la misma página que habla de otras cosas"}]},
+    ]
+    for change in different:
+        assert not same_thing(line, line | change), change
+    # Each of these has only one thing against it.
+    place = {"document": "technical", "page": 3, "quote": "El plan de calidad cuesta 90.560 €"}
+    plan: dict[str, Any] = {
+        "kind": "team",
+        "what": "Quality plan",
+        "where": [place],
+        "data": {"cost": "90.560 €"},
+    }
+    assert same_thing(plan, plan | {"what": "Plan, quality"})
+    assert not same_thing(plan, plan | {"data": plan["data"] | {"years": "3"}})
+    elsewhere = place | {"quote": "Otra frase, que trata de los turnos: 90.560 €"}
+    assert not same_thing(plan, plan | {"where": [elsewhere]})
+    assert not same_thing(plan | {"data": {}}, plan | {"data": {"degree": "firmado"}})
 
 
 # T4.17

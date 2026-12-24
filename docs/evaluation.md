@@ -86,7 +86,7 @@ How the three metrics that are reported apart are measured:
 - **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
 - **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
 
-A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt, and a person settles it with the document (D-057). While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
+A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt (D-057). Another AI, which was measured first, settles it with the document, and a person settles what the AI does not know (D-064). This makes the precision look about 3 points better than it is. While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
 
 There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
 
@@ -211,6 +211,18 @@ During development this rule is applied on the development set. Repeated compari
 Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $ per million input tokens and 0.15 $ per million output tokens for Qwen4-35B-A3B. The calculation takes 65,000 input tokens per tender, as measured in the documents of the audit, and assumes 15,000 output tokens. No round starts without a spending limit.
 
 **Measured in step 1.5**, on 22 December 2026, with 5 tenders of 56 to 137 pages and the provider of D-018: reading a whole tender in one call costs 0.0036 $ on average, between 0.0022 $ and 0.0045 $, with 72,000 input tokens and 7,700 output tokens. When an agent sends the same text again, between 97 % and 99 % of it comes from the cache. The data is in [`evaluation/results/cost.json`](../evaluation/results/cost.json), and the program is [`evaluation/measure_cost.py`](../evaluation/measure_cost.py). An agent that asked for pages did not read them all (E-012), so its cost is not comparable.
+
+**Measured in step 4.3**, on 24 December 2026, with the single agent, three tenders of the development set and one reading of each. The first trial had the level `high` of thinking and answers of at most 16,000 tokens, and many were cut (E-034), so its marks do not count. The second one had 48,000 tokens (D-063). The costs of the second one are without the savings of the cache.
+
+| Trial | Way of reading | Thinking | Cost per tender |
+|---|---|---|---|
+| First | Whole | high, cut | 0.0067 $ |
+| First | Looking for pages | high, cut | 0.0092 $ |
+| First | In groups | high, cut | 0.0326 $ |
+| Second | Whole | low | 0.0050 $ |
+| Second | Whole | high | 0.0082 $ |
+
+Reading in groups passed the maximum of 0.03 $ per tender (D-020). It has not been measured with `low`.
 
 ## 11. What this protocol cannot answer
 

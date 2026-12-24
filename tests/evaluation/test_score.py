@@ -10,9 +10,9 @@ from typing import Any
 import pypdfium2 as pdfium
 import pytest
 
-from evaluation import score
+from evaluation import judge, score
 from evaluation.grade import ANSWERS, Doubt
-from evaluation.keys import DOCUMENTS, KEYS, KINDS, Pages, read_key
+from evaluation.keys import DOCUMENTS, KEYS, KINDS, Pages, pages_of, read_key
 from evaluation.score import Run, assuming, interval, is_better, mark_run, settled, share, stability
 from tests.documents.pages import ANNOUNCEMENT
 
@@ -374,3 +374,140 @@ def test_a_tender_that_was_read_fewer_times_is_told(desk: Path) -> None:
     shutil.copy(desk / "runs/new/030.1.json", desk / "runs/new/031.1.json")
     with pytest.raises(ValueError, match="the same times"):
         score.read_runs(desk / "runs/new")
+
+
+def _settle(desk: Path, said: dict[str, Any], name: str = "judge", /, **answer: Any) -> Path:
+    """The new system only says this line. Its doubt gets this answer, in a file of verdicts."""
+    for path in (desk / "runs/new").iterdir():
+        run = json.loads(path.read_text())
+        run["report"] = {**KEY, "requirements": [said]}
+        path.write_text(json.dumps(run))
+    _measure(desk)
+    [(doubt, question)] = json.loads((desk / "runs/doubts.json").read_text()).items()
+    path = desk / f"{name}.json"
+    path.write_text(json.dumps({doubt: question | {"why": "Page 2"} | answer}))
+    return path
+
+
+def _measure(desk: Path, *verdicts: Path) -> dict[str, Any]:
+    order = [str(desk / "runs"), str(desk / "pdf"), "--keys", str(desk / "keys"), "--verdicts"]
+    shutil.rmtree(desk / "runs/old", ignore_errors=True)
+    assert score.main([*order, *(str(path) for path in verdicts or [desk / "none.json"])]) == 0
+    found: dict[str, Any] = json.loads((desk / "runs/new.score.json").read_text())
+    return found
+
+
+@pytest.fixture
+def two(desk: Path) -> Path:
+    """The key asks for two things, and the report says one of them in its own way."""
+    second = _line("team", "A driver", {}, 2, "Fecha, hora y lugar de apertura")
+    (desk / "keys/030.json").write_text(json.dumps({**KEY, "requirements": [VALUE, second]}))
+    return desk
+
+
+STRANGE = _line("team", "Somebody for the van", {}, 3, "Fecha de envío del anuncio")
+
+
+# T4.27
+def test_the_judge_can_name_another_line_of_the_key(two: Path) -> None:
+    # The credit is of the line that it names. The report does not give the amount of the second.
+    for line, recall in (("A driver", 0.5), ("Value", 0.25)):
+        path = _settle(two, STRANGE, answer="same", line=line, by="a judge")
+        found = _measure(two, path)
+        assert found["marks"]["recall"]["mark"] == recall
+        assert found["settled by"] == {"a judge": 2}  # once for each repetition
+
+
+# T4.27
+def test_same_without_a_line_is_the_one_that_the_program_thought(two: Path) -> None:
+    near = _line("certificate", "Driver", {}, 2, "Fecha, hora y lugar de apertura")
+    path = _settle(two, near, answer="same")
+    [question] = json.loads(path.read_text()).values()
+    assert (question["key"]["what"], question["line"]) == ("A driver", "")
+    assert _measure(two, path)["marks"]["recall"]["mark"] == 0.5
+
+
+# T4.27
+@pytest.mark.parametrize(
+    ("answer", "precision"), [("ignored", None), ("missed", None), ("false", 0.0)]
+)
+def test_only_a_line_that_is_not_true_takes_marks_away(
+    two: Path, answer: str, precision: float | None
+) -> None:
+    marks = _measure(two, _settle(two, STRANGE, answer=answer, by="a judge"))["marks"]
+    assert marks["recall"]["mark"] == 0
+    assert (marks["precision"] and marks["precision"]["mark"]) == precision
+
+
+# T4.27
+def test_what_the_judge_does_not_know_is_still_a_doubt(two: Path) -> None:
+    found = _measure(two, _settle(two, STRANGE, answer="unsure", why="", by="a judge"))
+    assert (found["doubts"], found["settled by"]) == (1, {})
+
+
+# T4.27
+def test_a_person_goes_before_the_judge(two: Path) -> None:
+    judge = _settle(two, STRANGE, "judge", answer="ignored", by="a judge")
+    person = _settle(two, STRANGE, "person", answer="same", line="A driver")
+    found = _measure(two, person, judge)
+    assert found["marks"]["recall"]["mark"] == 0.5
+    assert found["settled by"] == {"a person": 2}
+    assert _measure(two, judge, person)["settled by"] == {"a judge": 2}
+    # A person who does not know does not hide what the judge said.
+    unsure = _settle(two, STRANGE, "person", answer="unsure")
+    assert _measure(two, unsure, judge)["settled by"] == {"a judge": 2}
+
+
+# T4.27
+def test_a_line_that_is_no_longer_in_the_key_stops_it(two: Path) -> None:
+    path = _settle(two, STRANGE, answer="same", line="A line that was corrected", by="a judge")
+    with pytest.raises(ValueError, match=r"A line that was corrected.*it changed"):
+        _measure(two, path)
+
+
+# T4.27
+def test_the_file_of_the_judge_can_be_used_as_it_is(two: Path) -> None:
+    """What `evaluation.judge` writes is what this program reads."""
+    [(name, doubt)] = json.loads(_settle(two, STRANGE).read_text()).items()
+    pages = pages_of(two / "pdf/030")
+    said = {"doubt": 1, "answer": "same", "line": 2, "why": "It is the same"}
+    said |= {"document": "administrative", "page": 3, "quote": "Fecha de envío del anuncio"}
+    key = read_key(two / "keys/030.json")
+    [verdict] = judge.read_answers(json.dumps({"answers": [said]}), [doubt], key, pages)
+    file = two / "judge.json"
+    file.write_text(json.dumps({name: doubt | verdict | {"by": "a judge"}}))
+    assert _measure(two, file)["marks"]["recall"]["mark"] == 0.5
+
+
+# T4.13
+def test_the_same_question_with_other_words_is_asked_once(two: Path) -> None:
+    where = [STRANGE["where"][0] | {"quote": "Fecha de envío del anuncio: 11 de diciembre"}]
+    again = STRANGE | {"what": "Somebody for the van, for the team", "where": where}
+    other = STRANGE | {"what": "Somebody for the van", "data": {"years": "3"}}
+    for said, questions in ((again, 1), (other, 2)):
+        for number, line in enumerate((STRANGE, said), 1):
+            path = two / f"runs/new/030.{number}.json"
+            run = json.loads(path.read_text()) | {"report": {**KEY, "requirements": [line]}}
+            path.write_text(json.dumps(run))
+        assert _measure(two)["doubts"] == questions
+        [(name, first), *_] = json.loads((two / "runs/doubts.json").read_text()).items()
+        file = two / "person.json"
+        file.write_text(json.dumps({name: first | {"answer": "ignored", "why": "Page 3"}}))
+        # Its answer is good for the other one, and only if it was the same.
+        assert _measure(two, file)["doubts"] == questions - 1
+
+
+# T4.13
+def test_the_same_words_in_another_question_are_another_doubt() -> None:
+    line, known = STRANGE | {"data": {"years": "3"}}, VALUE | {"what": "Another"}
+    asked = Doubt("030", "requirements", "datum", line, VALUE, "years")
+    questions = {"1": score.as_question(asked)}
+    assert score.already_asked(asked, questions) == "1"
+    for other in (
+        Doubt("031", "requirements", "datum", line, VALUE, "years"),
+        Doubt("030", "risks", "datum", line, VALUE, "years"),
+        Doubt("030", "requirements", "line", line, VALUE, "years"),
+        Doubt("030", "requirements", "datum", line, VALUE, "amount"),
+        Doubt("030", "requirements", "datum", line, known, "years"),
+    ):
+        assert score.already_asked(other, questions) is None

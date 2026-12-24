@@ -46,7 +46,7 @@ def test_every_call_carries_its_brakes(openrouter: Imitation, new_model: NewMode
             "prompt": prices[endpoint].input,
             "completion": prices[endpoint].output,
         }
-        assert 0 < question["max_tokens"] <= 16_000
+        assert 0 < question["max_tokens"] <= 32_000
 
 
 # T1.16

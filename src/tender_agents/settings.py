@@ -30,7 +30,7 @@ class Settings:
     address: str
     max_output_tokens: int
     reasoning: str
-    temperature: float
+    temperature: float | None  # some models refuse it: without it in the file, it is not sent
     report_limit: float
     report_calls: int
     waits: tuple[float, ...]
@@ -42,6 +42,7 @@ def read_settings(path: Path = DEFAULT) -> Settings:
     values: dict[str, Any] = tomllib.loads(path.read_text())
     if "address" not in values:  # it is written only once, in the file of the system
         values["address"] = tomllib.loads(DEFAULT.read_text())["address"]
+    values.setdefault("temperature", None)
     routes = tuple(Route(**route) for route in values.pop("routes"))
     if not routes:
         raise ValueError(f"{path} has no routes")

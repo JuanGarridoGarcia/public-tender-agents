@@ -99,9 +99,10 @@ class Model:
             "model": self.settings.model,
             "messages": messages,
             "max_tokens": self.settings.max_output_tokens,
-            "temperature": self.settings.temperature,
             "reasoning": {"effort": self.settings.reasoning},
         }
+        if self.settings.temperature is not None:
+            question["temperature"] = self.settings.temperature
         if tools:
             question["tools"] = tools
         return question

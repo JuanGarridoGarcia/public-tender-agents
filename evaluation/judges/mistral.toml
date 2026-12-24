@@ -1,0 +1,20 @@
+# A judge. The keys mean the same as in src/tender_agents/model.toml.
+
+model = "mistralai/mistral-5-flash"
+max_output_tokens = 16000
+reasoning = "low"
+# It has no temperature: this model refuses the question if it gets one (E-036)
+
+report_limit = 0.06 # dollars, for one doubt. A line without a page needs the whole tender
+report_calls = 4
+
+waits = [5, 20, 60]
+timeout = 600
+
+# Prices in dollars per million tokens, read on 24 December 2026.
+[[routes]]
+endpoint = "mistral/zdr"
+provider = "Mistral"
+input = 0.105
+cached = 0.0125
+output = 0.30
