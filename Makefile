@@ -11,7 +11,7 @@ DOCKER_BUILD_FLAGS ?=
 GITLEAKS := zricethezav/gitleaks:v8.30.0@sha256:691af3c7c5a48b16f187ce3446d5f194838f91238f27270ed36eef6359a574d9
 export IMAGE DOCKER_BUILD_FLAGS
 
-.PHONY: help install lint format test build test-image coverage secrets scan scan-report check ingest recount clean
+.PHONY: help install lint format test build test-image coverage secrets scan scan-report check eval ingest recount clean
 
 help: ## List the available commands
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
@@ -58,6 +58,12 @@ scan-report: ## The same, showing also those without a fix
 	sh ci/scan.sh $(IMAGE) report
 
 check: lint test test-image coverage secrets scan ## Everything a pull request must pass
+
+RUNS ?= $(error RUNS is missing, the folder with the reports of each system)
+PDF ?= $(error PDF is missing, the folder with the documents of the tenders)
+
+eval: ## Mark the reports of each system: make eval RUNS=folder PDF=folder
+	$(UV) python -m evaluation.score $(RUNS) $(PDF)
 
 # Which files `make ingest` and `make recount` use: state or regions.
 DATASET ?= state

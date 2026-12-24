@@ -107,7 +107,16 @@ filterwarnings = ["error"]
 
 [tool.coverage.run]
 # The analysis of phase F0 (audit/ and the rest of evaluation/) is not part of the system.
-source = ["tender_agents", "ci", "training", "evaluation.keys", "evaluation.compare", "evaluation.readers"]
+source = [
+    "tender_agents",
+    "ci",
+    "training",
+    "evaluation.keys",
+    "evaluation.compare",
+    "evaluation.readers",
+    "evaluation.grade",
+    "evaluation.score",
+]
 branch = true
 
 [tool.coverage.report]

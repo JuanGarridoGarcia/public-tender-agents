@@ -1,0 +1,376 @@
+"""The final mark of a system, and the rule that says which one wins."""
+
+import copy
+import json
+import random
+import shutil
+from pathlib import Path
+from typing import Any
+
+import pypdfium2 as pdfium
+import pytest
+
+from evaluation import score
+from evaluation.grade import ANSWERS, Doubt
+from evaluation.keys import DOCUMENTS, KEYS, KINDS, Pages, read_key
+from evaluation.score import Run, assuming, interval, is_better, mark_run, settled, share, stability
+from tests.documents.pages import ANNOUNCEMENT
+
+REAL = {path.stem: read_key(path) for path in sorted(KEYS.glob("*.json"))}
+NOBODY = settled({})
+Report = dict[str, Any]
+
+
+def _pages(key: Report) -> Pages:
+    """The documents are not published (D-008). These have only the sentences that the key cites."""
+    pages = {name: [""] * 200 for name in DOCUMENTS}
+    for part in KINDS:
+        for line in key[part]:
+            for place in line["where"]:
+                pages[place["document"]][place["page"] - 1] += f"\n{place['quote']}."
+    return pages
+
+
+def _mark(tender: str, report: Report, settle: Any = NOBODY, repetition: str = "1") -> Run:
+    run = {"report": report, "cost": 0.01, "seconds": 60}
+    return mark_run(tender, repetition, run, REAL[tender], _pages(REAL[tender]), settle)
+
+
+def _absent(key: Report) -> list[str]:
+    return sorted(KINDS["requirements"] - {line["kind"] for line in key["requirements"]})
+
+
+# T4.13
+def test_the_perfect_report_gets_every_mark_of_the_protocol() -> None:
+    runs = [_mark(tender, key | {"absent": _absent(key)}) for tender, key in REAL.items()]
+    assert {name: share(runs, name) for name in score.NAMES} == dict.fromkeys(score.NAMES, 1.0)
+    assert interval(runs, "recall") == (1.0, 1.0)
+    assert sum(run.doubts for run in runs) == 0
+
+
+# T4.14
+def test_a_sentence_on_another_page_is_a_wrong_citation() -> None:
+    report = copy.deepcopy(REAL["20846195"])
+    places = [place for part in KINDS for line in report[part] for place in line["where"]]
+    places[0]["page"] = 190
+    places[1]["page"] = 999
+    places[2]["quote"] = "una frase que nadie ha escrito"
+    assert _mark("20846195", report).got["citations"] == (len(places) - 3, len(places))
+    report["risks"][0]["where"] = []  # a line that does not say where it is
+    got, total = _mark("20846195", report).got["citations"]
+    assert total - got == 4
+
+
+# T4.14
+def test_what_is_not_asked_for_has_to_be_said_and_not_guessed() -> None:
+    """20897374 does not ask for solvency (page 8), and has only two requirements."""
+    key = REAL["20897374"]
+    absent = _absent(key)
+    asked = sorted(KINDS["requirements"] - set(absent))
+    assert {"economic solvency", "technical solvency"} <= set(absent)
+
+    def got(*said: str) -> float:
+        right, total = _mark("20897374", key | {"absent": list(said)}).got["abstention"]
+        return right / total
+
+    assert got(*absent) == 1
+    assert got() == 0
+    assert got(*absent[1:]) == pytest.approx(1 - 1 / len(absent))
+    assert got(*absent, *asked) < 1  # saying that nothing is asked for is not a way to win
+
+
+# T4.14
+def test_a_guarantee_does_not_leave_anybody_out() -> None:
+    """The final guarantee of 20846195 is only asked of the winner."""
+    needs = REAL["20846195"]["requirements"]
+    for number, expected in ((13, 1), (0, 12 / 13)):  # the guarantee, and the turnover
+        report = REAL["20846195"] | {"requirements": needs[:number] + needs[number + 1 :]}
+        run = _mark("20846195", report)
+        assert share([run], "recall") == pytest.approx(13 / 14)
+        assert share([run], "recall of what leaves out") == pytest.approx(expected)
+
+
+# T4.14
+def test_a_minor_risk_does_not_change_the_mark_of_the_serious_ones() -> None:
+    """The example of D-058, with 21025398: three serious risks and two minor ones."""
+    key = REAL["21025398"]
+    minor = [line for line in key["risks"] if line.get("level") == "minor"]
+    serious = [line for line in key["risks"] if line.get("level") != "minor"]
+    assert (len(serious), len(minor)) == (3, 2)
+    without_one = _mark("21025398", key | {"risks": [*serious[1:], *minor]}).got
+    assert (without_one["serious risks"], without_one["minor risks"]) == ((2, 3), (2, 2))
+    without_minor = _mark("21025398", key | {"risks": serious}).got
+    assert (without_minor["serious risks"], without_minor["minor risks"]) == ((3, 3), (0, 2))
+
+
+# T4.14
+def test_the_annex_says_how_far_each_wrong_figure_was() -> None:
+    """20897195 asks for a coordinator with a degree and three years."""
+    key = REAL["20897195"]
+    report = copy.deepcopy(key)
+    report["requirements"][3]["data"]["years"] = "5 años"
+    (row,) = _mark("20897195", report, lambda _: "wrong").mistakes
+    assert (row["mark"], row["not right"]) == (0.75, {"years": "wrong"})
+    assert row["how far"] == {"years": pytest.approx(2 / 3, abs=0.001)}
+    del report["requirements"][3]
+    (row,) = _mark("20897195", report).mistakes
+    assert (row["mark"], row["the report says"], row["how far"]) == (0, [], {})
+
+
+def _spoiled(tender: str) -> Report:
+    """A report with doubts of every kind."""
+    report = copy.deepcopy(REAL[tender])
+    for part in KINDS:
+        for number, line in enumerate(report[part]):
+            if number % 2:
+                line["what"] = "Something else"
+                line["where"][0]["page"] = 190
+            else:
+                line["data"] = {name: f"hasta {value}" for name, value in line["data"].items()}
+    return report
+
+
+# T4.15
+@pytest.mark.parametrize("tender", ["20846195", "20897195", "21025398"])
+def test_the_final_mark_is_inside_the_range_that_was_told(tender: str) -> None:
+    chance = random.Random(0)  # noqa: S311
+    report = _spoiled(tender)
+    assert _mark(tender, report).doubts > 10
+    worst = _mark(tender, report, assuming(NOBODY, best=False))
+    best = _mark(tender, report, assuming(NOBODY, best=True))
+    assert worst.got["recall"] < best.got["recall"]
+    for _ in range(50):
+        answers: dict[str, str] = {}
+
+        def answer(doubt: Doubt, answers: dict[str, str] = answers) -> str:
+            possible = sorted(ANSWERS[doubt.question] - (set() if doubt.known else {"same"}))
+            return answers.setdefault(doubt.id, chance.choice(possible))
+
+        final = _mark(tender, report, answer)
+        assert final.doubts == 0
+        for name in score.NAMES:
+            if final.got[name][1]:
+                low, mark, high = (share([run], name) for run in (worst, final, best))
+                assert low - 1e-9 <= mark <= high + 1e-9, name
+
+
+# T4.15
+def test_an_answer_needs_a_reason_and_has_to_be_possible(tmp_path: Path) -> None:
+    path = tmp_path / "verdicts.json"
+    assert score.read_verdicts(path) == {}
+    good = {"question": "line", "key": None, "answer": "ignored", "why": "It is not a requirement"}
+    path.write_text(json.dumps({"1": good}))
+    assert score.read_verdicts(path) == {"1": good}
+    for wrong in (
+        {"why": " "},
+        {"answer": None},
+        {"answer": "right"},
+        {"answer": "same"},  # there is no line in the key to be the same as
+        {"question": "datum", "key": {}, "answer": "ignored"},
+    ):
+        path.write_text(json.dumps({"1": good, "2": good | wrong}))
+        with pytest.raises(ValueError, match="2: it needs a reason"):
+            score.read_verdicts(path)
+
+
+def _run(
+    tender: int, recall: float, repetition: int = 1, cost: float = 0.01, got: Any = None
+) -> Run:
+    """7 requirements, as the tenders of the exam have on average."""
+    marks = {"recall": (recall, 7), "precision": (90, 100), "citations": (98, 100)} | (got or {})
+    return Run(str(tender), str(repetition), marks, cost=cost)
+
+
+def _more(run: Run, more: float) -> Run:
+    return _run(int(run.tender), run.got["recall"][0] + more, int(run.repetition))
+
+
+# T4.16
+def test_every_requirement_is_worth_the_same() -> None:
+    """The two tenders of D-059: one has 14 requirements, and the other one has 1."""
+    long, short = REAL["20846195"], REAL["20867499"]
+    needs = [len(key["requirements"]) for key in (long, short)]
+    assert needs == [14, 1]
+    for tender, key in (("20846195", long), ("20867499", short)):
+        without_one = key | {"requirements": key["requirements"][1:]}
+        other = "20867499" if tender == "20846195" else "20846195"
+        runs = [_mark(tender, without_one), _mark(other, REAL[other])]
+        assert share(runs, "recall") == pytest.approx(14 / 15)
+
+
+# T4.16
+def test_the_interval_says_what_is_luck() -> None:
+    chance = random.Random(0)  # noqa: S311
+    old = [_run(t, chance.uniform(3, 6), repetition=r) for t in range(20) for r in range(3)]
+    better = [_more(run, 1) for run in old]
+    low, high = interval(better, "recall", old)
+    assert low == pytest.approx(1 / 7)
+    assert high == pytest.approx(1 / 7)
+    # Up in half of the tenders and down in the other half.
+    luck = [_more(run, (-1) ** int(run.tender)) for run in old]
+    low, high = interval(luck, "recall", old)
+    assert low < 0 < high
+    # The three repetitions of a tender look like each other. They are not three tenders.
+    once = [run for run in luck if run.repetition == "0"]
+    alone = interval(once, "recall", [run for run in old if run.repetition == "0"])
+    assert high - low == pytest.approx(alone[1] - alone[0], rel=0.05)
+
+
+# T4.16
+def test_the_mark_is_inside_its_interval_with_long_and_short_tenders() -> None:
+    long = [_run(tender, 0, got={"recall": (12, 12)}) for tender in range(10)]
+    short = [_run(tender, 0, got={"recall": (0, 1)}) for tender in range(10, 20)]
+    low, high = interval([*long, *short], "recall")
+    assert share([*long, *short], "recall") == pytest.approx(120 / 130)
+    assert low < 120 / 130 < high
+
+
+OLD = [_run(tender, 4) for tender in range(20)]
+
+
+# T4.16
+@pytest.mark.parametrize(
+    ("change", "fails"),
+    [
+        ({}, set()),
+        ({"got": {"precision": (84, 100)}}, {"precision"}),
+        ({"got": {"citations": (94, 100)}}, {"citations"}),
+        ({"cost": 0.031}, {"cost"}),
+        ({"got": {"precision": (85, 100), "citations": (95, 100)}, "cost": 0.03}, set()),
+        ({"got": {"recall": (4, 7)}}, {"recall"}),  # a tie is for the one that was there
+        ({"got": {"recall": (3, 7)}}, {"recall"}),
+    ],
+)
+def test_a_new_version_needs_the_four_conditions(change: dict[str, Any], fails: set[str]) -> None:
+    new = [_run(tender, 5, **copy.deepcopy(change)) for tender in range(20)]
+    assert {name for name, good in is_better(new, OLD).items() if not good} == fails
+
+
+# T4.16
+def test_what_can_be_luck_does_not_win() -> None:
+    """Better on average, but worse in four tenders out of ten."""
+    new = [_run(tender, 5 if tender % 10 < 6 else 3) for tender in range(20)]
+    assert share(new, "recall") > share(OLD, "recall")
+    assert not is_better(new, OLD)["recall"]
+
+
+# T4.16
+def test_a_system_that_says_nothing_does_not_win() -> None:
+    new = [_run(tender, 5, got={"precision": (0, 0)}) for tender in range(20)]
+    assert not is_better(new, OLD)["precision"]
+
+
+# T4.16
+def test_nobody_wins_with_doubts_or_with_other_tenders() -> None:
+    new = [_run(tender, 5) for tender in range(20)]
+    for wrong in (new[1:], [*new, _run(20, 5)], [_run(t, 5, repetition=2) for t in range(20)]):
+        with pytest.raises(ValueError, match="the same tenders"):
+            is_better(wrong, OLD)
+    new[3].doubts = 1
+    for first, second in ((new, OLD), (OLD, new)):
+        with pytest.raises(ValueError, match="1 doubts have to be settled"):
+            is_better(first, second)
+
+
+# T4.16
+def test_a_requirement_is_stable_if_it_is_always_seen_or_never() -> None:
+    seen = [(True, True, False), (True, False, False), (True, True, False)]
+    assert stability([Run("1", str(n), seen=each) for n, each in enumerate(seen)]) == 2 / 3
+
+
+def _line(kind: str, what: str, data: dict[str, str], page: int, quote: str) -> Report:
+    place = {"document": "administrative", "page": page, "quote": quote}
+    return {"kind": kind, "what": what, "data": data, "where": [place]}
+
+
+VALUE = _line("economic solvency", "Value", {"amount": "847.583"}, 1, "Valor estimado: 847.583")
+KEY = {
+    "tender": "030",
+    "requirements": [VALUE],
+    "risks": [],
+    "price": [_line("price", "Price", {"points": "60"}, 2, "Económico (Ponderación: 60%)")],
+    "documents": [_line("document", "Offer", {"envelope": "A"}, 3, "Fecha de envío del anuncio")],
+}
+
+
+@pytest.fixture
+def desk(tmp_path: Path) -> Path:
+    """The announcement of the gazette as the two documents of a tender, its key and two systems."""
+    for folder in ("keys", "pdf/030", "runs/new", "runs/old"):
+        (tmp_path / folder).mkdir(parents=True)
+    shutil.copy(ANNOUNCEMENT, tmp_path / "pdf/030/pcap.pdf")
+    with pdfium.PdfDocument(ANNOUNCEMENT) as document:
+        document.new_page(600, 800, 0)  # so the two documents are not the same
+        document.save(tmp_path / "pdf/030/ppt.pdf")
+    (tmp_path / "keys/030.json").write_text(json.dumps(KEY))
+    wrong = copy.deepcopy(KEY)
+    wrong["requirements"] = [VALUE | {"data": {"amount": "947.583"}}]
+    for system, report in (("new", KEY), ("old", wrong)):
+        for repetition in (1, 2):
+            run = {"report": report, "cost": 0.01, "seconds": 30}
+            (tmp_path / f"runs/{system}/030.{repetition}.json").write_text(json.dumps(run))
+    return tmp_path
+
+
+# T4.16
+def test_the_whole_way_from_the_reports_to_the_winner(
+    desk: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    verdicts = desk / "verdicts.json"
+    runs, pdf, keys = str(desk / "runs"), str(desk / "pdf"), str(desk / "keys")
+    shutil.copytree(desk / "runs/new", desk / "runs/zero_doubts")  # the last one to be read
+    order = [runs, pdf, "--keys", keys, "--verdicts", str(verdicts)]
+    assert score.main(order) == 0
+    first = json.loads((desk / "runs/old.score.json").read_text())
+    assert first["marks"]["recall"] == {"from": 0.5, "to": 1}
+    assert first["marks"]["serious risks"] is None  # this tender has none
+    perfect = json.loads((desk / "runs/new.score.json").read_text())
+    assert (perfect["marks"]["recall"]["mark"], perfect["doubts"]) == (1, 0)
+    assert (perfect["cost per tender"], perfect["seconds per tender"]) == (0.01, 30)
+
+    # Said twice, it is asked once, and the question does not say who.
+    text = (desk / "runs/doubts.json").read_text()
+    questions = json.loads(text)
+    assert len(questions) == 1
+    assert not {"new", "old"} & set(text.replace('"', " ").split())
+    with pytest.raises(ValueError, match="nobody has won yet"):
+        score.main([*order, "--winner", "new", "old"])
+
+    for question in questions.values():
+        question |= {"answer": "wrong", "why": "Page 1 says 847.583"}
+    verdicts.write_text(json.dumps(questions))
+    capsys.readouterr()
+    assert score.main([*order, "--winner", "new", "old"]) == 0
+    assert "new stays" in capsys.readouterr().out
+    assert score.main([*order, "--winner", "old", "new"]) == 0
+    assert "new stays" in capsys.readouterr().out
+    assert json.loads((desk / "runs/doubts.json").read_text()) == {}
+    after = json.loads((desk / "runs/old.score.json").read_text())["marks"]
+    assert (after["recall"]["mark"], after["precision"]["mark"]) == (0.5, 0)
+    # The annex says what to look at, once for each repetition.
+    assert json.loads((desk / "runs/new.mistakes.json").read_text()) == []
+    row, _ = json.loads((desk / "runs/old.mistakes.json").read_text())
+    assert (row["not right"], row["where"]) == ({"amount": "wrong"}, [["administrative", 1]])
+    assert row["how far"] == {"amount": 0.118}
+
+
+# T4.15
+def test_what_has_nothing_to_measure_is_not_a_number(desk: Path) -> None:
+    """The only requirement that it says is not in the key, and nobody has looked at it yet."""
+    other = VALUE | {"kind": "team", "what": "A driver", "data": {}}
+    other["where"] = [VALUE["where"][0] | {"page": 2, "quote": "Fecha de envío del anuncio"}]
+    for path in (desk / "runs/new").iterdir():
+        path.write_text(
+            json.dumps(json.loads(path.read_text()) | {"report": {**KEY, "requirements": [other]}})
+        )
+    score.main([str(desk / "runs"), str(desk / "pdf"), "--keys", str(desk / "keys")])
+    text = (desk / "runs/new.score.json").read_text()
+    assert "NaN" not in text
+    assert json.loads(text)["marks"]["precision"] is None
+
+
+# T4.16
+def test_a_tender_that_was_read_fewer_times_is_told(desk: Path) -> None:
+    shutil.copy(desk / "runs/new/030.1.json", desk / "runs/new/031.1.json")
+    with pytest.raises(ValueError, match="the same times"):
+        score.read_runs(desk / "runs/new")

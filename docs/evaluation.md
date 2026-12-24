@@ -48,6 +48,19 @@ Who writes them, and the limits on cost, are in D-010. In short:
 
 The [labelling guide](labelling_guide.md) says what counts as one requirement, which ones go in and how each one is marked. It was written before the first key.
 
+**How much both readers agreed.** Gemini read the 20 test tenders without seeing the keys that Claude had written (D-056). A program paired the two lists of each tender:
+
+| | The same | The same line with some difference | Only in the key | Only in Gemini |
+|---|---|---|---|---|
+| Requirements | 92 | 37 | 5 | 12 |
+| Risks | 63 | 17 | 46 | 8 |
+| Documents | 179 | 20 | 38 | 15 |
+| Price | 1 | 18 | 1 | 0 |
+
+Most differences in the price are the same formula written in another way. Juan decided the 35 lines that only Gemini had, with the sentence and the page (E-033). He accepted 15: 8 requirements, 4 risks and 3 documents. Four of those requirements were already in the key, as risks. The keys ended with 142 requirements, 127 risks, 235 documents and 20 prices.
+
+So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not known yet.
+
 The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054).
 
 ## 5. Metrics
@@ -64,6 +77,16 @@ Chosen in D-011.
 | Abstention | When the information is not there, does the system say so? | Reported apart |
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
+
+Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
+
+How the three metrics that are reported apart are measured:
+
+- **Requirements that exclude a bidder.** All of them except the guarantees, which are only asked of the winner. They are 89 of the 104 of the development set.
+- **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
+- **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
+
+A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt, and a person settles it with the document (D-057). While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
 
 There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
 
@@ -143,6 +166,15 @@ With 20 tenders and a single run, an improvement of 10 points is detected 75 % o
 So this test is made for improvements of about 10 points. A real improvement of 5 points will usually look like a tie. With no real difference, the interval leaves out zero in 5 % to 9 % of the experiments, slightly more than the 5 % expected, because the bootstrap is optimistic with few tenders.
 
 The table comes from [`evaluation/sample_size.py`](../evaluation/sample_size.py). It assumes a recall of 75 %, about 12 requirements per tender, and two systems that often fail on the same ones. These are assumptions. They are replaced with measured values in step 4.3, and the table is computed again.
+
+**The exam has fewer requirements than that.** The keys were written in step 4.1, and the 20 test tenders have 142 requirements: 7 each on average, not 12. With 3 runs and that many requirements, spread as in the development keys, the figures are lower:
+
+| | 3 points | 5 points | 8 points | 10 points | 15 points |
+|---|---|---|---|---|---|
+| With 12 on average, as above | 21 % | 38 % | 78 % | 91 % | 100 % |
+| **With the 142 of the exam** | 16 % | 28 % | 60 % | **80 %** | 99 % |
+
+So a real improvement of 10 points will look like a tie one time in five. The rule to accept a version does not change (section 9).
 
 ## 8. A fair comparison
 
