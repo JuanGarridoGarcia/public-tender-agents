@@ -127,7 +127,7 @@ The report warns of the clauses that can cost the company money after winning. T
 | 2. An unusual way to lose the contract | The document names a cause of termination that the law does not have, and it depends on a figure or on keeping something. Or the buyer can end the contract without a cause, or because the company changes hands | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties. General sentences without a figure, such as making the inspection difficult (20957024, page 63) |
 | 3. An expensive duty after signing | One of these four: an insurance with a minimum amount, taking on the staff of the previous company, attending or working at night or on holidays, or having people at the offices of the buyer every working day | The support of the manufacturer that comes with a licence. Visits and meetings |
 | 4. A very short deadline | Something has to be delivered, working or in place 15 calendar days or less, or 10 working days or less, after signing or starting. Or the tender is declared urgent, which shortens the time to bid (article 119) | The deadlines of paperwork, such as sending a form or signing |
-| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The fact can be an amount, a deadline, the points of a criterion, the platform where the bid is sent or which document wins. The structured record counts as a place | Spelling mistakes, wrong references to other clauses, and differences under 1 €, which come from rounding |
+| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The fact can be an amount, a deadline, the points of a criterion, the platform where the bid is sent or which document wins. The structured record counts as a place | Spelling mistakes, wrong references to other clauses, and differences under 1 €, which come from rounding. What the product is like, such as where the program runs (D-065) |
 
 The limits of 10 % and of 15 days are ours, not of the law. They were set by reading the development tenders, so that the usual clauses stay out.
 
@@ -145,6 +145,7 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 ### Cases that mislead
 
 - **A clause that is not for this tender.** 20957024 buys a cybersecurity licence, and its page 39 asks for an insurance of 600,000 €. The clause is only for contracts of health services. It is not a risk, and warning of it is false.
+- **Two pages that do not agree about the product.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. It is true, but it is not marked (D-065).
 - **A box that says no.** Many documents have a section about taking on staff that says "not applicable" (20897374, page 9). It is not a risk.
 - **Something that was already asked for before signing** is a requirement, not a risk. The insurance of 30,000 € of 20845616 is one: it is shown before the award (page 41). Losing it later can be one: in 20780311 (page 32) losing the security certificate ends the contract.
 - **The same clause can be two risks.** If a penalty costs 10 % and also ends the contract, there is one line for each.

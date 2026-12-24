@@ -72,6 +72,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-062](#d-062-three-ways-of-giving-the-tender-to-the-agent-are-measured) | 2026-12-24 | 4.3 | Three ways of giving the tender to the agent are measured | Active |
 | [D-063](#d-063-the-agent-thinks-little-with-room-to-finish) | 2026-12-24 | 4.3 | The agent thinks little, with room to finish | Active |
 | [D-064](#d-064-another-ai-settles-the-doubts-after-being-measured) | 2026-12-24 | 4.3 | Another AI settles the doubts, after being measured | Active |
+| [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1024,3 +1025,13 @@ What came out, after checking every doubt in the documents:
 - **What it does not show.** The sample is small: 27 of 29 can be anything from 78 % to 98 %, and the difference between the two judges can be luck. Agreeing with two AIs is not the same as being approved by an expert. Both could be wrong in the same way.
 - **Its weak point.** It says that most of the untrue lines are only lines that do not count. This does not change the recall, which is the main metric (D-011). It makes the precision look better than it is, by about 3 points. If a system passes the minimum of 85 % by little, its lines are read by hand.
 - **What it costs.** 0.001 $ for each doubt. The sample cost 0.48 $ with the three models. All the answers are in [`evaluation/results/judge.json`](../evaluation/results/judge.json).
+
+## D-065. A contradiction about the product is not marked
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** When two places of the documents do not agree about what the product is like, it is not one of the risks that are marked. It is the rule of D-050, which was written only for the requirements.
+- **Alternatives.** Marking it as any other contradiction, and looking for more of the same kind in the 20 development tenders.
+- **Why.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. Claude proposed it as a serious contradiction. Juan saw that it is about the product and not about the company. If the marks do not say whether an agent sees the memory that a server needs, they do not have to say whether it sees that two pages do not agree on where the program runs. The same technician looks at both. None of the 25 contradictions that the development keys had was about the product, so no line had to be taken out.
+- **What is lost.** A contradiction of this kind can also leave a company out, and nobody knows if the agents see it. If an agent warns of one, it stays in the report and does not change the mark.
+- **The test tenders.** The thread that keeps their keys looks for lines of this kind, and Juan decides each one.
