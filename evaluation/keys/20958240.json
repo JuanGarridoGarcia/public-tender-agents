@@ -160,6 +160,7 @@
   {
    "kind": "contradiction",
    "what": "Whether there are deadlines for parts of the work",
+   "level": "serious",
    "data": {
     "first": "No",
     "second": "plazos, total y parciales"

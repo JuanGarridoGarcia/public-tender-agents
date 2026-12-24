@@ -98,6 +98,7 @@
   {
    "kind": "contradiction",
    "what": "Whether the declarations of solvency go with the bid",
+   "level": "serious",
    "data": {
     "first": "Relación de documentos que deben obrar en este sobre",
     "second": "optativos"

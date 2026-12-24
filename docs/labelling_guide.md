@@ -150,9 +150,23 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 - **The same clause can be two risks.** If a penalty costs 10 % and also ends the contract, there is one line for each.
 - **Several penalties of the same scale are one line.** The key has the highest one, and any of those that pass the limit is right.
 
+### The level of a contradiction
+
+A contradiction is `serious` or `minor` (D-058). It is serious if following the wrong version can leave the company out, take points away, or change the money or the work of the contract. If not, it is minor. The other four kinds are always serious.
+
+| Level | The document says |
+|---|---|
+| Serious | The bid is sent through one platform, or through another (20934470, pages 6 and 44) |
+| Serious, and it looks minor | A change in the team is asked for 2 months before, or 15 days before. Asking too late costs from 5.01 % to 10 % of the invoice of a quarter (20897195, pages 24 and 57, and page 25 of the technical document) |
+| Minor | The support starts the same day, or the next one, and lasts 48 months in both cases (21025398, page 22, and page 13 of the technical document) |
+
+Before writing `minor`, look for what happens if the company gets it wrong. It is often on another page, in the clause of the penalties. Whoever reads the tender proposes the level, and Juan accepts it.
+
 ### How they are marked
 
 As the requirements: half for seeing the risk and half for its datum, which is the figure of the clause. In a contradiction, the data are the two values.
+
+Only the serious risks count in the mark. The minor ones have another number, which does not change it: how many of them were seen. An agent does not have to say the level.
 
 What the agent warns of and is not in the key follows section 5. A true risk of another kind is ignored: it stays in the report for the person, and it does not change the mark. If a kind that is not here appears again and again, it can be added before the keys of the test tenders are closed.
 

@@ -134,6 +134,7 @@
   {
    "kind": "contradiction",
    "what": "The highest price of the platform: the model of the bid gives the amounts with tax, and adds them as if they had none",
+   "level": "serious",
    "data": {
     "first": "387.200,00 €",
     "second": "320.000,00 €"
@@ -160,6 +161,7 @@
   {
    "kind": "contradiction",
    "what": "The days to answer about an invoice: working days, or calendar days",
+   "level": "minor",
    "data": {
     "first": "CINCO días hábiles",
     "second": "CINCO días naturales"
@@ -180,6 +182,7 @@
   {
    "kind": "contradiction",
    "what": "The day when the support starts",
+   "level": "minor",
    "data": {
     "first": "el mismo día",
     "second": "el día siguiente"

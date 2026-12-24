@@ -149,6 +149,7 @@
   {
    "kind": "contradiction",
    "what": "The amount of the similar services does not match its percentage: a quarter of 103,400 € is 25,850 €, so it is 100 % and not 70 %",
+   "level": "serious",
    "data": {
     "first": "25.850€",
     "second": "70 % de la anualidad media"
