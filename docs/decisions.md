@@ -995,6 +995,7 @@ What came out, after checking every doubt in the documents:
 - **Corrected.** That estimate is not valid. The trial cost more than double what was expected (E-034), and it has to be calculated again with the level of D-063.
 - **Result.** The whole tender in one call stays. Reading in groups finds 3.1 points more, but the interval of the difference includes zero, it costs four times as much and it does not reach the minimum of citations. The round cost 1.06 $, and the judge 0.59 $. The figures are in section 9 of the [protocol](evaluation.md).
 - **Corrected.** It is not a tie. With the five requirements that were missing from the keys, reading in groups finds 4.2 points more, and the interval goes from 0.3 to 8.5. It still does not reach the minimum of citations, 94.4 % of 95 %, so the rule of section 9 keeps the whole tender.
+- **Changed.** Juan decided to go on with the whole tender and to measure reading in groups once more at the end. The instructions are the same for both, so what is improved helps the two. A round of the 20 tenders costs 0.18 $ with the whole tender and 0.65 $ in groups.
 
 ## D-063. The agent thinks little, with room to finish
 
