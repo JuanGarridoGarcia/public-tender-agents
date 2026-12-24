@@ -59,6 +59,9 @@ def run(job: Job, documents: Documents, model: Model, folder: Path) -> str:
         raise
     except (ReportError, LimitReachedError) as error:
         report, problem = Report(), f"{type(error).__name__}: {error}"
+    lost = [step["lost"] for step in trace.steps if "lost" in step]
+    if lost and not problem:  # the report is good, and it is told that it did not use them
+        problem = f"some pages were lost: {lost}"
     pages = {name: len(texts) for name, texts in documents.items()}
     steps = {
         "problem": problem,
@@ -128,7 +131,7 @@ def main(arguments: list[str]) -> int:
             stop.set()
             problem = f"stopped: {error}"
         if problem:
-            failures.append(problem)
+            failures.append(job)
             if len(failures) > MOST_FAILURES:
                 stop.set()
         print(f"{job.way} {job.name}: {model.budget.spent():.4f} $ {problem}", flush=True)
