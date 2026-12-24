@@ -114,16 +114,12 @@ def _most(marks: Sequence[tuple[float, float]], lines: int) -> tuple[float, floa
 
 def _precision(graded: Graded, best: bool | None) -> tuple[float, float]:
     """Its worst is that each open line has a mistake about something that was right."""
-    lines = _open(graded) if best is not None else 0
+    lines = len(graded.doubts) if best is not None else 0  # the data have an answer
     true, false = graded.true, graded.false
     if best:
         return true + lines, true + lines + false
     spoiled = min(true, lines)
     return true - spoiled, true + false + lines - spoiled
-
-
-def _open(graded: Graded) -> int:
-    return sum(doubt.question == "line" for doubt in graded.doubts)
 
 
 def mark_run(
@@ -154,7 +150,7 @@ def mark_run(
 
     def lines_of(part: str, wanted: Callable[[Line], bool] = lambda _: True) -> tuple[float, float]:
         marks = [(mark.value, 1.0) for mark in lists[part].marks if wanted(mark.line)]
-        return _most(marks, _open(lists[part]) if best else 0)
+        return _most(marks, len(lists[part].doubts) if best else 0)
 
     prices = [
         (sum(state == RIGHT for state in mark.data.values()), len(mark.line["data"]))
@@ -174,7 +170,7 @@ def mark_run(
         "serious risks": lines_of("risks", lambda line: line.get("level") != "minor"),
         "minor risks": lines_of("risks", lambda line: line.get("level") == "minor"),
         "true risks": _precision(lists["risks"], best),
-        "price": _most(prices, _open(lists["price"]) if best else 0),
+        "price": _most(prices, len(lists["price"].doubts) if best else 0),
         "documents": lines_of("documents"),
         "abstention": (len(absent & said), len(absent | said)),  # saying that all is absent fails
     }

@@ -339,8 +339,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What happened.** In the round of 180 runs, one report (20897195, the whole tender, second time) came out empty and counted as a failure. The model had written a complete report.
 - **Why.** The model gives two texts: what it thinks and what it answers. This time the whole answer was inside the first one, and the second one was empty. The program only looked at the second one.
 - **How it was seen.** The program tells every report that fails and its reason. The two answers of that report were read one by one.
-- **What it cost.** Nothing more: the answers were saved, and the report was made again from them. In 941 paid answers it had happened twice. The other one was in the first trial, and the notes of twelve pages were lost.
-- **What was done.** If the answer is empty, the program looks at what the model thinks, and takes it only if it is a finished JSON object and nothing else. Lists that are half written among the thoughts are never taken, because they are drafts.
+- **What it cost.** Nothing more: the answers were saved, and the report was made again from them. In 1,272 paid answers it had happened twice. The other one was in the first trial, and the notes of twelve pages were lost.
+- **What was done.** If the answer is empty, the program looks at what the model thinks, and takes it only if it is JSON from the beginning to the end. Lists that are half written among the thoughts are never taken, because they are drafts.
 - **What changed.** Before counting a failure against a model, its saved answer is read.
 
 ## E-039. The highest mark that was told was too low
