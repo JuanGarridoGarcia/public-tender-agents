@@ -1,0 +1,354 @@
+{
+ "tender": "20867219",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders, state or Andalusian, or the application filed before the deadline",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of third parties of the provincial council, before the bid",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Los licitadores que presenten oferta, deberán inscribirse obligatoriamente en el Registro de Terceros"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "de modo previo a la presentación de la oferta, se ha dado de alta en Registro de Terceros"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "59.504,13"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Declaración de la cifra anual de negocios del licitador de los tres (3) últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "119.008,26 50% 59.504,13"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "data": {
+    "amount": "23.801,65"
+   },
+   "note": "Companies younger than five years show ISO 9001 or equivalent instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "principales suministros efectuados durante los tres (3) últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "119.008,26 20% 23.801,65"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Maker of the solution, or authorised by its maker to sell it and support it",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "se exige que el adjudicatario disponga de una relación jurídica suficiente con el fabricante o propietario de dicha solución"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "En caso de ser partner o distribuidor oficial reconocido: Certificación oficial emitida por el fabricante"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "deberá disponer de una relación jurídica suficiente con el fabricante o propietario de la solución ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Por valor del 5% del importe de adjudicación (IVA excluido)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Late start, from the sixth working day of delay",
+   "data": {
+    "amount": "100 €"
+   },
+   "note": "The first five days cost 50 € each. The price is at most 119,008.26 €, so 100 € is 0.84 € a day for each 1,000 €",
+   "calculated": "100 / 119.00826 = 0.84",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "100 € por cada día hábil de retraso, a partir del sexto día hábil"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the authorisation of the maker during the contract",
+   "data": {
+    "duty": "relación jurídica suficiente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Tienen el carácter de obligación esencial, a los efectos de la posible resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Mantener durante toda la vigencia del contrato una relación jurídica suficiente con el fabricante"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Incidents attended day and night, every day",
+   "data": {
+    "hours": "24 horas del día, los 7 días de la semana"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "deberá estar disponible durante las 24 horas del día, los 7 días de la semana"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The solution has to work ten working days after signing",
+   "data": {
+    "time": "diez (10) días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "El adjudicatario dispondrá de un plazo máximo de diez (10) días hábiles, contado desde el día siguiente al de la formalización del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * (budget - bid) / (budget - C), where C is the lowest bid that has not been rejected or the limit of an abnormally low bid, the lower of the two; 0 for a bid equal to the budget",
+    "abnormal": "one bidder, more than 35 points below the budget; two, more than 30 below the other bid; three or more, more than 30 below the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "PRECIO OFERTADO: MÁXIMO DE 100 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Puntuación = X*((A-B) / (A-C))"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "C es el menor de los siguientes valores"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Desde 0 puntos, que los obtendría la oferta que ofreciera un precio igual al presupuesto base"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "inferior al presupuesto base de licitación en más de 35 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "inferior en más de 30 unidades porcentuales a la otra"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "sean inferiores en más de 30 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex IIIA",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Declaración responsable de cumplimiento de las condiciones establecidas legalmente para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "CONTENIDO DEL SOBRE “UNICO”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of being the maker or authorised by it",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It is a box of annex IIIA",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "los licitadores deberán presentar una declaración responsable comprometiéndose"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "En el momento de presentación de la oferta, los licitadores deberán aportar una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid, with the commitment to form it",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "presentará una declaración responsable por cada una de dichas empresas, debiendo adjuntar, además, el compromiso de constituirse formalmente en unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies that lend their solvency",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "En los supuestos en que se recurra a solvencia y medios de otras empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex IIIB",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Proposición económica de conformidad con el modelo establecido en el Anexo_IIIB del pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the solution",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Descripción de la solución ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Plan to install it and start it",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Proyecto donde se recogerán todos los aspectos relativos a la instalación y puesta en marcha"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document about the support, with its contacts",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Documento donde se especifique el servicio de soporte"
+    }
+   ]
+  }
+ ]
+}

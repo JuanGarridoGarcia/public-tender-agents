@@ -1,0 +1,560 @@
+{
+ "tender": "20897195",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "123.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Volumen anual de negocios, referido al mejor ejercicio dentro de los tres últimos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "por importe igual o superior a: 123.000,00 euros IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Two similar contracts, one of them of the amount, or a single one of twice as much",
+   "data": {
+    "number": "dos (2)",
+    "amount": "120.000,00 euros"
+   },
+   "note": "A single contract of 240,000 € is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Al menos dos (2) contratos de servicios análogos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "al menos uno de ellos de, al menos 120.000,00 euros (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "un solo contrato de servicios análogos (Licenciamiento Software y servicios asociados además de servicios profesionales de soporte) por importe total de al menos 240.000,00 euros"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised partner of Cloudflare for the support, with a certificate of the manufacturer for this tender",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "certificado del fabricante Cloudflare acreditando ser partner autorizado para el soporte de los productos ofertados"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Service manager or contract coordinator",
+   "data": {
+    "degree": "cualquier titulación",
+    "years": "tres (3) años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Responsable del Servicio ó Coordinador del Contrato: Actuará como responsable del proyecto"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Licenciatura, Grado universitario o equivalente (cualquier titulación) y experiencia en gestión de servicios TIC, con al menos tres (3) años de experiencia en gestión de contratos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Specialist in Cloudflare",
+   "data": {
+    "people": "un (1) perfil",
+    "degree": "Ciclo Formativo de Grado Superior, grado universitario o titulación equivalente en informática",
+    "years": "2 años"
+   },
+   "note": "It is proved inside the bid, in envelope 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "la documentación de un (1) perfil profesional destinado a la ejecución de los servicios que cumplan con los requisitos mínimos"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Ciclo Formativo de Grado Superior, grado universitario o titulación equivalente en informática"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "monitorización de soluciones de Cloudflare. 2 años"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Especialista en Cloudflare 1 EC1"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price",
+   "data": {
+    "percentage": "(5%)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "la garantía definitiva correspondiente al CINCO POR CIENTO (5%) del precio del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious breach, such as failing to keep the people of the bid",
+   "data": {
+    "amount": "20%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Faltas Muy Graves: Penalidad de entre el 10,01% y el 20% de la facturación trimestral"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "El incumplimiento de las obligaciones relativas al mantenimiento de los perfiles profesionales asignados"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The availability of the service falls below the limit",
+   "data": {
+    "limit": "80%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "El mantenimiento de los niveles de disponibilidad del servicio por encima del 80% en cualquier periodo de medición"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "cuyo incumplimiento podrá dar lugar a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The service stops for more than a week",
+   "data": {
+    "limit": "SIETE (7) días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "interrupción del servicio por un periodo superior a SIETE (7) días naturales"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Audit, configuration, manual and training after signing",
+   "data": {
+    "time": "dos primeras semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "deberá completarse durante las dos primeras semanas desde la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the services are invoiced",
+   "data": {
+    "first": "trimestralmente",
+    "second": "mensual"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las prestaciones objeto del contrato se facturarán trimestralmente"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La facturación mensual deberá estar vinculada a la prestación efectivamente realizada"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long before a change in the team it has to be asked for",
+   "data": {
+    "first": "2 meses",
+    "second": "15 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "2 meses en cualquier otro caso"
+    },
+    {
+     "document": "technical",
+     "page": 25,
+     "quote": "con un mínimo de 15 días antes de que el mismo se haga efectivo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether a liability insurance is needed",
+   "data": {
+    "first": "No aplica",
+    "second": "mantener vigente y al corriente de pago el seguro"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Procede la póliza de seguros: No aplica en el presente expediente"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "La obligación de mantener vigente y al corriente de pago el seguro de Responsabilidad Civil Profesional"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Sum of the unit prices for their estimated units",
+   "data": {
+    "points": "100",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bidder, more than 30 points below the budget; more than one, more than 20 points below the average discount"
+   },
+   "note": "The coefficient of each bid is the average divided by the bid, so the average disappears in the division",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "La puntuación máxima para estos criterios será de 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "A la oferta con el coeficiente (COEi) más alto (COEmax), se le asignarán la puntación máxima"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "PE = (COEi / COEmax) X puntación máxima"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "inferior al Presupuesto Teórico de Comparación de Licitación en más de 30 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "inferior en más de 20 unidades porcentuales respecto al porcentaje medio de bajada"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "“Documento Europeo Único de Contratación” (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 1 “REQUISITOS PREVIOS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency, with their written commitment",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "el compromiso por escrito entre el licitador y la entidad"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 1 “REQUISITOS PREVIOS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid, with the commitment to form it, annex XI",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "conforme al modelo establecido en el Anexo XI"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 1 “REQUISITOS PREVIOS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the group of companies, annex VI, also when there is none",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Declaración de empresas pertenecientes al mismo Grupo empresarial conforme al modelo previsto en el Anexo VI"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 1 “REQUISITOS PREVIOS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 1 “REQUISITOS PREVIOS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Data for the notifications, annex V",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Los licitadores deberán incluir en el SOBRE o ARCHIVO 1 el Anexo V"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 1 “REQUISITOS PREVIOS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex III",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "PROPUESTA ECONÓMICA CONFORME AL ANEXO III"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Los licitadores presentarán sus ofertas económicas conforme al modelo previsto en el ANEXO III PROPOSICIÓN ECONÓMICA al presente Pliego en el SOBRE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 2 “PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Profile of the specialist, annex III bis, form 1",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "acompañando a la oferta económica y técnica en el SOBRE 2, Anexo III Bis-Ficha 1"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 2 “PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed CV, degrees and proof of the experience of the specialist, with an index",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Documentación aportar en Sobre 2, relativa al perfil profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "La experiencia deberá acreditarse mediante el CV acompañado del certificado de vida laboral"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "un índice identificando la documentación presentada"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 2 “PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Table that says how each technical requirement is met, annex III bis, form 2",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La matriz de requisitos se adjunta como Anexo III Bis – Ficha 2"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "acompañando a la oferta económica y técnica en el SOBRE 2, una matriz de trazabilidad"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 2 “PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Part that will be subcontracted, annex VIII",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that will subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Indicación en la oferta la parte del contrato que tengan previsto subcontratar e incluir anexo VIII"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 2 “PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Detail of the material resources",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The administrative document asks for it only of the winner (page 15)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "El licitador incluirá en su oferta un apartado con el detalle de los medios materiales aportados"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "CONTENIDO DEL SOBRE O ARCHIVO 2 “PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  }
+ ]
+}

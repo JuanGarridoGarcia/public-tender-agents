@@ -1,0 +1,614 @@
+{
+ "tender": "20934470",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "58.500,00 €"
+   },
+   "note": "Once and a half the estimated value of the contract would be 234,000 €. See the risks",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "una vez y media el valor estimado del contrato 58.500,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "One similar supply in the last three years",
+   "data": {
+    "amount": "27.300,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "al menos uno de los suministros ejecutados en el citado período ese de importe igual o superior a 27.300,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Projects that set up or integrate platforms that watch security events",
+   "data": {
+    "number": "Dos proyectos",
+    "period": "cinco años"
+   },
+   "note": "One of them has to add sources of other makers, and one has to follow the National Security Scheme",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Dos proyectos ejecutados satisfactoriamente de implantación, integración o ampliación de plataformas de monitorización y análisis de eventos de seguridad en los cinco años anteriores"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "la ejecución satisfactoria de al menos dos (2) proyectos similares al objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), for setting up and supporting security products",
+   "data": {
+    "level": "categoría MEDIA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Certificación de conformidad con el ENS de categoría MEDIA"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Certificación del Esquema Nacional de Seguridad (ENS) de Categoría Media o superior"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of the manufacturer, specialised in Endpoint Security",
+   "data": {
+    "level": "nivel experto"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Partner nivel experto del fabricante de la solución con especialización en Endpoint Security"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "deberá ostentar la condición de Partner nivel experto del fabricante"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Categoría de Partner Nivel Experto, o equivalente, del fabricante"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician certified by the manufacturer",
+   "data": {
+    "people": "al menos un técnico",
+    "certificate": "TrendAI Vision One Platform Professional / Administrator",
+    "projects": "dos (2) proyectos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Disponer de al menos un técnico con certificación oficial vigente TrendAI Vision One Platform Professional / Administrator"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "experiencia acreditada en al menos dos (2) proyectos de implantación o ampliación de la plataforma ofertada realizados durante los últimos cuatro (4) años"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "a disponer de al menos del equipo humano conforme al detalle del apartado 8.5 del PPT"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price",
+   "data": {
+    "percentage": "4%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "El licitador requerido deberá constituir una garantía definitiva de un 4% del precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "una garantía definitiva de un 4% del importe de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Additional guarantee, of the price",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "If the bid is abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "una garantía complementaria del 5% del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Serious breach, such as doubling one of the times agreed",
+   "data": {
+    "amount": "25%"
+   },
+   "note": "A minor breach costs 10 % of the invoice of the month, which is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Cada incumplimiento grave conllevará una penalización de un 25% de la facturación del mes"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "superando el doble de alguno de los tiempos acordados"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition, such as staying a partner of the manufacturer, or faulty work",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "establecer penalidades de hasta un 10 % del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "proporcional a la gravedad del incumplimiento, podrá ser incrementado hasta un 10%"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Starting the work late",
+   "data": {
+    "limit": "quince días"
+   },
+   "note": "What has not been paid yet is lost too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "La demora del contratista en el comienzo de los servicios y trabajos por más de quince días"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Un incumplimiento muy grave implica la rescisión de contrato y la pérdida al derecho del abono de las cantidades pendientes"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A delay in the plan of the project",
+   "data": {
+    "limit": "10 días"
+   },
+   "note": "What has not been paid yet is lost too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "cuando el retraso supere los 10 días"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Un incumplimiento muy grave implica la rescisión de contrato y la pérdida al derecho del abono de las cantidades pendientes"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the partner level during the contract",
+   "data": {
+    "limit": "nivel experto"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "deberá ostentar la condición de Partner nivel experto del fabricante"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "en el momento de la adjudicación y durante toda la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "el órgano de contratación podrá optar por la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The turnover does not match its own calculation",
+   "data": {
+    "first": "una vez y media el valor estimado del contrato",
+    "second": "58.500,00 €"
+   },
+   "note": "It is once and a half the yearly average: 156,000 € for two years and an extension of two",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "una vez y media el valor estimado del contrato 58.500,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Valor estimado del contrato: Ciento cincuenta y seis mil euros (156.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who the project that follows the National Security Scheme was for",
+   "data": {
+    "first": "con independencia de la naturaleza pública o privada del destinatario",
+    "second": "para una Administración Pública, empresa pública u organización sometida al Esquema Nacional de Seguridad"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "en la integración de eventos de seguridad, con independencia de la naturaleza pública o privada del destinatario"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "que se haya realizado para una Administración Pública, empresa pública u organización sometida al Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the ISO 27001 certificate is compulsory",
+   "data": {
+    "first": "mejora voluntaria",
+    "second": "adicional al mínimo exigido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "se valorará como mejora voluntaria disponer de una certificación vigente"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Certificación ISO/IEC 27001 con alcance adicional al mínimo exigido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The platform where the bid is sent",
+   "data": {
+    "first": "Plataforma de Contratación del Sector Público",
+    "second": "Plataforma VORTAL"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "pondrá a disposición de los licitadores en su perfil del contratante alojado en la Plataforma de Contratación del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "a través de la Plataforma VORTAL"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "80",
+    "formula": "lowest / bid * 80",
+    "abnormal": "one bidder, more than 20 points below the budget; two, more than 15 below the other bid; three or more, more than 10 below the average, leaving out the highest bids for the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Vi = (Omin/Oi) * 80"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Proposición Económica: Hasta 80 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "inferior al presupuesto base de licitación en más de 20 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "la que sea inferior en más de 15 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex VIII",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also has the e-mail for the notifications, the commitment of a joint bid and what is confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Declaración responsable conforme al ANEXO VIII"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "conforme al modelo contenido en el ANEXO VIII del presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the servers, annex XIV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Declaración responsable de subcontratación de servidores conforme al ANEXO XIV"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the solvency, the certificates and the partner level",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Unusual: the other tenders ask only the winner for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Todos los documentos que se indican en los subapartados del apartado G del presente ANEXO I"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Se acreditarán el alcance, la entidad certificadora y la vigencia"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to assign the team, annex XIII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Todos los documentos que se indican en los subapartados del apartado G del presente ANEXO I"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "una Declaración responsable del licitador en la que se compromete"
+    },
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "MODELO DE DECLARACION RESPONSABLE RELATIVA A LA ADSCRIPCIÓN DE MEDIOS PERSONALES"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the companies that lend their solvency, annex VII",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Todos los documentos que se indican en los subapartados del apartado G del presente ANEXO I"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "cada una de ellas deberá presentar su propia Declaración Responsable, debidamente cumplimentada y firmada, conforme al modelo del ANEXO VII"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what will be subcontracted, annex IX",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that will subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Todos los documentos que se indican en los subapartados del apartado G del presente ANEXO I"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Declaración responsable de la parte del contrato que el empresario tiene eventualmente el propósito de subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Companies of the same group, annex X",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "RELACIÓN DE EMPRESAS PERTENECIENTES AL MISMO GRUPO (SOBRE ELECTRÓNICO Nº 1)"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid, with the commitment to form it",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "cada empresa participante aportará su propia Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico Nº1: “Documentación administrativa”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex II.A",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Oferta económica conforme al ANEXO II.A"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico N.º3: “Oferta relativa a criterios valorables en cifras o porcentajes mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Answers to the other criteria, annex II.B",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Oferta relativa a criterios objetivos conforme al ANEXO II.B"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Archivo Electrónico N.º3: “Oferta relativa a criterios valorables en cifras o porcentajes mediante la aplicación de fórmulas”"
+    }
+   ]
+  }
+ ]
+}

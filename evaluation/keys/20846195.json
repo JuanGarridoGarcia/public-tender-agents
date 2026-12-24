@@ -1,0 +1,637 @@
+{
+ "tender": "20846195",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "2.342.975,18 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "referido al año de mayor volumen de los tres últimos concluidos, igual o superior a 2.342.975,18 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "1.093.388,42 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El requisito será que el importe anual acumulado en el año de mayor ejecución sea: 1.093.388,42 €"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality, ISO 9001, or equivalent",
+   "data": {
+    "standard": "ISO 9001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Acreditación de estar en posesión de la certificación ISO 9001 Gestión de la calidad"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Management of IT services, ISO 20000, or equivalent",
+   "data": {
+    "standard": "ISO 20.000"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "ISO 20.000 Gestión del Servicio IT"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, ISO 27001, or equivalent",
+   "data": {
+    "standard": "ISO 27.001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "ISO 27.001 Seguridad de la Información"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Security clearance of the company (HSEM)",
+   "data": {
+    "level": "CONFIDENCIAL"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "certificado de Habilitación de Seguridad de Empresa (HSEM), de grado CONFIDENCIAL o superior"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Habilitación de Seguridad de Empresa (HSEM), de grado CONFIDENCIAL o superior"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "nivel medio"
+   },
+   "note": "Only the technical document gives the level",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "El licitador deberá acreditar el cumplimiento del Esquema Nacional de Seguridad (ENS)"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "la empresa licitadora deberá estar certificada en el ENS como mínimo en nivel medio"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Security clearance of the people of the team, or its application",
+   "data": {
+    "level": "Confidencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "en posesión, o en proceso de tramitación, de la habilitación personal de seguridad nacional de nivel mínimo Confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of the maker, with a letter of its local office",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "El prestatario del servicio será partner reconocido del fabricante y deberá aportar tanto un certificado que lo acredite como una autorización expresa de la oficina local del propio fabricante"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Engineer who installs and monitors the solution",
+   "data": {
+    "people": "un Ingeniero",
+    "certificate": "certificación oficial de la solución",
+    "dedication": "24 meses, con una dedicación exclusiva"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "La propuesta debe incluir un Ingeniero de instalación y monitorización"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "evolución continua del servicio durante 24 meses, con una dedicación exclusiva (este analista deberá disponer de la certificación oficial de la solución ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Engineer who analyses threats, at the offices of the buyer",
+   "data": {
+    "people": "un perfil",
+    "certificate": "certificación oficial de la solución",
+    "dedication": "dedicación exclusiva durante 24 meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "un perfil de Ingeniero de análisis de amenazas y soporte de explotación On-Site"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "dedicación exclusiva durante 24 meses (este analista deberá disponer de la certificación oficial de la solución ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Training consultant, at the offices of the buyer",
+   "data": {
+    "people": "un perfil",
+    "certificate": "certificación oficial de la solución",
+    "dedication": "80 horas"
+   },
+   "note": "The breakdown of the price says 800 hours",
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "La propuesta debe incluir un perfil de Consultor de Formación On-site, con una dedicación exclusiva de 80 horas"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "para un mínimo de 10 alumnos (este analista deberá disponer de la certificación oficial de la solución ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "people": "un jefe de proyecto",
+    "dedication": "24 meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "la figura de un jefe de proyecto/gerente del servicio con una dedicación exclusiva de 24 meses"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Garantía definitiva: 5% del importe del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The service is down more than half of the days of a month",
+   "data": {
+    "limit": "50% de los días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En caso de que la indisponibilidad del servicio supere el 50% de los días que componen un mes, la Administración podrá optar por la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not having a plan of work and family life and an equality plan for the people of the contract",
+   "data": {
+    "duty": "Plan específico para la conciliación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Plan específico para la conciliación de la vida laboral, familiar y personal, así como un plan de igualdad"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El incumplimiento de estas condiciones supondrá la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "One engineer at the offices of the buyer for the 24 months, only for this contract",
+   "data": {
+    "dedication": "dedicación exclusiva durante 24 meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "soporte de explotación On-Site para el administrador de la plataforma, con una dedicación exclusiva durante 24 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Hours of the training consultant",
+   "data": {
+    "first": "800 horas",
+    "second": "80 horas"
+   },
+   "note": "The same table then estimates 502.57 hours",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Consultor de Formación on-site (800 horas)"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Consultor de Formación On-site, con una dedicación exclusiva de 80 horas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "70",
+    "formula": "70 * lowest / bid",
+    "abnormal": "article 85 of the general regulation"
+   },
+   "note": "The formula is a picture. Saying that it cannot be read, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La mejor oferta obtendrá 70 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "PMO: precio de la mejor oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "PO: precio de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se considerarán los supuestos recogidos en el artículo 85 del RGLCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración responsable cuyo contenido se ajustará al Documento Único Europeo de Contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the 2 % of workers with a disability and the equality plan, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración sobre la cuota de reserva de puestos de trabajo del 2 por ciento"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid, with a declaration of each company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Compromiso de constitución de UTE (sólo será adjuntado por los que así concurran)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "estas habrán de presentar otra declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "de recurrir a la solvencia o medios de otras empresas, estas habrán de presentar otra declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the company belongs to a group",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Empresa vinculada o no al mismo grupo de empresas (se aportará por todos los licitadores)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of reciprocity",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Informe sobre reciprocidad cuando el licitador sea una empresa no comunitaria"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración de sometimiento a los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of being up to date in the payments to subcontractors",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración de encontrarse al corriente de pago de subcontratistas y suministradores"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the plan of work and family life, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración responsable, donde el licitador se comprometa, caso de resultar adjudicatario del contrato, a tener implementado"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Security clearance of the company and conformity with the ENS",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Habilitación empresarial o profesional, conforme al apartado 7.5 de este cuadro"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "E-mail address for the notifications",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Designación de una dirección de correo electrónico habilitado en que efectuar las notificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report with the table of compliance",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "éstas deberán incluir en el sobre 2, una Memoria Técnica-matriz de cumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº2. OFERTA ECONÓMICA Y TÉCNICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and number of endpoints, annex II",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Deberá ajustarse al modelo de oferta del Anexo II de este Cuadro de Características"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº2. OFERTA ECONÓMICA Y TÉCNICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Monthly cost of the service",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Se describirá en la oferta el coste mensual del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the experience, the studies and the certificates of the technicians",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Se entregará en el momento de la oferta la documentación acreditativa de que los técnicos encargados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of partner of the maker and its letter",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "El licitador deberá aportar certificado acreditativo de este requisito para esta licitación"
+    }
+   ]
+  }
+ ]
+}
