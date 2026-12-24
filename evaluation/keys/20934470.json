@@ -372,6 +372,27 @@
      "quote": "a través de la Plataforma VORTAL"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The days to correct the documents of the first envelope: working days, or calendar days",
+   "level": "serious",
+   "data": {
+    "first": "tres días hábiles",
+    "second": "3 DÍAS NATURALES"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "otorgará al empresario un plazo de tres días hábiles para que los corrija"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "concediendo un plazo de 3 DÍAS NATURALES para su subsanación"
+    }
+   ]
   }
  ],
  "price": [

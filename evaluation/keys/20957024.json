@@ -147,6 +147,27 @@
      "quote": "Posibilidad de modificación del contrato: No"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there are more penalties than the general ones: the table says no, and it goes on with a list of them",
+   "level": "serious",
+   "data": {
+    "first": "No",
+    "second": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se establecen penalidades adicionales a las previstas en la cláusula 31.1 de condiciones generales: No"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "aplicar una deducción del 5% de la facturación del mes"
+    }
+   ]
   }
  ],
  "price": [

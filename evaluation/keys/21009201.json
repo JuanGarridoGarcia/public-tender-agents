@@ -210,6 +210,36 @@
      "quote": "bien el inicial de siete días o bien dentro del plazo de subsanación"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many receivers of the buyer are maintained: the list has seven, and a sentence after it says six",
+   "level": "minor",
+   "data": {
+    "first": "7 receptores",
+    "second": "6 receptores"
+   },
+   "note": "Pages 12 and 13 say that the ones of the list count, so it is minor",
+   "calculated": {
+    "first": "the list goes from a. to g."
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "Estaciones Receptoras AIS, propiedad de Puertos del Estado, de las que se incluye su mantenimiento a todos los niveles en este contrato: a. Puerto de Alicante"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "g. Puerto de Vigo"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado"
+    }
+   ]
   }
  ],
  "price": [

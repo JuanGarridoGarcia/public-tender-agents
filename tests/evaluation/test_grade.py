@@ -343,7 +343,7 @@ def test_a_contradiction_that_says_one_value_twice_loses_the_other() -> None:
             mark, _ = _with(tender, part, number, change)
             assert (mark.data, mark.value) == ({name: MISSING, other: RIGHT}, 0.75), line["what"]
             tried += 1
-    assert tried == 50
+    assert tried == 58
 
 
 # T4.14
