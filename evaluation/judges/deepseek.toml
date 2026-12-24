@@ -1,0 +1,27 @@
+# A judge. The keys mean the same as in src/tender_agents/model.toml.
+
+model = "deepseek/deepseek-v4.1-flash-1214"
+max_output_tokens = 16000
+reasoning = "low"
+temperature = 1.0
+
+report_limit = 0.03 # dollars, for one doubt
+report_calls = 4
+
+waits = [5, 20, 60]
+timeout = 600
+
+# Prices in dollars per million tokens, read on 24 December 2026.
+[[routes]]
+endpoint = "parasail/fp8"
+provider = "Parasail"
+input = 0.075
+cached = 0.0015
+output = 0.30
+
+[[routes]]
+endpoint = "deepinfra/fp8"
+provider = "DeepInfra"
+input = 0.098
+cached = 0.0029
+output = 0.294
