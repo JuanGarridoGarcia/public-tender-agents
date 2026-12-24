@@ -1022,4 +1022,4 @@ What came out, after checking every doubt in the documents:
 - **A mistake of the program was corrected after seeing the answers** (E-037). Before that, both had 26 of 29 and neither was accepted. What the judges answered and what they were asked did not change, so Juan decided not to repeat it with another sample.
 - **What it does not show.** The sample is small: 27 of 29 can be anything from 78 % to 98 %, and the difference between the two judges can be luck. Agreeing with two AIs is not the same as being approved by an expert. Both could be wrong in the same way.
 - **Its weak point.** It says that most of the untrue lines are only lines that do not count. This does not change the recall, which is the main metric (D-011). It makes the precision look better than it is, by about 3 points. If a system passes the minimum of 85 % by little, its lines are read by hand.
-- **What it costs.** 0.001 $ for each doubt. The sample cost 0.48 $ with the three models.
+- **What it costs.** 0.001 $ for each doubt. The sample cost 0.48 $ with the three models. All the answers are in [`evaluation/results/judge.json`](../evaluation/results/judge.json).
