@@ -10,7 +10,7 @@ Every line of the first four lists is an object:
 
 - "kind": one of the kinds of its list, exactly as written below.
 - "what": the thing, in English and in a few words.
-- "data": an object with its data. The names are below. The values are copied from the document, word by word, except the price formula. It is {} if there is none.
+- "data": an object with its data. The names are below. The values are copied from the document, word by word, except the price formula. Use only those names, and only for what the document says: leave out a datum that it does not give. It is {} if there is none.
 - "where": one or more places. Each one has "document" ("administrative" or "technical"), "page" (the number in the mark before the page) and "quote", a sentence of 3 to 40 words copied from that page without changing or skipping anything. The data have to be in the quotes.
 - "lot": the number of the lot, as text, only when the line is for one lot.
 - "condition": only when the line does not always apply.
@@ -25,9 +25,9 @@ What is asked of the company and has to be true before the contract is signed. O
 
 | kind | what goes in | names of its data |
 |---|---|---|
-| economic solvency | Turnover, net worth, an insurance that is shown before the award | amount |
-| technical solvency | Similar work done before | amount, number, period |
-| team | Each profile that has to be assigned | people, degree, years, certificate |
+| economic solvency | Turnover, net worth, an insurance that is shown before the award | amount. If there are two ways of proving it, turnover and insurance |
+| technical solvency | Similar work done before | amount, number, period. If one contract can take the place of several, those of the several |
+| team | Each profile that has to be assigned | people (how many: "un ingeniero"), degree, years (of experience), dedication (hours or months of work), certificate |
 | certificate | ISO, the National Security Scheme (ENS) | standard, level |
 | authorisation | Partner of the manufacturer, security clearance | level |
 | registration | A register, only when it is compulsory | |

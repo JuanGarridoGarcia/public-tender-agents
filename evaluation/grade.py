@@ -23,7 +23,7 @@ SAME, IGNORED, FALSE = "same", "ignored", "false"
 ANSWERS = {"line": {SAME, IGNORED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
 
 # What a value says besides its figures. These words do not change it.
-FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel"))
+FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel durante"))
 # These do. "5 years" and "at most 5 years" are not the same.
 TURNS = set(pieces("no ni sin o u hasta menos mas maximo salvo excepto superior inferior"))
 UNITS = {"%", "€", "$", "‰"}  # one that is missing is not another one
@@ -137,6 +137,21 @@ def copies_more(known: str, said: str, line: Line, pages: Pages | None) -> bool:
             if pages is None or on_its_page(place, pages)
         )
     )
+
+
+def one_person(known: str, said: str, line: Line, pages: Pages | None) -> bool:
+    """The key says one, "un perfil", and the report copied who, from "un perfil de consultor"."""
+    who = pieces(said)
+    if not who or _numbers(known)[0] != ["1"] or _numbers(said)[0]:
+        return False
+    for place in line["where"]:
+        quote = pieces(place["quote"])
+        if pages is not None and not on_its_page(place, pages):
+            continue
+        for at in range(1, len(quote) - len(who) + 1):
+            if quote[at : at + len(who)] == who and {"un", "una"} & set(quote[max(0, at - 3) : at]):
+                return True
+    return False
 
 
 def how_far(known: str, said: str) -> float | None:
@@ -253,9 +268,21 @@ def _datum(known: Line, line: Line, name: str, part: str, pages: Pages | None) -
     if name in data:
         if article:
             return RIGHT if _cites(value, str(data[name])) else None
-        return RIGHT if right(str(data[name])) else None
+        said = str(data[name])
+        if name == "people" and one_person(value, said, line, pages):
+            return RIGHT
+        return RIGHT if right(said) else None
     # The name of a datum is free: "number" and "contracts" can be the same.
     free = {other: str(said) for other, said in data.items() if other not in known["data"]}
+    # What is another datum of the key is not this one: the turnover is not the insurance.
+    taken = [str(known["data"][other]) for other in known["data"] if other != name]
+    free = {
+        other: said
+        for other, said in free.items()
+        if right(said)
+        or not any(len(f) >= AMOUNT for f in _numbers(said)[0])
+        or not any(same_value(one, said) for one in taken)
+    }
     if article and free:
         return RIGHT if any(_cites(value, said) for said in free.values()) else None
     if not free:
