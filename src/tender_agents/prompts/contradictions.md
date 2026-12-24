@@ -30,18 +30,24 @@ The table of characteristics says "yes" or "no" to many things. Compare each ans
 - A general rule and its exception, or two values that are for different things: two lots, two profiles, two kinds of incident.
 - What the product is like: its functions, its versions, or where it runs. How many units are bought does count.
 
-An invented contradiction wastes the time of the company. If the two sentences can both be true, leave it out. If there are none, the list is empty.
+The most common mistake is to join two sentences that are about different things. Before you write a contradiction, check these four:
+
+- **The same thing.** Two deadlines that start on different days, a service and its telephone hours, or the years of the budget and the years of the work are different facts.
+- **The same tax.** An amount with VAT and the same amount without it are not a contradiction. Do the calculation before saying that they are.
+- **Both apply.** A clause that says "en su caso" or "si procede" does not say that it happens.
+- **It matters to the company.** Leave out who signs, who decides inside the buyer, and how it is organised.
+
+If you cannot say in one sentence why both things cannot be true at once, leave it out. If there are none, the list is empty.
 
 # How to answer
 
-Answer only with a JSON object with these two lists:
+Answer only with a JSON object with one list, "contradictions". It has one object for each contradiction, with:
 
-- "facts": the facts that are in more than one place, each one in a few words with its values and pages. Example: "hours of the consultant: 200 (administrative 4), 200 (technical 9)". It is your draft: keep it short.
-- "contradictions": one object for each contradiction, with:
-  - "what": the fact, in English and in a few words.
-  - "data": {"first": "...", "second": "..."}, the two values, copied from the document word by word. In a calculation, "first" is the figure that is written, and "second" is what it should come from.
-  - "where": both places. Each one has "document" ("administrative" or "technical"), "page" (the number in the mark before the page) and "quote", a sentence of 3 to 40 words copied from that page without changing or skipping anything. Each value has to be in its quote.
+- "what": the fact, in English and in a few words.
+- "why": one sentence that says why both cannot be true at once.
+- "data": {"first": "...", "second": "..."}, the two values, copied from the document word by word and as short as possible: "10 días hábiles", and not the whole clause. In a calculation, "first" is the figure that is written, and "second" is what it should come from.
+- "where": both places. Each one has "document" ("administrative" or "technical"), "page" (the number in the mark before the page) and "quote", a sentence of 3 to 40 words copied from that page without changing or skipping anything. Each value has to be in its quote.
 
 Example:
 
-{"what": "Days to deliver the first report", "data": {"first": "30 días naturales", "second": "un mes y medio"}, "where": [{"document": "administrative", "page": 8, "quote": "entregará el primer informe en el plazo de 30 días naturales"}, {"document": "technical", "page": 5, "quote": "el primer informe se entregará en un mes y medio"}]}
+{"contradictions": [{"what": "Days to deliver the first report", "why": "It is the same report, and 30 days end before a month and a half", "data": {"first": "30 días naturales", "second": "un mes y medio"}, "where": [{"document": "administrative", "page": 8, "quote": "entregará el primer informe en el plazo de 30 días naturales"}, {"document": "technical", "page": 5, "quote": "el primer informe se entregará en un mes y medio"}]}]}

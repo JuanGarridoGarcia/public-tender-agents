@@ -47,7 +47,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-042](#e-042-the-tests-did-not-fit-in-ten-minutes) | 2026-12-24 | The tests did not fit in ten minutes | Solved |
 | [E-043](#e-043-the-agent-gave-the-printed-number-of-the-page) | 2026-12-24 | The agent gave the printed number of the page | Solved |
 | [E-044](#e-044-the-agent-was-not-asked-for-everything-that-is-marked) | 2026-12-24 | The agent was not asked for everything that is marked | Solved |
-| [E-045](#e-045-the-draft-took-the-place-of-the-answer) | 2026-12-25 | The draft took the place of the answer | Instructions to be changed |
+| [E-045](#e-045-the-draft-took-the-place-of-the-answer) | 2026-12-25 | The draft took the place of the answer | Solved |
 
 ## E-001. Old document links are refused
 
@@ -396,3 +396,4 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The instructions asked for two lists: first the facts that are in several places, as a draft, and then the contradictions. The model already makes that draft when it thinks. In at least four of the eight, its thoughts had a contradiction ready to be written, but it wrote the draft and closed the answer.
 - **How it was seen.** The program tells when a second look is lost. The saved answers were read, and the same fault was in the ones that had been solved by asking again.
 - **What it cost.** Eight calls that were not needed, less than 0.01 $.
+- **What was done.** The draft was taken out of the instructions. The answer has only the list of contradictions, and each one has a sentence that says why both things cannot be true at once. With the same 20 tenders, 60 of the 60 second looks could be read at the first attempt.
