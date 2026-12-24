@@ -1,4 +1,4 @@
-"""Puts back the accented letters that the PDF reader takes for others.
+"""Puts back the accented letters that the PDF reader takes for others (E-031).
 
 Some files keep the number of each letter and do not say which alphabet it belongs to. PDFium then
 uses the one of old Macs, and "contratación" comes as "contrataciÛn". The page looks right to a
