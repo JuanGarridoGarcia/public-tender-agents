@@ -251,6 +251,41 @@
      "quote": "La obligación de mantener vigente y al corriente de pago el seguro de Responsabilidad Civil Profesional"
     }
    ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing one of the criteria or requirements of selection during the contract",
+   "data": {
+    "duty": "pérdida de los criterios y requisitos de selección"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Por pérdida de los criterios y requisitos de selección por parte del contratista durante la vigencia del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Handover when somebody of the team is replaced and the two people overlap",
+   "data": {
+    "first": "5 jornadas laborables",
+    "second": "10 jornadas laborables"
+   },
+   "note": "Without overlap both documents say 10",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "en caso de que haya solape: 5 jornadas laborables consecutivas desde la incorporación"
+    },
+    {
+     "document": "technical",
+     "page": 25,
+     "quote": "estimándose en un mínimo de 10 jornadas laborables desde su incorporación"
+    }
+   ]
   }
  ],
  "price": [

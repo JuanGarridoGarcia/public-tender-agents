@@ -60,6 +60,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-050](#d-050-only-what-is-asked-of-the-company-is-marked) | 2026-12-24 | 4.1 | Only what is asked of the company is marked | Active |
 | [D-051](#d-051-five-kinds-of-risk-are-marked-with-a-rule-for-each-one) | 2026-12-24 | 4.1 | Five kinds of risk are marked, with a rule for each one | Active |
 | [D-052](#d-052-a-free-program-reads-the-pages-that-come-out-empty-and-they-carry-a-mark) | 2026-12-24 | 4.1 | A free program reads the pages that come out empty, and they carry a mark | Active |
+| [D-053](#d-053-the-paid-readers-are-tried-first-with-three-development-tenders) | 2026-12-24 | 4.1 | The paid readers are tried first with three development tenders | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -169,7 +170,7 @@ Conditions:
 Conditions:
 
 - Development tenders are the 20 already downloaded for the audit. Test tenders are new, and they are not used to adjust anything.
-- Reader 1 is Claude and reader 2 is Gemini 4 Hydrogen. They work separately and do not see each other's list. Reader 3 is Mistral Large 4. It goes page by page looking for what is missing in the joint list, and must answer for every page. None of them is Qwen, which is the model under examination.
+- Reader 1 is Claude and reader 2 is Gemini 4 Hydrogen. They work separately and do not see each other's list. Reader 3 is Mistral Large 4. It goes page by page looking for what is missing in the joint list, twenty pages in each call (E-032), and must answer for every page. None of them is Qwen, which is the model under examination.
 - A program checks that every quote is on the page it cites.
 - What readers 1 and 2 agree on is accepted. Disagreements, and everything reader 3 adds, go to Juan with the sentence and the page.
 - Juan reviews 3 of the test tenders in full. The share of requirements missing from their keys is published.
@@ -852,3 +853,28 @@ How it works:
 - Being sure is not enough, because the program can be sure of three words and miss the rest (E-030). What it reads has to explain the ink of the page: at least one word for each 250 changes between paper and ink. A normal page has one for each 85, and the emptiest of 514 pages with text, a cover, one for each 197. So a page that loses some two thirds of its words stays `unread`. A smaller loss is not seen.
 - If the page also has text of its own that is not garbled, such as a stamp, it goes first.
 - A document of 99 pages takes 33 seconds with four processors and 343 MB of memory.
+
+## D-053. The paid readers are tried first with three development tenders
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** Before paying for the answer keys of the exam, Gemini and Mistral (D-010) read three development tenders whose keys were already written by Claude: 20876933, 20897195 and 20846195, with 238 pages and 27 requirements. The limit was 2.50 $.
+- **Alternatives.** Going straight to the 20 tenders of the exam, for about 10 $. Only Claude, reading twice.
+- **Why.** The cost and the use of each reader were guesses. The guide uses other tenders as examples, with their answers, so these three were chosen because it does not give away any answer of theirs. The lines that name the tender being read are also taken out.
+
+What came out, after checking every doubt in the documents:
+
+| | Gemini 4 Hydrogen | Mistral Large 4 |
+|---|---|---|
+| Cost of the three | 0.51 $ | 0.61 $, of which 0.13 $ was lost (E-032) |
+| Requirements of the key that it found | 27 of 27 | It only looks for what is missing |
+| Risks of the key that it found | 10 of 12 | |
+| Documents of the key with a line of their own | 30 of 37 | |
+| New things it proposed | 7 | 12 |
+| Of them, missing from the key | 3 risks | 1 document |
+| Sentences that are not in the documents | 0 | 0 |
+
+- **What the keys had missed.** No requirement. Three risks: two contradictions between the two documents (20897195, days of handover, and 20846195, whether the security clearance can be in process) and a cause of termination (20897195, page 62). One document, which only an annex asks for (20846195, page 50). The keys are corrected.
+- **What was left out, and why.** Keeping 10 % of the price if the bid was abnormally low (20897195, page 43) is not shown before signing (D-050). Rules about subcontractors next to a sentence that forbids subcontracting (20846195, pages 11 and 13) do not say when it would be allowed. The certificate of the register and the questionnaire of data protection (20897195, pages 41 and 91) are only asked of the winner.
+- **What it does not say.** Three tenders are few. The share of requirements missing from the keys of the exam is measured by Juan, who reviews three of them in full (D-010).
+- **What the exam would cost.** It has 1,742 pages, 7.3 times the trial: about 3.70 $ with Gemini and 3.50 $ with Mistral. Most of it is what they think: 83 % of what Gemini writes, and 95 % of what Mistral does.
