@@ -24,7 +24,7 @@ SAME, IGNORED, MISSED, FALSE = "same", "ignored", "missed", "false"
 ANSWERS = {"line": {SAME, IGNORED, MISSED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
 
 # What a value says besides its figures. These words do not change it.
-FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel durante"))
+FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel"))
 # These do. "5 years" and "at most 5 years" are not the same.
 TURNS = set(pieces("no ni sin o u hasta menos mas maximo salvo excepto superior inferior"))
 UNITS = {"%", "€", "$", "‰"}  # one that is missing is not another one
@@ -131,8 +131,7 @@ def copies_more(known: str, said: str, line: Line, pages: Pages | None) -> bool:
     """
     value = pieces(said)
     return (
-        bool(pieces(known))
-        and _within(pieces(known), value)
+        _within(pieces(known), value)
         and _numbers(known)[0] == _numbers(said)[0]
         and any(
             _within(value, pieces(place["quote"]))
@@ -143,16 +142,22 @@ def copies_more(known: str, said: str, line: Line, pages: Pages | None) -> bool:
 
 
 def one_person(known: str, said: str, line: Line, pages: Pages | None) -> bool:
-    """The key says one, "un perfil", and the report copied who, from "un perfil de consultor"."""
-    who = pieces(said)
-    if not who or _numbers(known)[0] != ["1"] or _numbers(said)[0]:
+    """The key says one, "un perfil", and the report copied who: "consultor" in "un perfil de
+    consultor", or "ingeniero de redes" if the key says "un ingeniero".
+    """
+    who, one = pieces(said), {"un", "una", "1"}
+    noun = [word for word in pieces(known) if word not in one and word not in {"al", "menos"}]
+    if not who or not noun:
         return False
     for place in line["where"]:
-        quote = pieces(place["quote"])
         if pages is not None and not on_its_page(place, pages):
             continue
+        quote = [word for word in pieces(place["quote"]) if word != "1"]
         for at in range(1, len(quote) - len(who) + 1):
-            if quote[at : at + len(who)] == who and {"un", "una"} & set(quote[max(0, at - 3) : at]):
+            before = quote[:at]
+            named = who[: len(noun)] == noun
+            profile = before[-len(noun) - 2 :] in ([word, *noun, "de"] for word in ("un", "una"))
+            if quote[at : at + len(who)] == who and (named or profile):
                 return True
     return False
 
@@ -272,9 +277,7 @@ def _datum(known: Line, line: Line, name: str, part: str, pages: Pages | None) -
         if article:
             return RIGHT if _cites(value, str(data[name])) else None
         said = str(data[name])
-        if name == "people" and one_person(value, said, line, pages):
-            return RIGHT
-        return RIGHT if right(said) else None
+        return RIGHT if right(said) or one_person(value, said, line, pages) else None
     # The name of a datum is free: "number" and "contracts" can be the same.
     free = {other: str(said) for other, said in data.items() if other not in known["data"]}
     # What is another datum of the key is not this one: the turnover is not the insurance.

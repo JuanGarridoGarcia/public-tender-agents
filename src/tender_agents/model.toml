@@ -6,7 +6,7 @@ address = "https://openrouter.ai/api/v1/chat/completions"
 
 # What the model may write in one answer, counting what it thinks. This model thinks with the
 # levels none, low, high and xhigh: any other is taken without a warning (E-035).
-max_output_tokens = 48000
+max_output_tokens = 32000
 reasoning = "low"
 temperature = 1.0
 

@@ -69,9 +69,8 @@ def settled(verdicts: dict[str, dict[str, Any]]) -> Settle:
         verdict = verdict_of(doubt, verdicts)
         if verdict is None:
             return None
-        known, line = doubt.known and doubt.known["what"], verdict.get("line")
-        if verdict["answer"] == SAME and line and line != known:
-            return f"{SAME_AS}{line}"
+        if verdict["answer"] == SAME and verdict.get("line"):
+            return f"{SAME_AS}{verdict['line']}"
         return str(verdict["answer"])
 
     return answer

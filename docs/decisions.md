@@ -1001,6 +1001,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** What the model thinks is paid like the answer and counts in its limit. With `high` and 16,000 tokens, 19 of 73 answers were cut (E-034). With 48,000 none of the 12 readings was cut, and the longest answer had 36,170.
 - **What was measured.** Three tenders (20846195, 20876933, 20897195), the whole tender in one call, once with each level. `none` finds from 28 % to 30 % of the requirements, and one of its three reports came without its lists. `low` finds from 81 % to 89 %, with 0.005 $ and 82 seconds for each tender. `high` finds from 85 % to 88 %, with 0.008 $ and 228 seconds. The ranges are there because the doubts are not settled.
 - **What it does not show.** Three tenders and one reading of each can only show a large difference. They do not prove that `low` and `high` are equal.
+- **Changed.** The answers have at most 32,000 tokens, and not 48,000. The program puts aside the most that a call can cost, and with 48,000 the longest tender stopped at turn 9 of 10 on the worst day, because of the limit of 0.10 $ per report (D-019). Raising that limit was the other way. The longest answer with `low` had 23,365 tokens. When `high` is tried, its round has its own room.
 
 ## D-064. Another AI settles the doubts, after being measured
 

@@ -301,7 +301,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The limit was set in step 1.5 for a shorter task, and it counts what the model thinks. With the level `high`, about 80 % of what was paid was thinking. The estimate did not count it, although E-032 had already shown the same with Mistral.
 - **What stopped it.** The limit of the round, 0.30 $, was not reached. All the readings gave a report, because a cut answer has a second chance. One of them lost 12 pages, and it said so.
 - **How it was seen.** The program writes how each answer ended and how much of it was thinking.
-- **What was done.** The limit is now 48,000 tokens and the level is `low` (D-063). It is only a ceiling: what is paid is what is used.
+- **What was done.** The limit went to 48,000 tokens and then to 32,000, and the level is `low` (D-063). It is only a ceiling: what is paid is what is used.
 - **What it means.** The marks of that trial are not used to compare the ways of reading.
 
 ## E-035. A level of thinking that the model does not have was paid for

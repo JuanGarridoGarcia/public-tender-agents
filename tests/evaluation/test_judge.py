@@ -180,6 +180,13 @@ def test_the_judge_is_not_told_who_wrote_the_line(openrouter: Imitation, run: Ru
         (says("false"), "false", ""),
         (says("unsure", quote=None, page=None), "unsure", ""),
         (says("missed", line=2), "missed", ""),
+        (says("ignored", quote="Tipo de procedimiento: Criterios de adjudicación"), "unsure", ""),
+        (
+            says("ignored", quote="Plazo para la recepción de ofertas de participación"),
+            "ignored",
+            "",
+        ),
+        (says("ignored", why=""), "unsure", ""),
         (says("same", line=5), "unsure", ""),  # the key has four lines
         (says("same", line=0), "unsure", ""),
         (says("same"), "unsure", ""),
@@ -332,6 +339,9 @@ def test_what_was_paid_is_not_paid_again(
     two = {one: DOUBTS[one] for one in "ab"}
     assert run("--spend", doubts=two) == 0
     first = _verdicts(tmp_path)
+    # Whoever reads the answer later sees the question, and who answered.
+    assert first["b"].items() >= DOUBTS["b"].items()
+    assert first["b"]["by"] == "deepseek/deepseek-v4.1-flash-1214"
     assert run("--spend", doubts=DOUBTS) == 0
     assert "5 doubts, 3 left" in capsys.readouterr().out
     assert len(openrouter.questions) == 5
