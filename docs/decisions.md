@@ -63,6 +63,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-053](#d-053-the-paid-readers-are-tried-first-with-three-development-tenders) | 2026-12-24 | 4.1 | The paid readers are tried first with three development tenders | Active |
 | [D-054](#d-054-the-keys-of-the-exam-stay-out-of-the-repository-until-the-exam) | 2026-12-24 | 4.1 | The keys of the exam stay out of the repository until the exam | Active |
 | [D-055](#d-055-the-minimum-score-to-continue-is-marked-with-the-price) | 2026-12-24 | 4.1 | The minimum score to continue is marked with the price | Active |
+| [D-056](#d-056-only-gemini-reviews-the-keys-of-the-exam) | 2026-12-24 | 4.1 | Only Gemini reviews the keys of the exam | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -172,7 +173,7 @@ Conditions:
 Conditions:
 
 - Development tenders are the 20 already downloaded for the audit. Test tenders are new, and they are not used to adjust anything.
-- Reader 1 is Claude and reader 2 is Gemini 4 Hydrogen. They work separately and do not see each other's list. Reader 3 is Mistral Large 4. It goes page by page looking for what is missing in the joint list, twenty pages in each call (E-032), and must answer for every page. None of them is Qwen, which is the model under examination.
+- Reader 1 is Claude and reader 2 is Gemini 4 Hydrogen. They work separately and do not see each other's list. Reader 3 is Mistral Large 4. It goes page by page looking for what is missing in the joint list, and must answer for every page. None of them is Qwen, which is the model under examination.
 - A program checks that every quote is on the page it cites.
 - What readers 1 and 2 agree on is accepted. Disagreements, and everything reader 3 adds, go to Juan with the sentence and the page.
 - Juan reviews 3 of the test tenders in full. The share of requirements missing from their keys is published.
@@ -180,6 +181,8 @@ Conditions:
 - The keys of the 20 development tenders are written without Juan.
 - The automatic tenders use the budget, the duration and the weights of the record, which are hidden from the agents.
 - The work is done in phase F4. Expected cost: about 6 $, with a limit of 10 $. Models and prices are checked again before spending. Expected time for Juan: about 6 hours, measured with the first three.
+
+- **Changed.** Since step 4.1, Mistral is not used, and the expected cost is about 3.70 $ with a limit of 5 $ (D-056). The rest stays as it is here.
 
 ## D-011. Two main metrics and three limits
 
@@ -902,3 +905,15 @@ What came out, after checking every doubt in the documents:
 - **What it costs.** It is a rule of the award and not of the price, so the price line now says a little more than its name.
 - **When.** Before the paid readers get the guide, because changing it later means paying again.
 - **What changed.** The keys of 20845616 and 21009201, the keys of the test tenders that have a minimum, and their fingerprints. The main metric, the recall of requirements, does not change (D-011).
+
+## D-056. Only Gemini reviews the keys of the exam
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** The keys of the 20 test tenders are written by Claude and reviewed by Gemini 4 Hydrogen, which reads each tender without seeing the key. Mistral, the third reader of D-010, is not used, and it is no longer in the program.
+- **Alternatives.** Gemini and Mistral, for about 7.20 $. Claude reading again, for nothing.
+- **Why.** In the trial (D-053), 11 of the 12 things that Mistral proposed were not missing, and the only one that was missing is not a requirement, which is what the main metric counts. It costs almost the same as Gemini, and each false doubt is time of Juan. Claude reading again would tend to miss the same things.
+- **What is lost.** Mistral saw a document that Claude and Gemini had missed. Three tenders are few to know how often that happens. What both readers miss is still measured by Juan, who reviews three tenders in full.
+- **Cost.** About 3.70 $ for the 1,742 pages, with a limit of 5 $ for all the runs together.
+- **Only the cheap route.** Gemini costs half in a route that can be busy. The program used to go on with the normal one, at the double price. Now it waits, and in the end it stops and goes on another day.
+- **Where it runs.** Its answers have the content of the exam, so they are kept out of the repository, as the keys are (D-054), and the thread that builds the agents does not open them.

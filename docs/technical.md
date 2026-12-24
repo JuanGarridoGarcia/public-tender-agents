@@ -238,12 +238,12 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
 | `src/tender_agents/quotes.py` | Says if a page has a sentence |
 | `evaluation/compare.py` | Pairs the lines of two lists of the same tender, and says which ones agree, differ or are only in one |
-| `evaluation/readers.py` | Two paid readers look for what is missing in a key (D-010, D-053). **It spends money** |
-| `evaluation/readers/` | The model, the price and the brakes of each reader, and what they are asked |
+| `evaluation/readers.py` | A paid reader looks for what is missing in a key (D-056). **It spends money** |
+| `evaluation/readers/` | The model, the price and the brakes of the reader, and what it is asked |
 
-`python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`.
+`python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The keys of the exam are not in the repository (D-054), so `--keys FOLDER` says where they are, and WORK has to be out of the repository too.
 
-- **Nothing is paid twice.** Each answer is saved before it is used. When the program runs again, it goes on where it stopped. Changing the guide, the key, the questions or the settings of a reader changes what is asked, and that is paid again.
+- **Nothing is paid twice.** Each answer is saved before it is used. When the program runs again, it goes on where it stopped. Changing the guide, the questions or the settings of the reader changes what is asked, and that is paid again. Correcting a key is free.
 - **The limit is for all the runs.** It counts everything that was spent with the same `--work` folder. Each tender has its own limit too.
 - **It stops at the first useless answer:** cut, without a list, or with nothing that can be used.
 - **It changes no key.** The doubts are written in `WORK/<tender>.json`, and a person settles them with the document.

@@ -1,4 +1,4 @@
-# Reader 2 of the answer keys (D-010). It reads the whole tender in one call.
+# Reader 2 of the answer keys (D-010, D-056). It reads the whole tender in one call.
 # The keys mean the same as in src/tender_agents/model.toml, which also has the address.
 
 model = "google/gemini-4-hydrogen"
@@ -15,18 +15,12 @@ report_calls = 5
 waits = [30, 120, 300]
 timeout = 1800
 
-# Prices in dollars per million tokens, read on 24 December 2026. The first route is half the
-# price, and it can take longer or be refused when the provider is busy.
+# Prices in dollars per million tokens, read on 24 December 2026. This route is half the price of
+# the normal one, and it can be refused when the provider is busy. Then the program waits and, in
+# the end, stops: it goes on another day, and never at the double price.
 [[routes]]
 endpoint = "google-ai-studio/flex"
 provider = "Google AI Studio"
 input = 0.75
 cached = 0.0375
 output = 3.75
-
-[[routes]]
-endpoint = "google-ai-studio"
-provider = "Google AI Studio"
-input = 1.50
-cached = 0.075
-output = 7.50
