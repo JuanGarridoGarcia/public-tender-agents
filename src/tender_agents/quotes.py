@@ -20,7 +20,8 @@ _DENIALS = {"no", "ni", "sin"}
 
 def pieces(text: str) -> list[str]:
     """The words, the figures and the signs that change what a figure says."""
-    plain = unicodedata.normalize("NFKD", text)
+    # "nº 5" would become "no 5".
+    plain = unicodedata.normalize("NFKD", re.sub("[ºª]", " ", text))
     plain = "".join(letter for letter in plain if not unicodedata.combining(letter))
     return [_NO_CENTS.sub("", one) for one in _PIECE.findall(plain.casefold())]
 
