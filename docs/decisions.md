@@ -64,6 +64,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-054](#d-054-the-keys-of-the-exam-stay-out-of-the-repository-until-the-exam) | 2026-12-24 | 4.1 | The keys of the exam stay out of the repository until the exam | Active |
 | [D-055](#d-055-the-minimum-score-to-continue-is-marked-with-the-price) | 2026-12-24 | 4.1 | The minimum score to continue is marked with the price | Active |
 | [D-056](#d-056-only-gemini-reviews-the-keys-of-the-exam) | 2026-12-24 | 4.1 | Only Gemini reviews the keys of the exam | Active |
+| [D-057](#d-057-what-the-program-cannot-mark-is-settled-once-with-the-document) | 2026-12-24 | 4.2 | What the program cannot mark is settled once, with the document | Active |
+| [D-058](#d-058-the-mark-of-the-risks-only-looks-at-the-serious-ones) | 2026-12-24 | 4.2 | The mark of the risks only looks at the serious ones | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -917,3 +919,25 @@ What came out, after checking every doubt in the documents:
 - **Cost.** About 3.70 $ for the 1,742 pages, with a limit of 5 $ for all the runs together.
 - **Only the cheap route.** Gemini costs half in a route that can be busy. The program used to go on with the normal one, at the double price. Now it waits, and in the end it stops and goes on another day.
 - **Where it runs.** Its answers have the content of the exam, so they are kept out of the repository, as the keys are (D-054), and the thread that builds the agents does not open them.
+
+## D-057. What the program cannot mark is settled once, with the document
+
+2026-12-24 · Step 4.2 · Active
+
+- **Decision.** A program compares the lines of an agent with the answer key and gives the mark. What it cannot decide is settled by reading the document, only once. The answer is kept and used for every system. Claude proposes it, with the sentence and the page, and it does not count until Juan accepts it. Whoever settles it does not know which system wrote the line.
+- **Alternatives.** Another AI that acts as a judge. Counting as false whatever is not in the key.
+- **Why.** Some lines need to be understood. Gemini said that 10 % of the price can be kept if the bid was abnormally low (20897195, page 43). The sentence exists and the figure is right, but it is not a requirement, because nothing has to be shown to bid. Counting it as false would also punish an agent that finds something true that the key had missed, which happened with 3 risks in the trial (D-053). A judge costs cents, but it is also wrong sometimes, and Juan would have to mark a sample first to know how often.
+- **What was measured.** In a draft, with the answers of Gemini for the three tenders of the trial, the program paired 40 of the 42 requirements and risks of the keys and accepted 48 of their 55 data. Of the other 7, 4 were really missing and 3 were a matter of words. Another 3 lines were not in the keys. It is an optimistic test: the program that makes the pairs was written with these same tenders in sight.
+- **What it costs.** Time of Juan: about 20 doubts for the first run over 20 tenders, and later only the new ones.
+- **In the exam.** The thread that keeps the keys proposes the answers, because the one that builds the agents does not see them (D-054).
+- **It can grow.** If the doubts are too many, a judge can be added and compared with what is already settled.
+
+## D-058. The mark of the risks only looks at the serious ones
+
+2026-12-24 · Step 4.2 · Active
+
+- **Decision.** A contradiction is serious or minor. The mark of the risks only counts the serious ones, and the minor ones have another number that does not change it. A contradiction is serious if it can leave the company out, take points away, or change the money or the work of the contract. The other four kinds of risk (D-051) are always serious, because their rules already leave out almost everything small.
+- **Alternatives.** A minor risk worth half. All of them worth the same, as until now.
+- **Why.** It was an idea of Juan while he reviewed the keys. A tender that names two platforms for sending the bid (20934470, pages 6 and 44) can leave a company out. One day of difference in the start of the support (21025398) cannot. If all are worth the same, an agent that sees two minor ones and misses a serious one gets 80 % in 21025398, and one that sees the three serious ones and no minor one gets 60 %. With half the worth, both get 75 %. Now the first one gets 67 % and the second one 100 %. "Half" would also be an invented figure.
+- **How the level is decided.** By looking for what happens if the company follows the wrong version, which is often written on another page. In 20897195, asking for a change in the team too late looked minor, and it costs from 5.01 % to 10 % of the invoice of a quarter (page 57). Juan accepts the level of each one.
+- **The main metric does not change.** It is still the recall of requirements (D-011).
