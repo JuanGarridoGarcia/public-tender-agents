@@ -1,0 +1,387 @@
+{
+ "tender": "21025398",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "153.750,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "al menos acreditarse un volumen de negocios anual de 153.750,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies or services in the best of the last three years",
+   "data": {
+    "amount": "71.750,00 €"
+   },
+   "note": "Companies younger than five years prove it with their staff",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "al menos acreditarse un importe anual acumulado de 71.750,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised partner of the manufacturer",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "El licitador deberá acreditar su condición de partner autorizado del fabricante de la solución hiperconvergente ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician certified in the technology",
+   "data": {
+    "people": "un técnico",
+    "certificate": "certificación oficial del fabricante en vigor"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Al menos un técnico certificado en la tecnología hiperconvergente ofertada (certificación oficial del fabricante en vigor)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician with an advanced certificate, or with experience in this technology",
+   "data": {
+    "people": "un técnico",
+    "certificate": "certificación avanzada del fabricante"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Al menos un técnico con certificación avanzada del fabricante o con experiencia acreditada en diseño, implantación y migración"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "documento acreditativo de la constitución de la garantía definitiva (5%)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Additional guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "If the bid was abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "se exigirá la presentación de garantía complementaria por importe del 5% del precio ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious breach of the duties with the subcontractors",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Falta muy grave: podrá imponerse una sanción equivalente al 10% del precio del contrato como máximo"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends early if its maximum budget runs out",
+   "data": {
+    "limit": "presupuesto máximo de gasto estimado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "el contrato se entenderá extinguido de forma anticipada cuando se agote el presupuesto máximo de gasto estimado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The highest price of the platform: the model of the bid gives the amounts with tax, and adds them as if they had none",
+   "data": {
+    "first": "387.200,00 €",
+    "second": "320.000,00 €"
+   },
+   "note": "The limit without tax is 410,000 €, and the amounts of the model add up to 496,100 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "licencias y componentes 387.200,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "TOTAL OFERTA SIN IVA"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Plataforma Nutanix o equivalente, licencias y componentes 320.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The days to answer about an invoice: working days, or calendar days",
+   "data": {
+    "first": "CINCO días hábiles",
+    "second": "CINCO días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "un plazo mínimo de CINCO días hábiles"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "en el mismo plazo de CINCO días naturales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The day when the support starts",
+   "data": {
+    "first": "el mismo día",
+    "second": "el día siguiente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "comenzará desde el mismo día que se tenga por cumplida la fase de suministro e implantación"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "comenzarán el día siguiente al de la formalización del acta de recepción"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "70",
+    "formula": "70 * (1 - (highest discount - discount) / 50), with the discounts in points; 0 if the bid is the budget",
+    "abnormal": "more than 20 % below the average of the bids"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "OFERTA ECONÓMICA: (hasta 70 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "P=PM* (1-(PBJ-PBO)/50)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se otorgarán 0 puntos al licitador cuya oferta coincida con el precio de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "20 % Sobre el valor medio de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Una DECLARACIÓN RESPONSABLE DEL LICITADOR, ajustada al formulario de Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "cada uno de los integrantes deberá aportar su propia Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán aportar el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "cada una de ellas también deberá presentar una Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex I",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Oferta en formato PDF, que deberá presentarse siguiendo el modelo previsto en el Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the technicians",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Certificaciones de los técnicos certificados adscritos a la implantación ofertados"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Official documents that prove the improvements",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Documentación oficial del fabricante, fichas técnicas, configuración detallada de la solución"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what is confidential",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "mediante una declaración complementaria incluida en cada sobre"
+    }
+   ]
+  }
+ ]
+}

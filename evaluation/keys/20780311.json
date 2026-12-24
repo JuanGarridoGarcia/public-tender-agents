@@ -1,0 +1,385 @@
+{
+ "tender": "20780311",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Net worth in the last closed year",
+   "data": {
+    "amount": "35.520€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Patrimonio neto, o bien ratio entre activos y pasivos"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "por importe igual o superior 35.520€"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "25.850€"
+   },
+   "note": "The official classification, group V, subgroup 4 or 5, also proves it (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El importe anual acumulado en el año de mayor ejecución ha de ser igual o superior a 25.850€"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "media"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "exigiéndose que estas sean, como mínimo, de categoría media en el ENS"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Disponer y mantener la certificación de categoría MEDIA en el Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance, shown before the award",
+   "data": {
+    "cover": "responsabilidad civil"
+   },
+   "note": "No amount is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El contratista debe ser titular de póliza de seguro de responsabilidad civil"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La acreditativa del seguro de responsabilidad exigido en este Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "garantía definitiva que deberá ser de un 5 por 100 del importe de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the essential duties, such as keeping the security certificate",
+   "data": {
+    "amount": "10 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "de penalización hasta un máximo del 10 % del presupuesto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the security certificate",
+   "data": {
+    "level": "categoría media"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "La pérdida sobrevenida de la certificación ENS de categoría media o superior de la plataforma"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties for delay or for the service level that add up to too much",
+   "data": {
+    "limit": "10 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "La acumulación de penalidades de demora o de SLAs que superen el 10 % del presupuesto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The most serious incidents are attended at any time",
+   "data": {
+    "hours": "sin los límites de horario"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "resolverse a la mayor brevedad posible y sin los límites de horario de prestación del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The amount of the similar services does not match its percentage: a quarter of 103,400 € is 25,850 €, so it is 100 % and not 70 %",
+   "data": {
+    "first": "25.850€",
+    "second": "70 % de la anualidad media"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "igual o superior a 25.850€ (70 % de la anualidad media del contrato)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "103.400,00 € (ciento tres mil cuatrocientos euros con cero céntimos)"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "35",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three, more than 10 below the average or a discount over 25; four or more, more than 10 below the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Oferta Económica (Precio) [Puntuación Máxima: 35 puntos]"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Puntos = 35 × Oferta más baja Oferta a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Summary sheet with the data of the company",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Hoja-resumen en la que figuren los datos de la licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Documento Europeo Único de Contratación (DEUC), debidamente cumplimentado y firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and declaration of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada una de las empresas agrupadas en la unión deberá aportar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "estas últimas también deberán presentar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of belonging to the same group",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of a group that send several bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Contracts of the workers with a disability",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Optional, to break a tie",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "podrá presentarse en este sobre la siguiente documentación: contratos de trabajo y documentos de cotización"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and commitments, annex I",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "La proposición económica se presentará redactada conforme al modelo fijado en el Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "SOBRE Nº 2: ARCHIVO ELECTRÓNICO Nº 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Descriptive report",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "deberán presentar obligatoriamente una MEMORIA DESCRIPTIVA de la propuesta"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE Nº 3: ARCHIVO ELECTRÓNICO Nº 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the contents of each envelope",
+   "data": {
+    "envelope": "every one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "debiendo figurar en cada uno de ellos una hoja independiente en la que se relacione su contenido"
+    }
+   ]
+  }
+ ]
+}

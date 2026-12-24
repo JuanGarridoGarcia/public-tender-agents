@@ -1,0 +1,190 @@
+{
+ "tender": "20867499",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Being admitted to the dynamic purchasing system, lot 2",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "se invita a todas las empresas admitidas al sistema dinámico de adquisición a presentar oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "Lote 2 - Software para la gestión de infraestructura"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious breach of the security duties",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "tendrá la consideración de incumplimiento muy grave dando lugar a una penalidad de hasta el 10% del importe total del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Delivery of the licences",
+   "data": {
+    "time": "15 días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "15 días naturales contados a partir de la fecha de inicio de ejecución del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100, it is the only criterion",
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "with four bids or more, more than 20 points below the average; with fewer, article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la cual deberá ser como mínimo de 40 puntos sobre 100"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "artículo 85 apartados 1 a 3 del Reglamento 1098/2001"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Price, in the model of the central purchasing office",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "se deberá utilizar el modelo de oferta disponible en el Portal de Contratación Centralizada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Breakdown of the price of each product",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "la oferta deberá incluir el desglose detallado de los precios individuales de cada producto o servicio incluido"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the programs, with their kind of licence",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Relación de los programas en la modalidad de licenciamiento que se ofertan"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Table that shows that each requirement of annex I is met, with its proof",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "La oferta técnica deberá incluir una matriz de cumplimiento del Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Architecture of the solution",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "La oferta identificará la arquitectura propuesta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "How the rights are kept for the forty-eight months",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "La oferta deberá explicar igualmente el mecanismo contractual mediante el que se garantiza la continuidad de los derechos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "How the licences are counted",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "La oferta deberá explicar la aplicación de las métricas de licenciamiento al alcance requerido"
+    }
+   ]
+  }
+ ]
+}
