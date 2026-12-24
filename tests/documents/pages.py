@@ -1,10 +1,11 @@
 """Turns the real announcement of the gazette into the kinds of PDF that a program cannot read.
 
-The drawn letters, the codes and the pasted table have been seen in real tender documents, which
-are not published (D-008). A photo of a paper has not been seen yet.
+The drawn letters, the codes, the pasted table and the photos have been seen in real tender
+documents, which are not published (D-008).
 """
 
 import ctypes
+import random
 from collections.abc import Callable, Iterator
 from pathlib import Path
 
@@ -18,11 +19,23 @@ STAMP = "Documento firmado. Compruebe su validez en la sede con el código de es
 
 
 def _photo(document: pdfium.PdfDocument, page: pdfium.PdfPage, source: pdfium.PdfPage,
-           share: float = 1.0) -> None:  # fmt: skip
-    """Pastes a photo of the top of a page, as a scanner does."""
+           share: float = 1.0, dots: int = 200, noise: int = 0, clean: float = 0.0,
+           ) -> None:  # fmt: skip
+    """Pastes a photo of the top of a page, as a scanner does, with some dots for each inch.
+
+    With noise, one of every so many dots is lost, except in the first lines, which stay clean.
+    """
     width, height = source.get_size()
+    bitmap = source.render(scale=dots / 72, grayscale=True, crop=(0, height * (1 - share), 0, 0))
+    if noise:
+        spoiled = bytearray(bitmap.buffer)
+        first = int(bitmap.height * clean) * bitmap.stride
+        lost = len(range(first, len(spoiled), noise))
+        spoiled[first::noise] = random.Random(0).randbytes(lost)  # noqa: S311
+        ctypes.memmove(bitmap.buffer, bytes(spoiled), len(spoiled))
     photo = pdfium.PdfImage.new(document)
-    photo.set_bitmap(source.render(scale=2, grayscale=True, crop=(0, height * (1 - share), 0, 0)))
+    photo.set_bitmap(bitmap)
+    width, height = page.get_size()
     place = pdfium.PdfMatrix().scale(width, height * share).translate(0, height * (1 - share))
     photo.set_matrix(place)
     page.insert_obj(photo)
@@ -59,11 +72,14 @@ def _write(document: pdfium.PdfDocument, page: pdfium.PdfPage, words: str, lines
         raw.FPDFPage_InsertObject(page, text)
 
 
-def _every_page(draw: Callable[..., None], stamp: bool = False) -> Iterator[pdfium.PdfDocument]:
+def _every_page(
+    draw: Callable[..., None], stamp: bool = False, size: int = 1, copies: int = 1
+) -> Iterator[pdfium.PdfDocument]:
     document = pdfium.PdfDocument.new()
     with pdfium.PdfDocument(ANNOUNCEMENT) as source:
-        for original in source:
-            page = document.new_page(*original.get_size())
+        for original in [*source] * copies:
+            width, height = original.get_size()
+            page = document.new_page(width * size, height * size)
             draw(document, page, original)
             if stamp:
                 _write(document, page, STAMP, 4)
@@ -90,12 +106,28 @@ def _by_hand(content: str) -> bytes:
     return (body + table + end).encode()
 
 
+def _upside_down(
+    document: pdfium.PdfDocument, page: pdfium.PdfPage, source: pdfium.PdfPage
+) -> None:
+    _photo(document, page, source)
+    page.set_rotation(180)
+
+
 def _codes() -> bytes:
     """A font that does not say which letter each drawing is: the text comes as control codes."""
     with pdfium.PdfDocument(ANNOUNCEMENT) as source:
         words = source[0].get_textpage().get_text_range()[:600]
     codes = "".join(f"\\{1 + ord(letter) % 29:03o}" for letter in words)
     return _by_hand(f"BT /F1 12 Tf 50 700 Td ({codes}) Tj ET")
+
+
+def _photo_with_codes() -> Iterator[pdfium.PdfDocument]:
+    """The page can be seen well, and the text that the file gives for it is only codes."""
+    document = pdfium.PdfDocument(_codes())
+    with pdfium.PdfDocument(ANNOUNCEMENT) as source:
+        _photo(document, page := document[0], source[0])
+        page.gen_content()
+    yield document
 
 
 def _two_lines() -> bytes:
@@ -170,8 +202,18 @@ KINDS: dict[str, Callable[[], bytes | Iterator[pdfium.PdfDocument]]] = {
     "photo": lambda: _every_page(_photo),
     "photo with a stamp": lambda: _every_page(_photo, stamp=True),
     "photo of a few lines": lambda: _every_page(lambda d, p, s: _photo(d, p, s, 0.2)),
+    "many photos": lambda: _every_page(_photo, copies=3),
+    "giant photos": lambda: _every_page(_photo, size=20),
+    "blurred photo": lambda: _every_page(lambda d, p, s: _photo(d, p, s, dots=72)),
+    "photo upside down": lambda: _every_page(_upside_down),
+    "dirty photo": lambda: _every_page(lambda d, p, s: _photo(d, p, s, noise=10)),
+    "photo that is only noise": lambda: _every_page(lambda d, p, s: _photo(d, p, s, noise=3)),
+    "photo with a clean heading": lambda: _every_page(
+        lambda d, p, s: _photo(d, p, s, noise=3, clean=0.2)
+    ),
     "drawn letters": lambda: _every_page(lambda _, page, source: _shapes(page, source)),
     "codes": _codes,
+    "photo with codes": _photo_with_codes,
     "two lines": _two_lines,
     "one photo": _mixed,
     "pasted table": _with_table,

@@ -8,7 +8,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 |---|---|---|
 | Data audit | Measures what the public data contains | Done, in `audit/` |
 | Evaluation protocol | Sets the rules before there is anything to judge | Written in [evaluation.md](evaluation.md) |
-| Documents | Downloads them slowly and gives the text page by page, with a mark on what cannot be read | Works (step 2.4) |
+| Documents | Downloads them slowly and gives the text page by page, reads the pages without text from their picture, and marks them | Works (steps 2.4 and 4.1) |
 | Image | Carries the system, the same on every machine and on AWS Lambda | Works, without real work inside |
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
 | Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). They are read as they were known on each date (step 2.3) |
@@ -217,6 +217,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/frameworks.py` | Adds ten framework agreements to the list, in groups of their own (D-028) |
 | `src/tender_agents/documents.py` | Downloads that list with the limits of D-008 |
 | `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
+| `src/tender_agents/ocr.py` | Reads the letters of a page from its picture (D-052) |
 | `audit/documents.py` | Compares every page with a second reader, `pdftotext` |
 
 `python -m tender_agents.documents evaluation/tenders.csv FOLDER` goes on where it stopped. The documents and `register.csv` stay in that folder, which is not published. Origen de los datos: Ministerio de Hacienda.
@@ -224,7 +225,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 - **The register.** It has a line for each request, also for the failed ones. The limits of each day and of the total are counted with it, so they hold when the program starts again. Two programs cannot download at the same time.
 - **Three failures in a row.** Everything stops, also the next time. A person looks at what happened and then uses `--after-stop`.
 - **The fingerprint.** The platform publishes the SHA-1 of each document. A file with another one is not saved, and a document that is already in the folder is not asked for again. The register adds its SHA-256.
-- **A page.** `read_document` gives its number, its text and its two marks, `unread` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text.
+- **A page.** `read_document` gives its number, its text and its three marks, `unread`, `recognised` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text.
 - **What is not seen.** The stamps of electronic signatures are not part of the text. A table drawn with lines and letters as shapes, on a page that has more text than table, has no mark.
 
 ## 10. Private data

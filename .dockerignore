@@ -9,3 +9,4 @@
 !src/**/py.typed
 !src/tender_agents/model.toml
 !src/tender_agents/price_model.json
+!src/tender_agents/spa.traineddata

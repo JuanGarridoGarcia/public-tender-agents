@@ -32,6 +32,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-026](#e-026-the-engine-of-catboost-could-not-be-opened-in-the-image) | 2026-12-23 | The engine of CatBoost could not be opened in the image | Solved |
 | [E-027](#e-027-a-slow-machine-stopped-the-checks-of-a-pull-request) | 2026-12-23 | A slow machine stopped the checks of a pull request | Solved |
 | [E-028](#e-028-the-settings-of-the-model-were-older-than-one-of-its-facts) | 2026-12-23 | The settings of the model were older than one of its facts | Solved |
+| [E-029](#e-029-the-image-did-not-have-what-the-program-knows-of-spanish) | 2026-12-24 | The image did not have what the program knows of Spanish | Solved |
+| [E-030](#e-030-a-page-full-of-noise-passed-as-read-with-four-letters) | 2026-12-24 | A page full of noise passed as read with four letters | Solved |
 
 ## E-001. Old document links are refused
 
@@ -244,3 +246,17 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was found.** In IT, no variant won with the whole 95 % interval on its side in both years. The gains were 0.01 and 0.05 points in the discount, 0.05 and 0.00 in the score of the range, and 0.08 and 0.07 in the single bid, where the interval of the year before went from -0.01 to 0.16.
 - **What was decided.** The new settings of the single bid are used, and the exam is repeated (D-045).
 - **What changed.** When a fact is added to the model, the settings are searched again before its exam.
+
+## E-029. The image did not have what the program knows of Spanish
+
+- **What happened.** The pages without text were read outside the image. Inside, the program stopped with `Failed to init API, possibly an invalid tessdata path`.
+- **Why.** `.dockerignore` lets in only the files that it names (E-007), and `spa.traineddata` was not one of them.
+- **What was done.** It has its own line there. The image takes 365 MB, and its limit is 400 (D-040).
+- **How it was seen.** T4.8, before the change was published.
+
+## E-030. A page full of noise passed as read with four letters
+
+- **What happened.** In a photo with a third of its dots spoiled, the program found a few loose letters, said that it was sure, and the page lost its `unread` mark.
+- **Why.** The program gives a mark of 95 of 100 to the pieces where it finds nothing, and they count in the mean of the page. The mean also says nothing about what was left out.
+- **What was done.** What was read is also compared with the ink of the page (D-052). The 201 real pages without text that were looked at again are not affected: those that were read have more than twice the words needed.
+- **How it was seen.** Trying several amounts of noise while T4.6 was being written, before the change was published.

@@ -1,10 +1,11 @@
-"""Reads the text of a PDF page by page, and says what could not be read (D-027).
+"""Reads the text of a PDF page by page, and says what could not be read (D-027, D-052).
 
 A person can see a page full of words where the program finds none: a photo of a paper, letters
 drawn as shapes, a font without its alphabet, or a table pasted as a picture. Nothing fails, so
-each page carries a mark:
+those pages are read again from their picture, and each page carries a mark:
 
-- `unread`: most of what is printed on the page is not in the text.
+- `recognised`: the text comes from the picture. Some figures can be wrong.
+- `unread`: most of what is printed on the page is not in the text, and the picture did not help.
 - `pictures`: the page was read, but it has pictures of its own. A price table can be one of them.
 
 Usage: python -m tender_agents.pdf document.pdf
@@ -14,20 +15,24 @@ import re
 import sys
 from collections import Counter
 from collections.abc import Iterator
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from unicodedata import category
 
 import pypdfium2
 from pypdfium2.raw import FPDF_PAGEOBJ_IMAGE
 
+from tender_agents.ocr import DOTS_PER_INCH, Picture, recognise
+
 # The limits come from the 4,228 pages of the first 103 documents.
 DARK = 128  # of 255. Paler ink is a background
 UNREAD_INK = 500  # changes between paper and ink: some 7 words
 OWN_PICTURE = 0.03  # of the page. Smaller ones are icons and signatures
 REPEATED = 3  # a picture in the same place of three pages is a logo or a stamp
+INK_PER_WORD = 250  # changes. A normal page has 85 for each word; the emptiest cover, 197
 GARBLED = 0.01  # of the characters. A page that is read well has no control characters
 LONGEST_SIDE = 1200  # points. A sheet can declare a size that would fill the memory
+POINTS_PER_INCH = 72
 
 _BINARY = bytes(1 if value < DARK else 0 for value in range(256))
 _WORD = re.compile(r"\w+")
@@ -43,6 +48,7 @@ class Page:
     number: int  # the first page is 1
     text: str
     unread: bool
+    recognised: bool
     pictures: int
 
 
@@ -51,11 +57,21 @@ def _clean(text: str) -> str:
     return text.replace("\ufffe", "-")
 
 
+def _render(page: pypdfium2.PdfPage, scale: float = 1.0) -> pypdfium2.PdfBitmap:
+    """The page in greys, with one dot for each point if the scale is 1."""
+    return page.render(
+        scale=scale * min(1.0, LONGEST_SIDE / max(*page.get_size(), 1)), grayscale=True
+    )
+
+
+def _picture_of(page: pypdfium2.PdfPage) -> Picture:
+    bitmap = _render(page, DOTS_PER_INCH / POINTS_PER_INCH)
+    return Picture(bytes(bitmap.buffer), bitmap.width, bitmap.height, bitmap.stride)
+
+
 def _ink(page: pypdfium2.PdfPage, words: pypdfium2.PdfTextPage) -> tuple[int, int]:
     """How many times paper and ink alternate along the lines: under the text, and elsewhere."""
-    width, height = page.get_size()
-    scale = min(1.0, LONGEST_SIDE / max(width, height, 1))
-    bitmap = page.render(scale=scale, grayscale=True)
+    bitmap = _render(page)
     dots = bytearray(bytes(bitmap.buffer).translate(_BINARY))
     across, down, stride = bitmap.width, bitmap.height, bitmap.stride
 
@@ -109,34 +125,52 @@ def _garbled(text: str) -> bool:
 
 def read_document(path: Path) -> list[Page]:
     """Every page, in order."""
+    try:
+        with pypdfium2.PdfDocument(path) as document:
+            pages, inks = _read(document)
+            blind = [page.number for page in pages if page.unread]
+            pictures = (_picture_of(document[number - 1]) for number in blind)
+            for number, seen in zip(blind, recognise(pictures), strict=True):
+                # A few words from a page full of ink are not the page.
+                if seen and len(_WORD.findall(seen)) * INK_PER_WORD > inks[number - 1]:
+                    page = pages[number - 1]
+                    # A stamp or a heading can have its own text, with its figures right.
+                    own = "" if _garbled(page.text) else page.text.strip()
+                    text = f"{own}\n{seen}".strip()
+                    pages[number - 1] = replace(page, text=text, unread=False, recognised=True)
+    except pypdfium2.PdfiumError as error:
+        raise DocumentError(f"{path.name}: {error}") from error
+    return pages
+
+
+def _read(document: pypdfium2.PdfDocument) -> tuple[list[Page], list[int]]:
+    """What the text of the file says, without looking at the pictures, and the ink of each page."""
     texts: list[str] = []
     inks: list[tuple[int, int]] = []
     boxes: list[list[tuple[int, ...]]] = []
-    try:
-        with pypdfium2.PdfDocument(path) as document:
-            for page in document:
-                words = page.get_textpage()
-                texts.append(_clean(words.get_text_range()))
-                inks.append(_ink(page, words))
-                boxes.append([_place(box) for box in _pictures(page, words)])
-                words.close()
-                page.close()
-    except pypdfium2.PdfiumError as error:
-        raise DocumentError(f"{path.name}: {error}") from error
+    for page in document:
+        words = page.get_textpage()
+        texts.append(_clean(words.get_text_range()))
+        inks.append(_ink(page, words))
+        boxes.append([_place(box) for box in _pictures(page, words)])
+        words.close()
+        page.close()
     # Stamps, bar codes and logos are ink too. What every page with text has is not counted.
     stamps = min((out for (under, out) in inks if under > out), default=0)
     places = Counter(box for page_boxes in boxes for box in set(page_boxes))
-    return [
+    pages = [
         Page(
             number,
             text,
             unread=_garbled(text) or (out - stamps > UNREAD_INK and out - stamps > under),
+            recognised=False,
             pictures=sum(places[box] < REPEATED for box in page_boxes),
         )
         for number, (text, (under, out), page_boxes) in enumerate(
             zip(texts, inks, boxes, strict=True), 1
         )
     ]
+    return pages, [under + out for under, out in inks]
 
 
 def read_pages(path: Path) -> list[str]:
@@ -146,5 +180,6 @@ def read_pages(path: Path) -> list[str]:
 
 if __name__ == "__main__":
     for page in read_document(Path(sys.argv[1])):
-        marks = " UNREAD" * page.unread + f" {page.pictures} pictures" * bool(page.pictures)
+        marks = " UNREAD" * page.unread + " RECOGNISED" * page.recognised
+        marks += f" {page.pictures} pictures" * bool(page.pictures)
         print(f"--- page {page.number}{marks}\n{page.text}")
