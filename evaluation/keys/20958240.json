@@ -201,6 +201,20 @@
      "quote": "Al menos el 30% de la muestra de Unidades Finalizadas y Entregadas"
     }
    ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The file of the companies of the survey, with the telephones and the addresses that are missing, two weeks after the first meeting",
+   "data": {
+    "time": "2 semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Dicha actualización deberá ser realizará en el plazo máximo de 2 semanas desde la reunión inicial"
+    }
+   ]
   }
  ],
  "price": [
