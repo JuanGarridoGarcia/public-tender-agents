@@ -186,6 +186,6 @@ They are marked as the requirements, with their own mark.
 
 ## 10. The files
 
-Each key is a file, `evaluation/keys/<tender>.json`. [`evaluation/keys.py`](../evaluation/keys.py) says what each line has and finds the mistakes that a program can find: a sentence that is not on its page, or a datum that is not in the sentences. It cannot say if a line is missing.
+Each key is a file, `evaluation/keys/<tender>.json`. [`evaluation/keys.py`](../evaluation/keys.py) says what each line has and finds the mistakes that a program can find: a sentence that is not on its page, or a datum that is not in the sentences. It cannot say if a line is missing. The keys of the test tenders are published after the final exam (D-054).
 
 The sentences are short pieces of public documents. Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público.
