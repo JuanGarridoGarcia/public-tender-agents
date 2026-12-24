@@ -160,27 +160,6 @@
   },
   {
    "kind": "contradiction",
-   "what": "The days to answer about an invoice: working days, or calendar days",
-   "level": "minor",
-   "data": {
-    "first": "CINCO días hábiles",
-    "second": "CINCO días naturales"
-   },
-   "where": [
-    {
-     "document": "administrative",
-     "page": 24,
-     "quote": "un plazo mínimo de CINCO días hábiles"
-    },
-    {
-     "document": "administrative",
-     "page": 24,
-     "quote": "en el mismo plazo de CINCO días naturales"
-    }
-   ]
-  },
-  {
-   "kind": "contradiction",
    "what": "The day when the support starts",
    "level": "minor",
    "data": {

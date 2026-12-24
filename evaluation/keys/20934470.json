@@ -354,27 +354,6 @@
   },
   {
    "kind": "contradiction",
-   "what": "The platform where the bid is sent",
-   "level": "serious",
-   "data": {
-    "first": "Plataforma de Contratación del Sector Público",
-    "second": "Plataforma VORTAL"
-   },
-   "where": [
-    {
-     "document": "administrative",
-     "page": 6,
-     "quote": "pondrá a disposición de los licitadores en su perfil del contratante alojado en la Plataforma de Contratación del Sector Público"
-    },
-    {
-     "document": "administrative",
-     "page": 44,
-     "quote": "a través de la Plataforma VORTAL"
-    }
-   ]
-  },
-  {
-   "kind": "contradiction",
    "what": "The days to correct the documents of the first envelope: working days, or calendar days",
    "level": "serious",
    "data": {
