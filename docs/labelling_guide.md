@@ -113,6 +113,7 @@ If the agent splits a requirement into several lines, they are joined before mar
 
 - The page is the one of the PDF file, not the number printed on the paper.
 - Each line of the key has a short sentence copied from the document. A program checks that the sentence is on that page.
+- Spaces, accents, punctuation and capital letters do not matter in that check. Every letter and every figure does. A sentence that leaves out the "no" just before it is not accepted.
 - A citation is right if the page has the requirement. When it is on several pages, any of them is right.
 
 ## 7. The risks
@@ -122,7 +123,7 @@ The report warns of the clauses that can cost the company money after winning. T
 | Kind | It is a risk when | It is not |
 |---|---|---|
 | 1. A heavy penalty | The penalty for delay is more than 0.60 € a day for each 1,000 € of the price, which is the legal one (article 193.3). Or a specific breach costs 10 % or more of the price, of an invoice or of the payment of a month | The sentence that only repeats the limits of the law: up to 10 % for each penalty and 50 % in total (article 192) |
-| 2. An unusual way to lose the contract | The document names a cause of termination that depends on a figure, or on keeping something, and the law does not have it | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties |
+| 2. An unusual way to lose the contract | The document names a cause of termination that the law does not have, and it depends on a figure or on keeping something. Or the buyer can end the contract without a cause, or because the company changes hands | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties |
 | 3. An expensive duty after signing | One of these four: an insurance with a minimum amount, taking on the staff of the previous company, attending at night or on holidays, or having people at the offices of the buyer every working day | The support of the manufacturer that comes with a licence. Visits and meetings |
 | 4. A very short deadline | Something has to be delivered, working or in place 15 calendar days or less, or 10 working days or less, after signing or starting. Or the tender is declared urgent, which shortens the time to bid (article 119) | The deadlines of paperwork, such as sending a form or signing |
 | 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The structured record counts as a place | Spelling mistakes, and wrong references to other clauses |
@@ -135,7 +136,7 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 |---|---|
 | 1 | 1.50 € a day for each 1,000 € (20958240, page 20). 15 % of the invoice for not sending it in electronic form the first time (20957024, page 10). 10 % of the contract for each very serious breach (20845616, page 13 of the technical document) |
 | 1, not a risk | 0.06 % of the price for each day of delay: it is the legal penalty written in another way (Red.es, page 23) |
-| 2 | The contract can be ended if the answers to a survey stay below 65 % (20958240, page 20), or if the security certificate is lost (20780311, page 32) |
+| 2 | The contract can be ended if the answers to a survey stay below 65 % (20958240, page 20), or if the security certificate is lost (20780311, page 32). The buyer can end it whenever it wants with 60 days of notice, without paying for it (20876891, page 26) |
 | 3 | An insurance of at least 30,000 € (20845616, page 46). Incidents attended 24 hours a day, 7 days a week (20867219, page 5 of the technical document) |
 | 4 | The solution working in 10 working days after signing (20867219, page 40). The team in place in 5 working days (Red.es, page 22 of the technical document). Delivery in 15 calendar days (20867499, page 9) |
 | 5 | "IVA = 16%" next to an amount that is 21 % (Red.es, page 21) |
@@ -178,3 +179,9 @@ One line for each document that the company has to send **with its bid**. The da
 | What is only for some companies, such as the commitment of a joint bid, with its condition | |
 
 They are marked as the requirements, with their own mark.
+
+## 10. The files
+
+Each key is a file, `evaluation/keys/<tender>.json`. [`evaluation/keys.py`](../evaluation/keys.py) says what each line has and finds the mistakes that a program can find: a sentence that is not on its page, or a datum that is not in the sentences. It cannot say if a line is missing.
+
+The sentences are short pieces of public documents. Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público.
