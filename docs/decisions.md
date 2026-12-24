@@ -850,6 +850,7 @@ When it ends was fixed on 24 December 2026, before any answer was known:
 - **What is lost.** A risk of another kind is not marked. It stays in the report for the person, and it does not add or take away. The list can grow until the keys of the test tenders are closed.
 - **Limits that are ours.** The law does not say when a penalty is heavy or a deadline is short. The limits, 10 % and 15 days, come from reading the development tenders.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+- **Made clearer** (2026-12-24, step 4.3). Working out of hours is a risk when it is compulsory and is not paid apart (21009201). If it only may be needed, in an installation that is done once (21025398), it is the usual way of working with computers. Juan decided it with the two sentences in front of him.
 
 ## D-052. A free program reads the pages that come out empty, and they carry a mark
 
