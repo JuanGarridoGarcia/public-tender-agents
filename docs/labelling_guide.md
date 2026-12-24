@@ -158,15 +158,20 @@ What the agent warns of and is not in the key follows section 5. A true risk of 
 
 ## 8. The price formula
 
-One line for each lot, or one for the tender, with three data. It has its own mark: the share of data that are right.
+One line for each lot, or one for the tender, with three data, and a fourth when the document has it. It has its own mark: the share of data that are right.
 
 | Datum | How it is checked |
 |---|---|
 | The points for the price | The figure. In Red.es, 49 (page 27) |
 | The formula | By what it calculates, not by how it is written. A program works out the points of three bids presented together, 5 %, 10 % and 20 % below the budget, with the formula of the agent and with the one of the key. The three have to match |
 | When a bid is abnormally low | The rule for one bidder and for several. In Red.es, more than 25 points below the budget with one bidder, and more than 20 below the average with two or more (page 39) |
+| The minimum to continue, only if there is one (D-055) | The figure, and the part of the bid that it is about |
 
 If the document only cites the general regulation for abnormally low bids, the right answer is that citation. If the formula is an image that cannot be read, the right answer is that it could not be read, with its page. If the text around it explains its parts (20958240), the formula is right too.
+
+**The minimum to continue.** Some tenders leave a bid out if its technical part does not get enough points, whatever its price is. It counts in any form: points, a percentage or another rule. If the document has no minimum, or says that there is none (20846195, page 8), there is no datum. A sentence that only copies what the law allows, and leaves the figure for an annex that does not give one, is not a minimum (20934470, page 11).
+
+Example: in lot 1 of 20845616, a bid with fewer than 22 points in the technical part is "directly excluded" (page 24).
 
 ## 9. The documents to prepare
 

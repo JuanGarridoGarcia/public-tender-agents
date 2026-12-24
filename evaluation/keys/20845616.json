@@ -333,7 +333,8 @@
    "data": {
     "points": "45: 35 for the yearly service and 10 for setting it up",
     "formula": "35 * lowest / bid for the yearly service, plus 10 * lowest / bid for setting it up; 0 if the bid is not below the budget",
-    "abnormal": "one bidder, more than 20 points below the budget; two, more than 15 below the other bid; three or more, more than 10 below the average"
+    "abnormal": "one bidder, more than 20 points below the budget; two, more than 15 below the other bid; three or more, more than 10 below the average",
+    "minimum": "22 points in the criteria that depend on a judgement"
    },
    "lot": "1",
    "where": [
@@ -376,6 +377,11 @@
      "document": "administrative",
      "page": 28,
      "quote": "sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se considerarán como ofertas de calidad técnica inaceptable aquellas cuya puntuación sea inferior a 22 puntos"
     }
    ]
   },
@@ -385,7 +391,8 @@
    "data": {
     "points": "42",
     "formula": "42 * lowest / bid; 0 if the bid is not below the budget",
-    "abnormal": "one bidder, more than 20 points below the budget; two, more than 15 below the other bid; three or more, more than 10 below the average"
+    "abnormal": "one bidder, more than 20 points below the budget; two, more than 15 below the other bid; three or more, more than 10 below the average",
+    "minimum": "19 points in the criteria that depend on a judgement"
    },
    "lot": "2",
    "where": [
@@ -418,6 +425,11 @@
      "document": "administrative",
      "page": 28,
      "quote": "sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Se considerarán como ofertas de calidad técnica inaceptable aquellas cuya puntuación sea inferior a 19 puntos"
     }
    ]
   }
