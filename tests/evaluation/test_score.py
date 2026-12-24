@@ -98,15 +98,15 @@ def test_a_guarantee_does_not_leave_anybody_out() -> None:
 
 # T4.14
 def test_a_minor_risk_does_not_change_the_mark_of_the_serious_ones() -> None:
-    """The example of D-058, with 21025398: three serious risks and two minor ones."""
+    """The example of D-058, with 21025398: four serious risks and two minor ones."""
     key = REAL["21025398"]
     minor = [line for line in key["risks"] if line.get("level") == "minor"]
     serious = [line for line in key["risks"] if line.get("level") != "minor"]
-    assert (len(serious), len(minor)) == (3, 2)
+    assert (len(serious), len(minor)) == (4, 2)
     without_one = _mark("21025398", key | {"risks": [*serious[1:], *minor]}).got
-    assert (without_one["serious risks"], without_one["minor risks"]) == ((2, 3), (2, 2))
+    assert (without_one["serious risks"], without_one["minor risks"]) == ((3, 4), (2, 2))
     without_minor = _mark("21025398", key | {"risks": serious}).got
-    assert (without_minor["serious risks"], without_minor["minor risks"]) == ((3, 3), (0, 2))
+    assert (without_minor["serious risks"], without_minor["minor risks"]) == ((4, 4), (0, 2))
 
 
 # T4.14
@@ -518,6 +518,120 @@ def test_a_line_that_is_no_longer_in_the_key_stops_it(two: Path) -> None:
     path = _settle(two, STRANGE, answer="same", line="A line that was corrected", by="a judge")
     with pytest.raises(ValueError, match=r"A line that was corrected.*it changed"):
         _measure(two, path)
+
+
+def _old(tender: str, part: str, said: Report, answer: str = "missed") -> dict[str, Any]:
+    """An answer that was given before the key had this line."""
+    known = {"tender": tender, "list": part, "question": "line", "said": said, "answer": answer}
+    return {"old": known}
+
+
+# T4.28
+def test_an_old_answer_does_not_hide_any_line_of_the_real_keys() -> None:
+    """Each line of the keys, as if the judge had said before that it was missing (E-041)."""
+    for tender, key in REAL.items():
+        for part in KINDS:
+            for line in key[part]:
+                [(name, found)] = score.to_look_again(_old(tender, part, line), KEYS).items()
+                quotes = {place["quote"] for place in line["where"]}
+                assert name == "old"
+                assert quotes & {place["quote"] for place in found["key"]["where"]}, line["what"]
+
+
+# T4.28
+@pytest.mark.parametrize("answer", ["missed", "ignored", "false"])
+def test_an_old_answer_is_told_only_if_its_sentence_is_in_the_key(answer: str) -> None:
+    line = next(one for one in REAL["20876933"]["requirements"] if one["data"].get("years"))
+    [place] = line["where"]
+
+    def told(tender: str = "20876933", part: str = "requirements", **change: Any) -> bool:
+        said = line | {"where": [place | change]}
+        return bool(score.to_look_again(_old(tender, part, said, answer), KEYS))
+
+    words = place["quote"].split()
+    assert told()
+    assert told(quote=" ".join(["Asimismo,", *words[2:], "y otras cosas"]))  # another cut of it
+    assert told(quote=place["quote"].upper())
+    assert told(quote=" ".join(words[3:9]))  # shorter, and whole inside
+    assert told(quote=f"{' '.join(words[2:10])} pero lo demás no se parece en nada")  # eight
+    assert not told(quote=f"{' '.join(words[2:9])} pero lo demás no se parece en nada")
+    assert not told(page=place["page"] + 1)
+    assert not told(document="technical")
+    assert not told(quote="")
+    assert not told(part="risks")
+    assert not told(tender="20846195")
+    assert not told(tender="a tender without a key")
+
+
+# T4.28
+def test_the_line_that_shares_most_words_is_the_one_told(two: Path) -> None:
+    """Two engineers of 20846195 are on the same page, and the first one was told for both."""
+    words = [f"palabra{number}" for number in range(60)]
+    many = _line("team", "Many short pieces", {}, 1, " ".join(words[:9]))
+    one = _line("team", "One long piece", {}, 1, " ".join(words[30:42]))
+    for line, starts in ((many, (10, 20)), (one, (50,))):
+        line["where"] += [
+            line["where"][0] | {"quote": " ".join(words[start : start + 9])} for start in starts
+        ]
+    said = _line("team", "Somebody", {}, 1, " ".join(words))
+    for lines in ([many, one], [one, many]):
+        (two / "keys/030.json").write_text(json.dumps({**KEY, "requirements": lines}))
+        [found] = score.to_look_again(_old("030", "requirements", said), two / "keys").values()
+        assert found["key"]["what"] == "One long piece"
+
+
+# T4.28
+def test_a_short_sentence_of_the_key_is_found_whole_in_a_long_one(two: Path) -> None:
+    said = _line(
+        "team", "Somebody", {}, 1, "El presupuesto, con su Valor estimado: 847.583, sin IVA"
+    )
+    old = _old("030", "requirements", said)["old"]
+    answers = {
+        "of a list without lines": old | {"list": "risks"},
+        "of a tender without a key": old | {"tender": "031"},
+        "first": old,
+        "second": old | {"answer": "ignored"},
+    }
+    assert list(score.to_look_again(answers, two / "keys")) == ["first", "second"]
+
+
+# T4.28
+def test_an_answer_that_is_not_about_a_line_left_out_is_not_told() -> None:
+    line = REAL["20876933"]["requirements"][0]
+    same = _old("20876933", "requirements", line, "same")
+    datum = {"old": _old("20876933", "requirements", line, "wrong")["old"] | {"question": "datum"}}
+    assert score.to_look_again(same, KEYS) == score.to_look_again(datum, KEYS) == {}
+
+
+# T4.28
+def test_the_warning_goes_away_when_the_answer_is_given_again(
+    two: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """The judge says that a line is missing, the line is added to the key, and nobody sees it."""
+    judge = _settle(two, STRANGE, answer="missed", by="a judge")
+    warning = two / "runs/look_again.json"
+    _measure(two, judge)
+    assert json.loads(warning.read_text()) == {}
+    assert "look_again" not in capsys.readouterr().out
+
+    added = _line("team", "Conductor", {}, 3, "Fecha de envío del anuncio")
+    key = json.loads((two / "keys/030.json").read_text())
+    key["requirements"].append(added)
+    (two / "keys/030.json").write_text(json.dumps(key))
+    # Another answer, about a page where nothing has changed, is not counted.
+    [asked] = json.loads(judge.read_text()).values()
+    place = asked["said"]["where"][0] | {"page": 2}
+    other = two / "other.json"
+    other.write_text(json.dumps({"1": asked | {"said": asked["said"] | {"where": [place]}}}))
+    _measure(two, judge, other)
+    [(name, old)] = json.loads(warning.read_text()).items()
+    assert (old["answer"], old["key"]["what"]) == ("missed", "Conductor")
+    assert "1 answers" in capsys.readouterr().out
+
+    person = two / "person.json"
+    person.write_text(json.dumps({name: old | {"answer": "same", "line": "Conductor"}}))
+    assert _measure(two, person, judge)["marks"]["recall"]["mark"] == pytest.approx(1 / 3)
+    assert json.loads(warning.read_text()) == {}
 
 
 # T4.27

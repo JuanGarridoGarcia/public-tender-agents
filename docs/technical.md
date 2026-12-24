@@ -254,7 +254,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 |---|---|
 | `evaluation/grade.py` | Compares one list of a report with the key, line by line, and says what is right, wrong, missing or in doubt |
 | `evaluation/score.py` | The marks of a system in all the tenders, with their intervals, and the rule that says which system stays |
-| `evaluation/verdicts.json` | The doubts that are already settled, with their reasons. It does not exist until the first one |
+| `evaluation/verdicts.json` | The doubts of the development tenders that a person has settled, with their reasons |
 
 `make eval RUNS=folder PDF=folder` marks every system. RUNS has a folder for each system, and in it a file for each tender and repetition, such as `single/20846195.1.json`:
 
@@ -264,8 +264,9 @@ What the model is for, how much it misses in each kind of tender and where it sh
 
 The four lists have the same format as the keys, and `absent` has the kinds of requirement that are not asked for (D-061). It spends nothing.
 
-- **What it writes in RUNS.** For each system, `<system>.score.json` with the marks and `<system>.mistakes.json` with the annex of mistakes. For all of them, `doubts.json`.
+- **What it writes in RUNS.** For each system, `<system>.score.json` with the marks and `<system>.mistakes.json` with the annex of mistakes. For all of them, `doubts.json` and `look_again.json`.
 - **To settle a doubt,** its `answer` and `why` are filled in and it is copied to `evaluation/verdicts.json`. An answer without a reason is refused. If the line is the same as another one of the key, its `what` goes in `line`. `--verdicts` takes several files, and the first one wins: what a person says goes before the file of the judge. The doubt does not say which system wrote the line. If two systems say the same, it is asked once.
+- **When a line is added to a key,** the old answers do not know it. `look_again.json` has the ones that left out a sentence that the key has now (E-041). Each one is read again. If it is the line of the key, the answer is now `same`. If not, it stays as it is, and it will be in the file the next time too.
 - **When the program is sure.** It accepts another way of writing a value ("un (1) perfil" is 1), and never another figure. When it is not clear, it is a doubt and not a mistake.
 - **Formulas** are compared by what they calculate for three bids. The text is never run as a program: only the four operations are allowed.
 - **Who stays.** `python -m evaluation.score RUNS PDF --winner NEW OLD` applies the rule of section 9 of the [protocol](evaluation.md). It refuses if there are doubts, or if the two systems did not read the same tenders the same times.

@@ -43,6 +43,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
 | [E-038](#e-038-a-good-answer-was-taken-as-an-empty-one) | 2026-12-24 | A good answer was taken as an empty one | Solved |
 | [E-039](#e-039-the-highest-mark-that-was-told-was-too-low) | 2026-12-24 | The highest mark that was told was too low | Solved |
+| [E-041](#e-041-an-old-answer-hid-a-new-line-of-the-key) | 2026-12-24 | An old answer hid a new line of the key | Solved |
 
 ## E-001. Old document links are refused
 
@@ -351,3 +352,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it cost.** Nothing. No way of reading was chosen with the range: the program refuses to say who wins while there are doubts.
 - **What was done.** The highest mark now sends each line in doubt to the best place that is left, and the lowest one supposes that it spoils something that was right. That range was from 81 % to 94 %. It is wider, and it is true.
 - **What changed.** When a new kind of answer is added, the random answers of T4.15 get it too.
+
+## E-041. An old answer hid a new line of the key
+
+- **What happened.** The judge had said that some lines of the agents were missing from the keys. Juan accepted some of them, and they were added. When the marks were calculated again, the agents that had said those lines got nothing for them.
+- **Why.** An answer of the judge is kept and used again, so that it is not paid twice. "It is missing" and "it does not count" were true with the key of that day, and nobody asked again after the key changed. The program only stopped when a line had been taken out of the key.
+- **How it was seen.** The marks were calculated with the new keys, and lines that the agent does say were counted as missing.
+- **What it cost.** Nothing. No figure had been published with the new keys.
+- **What was done.** The program now looks for the old answers that left out a sentence that the key has, and writes them in `look_again.json`. There were 23, and a person has settled them. It does not change them by itself, because two lines can have the same sentence and not be the same: in seven other answers they are not.
+- **What changed.** T4.28 tries it with every line of the 20 keys, as if a judge had said before that it was missing.

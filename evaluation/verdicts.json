@@ -4875,5 +4875,1014 @@
    "quote": "El adjudicatario debe garantizar el servicio en las condiciones pactadas, durante toda la vigencia del contrato, sin que el mismo pueda verse alterado en períodos de vacaciones"
   },
   "by": "a person"
+ },
+ "72a1cc6dab1a4f3b": {
+  "tender": "20867219",
+  "list": "requirements",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "guarantee",
+   "what": "Complementary guarantee, total guarantee up to 10%",
+   "data": {
+    "percentage": "hasta un 5 por 100 del precio final ofertado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se podrá exigir una garantía complementaria de hasta un 5 por 100 del precio final ofertado por el licitador que presentó la mejor oferta"
+    }
+   ]
+  },
+  "key": {
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Por valor del 5% del importe de adjudicación (IVA excluido)"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The summary of page 40 says \"Garantía complementaria: No\".",
+  "by": "a person"
+ },
+ "c68d9d7f3aeae4a1": {
+  "tender": "20958240",
+  "list": "requirements",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "guarantee",
+   "what": "Additional guarantee",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Se constituirá si así se indica en el apartado 14.3 del CR, en la forma señalada en el apartado anterior, de acuerdo con el artículo 107.2 de la LCSP."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Section 14.3, on page 13, says \"No\".",
+  "by": "a person"
+ },
+ "7022204e0e621eb0": {
+  "tender": "20867499",
+  "list": "price",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "price",
+   "lot": "2",
+   "what": "Price is the only award criterion, scored with the minimise formula",
+   "data": {
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "{'several': 'Ofertas inferiores en más de 20 unidades porcentuales a la media aritmética cuando existan 4 o más licitadores', 'single': 'artículo 85 apartados 1 a 3 del Reglamento 1098/2001, de 12 de octubre'}"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio (se puede utilizar si sólo se utilizan criterios automáticos)"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas."
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Función minimizar precio (se puede utilizar si sólo se utilizan criterios automáticos)"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas."
+    }
+   ]
+  },
+  "key": {
+   "what": "Price",
+   "data": {
+    "points": "100, it is the only criterion",
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "with four bids or more, more than 20 points below the average; with fewer, article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la cual deberá ser como mínimo de 40 puntos sobre 100"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "artículo 85 apartados 1 a 3 del Reglamento 1098/2001"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "same",
+  "line": "Price",
+  "why": "It is the only criterion, with its formula: the same line as in the key.",
+  "by": "a person"
+ },
+ "4239b797608b5ab4": {
+  "tender": "20876891",
+  "list": "requirements",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "registration",
+   "what": "Copy of the equality plan inscription in the labour register",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "Every tender asks the companies of 50 workers for it.",
+  "by": "a person"
+ },
+ "48e7f2c521ce6462": {
+  "tender": "20876891",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Requests from data subjects must be passed to the buyer within two working days",
+   "data": {
+    "figure": "dos días hábiles"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "éste se compromete a ponerlo en conocimiento de Informa, en un plazo no superior a dos días hábiles, para lo que enviará un correo electrónico a la siguiente dirección: protecciondedatos@informa.es"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A step with personal data, not something to deliver.",
+  "by": "a person"
+ },
+ "3fdfc0c5dedd7a6d": {
+  "tender": "20876933",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Group membership declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable de la empresa licitadora relativa al grupo empresarial al que pertenece y comprensiva de todas las sociedades pertenecientes a un mismo grupo"
+    }
+   ]
+  },
+  "key": {
+   "what": "Companies of the same group, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable de la empresa licitadora relativa al grupo empresarial al que pertenece"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "same",
+  "line": "Companies of the same group, annex II",
+  "why": "It is annex II, which the key has.",
+  "by": "a person"
+ },
+ "0edaee517b4790c2": {
+  "tender": "20897195",
+  "list": "risks",
+  "question": "datum",
+  "datum": "first",
+  "said": {
+   "kind": "contradiction",
+   "what": "Invoicing period",
+   "data": {
+    "first": "La facturación trimestral deberá estar vinculada a la prestación efectivamente realizada",
+    "second": "La facturación mensual deberá estar vinculada a la prestación efectivamente realizada"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La facturación trimestral deberá estar vinculada"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La facturación mensual deberá estar vinculada"
+    }
+   ]
+  },
+  "key": {
+   "what": "How often the services are invoiced",
+   "data": {
+    "first": "trimestralmente",
+    "second": "mensual"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las prestaciones objeto del contrato se facturarán trimestralmente"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La facturación mensual deberá estar vinculada a la prestación efectivamente realizada"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "The document says every three months, and the key has the same.",
+  "by": "a person"
+ },
+ "8b907d2f6195aa85": {
+  "tender": "20897374",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Objectively evaluable technical offer form",
+   "data": {
+    "envelope": "AC"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Oferta técnica evaluable de forma automática (Anexo 1 del PCAP)"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "same",
+  "line": "Form of the technical bid",
+  "why": "It is the same form as in the key.",
+  "by": "a person"
+ },
+ "7e3a4d671043ab61": {
+  "tender": "20906039",
+  "list": "requirements",
+  "question": "datum",
+  "datum": "times",
+  "said": {
+   "kind": "economic solvency",
+   "what": "Annual business volume from the largest of the last three years",
+   "data": {
+    "amount": "at least one and a half times the annual average contract value"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberá ser al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "key": {
+   "what": "Turnover: in the best of the last three years, 1.5 times the yearly average of the contract",
+   "data": {
+    "times": "una vez y media",
+    "base": "valor anual medio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocios de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It is the same datum, in another box.",
+  "by": "a person"
+ },
+ "50f379bc7970c5b7": {
+  "tender": "20906039",
+  "list": "requirements",
+  "question": "datum",
+  "datum": "amount",
+  "said": {
+   "kind": "economic solvency",
+   "what": "Annual business volume from the largest of the last three years",
+   "data": {
+    "amount": "at least one and a half times the annual average contract value"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberá ser al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "key": {
+   "what": "Turnover: in the best of the last three years, 1.5 times the yearly average of the contract",
+   "data": {
+    "times": "una vez y media",
+    "base": "valor anual medio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocios de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It is the same datum, in another box.",
+  "by": "a person"
+ },
+ "fae6ef8f09731f5e": {
+  "tender": "20906039",
+  "list": "requirements",
+  "question": "datum",
+  "datum": "times",
+  "said": {
+   "kind": "economic solvency",
+   "what": "Annual business volume of the largest of the last three years, at least 1.5 times the annual average contract value",
+   "data": {
+    "amount": "una vez y media el valor anual medio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Volumen anual de negocios del licitador o candidato, que referido al año de mayor volumen de negocios de los tres últimos concluidos deberá ser al menos una vez y media el valor estimado del contrato"
+    }
+   ]
+  },
+  "key": {
+   "what": "Turnover: in the best of the last three years, 1.5 times the yearly average of the contract",
+   "data": {
+    "times": "una vez y media",
+    "base": "valor anual medio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocios de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It is the same datum, in another box.",
+  "by": "a person"
+ },
+ "d926fa89915e6b99": {
+  "tender": "20934470",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Number of electronic envelopes: three versus two",
+   "data": {
+    "first": "tres sobres electrónicos, señalados con los números 1, 2 y 3",
+    "second": "se presentarán dos (2) archivos electrónicos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las personas licitadoras deberán confeccionar y presentar tres sobres electrónicos, señalados con los números 1, 2 y 3."
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Forma: se presentarán dos (2) archivos electrónicos:"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Page 13 explains it: there are only two envelopes if all the criteria are automatic, as here.",
+  "by": "a person"
+ },
+ "e47e3d609a10fb8f": {
+  "tender": "20958240",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Deadlines of 24 and 48 hours to send claims, answer emails and record questionnaires",
+   "data": {
+    "name": "Plazos de 24 y 48 horas",
+    "figure": "48 h PS2 y grabación/emails; 24 h PR5"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "El plazo entre la recepción de los ficheros por parte de la empresa adjudicataria y el envío a correos de los sobres no podrá exceder de 48 horas."
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "el plazo entre la recepción de los ficheros por parte de la empresa adjudicataria y el envío a correos de los sobres sea en un plazo máximo de 24 horas."
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Darán respuesta a los correos electrónicos en un plazo máximo de 48 horas."
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "una vez revisada manualmente su completitud y consistencia aparente, deben ser codificados y grabados en el plazo de 48 horas"
+    }
+   ]
+  },
+  "key": {
+   "what": "A secure web page to pass files, two weeks after the first meeting",
+   "data": {
+    "time": "2 semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "en el plazo máximo de 2 semanas desde la reunión inicial, una página web segura"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The usual pace of the service, not a deadline to start or to deliver.",
+  "by": "a person"
+ },
+ "a3875c6cc3d13ba8": {
+  "tender": "21009201",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Transition and return plan",
+   "data": {
+    "envelope": "SOBRE Nº2"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 35,
+     "quote": "5. Propuesta de Plan de Transición y Plan de Retorno de acuerdo con lo exigido en la cláusula 11 de este pliego."
+    }
+   ]
+  },
+  "key": {
+   "what": "Technical offer, 180 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "El documento de oferta técnica no podrá exceder de 180 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE Nº 2: Documentación técnica"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A section of the technical offer, which the key already has.",
+  "by": "a person"
+ },
+ "d2681a98c38a50cf": {
+  "tender": "21025398",
+  "list": "risks",
+  "question": "datum",
+  "datum": "amount",
+  "said": {
+   "kind": "penalty",
+   "what": "Sanction up to 10% of the contract price for very serious breaches",
+   "data": {
+    "name": "sanción por falta muy grave / cuantía de penalidad",
+    "figure": "10 % del precio del contrato como máximo (total penalities up to 50 %)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Falta muy grave: podrá imponerse una sanción equivalente al 10% del precio del contrato como máximo."
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Esta penalidades deberán ser proporcionales a la gravedad del incumplimiento y la cuantía de cada una de ellas no exceder del 10% del precio del contrato (IVA no incluido), ni el total superar el 50% del mismo."
+    }
+   ]
+  },
+  "key": {
+   "what": "Very serious breach of the duties with the subcontractors",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Falta muy grave: podrá imponerse una sanción equivalente al 10% del precio del contrato como máximo"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It is the same 10 % as in the key.",
+  "by": "a person"
+ },
+ "842bfc3e753bda9b": {
+  "tender": "21026894",
+  "list": "requirements",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "certificate",
+   "what": "Quality and environmental management standards accreditation",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "c) Acreditación del cumplimiento de las normas de garantía de la calidad y de gestión medioambiental."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It is asked only if the summary of the tender says so, and the summary asks for another one, ISO 27001.",
+  "by": "a person"
+ },
+ "867c8bc1d059d0d2": {
+  "tender": "20867499",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Declaration of technical and commercial limits of the solution (RNF-028)",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "La oferta deberá identificar, al menos, los límites técnicos y comerciales aplicables a la solución, indicando su alcance, posibilidad de ampliación y, en su caso, el coste asociado."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It is one of the conditions of annex I, and the table that answers them is already a line. Juan decided it for the line of the licences.",
+  "by": "a person"
+ },
+ "c5c9ad722f608413": {
+  "tender": "20867499",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Identification of manufacturer, product, edition, reference/SKU, modules and validity dates (RNF-030)",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "La oferta deberá incluir, al menos, documentación suficiente para identificar el fabricante o editor, el producto y la edición ofertados, la referencia comercial, SKU o identificador equivalente, las métricas y capacidades contratadas, los módulos y derechos incluidos y las fechas de inicio y finalización de su vigencia."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It is one of the conditions of annex I, and the table that answers them is already a line. Juan decided it for the line of the licences.",
+  "by": "a person"
+ },
+ "882e0fb694462d61": {
+  "tender": "20876933",
+  "list": "requirements",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "technical solvency",
+   "what": "For new companies: staff declaration with CVs, one person with two years' experience",
+   "data": {
+    "period": "una experiencia mínima de dos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Deberá aportarse declaración responsable que contenga una relación del personal que vaya a adscribirse a la ejecución del contrato, acompañada de los currículums vitae y documentación acreditativa de su experiencia profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "al menos, una de las personas cuente con una experiencia mínima de dos años en la prestación de servicios de seguimiento de medios"
+    }
+   ]
+  },
+  "key": {
+   "what": "One person with experience in following the media, or something similar",
+   "data": {
+    "years": "dos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "se requerirá que, al menos, una de las personas cuente con una experiencia mínima de dos años en la prestación de servicios de seguimiento de medios, análisis de medios de comunicación o servicios de naturaleza análoga"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "same",
+  "line": "One person with experience in following the media, or something similar",
+  "why": "The key did not have this line. Juan accepted it with its sentence and its page (E-033), and now it is in the key.",
+  "by": "a person"
+ },
+ "5a4a791fce2d76f4": {
+  "tender": "20958240",
+  "list": "risks",
+  "question": "datum",
+  "datum": "time",
+  "said": {
+   "kind": "deadline",
+   "what": "Deliver detailed work calendar, envelope samples and persuasion script within 7 days of the initial meeting",
+   "data": {
+    "figure": "7 días posteriores a la reunión inicial"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Este cronograma deberá ser aprobado por el INE y enviado en el plazo máximo de 7 días posteriores a la reunión inicial."
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Se enviará en el plazo máximo de 7 días posteriores a la reunión inicial."
+    }
+   ]
+  },
+  "key": {
+   "what": "The file of the companies of the survey, with the telephones and the addresses that are missing, two weeks after the first meeting",
+   "data": {
+    "time": "2 semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Dicha actualización deberá ser realizará en el plazo máximo de 2 semanas desde la reunión inicial"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "wrong",
+  "line": "",
+  "why": "The seven days are for the calendar. The file has two weeks.",
+  "by": "a person"
+ },
+ "264e8377388ad8e0": {
+  "tender": "20867499",
+  "list": "price",
+  "question": "datum",
+  "datum": "abnormal",
+  "said": {
+   "kind": "price",
+   "lot": "2",
+   "what": "Price is the only award criterion, scored with the minimise formula",
+   "data": {
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "{'several': 'Ofertas inferiores en más de 20 unidades porcentuales a la media aritmética cuando existan 4 o más licitadores', 'single': 'artículo 85 apartados 1 a 3 del Reglamento 1098/2001, de 12 de octubre'}"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio (se puede utilizar si sólo se utilizan criterios automáticos)"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas."
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Función minimizar precio (se puede utilizar si sólo se utilizan criterios automáticos)"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas."
+    }
+   ]
+  },
+  "key": {
+   "what": "Price",
+   "data": {
+    "points": "100, it is the only criterion",
+    "formula": "points * (1 - (bid - lowest) / highest)",
+    "abnormal": "with four bids or more, more than 20 points below the average; with fewer, article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El único criterio de adjudicación es el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la cual deberá ser como mínimo de 40 puntos sobre 100"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Función minimizar precio"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Si existiendo 4 o más licitadores las ofertas económicas presentadas resultan inferiores en más de 20 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "artículo 85 apartados 1 a 3 del Reglamento 1098/2001"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "The two cases of the key, with four bids or more and with fewer, are the same.",
+  "by": "a person"
+ },
+ "6b92d08e8a02d7fd": {
+  "tender": "20876933",
+  "list": "requirements",
+  "question": "datum",
+  "datum": "years",
+  "said": {
+   "kind": "technical solvency",
+   "what": "For new companies: staff declaration with CVs, one person with two years' experience",
+   "data": {
+    "period": "una experiencia mínima de dos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Deberá aportarse declaración responsable que contenga una relación del personal que vaya a adscribirse a la ejecución del contrato, acompañada de los currículums vitae y documentación acreditativa de su experiencia profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "al menos, una de las personas cuente con una experiencia mínima de dos años en la prestación de servicios de seguimiento de medios"
+    }
+   ]
+  },
+  "key": {
+   "what": "One person with experience in following the media, or something similar",
+   "data": {
+    "years": "dos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "se requerirá que, al menos, una de las personas cuente con una experiencia mínima de dos años en la prestación de servicios de seguimiento de medios, análisis de medios de comunicación o servicios de naturaleza análoga"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It is the same datum, in another box.",
+  "by": "a person"
  }
 }
