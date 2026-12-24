@@ -1035,4 +1035,5 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Marking it as any other contradiction, and looking for more of the same kind in the 20 development tenders.
 - **Why.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. Claude proposed it as a serious contradiction. Juan saw that it is about the product and not about the company. If the marks do not say whether an agent sees the memory that a server needs, they do not have to say whether it sees that two pages do not agree on where the program runs. The same technician looks at both. None of the 25 contradictions that the development keys had was about the product, so no line had to be taken out.
 - **What is lost.** A contradiction of this kind can also leave a company out, and nobody knows if the agents see it. If an agent warns of one, it stays in the report and does not change the mark.
-- **The test tenders.** The thread that keeps their keys looks for lines of this kind, and Juan decides each one.
+- **How many is not what it is like.** Two different numbers of units do count, because they change the price.
+- **The test tenders.** Their keys were checked with this rule the same day, in the thread that keeps them. No line changed, and the fingerprints are the same.

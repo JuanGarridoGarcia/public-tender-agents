@@ -180,6 +180,21 @@
      "quote": "éste prestará una complementaria de un 3% del precio final ofertado"
     }
    ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "More than three years giving equivalent services, in the declaration of the bid",
+   "data": {
+    "years": "más de tres años"
+   },
+   "note": "A company of less than five years follows article 90.4 instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "hace más de tres años que presta servicios equivalentes a los del objeto del contrato"
+    }
+   ]
   }
  ],
  "risks": [

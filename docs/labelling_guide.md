@@ -145,7 +145,7 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 ### Cases that mislead
 
 - **A clause that is not for this tender.** 20957024 buys a cybersecurity licence, and its page 39 asks for an insurance of 600,000 €. The clause is only for contracts of health services. It is not a risk, and warning of it is false.
-- **Two pages that do not agree about the product.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. It is true, but it is not marked (D-065).
+- **Two pages that do not agree about the product.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. It is true, but it is not marked (D-065). How many units have to be delivered is not "what the product is like": it changes the price, so two different amounts do count.
 - **Work out of hours that may be needed.** In 21025398 (pages 12 and 13 of the technical document), what stops the service "can" be done out of hours when it is needed, in an installation that is done once. It is the usual way of working with computers, and it is not a risk. In 21009201 it is compulsory for every change that stops the service, and without extra cost: it is one.
 - **A box that says no.** Many documents have a section about taking on staff that says "not applicable" (20897374, page 9). It is not a risk.
 - **Something that was already asked for before signing** is a requirement, not a risk. The insurance of 30,000 € of 20845616 is one: it is shown before the award (page 41). Losing it later can be one: in 20780311 (page 32) losing the security certificate ends the contract.
