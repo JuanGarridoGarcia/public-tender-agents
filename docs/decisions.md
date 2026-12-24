@@ -72,6 +72,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-062](#d-062-three-ways-of-giving-the-tender-to-the-agent-are-measured) | 2026-12-24 | 4.3 | Three ways of giving the tender to the agent are measured | Active |
 | [D-063](#d-063-the-agent-thinks-little-with-room-to-finish) | 2026-12-24 | 4.3 | The agent thinks little, with room to finish | Active |
 | [D-064](#d-064-another-ai-settles-the-doubts-after-being-measured) | 2026-12-24 | 4.3 | Another AI settles the doubts, after being measured | Active |
+| [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
+| [D-066](#d-066-the-tests-are-shared-among-the-cores) | 2026-12-24 | 4.3 | The tests are shared among the cores | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -717,6 +719,7 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **Alternatives.** Sharing the tests among the four cores of the machine. Moving the tests of the image to another job.
 - **Why.** The limit is only there so that a job that hangs does not run for hours, and 10 minutes still do that. With 5, a slow machine of GitHub stopped a pull request without any failure (E-027). It costs nothing, because these machines are free for a public repository.
 - **What is left for later.** Sharing the tests takes them from 4:45 to 2:00 on our machine, with one core for each model that is trained (`OMP_NUM_THREADS=1`). It needs one more library, `pytest-xdist`. It can be done if waiting becomes a problem.
+- **Changed.** It is done, because the tests did not fit in 10 minutes on a slow machine (D-066). The limit is the same.
 
 ## D-043. The exam of the price model is opened before the agents are built
 
@@ -849,6 +852,7 @@ When it ends was fixed on 24 December 2026, before any answer was known:
 - **What is lost.** A risk of another kind is not marked. It stays in the report for the person, and it does not add or take away. The list can grow until the keys of the test tenders are closed.
 - **Limits that are ours.** The law does not say when a penalty is heavy or a deadline is short. The limits, 10 % and 15 days, come from reading the development tenders.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+- **Made clearer** (2026-12-24, step 4.3). Working out of hours is a risk when it is compulsory and is not paid apart (21009201). If it only may be needed, in an installation that is done once (21025398), it is the usual way of working with computers. Juan decided it with the two sentences in front of him.
 
 ## D-052. A free program reads the pages that come out empty, and they carry a mark
 
@@ -992,6 +996,8 @@ What came out, after checking every doubt in the documents:
 - **Cost.** About 1.20 $ for the 180 runs. It is an estimate, and no money is spent until Juan accepts it.
 - **Corrected.** That estimate is not valid. The trial cost more than double what was expected (E-034), and it has to be calculated again with the level of D-063.
 - **Result.** The whole tender in one call stays. Reading in groups finds 3.1 points more, but the interval of the difference includes zero, it costs four times as much and it does not reach the minimum of citations. The round cost 1.06 $, and the judge 0.59 $. The figures are in section 9 of the [protocol](evaluation.md).
+- **Corrected.** It is not a tie. With the five requirements that were missing from the keys, reading in groups finds 4.2 points more, and the interval goes from 0.3 to 8.5. It still does not reach the minimum of citations, 94.4 % of 95 %, so the rule of section 9 keeps the whole tender.
+- **Changed.** Juan decided to go on with the whole tender and to measure reading in groups once more at the end. The instructions are the same for both, so what is improved helps the two. A round of the 20 tenders costs 0.18 $ with the whole tender and 0.65 $ in groups.
 
 ## D-063. The agent thinks little, with room to finish
 
@@ -1024,3 +1030,24 @@ What came out, after checking every doubt in the documents:
 - **What it does not show.** The sample is small: 27 of 29 can be anything from 78 % to 98 %, and the difference between the two judges can be luck. Agreeing with two AIs is not the same as being approved by an expert. Both could be wrong in the same way.
 - **Its weak point.** It says that most of the untrue lines are only lines that do not count. This does not change the recall, which is the main metric (D-011). It makes the precision look better than it is, by about 3 points. If a system passes the minimum of 85 % by little, its lines are read by hand.
 - **What it costs.** 0.001 $ for each doubt. The sample cost 0.48 $ with the three models. All the answers are in [`evaluation/results/judge.json`](../evaluation/results/judge.json).
+
+## D-065. A contradiction about the product is not marked
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** When two places of the documents do not agree about what the product is like, it is not one of the risks that are marked. It is the rule of D-050, which was written only for the requirements.
+- **Alternatives.** Marking it as any other contradiction, and looking for more of the same kind in the 20 development tenders.
+- **Why.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. Claude proposed it as a serious contradiction. Juan saw that it is about the product and not about the company. If the marks do not say whether an agent sees the memory that a server needs, they do not have to say whether it sees that two pages do not agree on where the program runs. The same technician looks at both. None of the 25 contradictions that the development keys had was about the product, so no line had to be taken out.
+- **What is lost.** A contradiction of this kind can also leave a company out, and nobody knows if the agents see it. If an agent warns of one, it stays in the report and does not change the mark.
+- **How many is not what it is like.** Two different numbers of units do count, because they change the price.
+- **The test tenders.** Their keys were checked with this rule the same day, in the thread that keeps them. No line changed, and the fingerprints are the same.
+
+## D-066. The tests are shared among the cores
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** `make test` shares the tests among all the cores of the machine, with `pytest-xdist`. Each model that is trained in a test uses one core.
+- **Alternatives.** A higher limit of time, which only waits for the next slow machine. Several jobs, each one with a part of the tests: the rules of main ask for the job by its name, and the coverage would have to be joined between machines.
+- **Why.** The tests took 9:38 of the 10 minutes on a slow machine, and the job was stopped (E-042). They ran in one core of four. On our machine the same 796 tests take 3:14, and the coverage is the same, 97.6 % of the branches.
+- **Cost.** One more library, only for the tests. It is not in the image.
+- **What to look at.** The tests no longer run in order, and two can run at the same time. A test cannot count on what another one left.

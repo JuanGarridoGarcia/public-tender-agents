@@ -15,7 +15,10 @@ import sys
 from collections import Counter, defaultdict
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
+from difflib import SequenceMatcher
 from functools import cache
+from itertools import product
+from operator import itemgetter
 from pathlib import Path
 from typing import Any
 
@@ -37,8 +40,11 @@ from evaluation.grade import (
     same_thing,
 )
 from evaluation.keys import KEYS, KINDS, Line, Pages, pages_of, read_key
+from tender_agents.quotes import pieces
 
 VERDICTS = Path(__file__).with_name("verdicts.json")
+QUESTION_KEY = ("what", "data", "where")
+SHARED = 8  # words in a row
 PERSON, UNSURE = "a person", "unsure"
 SAMPLES = 10_000
 SAME_QUESTION = ("tender", "list", "question", "datum", "key")
@@ -88,6 +94,40 @@ def already_asked(doubt: Doubt, questions: dict[str, dict[str, Any]]) -> str | N
         ):
             return name
     return None
+
+
+def to_look_again(verdicts: dict[str, dict[str, Any]], keys: Path) -> dict[str, dict[str, Any]]:
+    """The lines that were left out, and have the same sentence as a line of the key of today.
+
+    An answer is about the key as it was. When a line is added to it, the old answers would still
+    say that the line is missing, or that it does not count (E-041).
+    """
+    found = {}
+    for name, verdict in verdicts.items():
+        path = keys / f"{verdict['tender']}.json"
+        if verdict["question"] != "line" or verdict["answer"] == SAME or not path.exists():
+            continue
+        said = verdict["said"]["where"]
+        alike = [(_shared(said, line["where"]), line) for line in read_key(path)[verdict["list"]]]
+        words, best = max(alike, key=itemgetter(0), default=(0, None))
+        if best and words:
+            found[name] = verdict | {"key": {part: best[part] for part in QUESTION_KEY}}
+    return found
+
+
+def _shared(some: list[dict[str, Any]], others: list[dict[str, Any]]) -> int:
+    """The most words in a row that two sentences of the same page share.
+
+    Fewer than eight do not count, unless one of the sentences is whole in the other.
+    """
+    most = 0
+    for one, other in product(some, others):
+        if (one["document"], one["page"]) == (other["document"], other["page"]):
+            first, second = pieces(one["quote"]), pieces(other["quote"])
+            shared = SequenceMatcher(None, first, second).find_longest_match().size
+            if shared >= min(len(first), len(second), SHARED):
+                most = max(most, shared)
+    return most
 
 
 def assuming(settle: Settle, best: bool) -> Settle:
@@ -265,7 +305,7 @@ def as_question(doubt: Doubt) -> dict[str, Any]:
         "question": doubt.question,
         "datum": doubt.datum,
         "said": {name: doubt.line[name] for name in SAID if name in doubt.line},
-        "key": doubt.known and {name: doubt.known[name] for name in ("what", "data", "where")},
+        "key": doubt.known and {name: doubt.known[name] for name in QUESTION_KEY},
         "answers": _answers({"question": doubt.question, "key": doubt.known}),
         "answer": None,
         "line": "",
@@ -402,6 +442,11 @@ def main(arguments: list[str]) -> int:
     questions = dict(sorted(left.items(), key=lambda one: (one[1]["tender"], one[1]["list"])))
     text = json.dumps(questions, indent=1, ensure_ascii=False)
     (args.runs / "doubts.json").write_text(text + "\n")
+    again = to_look_again(verdicts, args.keys)
+    text = json.dumps(again, indent=1, ensure_ascii=False)
+    (args.runs / "look_again.json").write_text(text + "\n")
+    if again:
+        print(f"{len(again)} answers leave out a sentence that the key has: see look_again.json")
     if args.winner:
         new, old = args.winner
         rule = is_better(marked[new], marked[old])

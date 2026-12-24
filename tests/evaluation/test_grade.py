@@ -319,9 +319,31 @@ def test_a_wrong_figure_is_never_right(keeps_its_name: bool) -> None:
 
             mark, graded = _with(tender, part, number, change)
             assert mark.data.get(name) != RIGHT, (tender, line["what"], value, wrong)
-            assert graded.false or graded.doubts
+            if line["kind"] == "contradiction" and any(
+                same_value(str(other), wrong) for one, other in line["data"].items() if one != name
+            ):
+                assert mark.data[name] == MISSING  # it says the other value twice
+            else:
+                assert graded.false or graded.doubts
             tried += 1
     assert tried > 120
+
+
+# T4.14
+def test_a_contradiction_that_says_one_value_twice_loses_the_other() -> None:
+    tried = 0
+    for tender, part, number, line in _lines("risks"):
+        if line["kind"] != "contradiction":
+            continue
+        for name, other in (("first", "second"), ("second", "first")):
+
+            def change(line: Line, name: str = name, said: str = line["data"][other]) -> None:
+                line["data"][name] = said
+
+            mark, _ = _with(tender, part, number, change)
+            assert (mark.data, mark.value) == ({name: MISSING, other: RIGHT}, 0.75), line["what"]
+            tried += 1
+    assert tried == 50
 
 
 # T4.14

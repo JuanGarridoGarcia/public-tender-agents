@@ -82,7 +82,7 @@ Every requirement is worth the same: the recall is the sum of the marks of all o
 
 How the three metrics that are reported apart are measured:
 
-- **Requirements that exclude a bidder.** All of them except the guarantees, which are only asked of the winner. They are 89 of the 104 of the development set.
+- **Requirements that exclude a bidder.** All of them except the guarantees, which are only asked of the winner. They are 94 of the 109 of the development set.
 - **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
 - **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
 
@@ -201,25 +201,27 @@ During development this rule is applied on the development set. Repeated compari
 
 ### The first round of the single agent
 
-24 December 2026, step 4.3: the 20 development tenders, three times with each way of reading (D-062). The doubts were settled by the judge of D-064.
+24 December 2026, step 4.3: the 20 development tenders, three times with each way of reading (D-062). The doubts were settled by the judge of D-064, and the ones that it did not know, by a person. The marks were calculated again the same day, when the keys got the lines that were missing.
 
 | | Whole | Searching | In groups | Minimum |
 |---|---|---|---|---|
-| Recall of requirements | 88.1 % | 88.8 % | 91.2 % | |
-| Precision | 97 % | 97 % | 92 to 94 % | 85 % |
+| Recall of requirements | 86.2 % | 87.0 % | 90.4 % | |
+| Precision | 97.9 % | 97.6 % | 92.7 % | 85 % |
 | Citations | 95.9 % | 94.8 % | 94.4 % | 95 % |
 | Cost per tender | 0.0030 $ | 0.0039 $ | 0.0109 $ | 0.03 $ at most |
 | Time per tender | 51 s | 44 s | 185 s | |
 
-**The whole tender in one call stays.** Reading in groups finds 3.1 points more, and the 95 % interval of that difference goes from -0.2 to 7.5 points, so it is a tie and the cheapest one wins. It is also the only one that reaches the minimum of citations.
+**With the rule, the whole tender in one call stays.** Reading in groups finds 4.2 points more, and the 95 % interval of that difference goes from 0.3 to 8.5 points, so it is not a tie. But it does not reach the minimum of citations, and the whole tender is the only way that does.
 
-Its other marks: serious risks 61 to 62 %, minor risks 61 to 64 %, true risks 79 to 82 %, price 79 to 80 %, documents 71 to 72 % and abstention 86 %. For the other two ways only the requirements were settled, to spend less. The ranges are there because the judge did not know 13 doubts.
+Its other marks: serious risks 61 %, minor risks 64 %, true risks 79 %, price 80 %, documents 72 % and abstention 87 %. For the other two ways only the requirements were settled, to spend less.
 
-- **What it does not show.** That reading in groups is not better. With 20 tenders, a difference of 3 points cannot be told from luck.
-- **Two tenders have half of what it misses.** In 21009201 it never sees the workshop, the platform for tests or the equipment for remote maintenance.
+- **The first table said that it was a tie.** The recall was 88.1 %, 88.8 % and 91.2 %, and the interval went from -0.2 to 7.5 points. Then the keys got five requirements that were missing, all of them accepted by Juan with the document. Reading in groups finds more of them.
+- **That helps the way that says more.** A line was added to the keys because an agent had said it. What no agent said is not looked for. Without the five new lines the interval includes zero again, so the difference is at the edge of what 20 tenders can show.
+- **More than a third of the wrong citations of the groups are in one tender,** 20897195: 70 of 193.
+- **Three tenders have more than half of what it misses:** 21009201, 20876933 and 20934470. In 21009201 it never sees the workshop, the platform for tests or the equipment for remote maintenance.
 - **It is the development set.** These figures are used to choose, never to claim.
 
-All the figures are in [`evaluation/results/single_agent.json`](../evaluation/results/single_agent.json). The 180 runs cost 1.06 $, and the judge 0.59 $.
+All the figures are in [`evaluation/results/single_agent.json`](../evaluation/results/single_agent.json). The 180 runs cost 1.06 $, and the judge 0.60 $.
 
 ## 10. Expected cost
 

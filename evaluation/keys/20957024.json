@@ -126,6 +126,27 @@
      "quote": "☐ ANEXO II.10. DECLARACIÓN RESPONSABLE EN MATERIA DE SOLVENCIA ECONÓMICA Y FINANCIERA"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can be changed: no, or up to 20 % of its price",
+   "level": "serious",
+   "data": {
+    "first": "No",
+    "second": "20%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se contempla la posibilidad de modificar el contrato en un importe de hasta el 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Posibilidad de modificación del contrato: No"
+    }
+   ]
   }
  ],
  "price": [
