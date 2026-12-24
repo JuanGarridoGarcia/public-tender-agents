@@ -41,6 +41,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
 | [E-036](#e-036-a-judge-refused-every-question-because-of-a-setting) | 2026-12-24 | A judge refused every question because of a setting | Solved. It cost nothing |
 | [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
+| [E-038](#e-038-two-letters-drawn-as-one-came-as-a-strange-letter) | 2026-12-24 | Two letters drawn as one came as a strange letter | Solved |
 
 ## E-001. Old document links are refused
 
@@ -331,3 +332,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** For the judge, a sentence can have up to five words of another column in the middle, and never a figure or a "no". With the 628 sentences of the development keys, it refuses all of them when one word is changed, and it finds none of them in 3,033 other pages.
 - **What does not change.** The sentences of the agents and of the keys still have to be whole. It was looked at in eight reports: of 28 sentences that were refused, one was because of a table.
 - **What changed.** Before saying that a model fails, its mistakes are read one by one.
+
+## E-038. Two letters drawn as one came as a strange letter
+
+- **What happened.** In two documents, "contratista" came as "contraƟsta": 92 times in one and 3 in the other. The words had no mark, and a quote written with "ti" would not have been found on its page.
+- **Why.** Word draws "ti" as one letter with some fonts, and those files say that the drawing is "Ɵ".
+- **How it was seen.** Looking for letters that Spanish does not use, in the documents of 24 December.
+- **What was done.** That letter is read as "ti". It is the only one of its kind in the 257 documents looked at, without the ones of the exam.
+- **What changed.** T2.23 has a page with it.

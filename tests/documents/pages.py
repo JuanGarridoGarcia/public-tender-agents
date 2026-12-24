@@ -173,6 +173,17 @@ def _another_alphabet() -> bytes:
     return _by_hand(f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET", font)
 
 
+def _joined_letters() -> bytes:
+    """Word draws "ti" as one letter, and the file says that it is one that is not Spanish."""
+    text = "El contra\\001sta, sep\\001embre y ac\\001vidad"
+    meaning = "1 beginbfchar <01> <019F> endbfchar"
+    return _by_hand(
+        f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET",
+        "/Subtype /Type1 /BaseFont /Helvetica /ToUnicode 6 0 R",
+        f"<< /Length {len(meaning)} >>\nstream\n{meaning}\nendstream",
+    )
+
+
 def _upside_down(
     document: pdfium.PdfDocument, page: pdfium.PdfPage, source: pdfium.PdfPage
 ) -> None:
@@ -282,6 +293,7 @@ KINDS: dict[str, Callable[[], bytes | Iterator[pdfium.PdfDocument]]] = {
     "codes": _codes,
     "photo with codes": _photo_with_codes,
     "another alphabet": _another_alphabet,
+    "joined letters": _joined_letters,
     "two lines": _two_lines,
     "one photo": _mixed,
     "pasted table": _with_table,
