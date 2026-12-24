@@ -27,7 +27,7 @@ from tender_agents.single import WAYS
 from tender_agents.trace import Trace
 
 REPOSITORY = Path(__file__).resolve().parents[1]
-EFFORTS = ("low", "high")  # the model has no "medium": the provider takes it and says nothing
+EFFORTS = ("none", "low", "high")  # there is no "medium": it is taken in silence
 MOST_FAILURES = 3  # more than these, and the fault is not of one tender
 
 
