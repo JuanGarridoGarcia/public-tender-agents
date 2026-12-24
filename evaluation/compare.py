@@ -24,7 +24,7 @@ class Comparison:
     only_second: list[Line] = field(default_factory=list)
 
 
-def _figures(line: Line) -> list[str]:
+def figures_of(line: Line) -> list[str]:
     return sorted(
         piece
         for value in line["data"].values()
@@ -42,7 +42,7 @@ def _shared(one: set[str], other: set[str]) -> float:
     return len(one & other) / min(len(one), len(other)) if one and other else 0.0
 
 
-def _same_sentence(one: Line, other: Line) -> float:
+def same_sentence(one: Line, other: Line) -> float:
     return max(
         (
             _shared(set(pieces(a["quote"])), set(pieces(b["quote"])))
@@ -54,12 +54,12 @@ def _same_sentence(one: Line, other: Line) -> float:
     )
 
 
-def _likeness(one: Line, other: Line) -> float:
+def likeness(one: Line, other: Line) -> float:
     """How much two lines look like the same one. Zero if they cannot be."""
     if one.get("lot") and other.get("lot") and pieces(one["lot"]) != pieces(other["lot"]):
         return 0.0
-    sentence = _same_sentence(one, other)
-    figures = _shared(set(_figures(one)), set(_figures(other)))
+    sentence = same_sentence(one, other)
+    figures = _shared(set(figures_of(one)), set(figures_of(other)))
     same_kind = one["kind"] == other["kind"]
     if sentence < SAME_SENTENCE and not (same_kind and figures):
         return 0.0
@@ -69,11 +69,11 @@ def _likeness(one: Line, other: Line) -> float:
 
 
 def _agree(one: Line, other: Line) -> bool:
-    figures, others = _figures(one), _figures(other)
+    figures, others = figures_of(one), figures_of(other)
     return (
         one["kind"] == other["kind"]
         and one.get("lot") == other.get("lot")
-        and _same_sentence(one, other) >= SAME_SENTENCE
+        and same_sentence(one, other) >= SAME_SENTENCE
         and figures == others
         # An amount says by itself that it is the same thing. An envelope or a 5 % does not.
         and (any(len(figure) >= AMOUNT for figure in figures) or bool(_words(one) & _words(other)))
@@ -84,7 +84,7 @@ def compare(first: list[Line], second: list[Line]) -> Comparison:
     """Each line is in one pair at most. The clearest pairs are made first."""
     likely = sorted(
         (
-            (_likeness(one, other), -i, -j)
+            (likeness(one, other), -i, -j)
             for i, one in enumerate(first)
             for j, other in enumerate(second)
         ),
@@ -92,8 +92,8 @@ def compare(first: list[Line], second: list[Line]) -> Comparison:
     )
     result = Comparison()
     left, right = dict(enumerate(first)), dict(enumerate(second))
-    for likeness, i, j in likely:
-        if likeness and -i in left and -j in right:
+    for how_much, i, j in likely:
+        if how_much and -i in left and -j in right:
             pair = left.pop(-i), right.pop(-j)
             (result.agreed if _agree(*pair) else result.different).append(pair)
     result.only_first.extend(left.values())

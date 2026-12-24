@@ -1,0 +1,291 @@
+"""Measures a system: its marks in every tender, with their intervals and what they cost.
+
+Usage: python -m evaluation.score RUNS PDF_FOLDER [--keys FOLDER] [--verdicts FILE]
+
+RUNS has a folder for each system, and in it a file for each tender and repetition, such as
+`single/20846195.1.json`. The doubts that nobody has settled are written next to the runs.
+"""
+
+import argparse
+import json
+from collections import defaultdict
+from collections.abc import Sequence
+from dataclasses import dataclass, field
+from functools import cache
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+
+from evaluation.grade import (
+    ANSWERS,
+    FALSE,
+    IGNORED,
+    RIGHT,
+    SAME,
+    WRONG,
+    Doubt,
+    Graded,
+    Settle,
+    grade,
+    on_its_page,
+)
+from evaluation.keys import KEYS, KINDS, Pages, pages_of, read_key
+
+VERDICTS = Path(__file__).with_name("verdicts.json")
+SAMPLES = 10_000
+LEAST_PRECISION, LEAST_CITATIONS, MOST_COST = 0.85, 0.95, 0.03  # D-011 and D-020
+
+
+@dataclass
+class Run:
+    """One report of one tender, already marked. Each figure is what it got, out of how much."""
+
+    tender: str
+    repetition: str
+    got: dict[str, tuple[float, float]] = field(default_factory=dict)
+    seen: tuple[bool, ...] = ()
+    cost: float = 0.0
+    seconds: float = 0.0
+
+
+def settled(verdicts: dict[str, dict[str, Any]]) -> Settle:
+    return lambda doubt: verdicts.get(doubt.id, {}).get("answer")
+
+
+def assuming(settle: Settle, best: bool) -> Settle:
+    """The doubts without an answer all go for the system, or all against it."""
+
+    def answer(doubt: Doubt) -> str:
+        if (known := settle(doubt)) is not None:
+            return known
+        if doubt.question == "datum":
+            return RIGHT if best else WRONG
+        return (SAME if doubt.known else IGNORED) if best else FALSE
+
+    return answer
+
+
+def mark_run(
+    tender: str,
+    repetition: str,
+    run: dict[str, Any],
+    key: dict[str, Any],
+    pages: Pages,
+    settle: Settle,
+) -> Run:
+    report = run["report"]
+    lists: dict[str, Graded] = {
+        part: grade(tender, part, key[part], report.get(part, []), settle, pages) for part in KINDS
+    }
+    result = Run(tender, repetition, cost=run["cost"], seconds=run["seconds"])
+    needs = lists["requirements"]
+    result.seen = tuple(mark.seen for mark in needs.marks)
+    leaves_out = [mark for mark in needs.marks if mark.line["kind"] != "guarantee"]
+    risks = lists["risks"].marks
+    places = [place for part in KINDS for line in report.get(part, []) for place in line["where"]]
+    nowhere = sum(not line["where"] for part in KINDS for line in report.get(part, []))
+    prices = [state == RIGHT for mark in lists["price"].marks for state in mark.data.values()]
+    datums = sum(len(line["data"]) for line in key["price"])
+    absent = set(KINDS["requirements"]) - {line["kind"] for line in key["requirements"]}
+    said = set(report.get("absent", []))
+    result.got = {
+        "recall": _of(mark.value for mark in needs.marks),
+        "recall of what leaves out": _of(mark.value for mark in leaves_out),
+        "precision": (needs.true, needs.true + needs.false),
+        "citations": (sum(on_its_page(place, pages) for place in places), len(places) + nowhere),
+        "serious risks": _of(m.value for m in risks if m.line.get("level") != "minor"),
+        "minor risks": _of(m.value for m in risks if m.line.get("level") == "minor"),
+        "true risks": (lists["risks"].true, lists["risks"].true + lists["risks"].false),
+        "price": (sum(prices), datums),
+        "documents": _of(mark.value for mark in lists["documents"].marks),
+        "abstention": (len(absent & said), len(absent | said)),  # saying that all is absent fails
+    }
+    return result
+
+
+def _of(values: Any) -> tuple[float, float]:
+    found = list(values)
+    return sum(found), len(found)
+
+
+def _by_tender(runs: Sequence[Run], name: str) -> tuple[np.ndarray, np.ndarray]:
+    """What each tender got and out of how much, with all its repetitions together."""
+    table: dict[str, np.ndarray] = defaultdict(lambda: np.zeros(2))
+    for run in runs:
+        table[run.tender] += run.got[name]
+    both = np.array([table[tender] for tender in sorted(table)])
+    return both[:, 0], both[:, 1]
+
+
+def share(runs: Sequence[Run], name: str) -> float:
+    """Every line is worth the same, whatever its tender is (D-059)."""
+    got, total = _by_tender(runs, name)
+    return float(got.sum() / total.sum()) if total.sum() else float("nan")
+
+
+def interval(
+    runs: Sequence[Run], name: str, other: Sequence[Run] | None = None
+) -> tuple[float, float]:
+    """95 %, choosing tenders at random. With another system, the interval of the difference."""
+    got, total = _by_tender(runs, name)
+    pick = np.random.default_rng(20261224).integers(0, len(got), (SAMPLES, len(got)))
+    with np.errstate(invalid="ignore", divide="ignore"):
+        values = got[pick].sum(1) / total[pick].sum(1)
+        if other is not None:
+            theirs, out_of = _by_tender(other, name)
+            values = values - theirs[pick].sum(1) / out_of[pick].sum(1)
+    low, high = np.nanpercentile(values, [2.5, 97.5])
+    return float(low), float(high)
+
+
+def stability(runs: Sequence[Run]) -> float:
+    """The share of the requirements that are seen in all the repetitions, or in none."""
+    seen: dict[str, list[tuple[bool, ...]]] = defaultdict(list)
+    for run in runs:
+        seen[run.tender].append(run.seen)
+    always = [len(set(states)) == 1 for each in seen.values() for states in zip(*each, strict=True)]
+    return sum(always) / len(always)
+
+
+def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
+    """The rule to accept a version (section 9 of the protocol). All of it has to be true."""
+    if {(r.tender, r.repetition) for r in new} != {(r.tender, r.repetition) for r in old}:
+        raise ValueError("the two systems have to read the same tenders, the same times")
+    return {
+        "recall": interval(new, "recall", old)[0] > 0,
+        "precision": share(new, "precision") >= LEAST_PRECISION,
+        "citations": share(new, "citations") >= LEAST_CITATIONS,
+        "cost": sum(run.cost for run in new) / len(new) <= MOST_COST,
+    }
+
+
+def as_question(doubt: Doubt) -> dict[str, Any]:
+    """What a person has to answer, with all that is needed to look for it in the document."""
+    return {
+        "tender": doubt.tender,
+        "list": doubt.part,
+        "question": doubt.question,
+        "datum": doubt.datum,
+        "said": {name: doubt.line[name] for name in ("kind", "what", "data", "where")},
+        "key": doubt.known and {name: doubt.known[name] for name in ("what", "data", "where")},
+        "answers": sorted(ANSWERS[doubt.question]),
+        "answer": None,
+        "why": "",
+    }
+
+
+def read_verdicts(path: Path) -> dict[str, dict[str, Any]]:
+    verdicts: dict[str, dict[str, Any]] = json.loads(path.read_text()) if path.exists() else {}
+    for name, verdict in verdicts.items():
+        if verdict["answer"] not in ANSWERS[verdict["question"]] or not verdict["why"].strip():
+            raise ValueError(f"{name}: it needs a reason, and one of these: {verdict['answers']}")
+    return verdicts
+
+
+def read_runs(folder: Path) -> dict[tuple[str, str], dict[str, Any]]:
+    """The reports of one system. Its files are called <tender>.<repetition>.json"""
+    found = {}
+    for path in sorted(folder.glob("*.json")):
+        tender, repetition = path.stem.split(".")
+        found[tender, repetition] = json.loads(path.read_text())
+    counts = {tender: sum(t == tender for t, _ in found) for tender, _ in found}
+    if len(set(counts.values())) != 1:
+        raise ValueError(f"{folder}: every tender has to be read the same times: {counts}")
+    return found
+
+
+@cache
+def _pages(folder: Path) -> Pages:
+    """The documents are read once, and not once for each system and repetition."""
+    return pages_of(folder)
+
+
+NAMES = (
+    "recall",
+    "recall of what leaves out",
+    "precision",
+    "citations",
+    "serious risks",
+    "minor risks",
+    "true risks",
+    "price",
+    "documents",
+    "abstention",
+)
+
+
+def measure(
+    folder: Path, documents: Path, keys: Path, verdicts: dict[str, dict[str, Any]]
+) -> tuple[dict[str, Any], dict[str, Any], list[Run]]:
+    """The figures of a system, the doubts that are left, and its marks one by one."""
+    settle = settled(verdicts)
+    doubts: dict[str, Any] = {}
+
+    def ask(doubt: Doubt) -> str | None:
+        answer = settle(doubt)
+        if answer is None:
+            doubts[doubt.id] = as_question(doubt)
+        return answer
+
+    ways = {"now": ask, "worst": assuming(settle, best=False), "best": assuming(settle, best=True)}
+    marked: dict[str, list[Run]] = {way: [] for way in ways}
+    for (tender, repetition), run in read_runs(folder).items():
+        key, pages = read_key(keys / f"{tender}.json"), _pages(documents / tender)
+        for way, answer in ways.items():
+            marked[way].append(mark_run(tender, repetition, run, key, pages, answer))
+    runs = marked["now"]
+    figures = {
+        name: {
+            "value": share(runs, name),
+            "interval": interval(runs, name),
+            "if the doubts go against": share(marked["worst"], name),
+            "if the doubts go in favour": share(marked["best"], name),
+        }
+        for name in NAMES
+    }
+    by_tender = defaultdict(list)
+    for run in runs:
+        by_tender[run.tender].append(run)
+    figures["recall"]["mean of the tenders"] = float(
+        np.mean([share(each, "recall") for each in by_tender.values()])
+    )
+    summary = {
+        "runs": len(runs),
+        "tenders": len(by_tender),
+        "doubts": len(doubts),
+        "marks": figures,
+        "stability": stability(runs),
+        "cost per tender": sum(run.cost for run in runs) / len(runs),
+        "seconds per tender": sum(run.seconds for run in runs) / len(runs),
+    }
+    return summary, doubts, runs
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("runs", type=Path)
+    parser.add_argument("documents", type=Path)
+    parser.add_argument("--keys", type=Path, default=KEYS)
+    parser.add_argument("--verdicts", type=Path, default=VERDICTS)
+    args = parser.parse_args()
+    verdicts = read_verdicts(args.verdicts)
+    left: dict[str, Any] = {}
+    for folder in sorted(path for path in args.runs.iterdir() if path.is_dir()):
+        summary, doubts, _ = measure(folder, args.documents, args.keys, verdicts)
+        left |= doubts
+        (args.runs / f"{folder.name}.score.json").write_text(json.dumps(summary, indent=1) + "\n")
+        print(f"{folder.name}: {summary['runs']} runs, {summary['doubts']} doubts to settle")
+        for name, mark in summary["marks"].items():
+            low, high = mark["interval"]
+            worst, best = mark["if the doubts go against"], mark["if the doubts go in favour"]
+            print(f"  {name:26} {mark['value']:6.1%}  [{low:.1%}, {high:.1%}]", end="")
+            print(f"  with the doubts, {worst:.1%} to {best:.1%}" if best - worst > 1e-9 else "")
+        print(f"  cost {summary['cost per tender']:.4f} $, {summary['seconds per tender']:.0f} s")
+    questions = dict(sorted(left.items(), key=lambda one: (one[1]["tender"], one[1]["list"])))
+    text = json.dumps(questions, indent=1, ensure_ascii=False)
+    (args.runs / "doubts.json").write_text(text + "\n")
+
+
+if __name__ == "__main__":
+    main()
