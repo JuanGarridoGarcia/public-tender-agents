@@ -66,6 +66,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-056](#d-056-only-gemini-reviews-the-keys-of-the-exam) | 2026-12-24 | 4.1 | Only Gemini reviews the keys of the exam | Active |
 | [D-057](#d-057-what-the-program-cannot-mark-is-settled-once-with-the-document) | 2026-12-24 | 4.2 | What the program cannot mark is settled once, with the document | Active |
 | [D-058](#d-058-the-mark-of-the-risks-only-looks-at-the-serious-ones) | 2026-12-24 | 4.2 | The mark of the risks only looks at the serious ones | Active |
+| [D-059](#d-059-every-requirement-is-worth-the-same-in-the-final-mark) | 2026-12-24 | 4.2 | Every requirement is worth the same in the final mark | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -941,3 +942,13 @@ What came out, after checking every doubt in the documents:
 - **Why.** It was an idea of Juan while he reviewed the keys. A tender that names two platforms for sending the bid (20934470, pages 6 and 44) can leave a company out. One day of difference in the start of the support (21025398) cannot. If all are worth the same, an agent that sees two minor ones and misses a serious one gets 80 % in 21025398, and one that sees the three serious ones and no minor one gets 60 %. With half the worth, both get 75 %. Now the first one gets 67 % and the second one 100 %. "Half" would also be an invented figure.
 - **How the level is decided.** By looking for what happens if the company follows the wrong version, which is often written on another page. In 20897195, asking for a change in the team too late looked minor, and it costs from 5.01 % to 10 % of the invoice of a quarter (page 57). Juan accepts the level of each one.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+
+## D-059. Every requirement is worth the same in the final mark
+
+2026-12-24 · Step 4.2 · Active
+
+- **Decision.** The recall of a system is the sum of the marks of all the requirements of all the tenders, divided by how many there are. The mean of the recalls of the tenders is given next to it, and it does not decide.
+- **Alternatives.** The mean of the 20 recalls, where each tender is worth the same. Leaving out the tenders with three requirements or fewer.
+- **Why.** The 20 development tenders have 104 requirements, from 1 to 14 each, and nine of them have three or fewer. With the mean of the tenders, missing the only requirement of 20867499 costs 5 points of the final mark, and missing one of the 14 of 20846195 costs 0.4. With this decision each one costs 1 point. It also depends less on luck: with the sizes of the exam, a real improvement of 10 points is seen 8 times in 10, and 7 in 10 with the mean of the tenders. Leaving out the short ones would lose nine of the 20.
+- **What is lost.** The three longest development tenders are a third of the mark. The mean of the tenders is given to see if a system fails in the short ones.
+- **The interval does not change.** It still comes from a bootstrap over tenders, because the requirements of one tender look like each other.

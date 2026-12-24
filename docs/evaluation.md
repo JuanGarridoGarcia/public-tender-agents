@@ -65,6 +65,8 @@ Chosen in D-011.
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
 
+Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
+
 There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
 
 The minimums of 85 % and 95 % are choices, not findings. They are not lowered after seeing results. A change needs a new decision with its reason.
@@ -143,6 +145,15 @@ With 20 tenders and a single run, an improvement of 10 points is detected 75 % o
 So this test is made for improvements of about 10 points. A real improvement of 5 points will usually look like a tie. With no real difference, the interval leaves out zero in 5 % to 9 % of the experiments, slightly more than the 5 % expected, because the bootstrap is optimistic with few tenders.
 
 The table comes from [`evaluation/sample_size.py`](../evaluation/sample_size.py). It assumes a recall of 75 %, about 12 requirements per tender, and two systems that often fail on the same ones. These are assumptions. They are replaced with measured values in step 4.3, and the table is computed again.
+
+**The exam has fewer requirements than that.** The keys were written in step 4.1, and the 20 test tenders have 142 requirements: 7 each on average, not 12. With 3 runs and that many requirements, spread as in the development keys, the figures are lower:
+
+| | 3 points | 5 points | 8 points | 10 points | 15 points |
+|---|---|---|---|---|---|
+| With 12 on average, as above | 21 % | 38 % | 78 % | 91 % | 100 % |
+| **With the 142 of the exam** | 16 % | 28 % | 60 % | **80 %** | 99 % |
+
+So a real improvement of 10 points will look like a tie one time in five. The rule to accept a version does not change (section 9).
 
 ## 8. A fair comparison
 
