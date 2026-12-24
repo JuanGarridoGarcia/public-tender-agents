@@ -218,6 +218,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `src/tender_agents/documents.py` | Downloads that list with the limits of D-008 |
 | `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
 | `src/tender_agents/ocr.py` | Reads the letters of a page from its picture (D-052) |
+| `src/tender_agents/alphabet.py` | Puts back the accented letters of the documents that do not say their alphabet (E-031) |
 | `audit/documents.py` | Compares every page with a second reader, `pdftotext` |
 
 `python -m tender_agents.documents evaluation/tenders.csv FOLDER` goes on where it stopped. The documents and `register.csv` stay in that folder, which is not published. Origen de los datos: Ministerio de Hacienda.
