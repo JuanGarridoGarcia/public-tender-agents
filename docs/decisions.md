@@ -58,6 +58,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-048](#d-048-one-requirement-is-one-thing-that-the-company-has-to-prove) | 2026-12-24 | 4.1 | One requirement is one thing that the company has to prove | Active |
 | [D-049](#d-049-half-the-mark-for-seeing-a-requirement-and-half-for-its-data) | 2026-12-24 | 4.1 | Half the mark for seeing a requirement, and half for its data | Active |
 | [D-050](#d-050-only-what-is-asked-of-the-company-is-marked) | 2026-12-24 | 4.1 | Only what is asked of the company is marked | Active |
+| [D-051](#d-051-five-kinds-of-risk-are-marked-with-a-rule-for-each-one) | 2026-12-24 | 4.1 | Five kinds of risk are marked, with a rule for each one | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -822,3 +823,14 @@ When it ends was fixed on 24 December 2026, before any answer was known:
 - **What is lost.** The system does not check whether the product meets the minimums, and the report has to say so.
 - **Left out too.** What every tender asks for and what is done after signing. Finding them does not show that the agent has read well.
 - **It can grow.** The second mark can be added later without changing the first one.
+
+## D-051. Five kinds of risk are marked, with a rule for each one
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** The risks that the agents warn of have a mark of their own, apart from the requirements. Only five kinds count, and each one has a written rule: a heavy penalty, an unusual way to lose the contract, an expensive duty after signing, a very short deadline and a contradiction. The rules are in the [labelling guide](labelling_guide.md).
+- **Alternatives.** A free list, where each reader decides what a risk is. Not marking the risks.
+- **Why.** With a free list, two readers give two different lists, and the mark measures who wrote the key. Without a mark, nobody knows if the warnings can be trusted. With a rule, 1.50 € a day for each 1,000 € is a risk (20958240) and 0.60 € is not, because it is the one of the law.
+- **What is lost.** A risk of another kind is not marked. It stays in the report for the person, and it does not add or take away. The list can grow until the keys of the test tenders are closed.
+- **Limits that are ours.** The law does not say when a penalty is heavy or a deadline is short. The limits, 10 % and 15 days, come from reading the development tenders.
+- **The main metric does not change.** It is still the recall of requirements (D-011).

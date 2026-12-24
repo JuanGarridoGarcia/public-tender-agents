@@ -115,6 +115,66 @@ If the agent splits a requirement into several lines, they are joined before mar
 - Each line of the key has a short sentence copied from the document. A program checks that the sentence is on that page.
 - A citation is right if the page has the requirement. When it is on several pages, any of them is right.
 
-## 7. What is still open
+## 7. The risks
 
-The risks, the price formula and the documents to prepare also need their rules (blocks B, G and I of [problem.md](problem.md)). They are marked apart and do not change the main metric.
+The report warns of the clauses that can cost the company money after winning. They have their own mark, and it does not change the main one (D-051). A risk is marked only if it is one of these five kinds.
+
+| Kind | It is a risk when | It is not |
+|---|---|---|
+| 1. A heavy penalty | The penalty for delay is more than 0.60 € a day for each 1,000 € of the price, which is the legal one (article 193.3). Or a specific breach costs 10 % or more of the price, of an invoice or of the payment of a month | The sentence that only repeats the limits of the law: up to 10 % for each penalty and 50 % in total (article 192) |
+| 2. An unusual way to lose the contract | The document names a cause of termination that depends on a figure, or on keeping something, and the law does not have it | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties |
+| 3. An expensive duty after signing | One of these four: an insurance with a minimum amount, taking on the staff of the previous company, attending at night or on holidays, or having people at the offices of the buyer every working day | The support of the manufacturer that comes with a licence. Visits and meetings |
+| 4. A very short deadline | Something has to be delivered, working or in place 15 calendar days or less, or 10 working days or less, after signing or starting. Or the tender is declared urgent, which shortens the time to bid (article 119) | The deadlines of paperwork, such as sending a form or signing |
+| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The structured record counts as a place | Spelling mistakes, and wrong references to other clauses |
+
+The limits of 10 % and of 15 days are ours, not of the law. They were set by reading the development tenders, so that the usual clauses stay out.
+
+### Examples
+
+| Kind | The document says |
+|---|---|
+| 1 | 1.50 € a day for each 1,000 € (20958240, page 20). 15 % of the invoice for not sending it in electronic form the first time (20957024, page 10). 10 % of the contract for each very serious breach (20845616, page 13 of the technical document) |
+| 1, not a risk | 0.06 % of the price for each day of delay: it is the legal penalty written in another way (Red.es, page 23) |
+| 2 | The contract can be ended if the answers to a survey stay below 65 % (20958240, page 20), or if the security certificate is lost (20780311, page 32) |
+| 3 | An insurance of at least 30,000 € (20845616, page 46). Incidents attended 24 hours a day, 7 days a week (20867219, page 5 of the technical document) |
+| 4 | The solution working in 10 working days after signing (20867219, page 40). The team in place in 5 working days (Red.es, page 22 of the technical document). Delivery in 15 calendar days (20867499, page 9) |
+| 5 | "IVA = 16%" next to an amount that is 21 % (Red.es, page 21) |
+
+### Cases that mislead
+
+- **A clause that is not for this tender.** 20957024 buys a cybersecurity licence, and its page 39 asks for an insurance of 600,000 €. The clause is only for contracts of health services. It is not a risk, and warning of it is false.
+- **A box that says no.** Many documents have a section about taking on staff that says "not applicable" (20897374, page 9). It is not a risk.
+- **Something that was already asked for before signing** is a requirement, not a risk. Losing it later can be one: in 20780311 (page 32) losing the security certificate ends the contract.
+- **The same clause can be two risks.** If a penalty costs 10 % and also ends the contract, there is one line for each.
+- **Several penalties of the same scale are one line.** The key has the highest one, and any of those that pass the limit is right.
+
+### How they are marked
+
+As the requirements: half for seeing the risk and half for its datum, which is the figure of the clause. In a contradiction, the data are the two values.
+
+What the agent warns of and is not in the key follows section 5. A true risk of another kind is ignored: it stays in the report for the person, and it does not change the mark. If a kind that is not here appears again and again, it can be added before the keys of the test tenders are closed.
+
+## 8. The price formula
+
+One line for each lot, or one for the tender, with three data. It has its own mark: the share of data that are right.
+
+| Datum | How it is checked |
+|---|---|
+| The points for the price | The figure. In Red.es, 49 (page 27) |
+| The formula | By what it calculates, not by how it is written. A program works out the points of three bids presented together, 5 %, 10 % and 20 % below the budget, with the formula of the agent and with the one of the key. The three have to match |
+| When a bid is abnormally low | The rule for one bidder and for several. In Red.es, more than 25 points below the budget with one bidder, and more than 20 below the average with two or more (page 39) |
+
+If the document only cites the general regulation for abnormally low bids, the right answer is that citation. If the formula is an image that cannot be read, the right answer is that it could not be read, with its page.
+
+## 9. The documents to prepare
+
+One line for each document that the company has to send **with its bid**. The datum is the envelope where it goes, if there is more than one: putting the price in the wrong one leaves the company out.
+
+| Goes in | Does not go in |
+|---|---|
+| The responsible declaration (`DEUC`) | What is only asked of the winner, such as the certificates of solvency. It is already in the requirements |
+| The price, in the model of the annex | The files that the platform creates by itself, such as the spreadsheet of 21025398 (page 8) |
+| The answers to the other criteria, and the documents that prove them | The sections and the format inside a document |
+| What is only for some companies, such as the commitment of a joint bid, with its condition | |
+
+They are marked as the requirements, with their own mark.

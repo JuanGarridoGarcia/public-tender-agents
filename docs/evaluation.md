@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-Version 1, 22 December 2026. Written before any agent or model exists, so that the results cannot shape the rules. On 24 December 2026, still before any agent, the [labelling guide](labelling_guide.md) fixed how the requirements are counted and marked (D-048 to D-050).
+Version 1, 22 December 2026. Written before any agent or model exists, so that the results cannot shape the rules. On 24 December 2026, still before any agent, the [labelling guide](labelling_guide.md) fixed how the requirements are counted and marked (D-048 to D-050), and which risks count (D-051).
 
 Data source: "Origen de los datos: Ministerio de Hacienda". The Ministry does not endorse this project.
 
