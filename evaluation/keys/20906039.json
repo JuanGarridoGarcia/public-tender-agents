@@ -1,0 +1,191 @@
+{
+ "tender": "20906039",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover: in the best of the last three years, 1.5 times the yearly average of the contract",
+   "data": {
+    "times": "una vez y media",
+    "base": "valor anual medio del contrato"
+   },
+   "note": "The contract is 16,254 € for three years, so it is 8,127 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocios de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services: in the best of the last three years, the amount of the contract or more",
+   "data": {
+    "amount": "importe base del contrato",
+    "years": "tres últimos años"
+   },
+   "note": "It is 16,254 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "el importe de los servicios realizados en el año de mayor ejecución de los tres últimos años es igual o superior al importe base del contrato al que se licita"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la constitución de la garantía de un 5% del precio final ofertado, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each breach of the special conditions, or each day of delay: 1 % of the price",
+   "data": {
+    "amount": "1 %"
+   },
+   "note": "It is 10 € a day for each 1,000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "penalidades coercitivas de 1 % del precio de adjudicación IVA excluido, por cada infracción y/o día de incumplimiento de plazos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which document wins if the two of them disagree: the one that suits the buyer, or the administrative one",
+   "data": {
+    "first": "el que más beneficie a los intereses municipales",
+    "second": "el criterio que prevalece es el del PCAP"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "En caso de discrepancia entre el presente Pliego y el de prescripciones técnicas, se aplicará el que más beneficie a los intereses municipales o generales"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "el criterio que prevalece es el del PCAP"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "70",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "70 x (oferta económica más ventajosa/oferta económica a valorar)"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El criterio económico se valorará con hasta un máximo 70 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "PRECIO ART.85 RLCSP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Las proposiciones para tomar parte en la licitación se presentarán en un único archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración Responsable del licitador indicativa del cumplimiento de las condiciones establecidas legalmente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each external resource",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "presentarse una declaración responsable por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Si varias empresas concurren constituyendo una unión temporal, cada una de las que la componen deberá acreditar su personalidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and the two commitments, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO II: OFERTA ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se compromete a cumplir con los siguientes criterios de adjudicación"
+    }
+   ]
+  }
+ ]
+}

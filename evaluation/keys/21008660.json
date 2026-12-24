@@ -1,0 +1,143 @@
+{
+ "tender": "21008660",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "todos los licitadores que se presenten deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised distributor of UDS licences",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Documentación acreditativa de ser “Distribuidor autorizado de Licencias UDS”"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance with four covers",
+   "data": {
+    "cover": "locativa, explotación, patronal y defensa y fianza"
+   },
+   "note": "It is shown before the award. No amount is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "siempre que tenga incluidas las siguientes coberturas mínimas: locativa, explotación, patronal y defensa y fianza"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "presente la suscripción de las pólizas que se indican en el apartado 10 del Anexo I"
+    }
+   ]
+  }
+ ],
+ "risks": [],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se considerará como oferta económica más ventajosa la que presente un precio más bajo"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Un único criterio de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "se apreciará con arreglo a los criterios establecidos en el artículo 85 del R.G.L.C.A.P"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration and price, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las proposiciones constarán de UN SOBRE electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Contendrá la declaración y la oferta económica conforme al modelo del Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Submission to the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof that the product meets the technical minimums",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El contratista presentará la documentación que acredite el cumplimiento de los requisitos mínimos contenidos en el pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  }
+ ]
+}

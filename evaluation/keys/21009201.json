@@ -1,0 +1,435 @@
+{
+ "tender": "21009201",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "900.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "volumen de negocio mínimo anual de 900.000,00 euros"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Experience in contracts of automatic identification of ships (AIS)",
+   "data": {
+    "years": "3 años"
+   },
+   "note": "The projects have to cover the three kinds of work of page 32",
+   "where": [
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "El licitador deberá contar con una experiencia mínima de 3 años en la ejecución de contratos basados en Sistemas de Identificación Automática (AIS) de buques"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality, ISO 9000",
+   "data": {
+    "standard": "ISO 9000"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Certificación de calidad ISO 9000 emitida por una entidad acreditada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Environment, ISO 14000",
+   "data": {
+    "standard": "ISO 14000"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Certificación medio ambiental ISO 14000 emitida por una entidad acreditada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior technician in charge, part time",
+   "data": {
+    "people": "1",
+    "degree": "MECES nivel 2",
+    "years": "5 años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "1 técnico superior (Mínimo MECES nivel 2) responsable, a tiempo parcial"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "con al menos 5 años de experiencia en sistemas AIS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician for the daily supervision",
+   "data": {
+    "people": "1",
+    "degree": "MECES nivel 1",
+    "years": "4 años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "1 técnico (Mínimo MECES nivel 1) para supervisión diaria"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "con al menos 4 años de experiencia en sistemas AIS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technicians for development and incidents",
+   "data": {
+    "people": "equivalente a las horas correspondientes a dos técnicos con dedicación completa",
+    "years": "2 años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "al menos 2 años de experiencia en sistemas AIS"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "al menos el equivalente a las horas correspondientes a dos técnicos con dedicación completa"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "A platform for development and tests",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "Plataforma de desarrollo y para pruebas del centro de control de la Red"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "A workshop to check and repair equipment",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "Taller para revisión de equipos, diagnosis y reparación de averías"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Lines and equipment for remote maintenance",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "Líneas de comunicaciones y equipamiento hardware y software para realizar el acceso y mantenimiento remotos"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "señalada en el Cuadro de Características"
+   },
+   "note": "The table of characteristics is another document, and it is not in these two. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "la garantía definitiva señalada en el Cuadro de Características"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "duty",
+   "what": "The planned changes are made out of office hours or at weekends, without extra cost",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "se realizarán en día laborable fuera de horario laboral o en fin de semana"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "En ambos casos no habría coste adicional al importe del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The days that the winner has to send its documents: ten, or seven",
+   "data": {
+    "first": "diez (10) días hábiles",
+    "second": "siete días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "en el plazo máximo de diez (10) días hábiles desde la fecha de la notificación"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "bien el inicial de siete días o bien dentro del plazo de subsanación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "80 of 100, and this part is 40 % of the total",
+    "formula": "55 * (budget - bid) / (budget - lowest) + 25",
+    "abnormal": "with five bids or more, more than 4 points over the reference discount; with fewer than five, more than 4 over the average discount"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "Importe Total ofertado para el contrato (80 puntos)"
+    },
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "(40% sobre la puntuación global) Se valorarán los siguientes aspectos sobre un total de 100 puntos"
+    },
+    {
+     "document": "technical",
+     "page": 39,
+     "quote": "(PE1) = (55 x Baja de la oferta / Baja de la oferta más económica) + 25"
+    },
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "Baja de la oferta (BO) = 100 x (1 – Of / PM)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "mayor o Igual que cinco (5): BO > BR+4 b) Para un número n de ofertas económicas \"contemplables\" menor que cinco (5): BO > BM+4"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration and DEUC, annex 2",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Los licitadores presentarán una declaración responsable a la que se acompañará el DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "SOBRE Nº1: Declaración responsable y DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration and DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "cada empresa participante aportará la declaración responsable acompañada del DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "SOBRE Nº1: Declaración responsable y DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberá aportarse el compromiso de constituir la UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "SOBRE Nº1: Declaración responsable y DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Provisional guarantee",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the table of characteristics asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Se deberá constituir una garantía provisional, cuando ésta fuera exigible en el cuadro de características"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "SOBRE Nº1: Declaración responsable y DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical offer, 180 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "El documento de oferta técnica no podrá exceder de 180 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE Nº 2: Documentación técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Which part of the technical offer is confidential",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los licitadores deberán indicar qué parte de su oferta técnica reviste el carácter de confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE Nº 2: Documentación técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Subcontractors, with their tasks and percentage",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that subcontract",
+   "where": [
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "el licitador deberá indicar en su oferta la denominación de la empresa subcontratista, el porcentaje y las tareas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE Nº 2: Documentación técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex 1",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Las proposiciones económicas se ajustarán estrictamente al modelo que figura en el Anexo 1"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº3: Proposición Económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Unit prices of the travels and of the equipment",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "el desglose de precios unitarios tanto para desplazamientos"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "Precios unitarios de suministro de equipos con cargo a la bolsa de trabajo"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº3: Proposición Económica"
+    }
+   ]
+  }
+ ]
+}
