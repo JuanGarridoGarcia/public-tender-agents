@@ -13,8 +13,8 @@ The project is being built, phase by phase. There is a single agent, which is st
 | F0 | Problem, data audit and evaluation protocol | Done |
 | F1 | Repository, tests, continuous integration and the paid model under control | Done |
 | F2 | Data: tenders, awards and documents page by page | In progress |
-| F3 | Model of competition and price | |
-| F4 | Evaluation and a single agent | |
+| F3 | Model of competition and price | Done |
+| F4 | Evaluation and a single agent | In progress |
 | F5 | The team of agents, compared with the single agent on the same budget | |
 | F6 | The system on AWS, without servers | |
 | F7 | Monitoring, and a trial with tenders not yet awarded | |

@@ -41,6 +41,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
 | [E-036](#e-036-a-judge-refused-every-question-because-of-a-setting) | 2026-12-24 | A judge refused every question because of a setting | Solved. It cost nothing |
 | [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
+| [E-038](#e-038-a-good-answer-was-taken-as-an-empty-one) | 2026-12-24 | A good answer was taken as an empty one | Solved |
+| [E-039](#e-039-the-highest-mark-that-was-told-was-too-low) | 2026-12-24 | The highest mark that was told was too low | Solved |
 
 ## E-001. Old document links are refused
 
