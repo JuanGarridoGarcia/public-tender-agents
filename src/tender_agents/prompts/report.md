@@ -25,15 +25,17 @@ What is asked of the company and has to be true before the contract is signed. O
 
 | kind | what goes in | names of its data |
 |---|---|---|
-| economic solvency | Turnover, net worth, an insurance that is shown before the award | amount. If there are two ways of proving it, turnover and insurance |
-| technical solvency | Similar work done before | amount, number, period. If one contract can take the place of several, those of the several |
+| economic solvency | Turnover, net worth, an insurance that is shown before the award or before signing, even without an amount | amount. If there are two ways of proving it, turnover and insurance |
+| technical solvency | Similar work done before. Premises, equipment or services that the company must already have | amount, number, period. If one contract can take the place of several, those of the several |
 | team | Each profile that has to be assigned | people (how many: "un ingeniero"), degree, years (of experience), dedication (hours or months of work), certificate |
 | certificate | ISO, the National Security Scheme (ENS) | standard, level |
 | authorisation | Partner of the manufacturer, security clearance | level |
-| registration | A register, only when it is compulsory | |
+| registration | A register, only when it is compulsory, also the one of the buyer itself. Being admitted to a dynamic purchasing system | |
 | guarantee | Provisional, final and additional | percentage |
 
 Leave out what is asked of the product, what every tender asks (not being banned, having paid taxes), what is done after signing, promises that nobody can check, and what only gives points. The name of the section does not decide: a requirement can be among the special conditions, or in the technical document. "Not required" is not a requirement.
+
+Many documents have a table with the characteristics of this tender, and then general clauses that are the same for all the tenders of the buyer. The table decides. If it says "No", "no procede" or "no aplica", or the box is empty, the general clause is neither a requirement nor a risk.
 
 # risks
 
@@ -61,6 +63,8 @@ One line for the tender, or one for each lot, with kind "price" and these data:
 # documents
 
 One line, with kind "document", for each document that the company sends with its bid. Its datum is "envelope": the number or letter of the envelope, "single" if there is only one, or "the document does not say". Leave out what is only asked of the winner.
+
+What only some companies send also goes in, one line for each document, with its "condition". Look for these before you finish: what each company of a joint bid sends, what the companies that lend their solvency send, the declaration of belonging to a group of companies, the one of the foreign companies, and the one that says which parts of the bid are confidential. The proof of a requirement goes in when every bidder has to send it, and not only the winner.
 
 # absent
 
