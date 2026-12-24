@@ -8,6 +8,7 @@ import json
 import logging
 import math
 import os
+import re
 import time
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
@@ -248,17 +249,36 @@ def _json(response: httpx.Response) -> dict[str, Any]:
     return content if isinstance(content, dict) else {}
 
 
+def _text(message: Message, finish: str) -> str:
+    """What the model answers. Sometimes it writes the whole answer where it thinks (E-038).
+
+    That is taken only if there is nothing else: a finished JSON object, without any thoughts
+    around it that could make it a draft.
+    """
+    written: str = message.get("content") or ""
+    if written.strip() or message.get("tool_calls") or finish != "stop":
+        return written
+    thought: str = (message.get("reasoning") or "").strip()
+    fenced = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", thought, re.DOTALL)
+    try:
+        whole = json.loads(fenced[1] if fenced else thought)
+    except ValueError:
+        return written
+    return thought if isinstance(whole, dict) else written
+
+
 def _read(answer: dict[str, Any], route: Route) -> Answer:
     choice = answer["choices"][0]
     message: Message = choice["message"]
+    finish: str = choice.get("finish_reason") or ""
     usage = answer["usage"]
     prompt = usage["prompt_tokens"]
     cached = (usage.get("prompt_tokens_details") or {}).get("cached_tokens") or 0
     output = usage["completion_tokens"]
     return Answer(
-        text=message.get("content") or "",
+        text=_text(message, finish),
         tool_calls=message.get("tool_calls") or [],
-        finish=choice.get("finish_reason") or "",
+        finish=finish,
         message=message,
         endpoint=route.endpoint,
         provider=str(answer.get("provider")),

@@ -331,3 +331,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** For the judge, a sentence can have up to five words of another column in the middle, and never a figure or a "no". With the 628 sentences of the development keys, it refuses all of them when one word is changed, and it finds none of them in 3,033 other pages.
 - **What does not change.** The sentences of the agents and of the keys still have to be whole. It was looked at in eight reports: of 28 sentences that were refused, one was because of a table.
 - **What changed.** Before saying that a model fails, its mistakes are read one by one.
+
+## E-038. A good answer was taken as an empty one
+
+- **What happened.** In the round of 180 runs, one report (20897195, the whole tender, second time) came out empty and counted as a failure. The model had written a complete report.
+- **Why.** The model gives two texts: what it thinks and what it answers. This time the whole answer was inside the first one, and the second one was empty. The program only looked at the second one.
+- **How it was seen.** The program tells every report that fails and its reason. The two answers of that report were read one by one.
+- **What it cost.** Nothing more: the answers were saved, and the report was made again from them. In 941 paid answers it had happened twice. The other one was in the first trial, and the notes of twelve pages were lost.
+- **What was done.** If the answer is empty, the program looks at what the model thinks, and takes it only if it is a finished JSON object and nothing else. Lists that are half written among the thoughts are never taken, because they are drafts.
+- **What changed.** Before counting a failure against a model, its saved answer is read.
