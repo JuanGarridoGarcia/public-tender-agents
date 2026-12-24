@@ -54,8 +54,9 @@ class Page:
 
 
 def _clean(text: str) -> str:
-    # The reader marks a hyphen at the end of a line with a character that is not one.
-    return text.replace("\ufffe", "-")
+    # The reader marks a hyphen at the end of a line with a character that is not one. And Word can
+    # print "ti" as a single drawing, which the file says is a letter that Spanish does not have.
+    return text.replace("\ufffe", "-").replace("Ɵ", "ti")
 
 
 def _render(page: pypdfium2.PdfPage, scale: float = 1.0) -> pypdfium2.PdfBitmap:
