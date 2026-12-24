@@ -45,6 +45,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-039](#e-039-the-highest-mark-that-was-told-was-too-low) | 2026-12-24 | The highest mark that was told was too low | Solved |
 | [E-041](#e-041-an-old-answer-hid-a-new-line-of-the-key) | 2026-12-24 | An old answer hid a new line of the key | Solved |
 | [E-042](#e-042-the-tests-did-not-fit-in-ten-minutes) | 2026-12-24 | The tests did not fit in ten minutes | Solved |
+| [E-043](#e-043-the-agent-gave-the-printed-number-of-the-page) | 2026-12-24 | The agent gave the printed number of the page | Solved |
+| [E-044](#e-044-the-agent-was-not-asked-for-everything-that-is-marked) | 2026-12-24 | The agent was not asked for everything that is marked | Solved |
 
 ## E-001. Old document links are refused
 
@@ -370,3 +372,19 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** Juan asked what had happened to the checks. The times of each file in the two logs show that everything was about 30 % slower, and not one test.
 - **What was done.** The tests are shared among the four cores (D-066). The limit is still 10 minutes, and no test was taken out.
 - **What changed.** Claude had seen a job of 8:30 and had left it for later. When a job passes 8 minutes of its 10, it is fixed in that pull request.
+
+## E-043. The agent gave the printed number of the page
+
+- **What happened.** In the second version the right citations fell from 95.9 % to 94.1 %, below the minimum.
+- **Why.** Sheet 32 of the administrative document of 20780311 has "Página 31" printed on it. The agent copied the sentence well and sometimes gave the printed number, although each page has its real number in the mark before it.
+- **How it was seen.** Each wrong citation was looked for in the rest of its document. Of 121, 75 were on only one other page, almost always the next one. The first version had 35.
+- **What was done.** A program checks each page and corrects it (D-067). The citations are now 97.8 %.
+
+## E-044. The agent was not asked for everything that is marked
+
+- **What happened.** The first version missed 54 of the 193 documents of the keys in each round. About 28 of them are only sent by some companies: joint bids, companies that lend their solvency, groups, foreign companies, or those with confidential parts.
+- **Why.** The guide says that they count. The instructions of the agent were a summary of the guide, and that part was left out. So were a dynamic purchasing system, an insurance that is shown before signing, and the means that a company must already have.
+- **How it was seen.** The lines that were missed were put into groups, and each group was looked for in the instructions.
+- **What it cost.** The marks of the first version were lower than they had to be, also for the other two ways of reading, which have the same instructions.
+- **What was done.** The instructions were completed with the guide. The documents went from 72.0 % to 87.8 %, and the requirements from 86.2 % to 92.3 %.
+- **What changed.** T4.21 checks that every kind that is marked is in the instructions, but not every rule. When the guide changes, the instructions are read again next to it.

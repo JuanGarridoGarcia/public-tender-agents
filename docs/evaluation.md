@@ -223,6 +223,30 @@ Its other marks: serious risks 61 %, minor risks 64 %, true risks 79 %, price 80
 
 All the figures are in [`evaluation/results/single_agent.json`](../evaluation/results/single_agent.json). The 180 runs cost 1.06 $, and the judge 0.60 $.
 
+### The second version: complete instructions and checked pages
+
+24 December 2026, step 4.3: the same 20 tenders, three times, with the whole tender in one call. Two things changed. The instructions now ask for everything that the guide counts (E-044), and a program checks the page of each sentence (D-067).
+
+| | First version | Second version | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 86.2 % | 92.3 % | 1.8 to 11.8 |
+| Precision | 97.9 % | 98.4 % | -0.6 to 1.6 |
+| Citations | 95.9 % | 97.8 % | 0.6 to 3.5 |
+| Documents | 72.0 % | 87.8 % | 10.8 to 20.9 |
+| Serious risks | 61.0 % | 59.3 % | -6.8 to 2.8 |
+| True risks | 79.4 % | 87.7 % | 3.0 to 14.3 |
+| Price | 79.8 % | 81.3 % | -5.9 to 8.9 |
+| Abstention | 87.1 % | 89.1 % | -3.9 to 8.0 |
+| Cost per tender | 0.0030 $ | 0.0025 $ | |
+
+**The four conditions are met, so the second version stays.** Without the check of the pages it would not: its citations were 94.1 %.
+
+- **Part of the improvement may not be seen in other tenders.** The instructions were completed after looking at what was missing in these 20. Five requirements of three of them give about three quarters of the improvement. All the new instructions come from the guide, and none names a tender, but only the exam can say how much is left.
+- **The serious risks did not move.** The agent sees about a third of the contradictions. It is the next thing to improve.
+- **The minor risks went from 64 % to 33 %.** They are only three, so one of them is a third of the mark.
+
+The figures are in [`evaluation/results/single_agent_2.json`](../evaluation/results/single_agent_2.json). The 60 readings cost 0.15 $, and the judge 0.38 $.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |

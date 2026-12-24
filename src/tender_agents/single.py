@@ -9,6 +9,7 @@ from collections.abc import Callable
 from importlib.resources import files
 from typing import Any
 
+from tender_agents.citations import on_their_pages
 from tender_agents.model import Answer, Message
 from tender_agents.quotes import pieces
 from tender_agents.report import (
@@ -186,3 +187,10 @@ WAYS: dict[str, Callable[[Trace, Documents], Report]] = {
     "searching": read_searching,
     "groups": read_in_groups,
 }
+
+
+def read_tender(way: str, trace: Trace, documents: Documents) -> Report:
+    """The report of the agent, with the page of each sentence checked (D-067)."""
+    report, moved = on_their_pages(WAYS[way](trace, documents), documents)
+    trace.note("check the pages", moved=moved)
+    return report

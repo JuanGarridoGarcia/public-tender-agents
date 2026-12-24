@@ -280,6 +280,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 | `src/tender_agents/single.py` | The three ways of reading a tender: `whole`, `searching` and `groups` (D-062) |
 | `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for the three |
 | `src/tender_agents/report.py` | Reads the report from the answer of the model. It corrects nothing |
+| `src/tender_agents/citations.py` | Puts each sentence on the page where it really is, and says what it moved (D-067) |
 | `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
 | `evaluation/run.py` | Runs the agent over the development tenders. **It spends money** |
 

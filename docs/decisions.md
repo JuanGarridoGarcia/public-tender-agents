@@ -74,6 +74,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-064](#d-064-another-ai-settles-the-doubts-after-being-measured) | 2026-12-24 | 4.3 | Another AI settles the doubts, after being measured | Active |
 | [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
 | [D-066](#d-066-the-tests-are-shared-among-the-cores) | 2026-12-24 | 4.3 | The tests are shared among the cores | Active |
+| [D-067](#d-067-a-program-checks-the-page-of-each-sentence) | 2026-12-24 | 4.3 | A program checks the page of each sentence | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1051,3 +1052,13 @@ What came out, after checking every doubt in the documents:
 - **Why.** The tests took 9:38 of the 10 minutes on a slow machine, and the job was stopped (E-042). They ran in one core of four. On our machine the same 796 tests take 3:14, and the coverage is the same, 97.6 % of the branches.
 - **Cost.** One more library, only for the tests. It is not in the image.
 - **What to look at.** The tests no longer run in order, and two can run at the same time. A test cannot count on what another one left.
+
+## D-067. A program checks the page of each sentence
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** When the agent finishes its report, a program looks for each sentence in the document. If it is not on the page that the agent says, and it is on only one other page, the number is corrected. Each change is written in the steps of the run.
+- **Alternatives.** Explaining it better to the agent, which costs another round and can still fail. Leaving it as it was: the citations stayed at 94.1 %, below the minimum of 95 %.
+- **Why.** 75 of the 121 wrong citations of the second version had the right sentence with the number of another page (E-043). Finding a sentence is exact and free for a program. Whoever reads the report finds the sentence where it says.
+- **What it never does.** It does not touch a sentence that is on no page, on several ones or in the other document. The first one was made up, and it has to be seen. In the others, choosing would be a guess.
+- **What was measured.** 747 sentences of the 20 development keys were given a wrong page on purpose, with the real documents. 643 went back to theirs, 104 stayed as they were because they are on several pages, and none went to a wrong one.
