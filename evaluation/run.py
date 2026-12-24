@@ -23,7 +23,7 @@ from tender_agents.model import Model, ModelError
 from tender_agents.recordings import Recordings
 from tender_agents.report import Documents, Report, ReportError
 from tender_agents.settings import Settings, read_settings
-from tender_agents.single import WAYS
+from tender_agents.single import WAYS, read_tender
 from tender_agents.trace import Trace
 
 REPOSITORY = Path(__file__).resolve().parents[1]
@@ -61,7 +61,7 @@ def run(job: Job, documents: Documents, model: Model, folder: Path) -> str:
     """One run, with its two files. A report that fails is an empty one, and says why."""
     trace, problem = Trace(model), ""
     try:
-        report = WAYS[job.way](trace, documents)
+        report = read_tender(job.way, trace, documents)
     except RoundLimitError:
         raise
     except (ReportError, LimitReachedError) as error:

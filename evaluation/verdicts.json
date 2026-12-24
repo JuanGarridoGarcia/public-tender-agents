@@ -6196,5 +6196,693 @@
    "quote": "se estructurará necesariamente según el esquema definido en esta cláusula e incluirá los siguientes apartados:"
   },
   "by": "a person"
+ },
+ "d026c080d5909e61": {
+  "tender": "20780311",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Proof of economic and financial solvency and of the relation of services performed",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Los licitadores deberán acreditar su solvencia económica, financiera y técnica o profesional en los términos y por los medios siguientes"
+    }
+   ]
+  },
+  "key": {
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "estas últimas también deberán presentar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The solvency evidence is listed among documents required only from the proposed successful bidder, so the bid-document rules exclude it.",
+  "by": "a person"
+ },
+ "ba9f012977652b80": {
+  "tender": "20780311",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Accounts documents proving net worth or asset/liability ratio",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Artículo 87 apartado c) de la LCSP: Patrimonio neto, o bien ratio entre activos y pasivos, al cierre del último ejercicio económico"
+    }
+   ]
+  },
+  "key": {
+   "what": "Summary sheet with the data of the company",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Hoja-resumen en la que figuren los datos de la licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The solvency accounts are required only from the proposed awardee, not submitted with the bid, so the document-list rules exclude this line.",
+  "by": "a person"
+ },
+ "874b6763fa09c804": {
+  "tender": "20780311",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Relation of similar services with certificates from public or private clients",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Artículo 90 apartado a) del LCSP: Relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato"
+    }
+   ]
+  },
+  "key": {
+   "what": "Contracts of the workers with a disability",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "podrá presentarse en este sobre la siguiente documentación: contratos de trabajo y documentos de cotización"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The services list and certificates are solvency evidence requested from the proposed awardee, not documents to submit with the bid, so section 9 excludes them.",
+  "by": "a person"
+ },
+ "bc6995d7e9e1bc90": {
+  "tender": "20780311",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Relation of similar services and works with certificates or declarations",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Los servicios o trabajos efectuados se acreditarán mediante certificados expedidos o visados por el órgano competente"
+    }
+   ]
+  },
+  "key": {
+   "what": "Contracts of the workers with a disability",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "podrá presentarse en este sobre la siguiente documentación: contratos de trabajo y documentos de cotización"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The relation of similar services and its supporting certificates are solvency documentation requested only from the proposed awardee, not a document to submit with the bid.",
+  "by": "a person"
+ },
+ "7d13ff612d6c2db7": {
+  "tender": "20780311",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "penalty",
+   "what": "Penalty for breaching subcontracting conditions, up to half of the subcontract",
+   "data": {
+    "figure": "50 por ciento del importe del subcontrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La penalidad por infracción de las condiciones indicadas en el artículo 215.3 de la LCSP no podrá superar el 50 por ciento del importe del subcontrato."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The statutory subcontracting penalty is calculated on the subcontract amount, not the contract price, an invoice, or a monthly payment, so it falls outside the defined heavy-penalty risk.",
+  "by": "a person"
+ },
+ "79c363af68327768": {
+  "tender": "20780311",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "duty",
+   "what": "Adaptive and evolutive maintenance for the whole contract at no extra cost",
+   "data": {
+    "name": "mantenimiento sin coste adicional"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "El mantenimiento adaptativo y evolutivo forma parte esencial del objeto del contrato y será prestado sin coste adicional, sin necesidad de solicitud expresa"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The document confirms free adaptive and evolutive maintenance, but this is not one of the four expensive-duty risks that the marking rules include.",
+  "by": "a person"
+ },
+ "4436034c5ac3dbd8": {
+  "tender": "20780311",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "penalty",
+   "what": "Penalties for defective performance",
+   "data": {
+    "figure": "no superior al 10 por 100 del presupuesto del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "El cumplimiento defectuoso del contrato llevará aparejado la aplicación de penalidades proporcionales a la gravedad del incumplimiento y por cuantía no superior al 10 por 100 del presupuesto del contrato"
+    }
+   ]
+  },
+  "key": {
+   "what": "Breaking the essential duties, such as keeping the security certificate",
+   "data": {
+    "amount": "10 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "de penalización hasta un máximo del 10 % del presupuesto del contrato"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. This merely repeats the general statutory 10% penalty cap for defective performance and is expressly excluded from the risk list, unlike the separate essential-duties penalty.",
+  "by": "a person"
+ },
+ "ac4cf389b697e372": {
+  "tender": "20780311",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "penalty",
+   "what": "Penalty for breaching subcontracting conditions",
+   "data": {
+    "figure": "no podrá superar el 50 por ciento del importe del subcontrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Por infracción de las condiciones establecidas para la subcontratación: La penalidad por infracción de las condiciones indicadas en el artículo 215.3 de la LCSP no podrá superar el 50 por ciento del importe del subcontrato."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The clause merely repeats the statutory penalty under article 215.3 of the LCSP for subcontracting breaches, so it is not a reportable risk.",
+  "by": "a person"
+ },
+ "091659c3bf661991": {
+  "tender": "20780311",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "duty",
+   "what": "Minimum two-month parallel run of old and new application",
+   "data": {
+    "figure": "periodo mínimo de dos meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Funcionamiento en paralelo del sistema actual y el nuevo aplicativo (en entorno único o producción) durante un periodo mínimo de dos meses, garantizando la verificación cruzada y la estabilidad operativa."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The two-month parallel run is required, but it is not one of the four expensive duties or any other listed risk kind.",
+  "by": "a person"
+ },
+ "dbed6e09d8780342": {
+  "tender": "20876933",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Report of the Spanish Economic and Commercial Office on reciprocity",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Las restantes empresas extranjeras podrán contratar si justifican, mediante informe emitido por la correspondiente Oficina Económica y Comercial de España en el exterior, que se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "missed",
+  "line": "",
+  "why": "The same line as before, with its page corrected. This report is a conditional bid document for the foreign companies described in the tender, and no key line covers it.",
+  "by": "a person"
+ },
+ "15a7c98518ae1198": {
+  "tender": "20876933",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Immediate alerts system",
+   "data": {
+    "figure": "Inmediato"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Todas las alertas deberán comunicarse al Gabinete de Prensa con carácter inmediato desde que se produzca el hecho de la noticia."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The document requires immediate, ongoing alerts, but this is not a delivery or implementation deadline within 15 calendar days or 10 working days after signing or starting, so it is not a risk under kind 4.",
+  "by": "a person"
+ },
+ "1e45e261413b051e": {
+  "tender": "20897195",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Incidence response and resolution times",
+   "data": {
+    "tiempo": "nivel 1, respuesta en 1 hora y resolución en 8 horas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "nivel 1, respuesta en 1 hora y resolución en 8 horas; nivel 2, respuesta en 2 horas y resolución en 24 horas; nivel 3, respuesta en 8 horas y resolución en 5 días."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The document states these incident response and resolution times, but ongoing service-level targets are not a delivery or implementation deadline after signing or starting, so they do not qualify as a listed risk.",
+  "by": "a person"
+ },
+ "03e495517e12a603": {
+  "tender": "20897195",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Maximum delivery times by service class",
+   "data": {
+    "deadline": "crítico en 24 horas, urgente en 3 días, no urgente en 15 días"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "REQ-031 El adjudicatario deberá cumplir los tiempos máximos de entrega establecidos: crítico en 24 horas, urgente en 3 días, no urgente en 15 días y planificado conforme al plazo acordado y aprobado por ISDEFE."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. These are service-level delivery times for individual requests, not a deadline for something to be delivered, working, or in place within 15 days after signing or starting, so they do not qualify as a deadline risk.",
+  "by": "a person"
+ },
+ "29c5c1103978a6f8": {
+  "tender": "20897195",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Replace assigned staff within fifteen days if ISDEFE requests it",
+   "data": {
+    "deadline": "plazo máximo de 15 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "REQ-048 El adjudicatario deberá sustituir el personal asignado en un plazo máximo de 15 días cuando ISDEFE lo solicite por falta de calidad, incumplimiento de condiciones del puesto o comportamiento inadecuado."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The clause is true, but a staff replacement requested by ISDEFE is not something delivered, working, or in place within 15 days after signing or starting, so it is not a short-deadline risk under the rules.",
+  "by": "a person"
+ },
+ "2af9e7cdfe76572e": {
+  "tender": "20897195",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "duty",
+   "what": "Professional liability insurance must be kept in force and paid, restoring coverage if executed against",
+   "data": {
+    "figure": "reponer o ampliar la suma asegurada"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "La obligación de mantener vigente y al corriente de pago el seguro de Responsabilidad Civil Profesional."
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "el contratista deberá reponer o ampliar la suma asegurada hasta alcanzar nuevamente la cobertura mínima exigida en este pliego, en un plazo máximo de quince (15) días hábiles desde la notificación de la ejecución."
+    }
+   ]
+  },
+  "key": {
+   "what": "Whether a liability insurance is needed",
+   "data": {
+    "first": "No aplica",
+    "second": "mantener vigente y al corriente de pago el seguro"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Procede la póliza de seguros: No aplica en el presente expediente"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "La obligación de mantener vigente y al corriente de pago el seguro de Responsabilidad Civil Profesional"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "same",
+  "line": "Whether a liability insurance is needed",
+  "why": "The same line as before, with its page corrected. The line states the liability-insurance obligation that forms the second value of the contradiction in key risk 7, although its quoted page number is incorrect.",
+  "by": "a person"
+ },
+ "1efb4128ddf54639": {
+  "tender": "20897195",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Required service availability: 100% or 80%",
+   "data": {
+    "first": "del 100% para cada medición",
+    "second": "por encima del 80%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Con carácter general, la disponibilidad del servicio debe ser del 100% para cada medición."
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "El mantenimiento de los niveles de disponibilidad del servicio por encima del 80% en cualquier periodo de medición, conforme al apartado 16 del Anexo I."
+    }
+   ]
+  },
+  "key": {
+   "what": "The availability of the service falls below the limit",
+   "data": {
+    "limit": "80%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "El mantenimiento de los niveles de disponibilidad del servicio por encima del 80% en cualquier periodo de medición"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "cuyo incumplimiento podrá dar lugar a la resolución del contrato"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The 100% figure is the general availability requirement, while the separate 80% threshold concerns an essential execution obligation whose breach may terminate the contract, so they are not contradictory values for the same fact.",
+  "by": "a person"
+ },
+ "1913b9a80803d457": {
+  "tender": "20934470",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "deadline",
+   "what": "Five business days to justify a low bid",
+   "data": {
+    "figure": "5 días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "El plazo para la acreditación de la baja será de 5 días hábiles."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The five-business-day period is a paperwork deadline for justifying an abnormally low bid, not a delivery or implementation deadline covered by the risk rules.",
+  "by": "a person"
+ },
+ "fb99566a07a3bd18": {
+  "tender": "21009201",
+  "list": "risks",
+  "question": "datum",
+  "datum": "figure",
+  "said": {
+   "kind": "duty",
+   "what": "Planned shutdowns outside working hours or at weekends with no extra cost",
+   "data": {
+    "figure": "no habría coste adicional al importe del contrato"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Los cambios planificados que impliquen paradas o pérdidas de servicio se realizarán en día laborable fuera de horario laboral o en fin de semana si por el tipo de parada se necesitara una ventana de tiempo mayor."
+    }
+   ]
+  },
+  "key": {
+   "what": "The planned changes are made out of office hours or at weekends, without extra cost",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "se realizarán en día laborable fuera de horario laboral o en fin de semana"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "En ambos casos no habría coste adicional al importe del contrato"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "The same line as before, with its page corrected. The document expressly states that planned changes outside working hours or at weekends entail no additional cost to the contract.",
+  "by": "a person"
  }
 }
