@@ -1,0 +1,357 @@
+{
+ "tender": "20876933",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, or an insurance for professional risks",
+   "data": {
+    "turnover": "40.401,58 €",
+    "insurance": "60.602,87 €"
+   },
+   "note": "Either of them is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Podrá acreditarse por alguno de los medios siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "deberá ascender a un importe mínimo de 40.401,58 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "un seguro de indemnización por riesgos profesionales por importe, como mínimo, de 60.602,87 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "28.281,10 €"
+   },
+   "note": "Companies younger than five years prove it with their staff (page 4)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "en servicios de igual o similar naturaleza de los que constituyen el objeto del contrato, debe ser de una cuantía igual o superior 28.281,10 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance, shown before signing",
+   "data": {
+    "amount": "150.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "por una cuantía mínima de 150.000,00 euros, que deberá estar vigente durante el periodo de ejecución del contrato, debiendo aportarla antes de la formalización"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Coordinator",
+   "data": {
+    "people": "un coordinador"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El equipo deberá estar formado por un coordinador y el personal de apoyo"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "adscribir a la ejecución del contrato los medios personales y materiales exigidos de conformidad con el Pliego de Prescripciones Técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Media analysts",
+   "data": {
+    "people": "dos analistas de medios"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "como mínimo, dos analistas de medios (o categoría asimilada)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Contact person, who can be one of the others",
+   "data": {
+    "experience": "experiencia acreditada en servicios realizados de similares características"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El interlocutor designado deberá contar con experiencia acreditada en servicios realizados de similares características a los del objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la constitución de la garantía definitiva por importe del 5 por 100 del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "duty",
+   "what": "The service works every day of the year, and the contact person answers at any time",
+   "data": {
+    "hours": "las 24 horas del día, los 365 días del año"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "canalizar las peticiones y sugerencias de este, las 24 horas del día, los 365 días del año"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "deberá prestarse durante los siete días de la semana, incluido fines de semana y festivos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "49",
+    "formula": "points * lowest / bid",
+    "abnormal": "articles 85 and 86 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "HASTA 49 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "fórmula de proporción inversa P=(pm*mo)/O"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "cuando en las mismas concurran las circunstancias señaladas en los artículos 85 y 86 del Reglamento General de LCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Documento Europeo Único de Contratación (DEUC), debidamente cumplimentado y firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "estas últimas también deberán presentar un DEUC en el que figure la información pertinente"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid, and the commitment to form it",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada una de las empresas agrupadas en la unión deberá aportar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán presentar escrito de compromiso de constituirse formalmente en unión temporal de empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Companies of the same group, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable de la empresa licitadora relativa al grupo empresarial al que pertenece"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of accepting the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with disabilities, equality and labour rules, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable a efectos del cumplimiento de lo dispuesto en el artículo 71.1 d) de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la documentación general presentada en los archivos electrónicos nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report of the service, 25 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "los licitadores deberán presentar obligatoriamente para su valoración, una memoria técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "en el archivo electrónico nº 2, relativo al criterio nº 1 \"Mejor memoria técnica del servicio\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and answer about the ISO 27001 certificate, annex I",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El contenido de la oferta económica deberá redactarse según modelo Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA Y OFERTA RELATIVA A LOS CRITERIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "los criterios nº 2 y nº 3 correspondientes al archivo electrónico nº 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 27001 certificate, or equivalent",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that offer it, for 16 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "proposición correspondiente al mismo conforme al referido modelo Anexo, acompañando la certificación indicada"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "los criterios nº 2 y nº 3 correspondientes al archivo electrónico nº 3"
+    }
+   ]
+  }
+ ]
+}
