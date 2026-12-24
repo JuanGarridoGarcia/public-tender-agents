@@ -69,7 +69,7 @@ select = [
 ]
 
 [tool.ruff.lint.isort]
-known-first-party = ["training"]  # tests/training has the same name
+known-first-party = ["evaluation", "training"]  # tests/ has folders with the same names
 
 [tool.ruff.lint.per-file-ignores]
 # assert is the point of a test, and some run git and Docker or open addresses written there.
@@ -105,8 +105,8 @@ xfail_strict = true
 filterwarnings = ["error"]
 
 [tool.coverage.run]
-# The analysis of phase F0 (audit/, evaluation/) is not part of the system.
-source = ["tender_agents", "ci", "training"]
+# The analysis of phase F0 (audit/ and the rest of evaluation/) is not part of the system.
+source = ["tender_agents", "ci", "training", "evaluation.keys"]
 branch = true
 
 [tool.coverage.report]
