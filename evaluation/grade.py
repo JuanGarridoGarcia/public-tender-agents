@@ -18,16 +18,15 @@ from evaluation.compare import AMOUNT, SAME_SENTENCE, figures_of, likeness, same
 from evaluation.keys import KINDS, Line, Pages
 from tender_agents.quotes import is_on_page, pieces
 
-RIGHT, WRONG, MISSING = "right", "wrong", "missing"
+RIGHT, WRONG, MISSING, IN_DOUBT = "right", "wrong", "missing", "in doubt"
 SAME, IGNORED, FALSE = "same", "ignored", "false"
 ANSWERS = {"line": {SAME, IGNORED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
 
 # What a value says besides its figures. These words do not change it.
-FILLERS = set(
-    pieces("de del la el los las un una uno en con para por y al a que nivel euros eur €")
-)
+FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel"))
 # These do. "5 years" and "at most 5 years" are not the same.
-TURNS = set(pieces("no ni sin o u hasta menos mas minimo maximo salvo excepto superior inferior"))
+TURNS = set(pieces("no ni sin o u hasta menos mas maximo salvo excepto superior inferior"))
+UNITS = {"%", "€", "$", "‰"}  # one that is missing is not another one
 _COUNT = pieces("un dos tres cuatro cinco seis siete ocho nueve diez once doce")
 NUMBERS = {word: str(number) for number, word in enumerate(_COUNT, 1)} | {"una": "1", "uno": "1"}
 ENVELOPE = re.compile(r"\b(\d+|I{1,3}|IV|V|[A-D])\b")
@@ -67,6 +66,7 @@ class Mark:
     line: Line
     seen: bool = False
     data: dict[str, str] = field(default_factory=dict)
+    said: list[Line] = field(default_factory=list)  # the lines of the report about it
 
     @property
     def value(self) -> float:
@@ -87,15 +87,18 @@ class Graded:
     doubts: list[Doubt] = field(default_factory=list)
 
 
-def _numbers(value: str) -> tuple[set[str], set[str]]:
-    """The figures and the words of a value: "un (1) perfil" is 1, and "perfil"."""
+def _numbers(value: str) -> tuple[list[str], set[str]]:
+    """The figures, in order, and the words of a value: "un (1) perfil" is 1, and "perfil"."""
     text = re.sub(r"por\s*(ciento|cien|100)\b", "%", value.casefold())
+    # What is asked for is always the least: "at least 2" is 2. But "less than 2" is not.
+    text = re.sub(r"\b(al menos|(como )?m[ií]nimo)\b", " ", text)
+    text = re.sub(r"\b(euros?|eur)\b", "€", text)
     found = pieces(text)
-    figures = {piece for piece in found if piece[0].isdigit()}
+    figures = [piece for piece in found if piece[0].isdigit()]
     if not figures:  # with a figure at hand, "un" is only an article
-        figures = {NUMBERS[piece] for piece in found if piece in NUMBERS}
+        figures = [NUMBERS[piece] for piece in found if piece in NUMBERS]
     words = {p for p in found if not p[0].isdigit() and p not in FILLERS and p not in NUMBERS}
-    return figures, words
+    return list(dict.fromkeys(figures)), words
 
 
 def same_value(known: str, said: str) -> bool:
@@ -103,6 +106,9 @@ def same_value(known: str, said: str) -> bool:
     (figures, words), (others, more) = _numbers(known), _numbers(said)
     if figures != others or not (figures or words) or not (others or more):
         return False
+    if len(UNITS & (words | more)) > 1:
+        return False
+    words, more = words - UNITS, more - UNITS
     if (words ^ more) & TURNS:
         return False
     if not figures and not (words and more):
@@ -110,13 +116,21 @@ def same_value(known: str, said: str) -> bool:
     return words <= more or more <= words
 
 
+def how_far(known: str, said: str) -> float | None:
+    """0.5 is half as much again as the document says. None if there is not one figure in each."""
+    figures = [_numbers(value)[0] for value in (known, said)]
+    if any(len(one) != 1 for one in figures):
+        return None
+    ours, theirs = (float(one[0].replace(".", "").replace(",", ".")) for one in figures)
+    return round(theirs / ours - 1, 3) if ours else None
+
+
 def _cites(known: str, said: str) -> bool:
-    """Both only cite the general regulation: "article 85", and no limit of their own."""
+    """Both only cite the same article, and have no limit of their own."""
     ours, theirs = pieces(known), pieces(said)
     articles = {piece for piece in ours if piece[0].isdigit()}
     return (
-        ours[0].startswith("article")
-        and "%" not in ours
+        "%" not in ours
         and bool({"articulo", "articulos", "article", "articles"} & set(theirs))
         and articles <= set(theirs)
         and not {"%", "puntos", "unidades", "points"} & set(theirs)
@@ -146,8 +160,8 @@ def _calculate(node: ast.AST, names: dict[str, float]) -> float:
     match node:
         case ast.Expression():
             return _calculate(node.body, names)
-        case ast.Constant(value=int() | float()):
-            return float(node.value)
+        case ast.Constant(value=int() | float() as number):
+            return float(number)
         case ast.Name():
             return names[node.id]
         case ast.BinOp():
@@ -167,16 +181,18 @@ def points_of(formula: str, points: float) -> list[float] | None:
     try:
         tree = ast.parse(formula.strip(), mode="eval")
         return [_calculate(tree, names | {"bid": bid}) for bid in bids]
-    except (SyntaxError, KeyError, ZeroDivisionError, RecursionError, ValueError):
+    except (SyntaxError, KeyError, ArithmeticError, RecursionError, MemoryError, ValueError):
         return None
 
 
 def _same_formula(known: Line, line: Line) -> str | None:
+    if "formula" not in line["data"]:
+        return None if set(line["data"]) - set(known["data"]) else MISSING
     figures = [_numbers(str(one["data"].get("points", "")))[0] for one in (known, line)]
     if any(len(one) != 1 for one in figures):
         return None
     results = [
-        points_of(str(one["data"]["formula"]), float(found.pop().replace(",", ".")))
+        points_of(str(one["data"]["formula"]), float(found[0].replace(",", ".")))
         for one, found in zip((known, line), figures, strict=True)
     ]
     if results[0] is None or results[1] is None:
@@ -197,23 +213,29 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
         if ours and ours == theirs:
             return RIGHT
         return WRONG if ours.isdigit() and theirs.isdigit() else None
-    if name in data:
-        if part == "price" and name == "formula":
-            return _same_formula(known, line)
-        if part == "price" and name == "abnormal" and _cites(value, str(data[name])):
+    if part == "price" and name == "formula":
+        return _same_formula(known, line)
+    if known["kind"] == "contradiction":  # its two values have no order, and any name is good
+        if any(same_value(value, str(said)) for said in data.values()):
             return RIGHT
+        others = [str(other) for key, other in known["data"].items() if key != name]
+        unclear = [v for v in data.values() if not any(same_value(o, str(v)) for o in others)]
+        return None if unclear else MISSING
+    # "85 %" is not "article 85", so an article is only compared with another one.
+    article = part == "price" and pieces(value)[0].startswith("article")
+    if name in data:
+        if article:
+            return RIGHT if _cites(value, str(data[name])) else None
         return RIGHT if same_value(value, str(data[name])) else None
     # The name of a datum is free: "number" and "contracts" can be the same.
     free = {other: str(said) for other, said in data.items() if other not in known["data"]}
-    if part == "price" and name == "abnormal" and _cites(value, " ".join(free.values())):
+    if article and _cites(value, " ".join(free.values())):
         return RIGHT
     if not free:
         # "ISO 9001, or equivalent" already says the standard.
         named = _numbers(value)[0] and set(pieces(value)) <= set(pieces(line["what"]))
         return RIGHT if named else MISSING
     unnamed = [other for other in known["data"] if other not in data]
-    if known["kind"] == "contradiction":  # its two values have no order
-        return RIGHT if any(same_value(value, said) for said in free.values()) else None
     clear = len(unnamed) == 1 or any(len(figure) >= AMOUNT for figure in _numbers(value)[0])
     return RIGHT if clear and any(same_value(value, said) for said in free.values()) else None
 
@@ -302,26 +324,28 @@ def grade(
         if how_much:
             best.setdefault(-i, -j)
     for i, line in enumerate(report):
-        j = best.get(i)
-        known = None if j is None else key[j]
-        if known is not None and _is_same(line, known, [k for n, k in enumerate(key) if n != j]):
+        mine = best.get(i)
+        known = None if mine is None else key[mine]
+        rivals = [other for number, other in enumerate(key) if number != mine]
+        if known is not None and _is_same(line, known, rivals):
             answer: str | None = SAME
         else:
             doubt = Doubt(tender, part, "line", line, known)
             answer = settle(doubt)
             if answer is None:
                 result.doubts.append(doubt)
-        if answer == SAME and j is not None:
-            owners.setdefault(j, []).append(line)
+        if answer == SAME and mine is not None:
+            owners.setdefault(mine, []).append(line)
         elif answer == FALSE:
             result.false += 1
     for j, lines in owners.items():
         states = [_data_of(tender, part, key[j], line, settle, pages, result) for line in lines]
         mark = result.marks[j]
         mark.seen = True
+        mark.said = lines
         for name in key[j]["data"]:
-            said = [state.get(name, MISSING) for state in states]
-            mark.data[name] = RIGHT if RIGHT in said else WRONG if WRONG in said else MISSING
+            said = {state[name] for state in states}
+            mark.data[name] = next(s for s in (RIGHT, IN_DOUBT, WRONG, MISSING) if s in said)
         # The same requirement said twice counts once, and one mistake is enough to make it false.
         if any(WRONG in state.values() for state in states):
             result.false += 1
@@ -340,7 +364,7 @@ def _data_of(
     result: Graded,
 ) -> dict[str, str]:
     states = {}
-    for name in [*known["data"], *(set(line["data"]) - set(known["data"]))]:
+    for name in {**known["data"], **line["data"]}:
         if name in known["data"]:
             state = _datum(known, line, name, part)
         elif part in {"price", "documents"} or _supported(line, name, pages):
@@ -352,6 +376,5 @@ def _data_of(
             state = settle(doubt)
             if state is None:
                 result.doubts.append(doubt)
-                continue
-        states[name] = state
+        states[name] = state or IN_DOUBT
     return states

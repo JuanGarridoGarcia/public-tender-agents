@@ -8,6 +8,8 @@ RUNS has a folder for each system, and in it a file for each tender and repetiti
 
 import argparse
 import json
+import math
+import sys
 from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass, field
@@ -26,8 +28,10 @@ from evaluation.grade import (
     WRONG,
     Doubt,
     Graded,
+    Mark,
     Settle,
     grade,
+    how_far,
     on_its_page,
 )
 from evaluation.keys import KEYS, KINDS, Pages, pages_of, read_key
@@ -45,6 +49,8 @@ class Run:
     repetition: str
     got: dict[str, tuple[float, float]] = field(default_factory=dict)
     seen: tuple[bool, ...] = ()
+    doubts: int = 0
+    mistakes: list[dict[str, Any]] = field(default_factory=list)
     cost: float = 0.0
     seconds: float = 0.0
 
@@ -79,6 +85,13 @@ def mark_run(
         part: grade(tender, part, key[part], report.get(part, []), settle, pages) for part in KINDS
     }
     result = Run(tender, repetition, cost=run["cost"], seconds=run["seconds"])
+    result.doubts = sum(len(one.doubts) for one in lists.values())
+    result.mistakes = [
+        _mistake(tender, repetition, part, mark)
+        for part, graded in lists.items()
+        for mark in graded.marks
+        if mark.value < 1
+    ]
     needs = lists["requirements"]
     result.seen = tuple(mark.seen for mark in needs.marks)
     leaves_out = [mark for mark in needs.marks if mark.line["kind"] != "guarantee"]
@@ -102,6 +115,27 @@ def mark_run(
         "abstention": (len(absent & said), len(absent | said)),  # saying that all is absent fails
     }
     return result
+
+
+def _mistake(tender: str, repetition: str, part: str, mark: Mark) -> dict[str, Any]:
+    """A row of the annex of mistakes (section 4 of the guide)."""
+    return {
+        "tender": tender,
+        "repetition": repetition,
+        "list": part,
+        "what": mark.line["what"],
+        "mark": round(mark.value, 3),
+        "the document says": mark.line["data"],
+        "the report says": [line["data"] for line in mark.said],
+        "not right": {name: state for name, state in mark.data.items() if state != RIGHT},
+        "how far": {
+            name: how_far(str(mark.line["data"][name]), str(line["data"][name]))
+            for line in mark.said
+            for name, state in mark.data.items()
+            if state == WRONG and name in line["data"]
+        },
+        "where": [[place["document"], place["page"]] for place in mark.line["where"]],
+    }
 
 
 def _of(values: Any) -> tuple[float, float]:
@@ -152,12 +186,19 @@ def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
     """The rule to accept a version (section 9 of the protocol). All of it has to be true."""
     if {(r.tender, r.repetition) for r in new} != {(r.tender, r.repetition) for r in old}:
         raise ValueError("the two systems have to read the same tenders, the same times")
+    if left := sum(run.doubts for run in [*new, *old]):
+        raise ValueError(f"nobody has won yet: {left} doubts have to be settled first")
     return {
         "recall": interval(new, "recall", old)[0] > 0,
         "precision": share(new, "precision") >= LEAST_PRECISION,
         "citations": share(new, "citations") >= LEAST_CITATIONS,
         "cost": sum(run.cost for run in new) / len(new) <= MOST_COST,
     }
+
+
+def _answers(question: dict[str, Any]) -> list[str]:
+    """A line cannot be the same as one of the key if there is none like it."""
+    return sorted(ANSWERS[question["question"]] - (set() if question["key"] else {SAME}))
 
 
 def as_question(doubt: Doubt) -> dict[str, Any]:
@@ -169,7 +210,7 @@ def as_question(doubt: Doubt) -> dict[str, Any]:
         "datum": doubt.datum,
         "said": {name: doubt.line[name] for name in ("kind", "what", "data", "where")},
         "key": doubt.known and {name: doubt.known[name] for name in ("what", "data", "where")},
-        "answers": sorted(ANSWERS[doubt.question]),
+        "answers": _answers({"question": doubt.question, "key": doubt.known}),
         "answer": None,
         "why": "",
     }
@@ -178,8 +219,8 @@ def as_question(doubt: Doubt) -> dict[str, Any]:
 def read_verdicts(path: Path) -> dict[str, dict[str, Any]]:
     verdicts: dict[str, dict[str, Any]] = json.loads(path.read_text()) if path.exists() else {}
     for name, verdict in verdicts.items():
-        if verdict["answer"] not in ANSWERS[verdict["question"]] or not verdict["why"].strip():
-            raise ValueError(f"{name}: it needs a reason, and one of these: {verdict['answers']}")
+        if verdict["answer"] not in _answers(verdict) or not verdict["why"].strip():
+            raise ValueError(f"{name}: it needs a reason, and one of these: {_answers(verdict)}")
     return verdicts
 
 
@@ -235,26 +276,22 @@ def measure(
         for way, answer in ways.items():
             marked[way].append(mark_run(tender, repetition, run, key, pages, answer))
     runs = marked["now"]
-    figures = {
-        name: {
-            "value": share(runs, name),
-            "interval": interval(runs, name),
-            "if the doubts go against": share(marked["worst"], name),
-            "if the doubts go in favour": share(marked["best"], name),
-        }
-        for name in NAMES
-    }
-    by_tender = defaultdict(list)
-    for run in runs:
-        by_tender[run.tender].append(run)
-    figures["recall"]["mean of the tenders"] = float(
-        np.mean([share(each, "recall") for each in by_tender.values()])
-    )
+    figures: dict[str, Any] = {}
+    for name in NAMES:
+        worst, best = share(marked["worst"], name), share(marked["best"], name)
+        if math.isnan(worst) or math.isnan(best):
+            figures[name] = None  # there was nothing to measure
+        elif best - worst > 1e-9:  # it is not a mark until its doubts are settled
+            figures[name] = {"from": worst, "to": best}
+        else:
+            figures[name] = {"mark": share(runs, name), "interval": interval(runs, name)}
+    got, total = _by_tender(runs, "recall")
     summary = {
         "runs": len(runs),
-        "tenders": len(by_tender),
+        "tenders": len(got),
         "doubts": len(doubts),
         "marks": figures,
+        "mean recall of the tenders": float(np.mean(got[total > 0] / total[total > 0])),
         "stability": stability(runs),
         "cost per tender": sum(run.cost for run in runs) / len(runs),
         "seconds per tender": sum(run.seconds for run in runs) / len(runs),
@@ -262,30 +299,50 @@ def measure(
     return summary, doubts, runs
 
 
-def main() -> None:
+def _as_text(mark: dict[str, Any] | None) -> str:
+    if mark is None:
+        return "nothing to measure"
+    if "from" in mark:
+        return f"from {mark['from']:.1%} to {mark['to']:.1%}, until its doubts are settled"
+    low, high = mark["interval"]
+    return f"{mark['mark']:.1%}, and 95 % of the times from {low:.1%} to {high:.1%}"
+
+
+def main(arguments: list[str]) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("runs", type=Path)
     parser.add_argument("documents", type=Path)
     parser.add_argument("--keys", type=Path, default=KEYS)
     parser.add_argument("--verdicts", type=Path, default=VERDICTS)
-    args = parser.parse_args()
+    parser.add_argument("--winner", nargs=2, metavar=("NEW", "OLD"), help="apply the rule")
+    args = parser.parse_args(arguments)
     verdicts = read_verdicts(args.verdicts)
     left: dict[str, Any] = {}
+    marked: dict[str, list[Run]] = {}
     for folder in sorted(path for path in args.runs.iterdir() if path.is_dir()):
-        summary, doubts, _ = measure(folder, args.documents, args.keys, verdicts)
+        summary, doubts, marked[folder.name] = measure(folder, args.documents, args.keys, verdicts)
         left |= doubts
         (args.runs / f"{folder.name}.score.json").write_text(json.dumps(summary, indent=1) + "\n")
+        mistakes = [row for run in marked[folder.name] for row in run.mistakes]
+        text = json.dumps(mistakes, indent=1, ensure_ascii=False)
+        (args.runs / f"{folder.name}.mistakes.json").write_text(text + "\n")
         print(f"{folder.name}: {summary['runs']} runs, {summary['doubts']} doubts to settle")
         for name, mark in summary["marks"].items():
-            low, high = mark["interval"]
-            worst, best = mark["if the doubts go against"], mark["if the doubts go in favour"]
-            print(f"  {name:26} {mark['value']:6.1%}  [{low:.1%}, {high:.1%}]", end="")
-            print(f"  with the doubts, {worst:.1%} to {best:.1%}" if best - worst > 1e-9 else "")
+            print(f"  {name:26} {_as_text(mark)}")
         print(f"  cost {summary['cost per tender']:.4f} $, {summary['seconds per tender']:.0f} s")
     questions = dict(sorted(left.items(), key=lambda one: (one[1]["tender"], one[1]["list"])))
     text = json.dumps(questions, indent=1, ensure_ascii=False)
     (args.runs / "doubts.json").write_text(text + "\n")
+    if args.winner:
+        new, old = args.winner
+        rule = is_better(marked[new], marked[old])
+        low, high = interval(marked[new], "recall", marked[old])
+        print(f"{new} against {old}: recall from {low:+.1%} to {high:+.1%}")
+        for name, good in rule.items():
+            print(f"  {name:10} {'yes' if good else 'no'}")
+        print(f"{new if all(rule.values()) else old} stays")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main(sys.argv[1:]))
