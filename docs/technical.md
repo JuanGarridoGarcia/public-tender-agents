@@ -229,6 +229,24 @@ What the model is for, how much it misses in each kind of tender and where it sh
 - **A page.** `read_document` gives its number, its text and its three marks, `unread`, `recognised` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text.
 - **What is not seen.** The stamps of electronic signatures are not part of the text. A table drawn with lines and letters as shapes, on a page that has more text than table, has no mark.
 
-## 10. Private data
+## 10. The answer keys
+
+| File | What it does |
+|---|---|
+| `evaluation/keys/` | One key for each development tender, written with the [labelling guide](labelling_guide.md) |
+| `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
+| `src/tender_agents/quotes.py` | Says if a page has a sentence |
+| `evaluation/compare.py` | Pairs the lines of two lists of the same tender, and says which ones agree, differ or are only in one |
+| `evaluation/readers.py` | Two paid readers look for what is missing in a key (D-010, D-053). **It spends money** |
+| `evaluation/readers/` | The model, the price and the brakes of each reader, and what they are asked |
+
+`python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`.
+
+- **Nothing is paid twice.** Each answer is saved before it is used. When the program runs again, it goes on where it stopped. Changing the guide, the key, the questions or the settings of a reader changes what is asked, and that is paid again.
+- **The limit is for all the runs.** It counts everything that was spent with the same `--work` folder. Each tender has its own limit too.
+- **It stops at the first useless answer:** cut, without a list, or with nothing that can be used.
+- **It changes no key.** The doubts are written in `WORK/<tender>.json`, and a person settles them with the document.
+
+## 11. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).
