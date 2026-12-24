@@ -6,6 +6,8 @@ documents, which are not published (D-008).
 
 import ctypes
 import random
+import re
+import struct
 from collections.abc import Callable, Iterator
 from pathlib import Path
 
@@ -87,7 +89,7 @@ def _every_page(
     yield document
 
 
-def _by_hand(content: str) -> bytes:
+def _by_hand(content: str, font: str = "/Subtype /Type1 /BaseFont /Helvetica", *more: str) -> bytes:
     """The smallest PDF: one page, and a font that says nothing about its letters."""
     parts = [
         "<< /Type /Catalog /Pages 2 0 R >>",
@@ -95,7 +97,8 @@ def _by_hand(content: str) -> bytes:
         "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R"
         " /Resources << /Font << /F1 5 0 R >> >> >>",
         f"<< /Length {len(content)} >>\nstream\n{content}\nendstream",
-        "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+        f"<< /Type /Font {font} >>",
+        *more,
     ]
     body, places = "%PDF-1.4\n", []
     for number, part in enumerate(parts, 1):
@@ -103,7 +106,71 @@ def _by_hand(content: str) -> bytes:
         body += f"{number} 0 obj\n{part}\nendobj\n"
     table = f"xref\n0 {len(parts) + 1}\n0000000000 65535 f \n" + "".join(places)
     end = f"trailer << /Size {len(parts) + 1} /Root 1 0 R >>\nstartxref\n{len(body)}\n%%EOF"
-    return (body + table + end).encode()
+    return (body + table + end).encode("latin-1")
+
+
+def _numbered_letters() -> bytes:
+    """The smallest font that gives a drawing, which is empty, to each number and no alphabet."""
+    tables = {
+        "cmap": struct.pack(">4HI3H256B", 0, 1, 1, 0, 12, 0, 262, 0, *[1] * 256),
+        "glyf": bytes(4),
+        "head": struct.pack(">4I2H2Q9h", 1 << 16, 1 << 16, 0, 0x5F0F3CF5, 0, 1000, 0, 0,
+                            0, 0, 600, 800, 0, 8, 2, 0, 0),
+        "hhea": struct.pack(">I3hH11hH", 1 << 16, 800, -200, 0, 600, *[0] * 11, 1),
+        "hmtx": struct.pack(">H2h", 600, 0, 0),
+        "loca": bytes(6),
+        "maxp": struct.pack(">I14H", 1 << 16, 2, *[0] * 13),
+    }  # fmt: skip
+    first, body = 12 + 16 * len(tables), b""
+    index = struct.pack(">I4H", 1 << 16, len(tables), 0, 0, 0)
+    for name, table in tables.items():
+        index += name.encode() + struct.pack(">3I", 0, first + len(body), len(table))
+        body += table.ljust(-(-len(table) // 4) * 4, b"\0")
+    return index + body
+
+
+def typed(
+    text: str,
+    *,
+    name: str = "Typed",
+    taken_for_others: bool = True,
+    says_its_alphabet: bool = False,
+    windows: bool = False,
+    stamp: str = "",
+) -> pdfium.PdfDocument:
+    """A page whose file gives the number of each letter and does not say its alphabet.
+
+    PDFium takes the letters for others only if the drawings of the font are in the file. If the
+    file mentions the alphabet of Windows too, PDFium takes some letters for other ones. A stamp has
+    another font, which is right.
+    """
+    flags = 32 if says_its_alphabet else 4
+    encoding = "/Encoding /WinAnsiEncoding" * (windows or says_its_alphabet)
+    lines = [line.encode("cp1252").decode("latin-1") for line in text.splitlines()]
+    shown = " ".join(f"({re.sub(r'([()\\])', r'\\\1', line)}) '" for line in lines)
+    drawings = _numbered_letters().decode("latin-1")
+    document = pdfium.PdfDocument(
+        _by_hand(
+            f"BT /F1 9 Tf 12 TL 20 800 Td {shown} ET",
+            f"/Subtype /TrueType /BaseFont /{name} {encoding} /FirstChar 0 /LastChar 255"
+            f" /Widths [{'600 ' * 256}] /FontDescriptor 6 0 R",
+            f"<< /Type /FontDescriptor /FontName /{name} /Flags {flags} /FontBBox [0 0 600 800]"
+            " /ItalicAngle 0 /Ascent 800 /Descent -200 /CapHeight 700 /StemV 80"
+            f"{' /FontFile2 7 0 R' * taken_for_others} >>",
+            f"<< /Length {len(drawings)} >>\nstream\n{drawings}\nendstream",
+        )
+    )
+    if stamp:
+        _write(document, page := document[0], stamp, 1)
+        page.gen_content()
+    return document
+
+
+def _another_alphabet() -> bytes:
+    """The file says that its letters are the ones of old Macs, and they are not."""
+    text = "Contratación pública: número máximo".encode("cp1252").decode("latin-1")
+    font = "/Subtype /Type1 /BaseFont /Helvetica /Encoding /MacRomanEncoding"
+    return _by_hand(f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET", font)
 
 
 def _upside_down(
@@ -214,6 +281,7 @@ KINDS: dict[str, Callable[[], bytes | Iterator[pdfium.PdfDocument]]] = {
     "drawn letters": lambda: _every_page(lambda _, page, source: _shapes(page, source)),
     "codes": _codes,
     "photo with codes": _photo_with_codes,
+    "another alphabet": _another_alphabet,
     "two lines": _two_lines,
     "one photo": _mixed,
     "pasted table": _with_table,
