@@ -1,0 +1,336 @@
+{
+ "tender": "20982940",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in one of the last three years",
+   "data": {
+    "amount": "17.500,00 euros"
+   },
+   "note": "New companies can prove it in another way",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "en alguno de los últimos tres años hubiesen tenido volumen anual de negocios, como mínimo igual o superior a 17.500,00 euros"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services or work in the last three years",
+   "data": {
+    "years": "últimos tres ejercicios"
+   },
+   "note": "No amount is asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "acreditar la ejecución de servicios o trabajos realizados de igual o similar naturaleza durante los últimos tres ejercicios"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "MEDIA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "en el Esquema Nacional de Seguridad como categoría MEDIA"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "certificación de conformidad con el ENS de categoría MEDIA, como mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Garantía a constituir por el adjudicatario por un importe equivalente al 5% sobre el precio de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Late start: 100 € a day, and 150 € after 15 working days",
+   "data": {
+    "amount": "150 euros/día"
+   },
+   "note": "The budget is 35,000 €, so it is up to 4.29 € a day for each 1,000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Entre 10 y 15 días hábiles de demora: 100 euros/día - Más de 15 días hábiles de demora: 150 euros/día"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "facultará a TITSA para imponer una penalización de hasta un máximo del 10% del precio del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "75",
+    "formula": "points * lowest / bid",
+    "abnormal": "it depends on the total mark. One bidder: 20, 25 or 30 points below the budget, with 95, 90 or less. Two or more: 10, 15, 20 or 25 points below the average, with 90, 80, 70 or less"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "P= 75 x Ome / Of"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "igual o superior a 95 puntos: Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 20 puntos porcentuales respecto al presupuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "igual o superior a 90 puntos: Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 25 puntos porcentuales respecto al presupuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "inferior a 30 puntos porcentuales respecto al presupuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "inferior a 10 puntos porcentuales respecto a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "igual o superior a 80 puntos: Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 15 puntos porcentuales respecto a la media"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "igual o superior a 70 puntos: Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 20 puntos porcentuales respecto a la media"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Technical report, 15 pages at most",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La extensión máxima de la propuesta técnica será de 15 folios"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A – Documentación técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and responsible declaration, annex I",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Oferta y declaración responsable, que deberá estar suscrita por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the platform",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se deberán definir todas y cada una de las especificaciones técnicas y funcionalidades de la plataforma electrónica ofertada"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the improvements",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that offer improvements",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "identificar expresamente las mejoras ofertadas y aportar documentación técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the other company, annex III.A",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "declaración responsable, de acuerdo al modelo de ANEXO III.A"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Deberá aportarse la documentación enumerada en la cláusula 4.4"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about subcontracting, annex III.B",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "declaración responsable, de acuerdo al modelo de ANEXO III.B"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Deberá aportarse la documentación enumerada en la cláusula 4.4"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El compromiso escrito de constituirse como tal en el caso de resultar seleccionada"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Cada uno de los miembros de la UTE deberá acreditar su personalidad y capacidad"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Submission to the Spanish courts",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B – Criterios objetivos o evaluables mediante fórmulas"
+    }
+   ]
+  }
+ ]
+}

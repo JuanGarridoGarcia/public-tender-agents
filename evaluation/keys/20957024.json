@@ -1,0 +1,488 @@
+{
+ "tender": "20957024",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the kind of work of the contract, in the best of the last three years",
+   "data": {
+    "amount": "200.000,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "en el año de mayor volumen de los tres últimos ejercicios económicos concluidos deberá alcanzar, como mínimo, la cifra de 200.000,00€"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "150.000,00€"
+   },
+   "note": "Companies younger than five years prove it in another way",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "en el año de mayor ejecución de los últimos tres ejercicios económicos, en haber ejecutado satisfactoriamente contratos por al menos el importe de 150.000,00€"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of the manufacturer, Tenable, on the last day to bid",
+   "data": {
+    "level": "Platinum Partner"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las empresas licitantes deberán acreditar estar en posesión del certificado Platinum Partner del fabricante Tenable"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Las empresas licitantes deberán acreditar estar en posesión del certificado Platinum Partner del fabricante Tenable"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Certificado Platinum Partner del fabricante Tenable"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not sending the invoice in electronic form",
+   "data": {
+    "amount": "75%"
+   },
+   "note": "15 % of the invoice the first time, 30 % the second, 50 % the third and 75 % from then on. Any of them is right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Los subsiguientes incumplimientos conllevarán una reducción del importe de la factura en un porcentaje igual al 75%"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El primer incumplimiento conllevará una reducción del importe de la factura en un porcentaje igual al 15%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking an essential duty, or a commitment, a social duty or a labour one",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Incumplimiento de obligaciones contractuales esenciales: entre un 1% y 10% del precio o presupuesto máximo limitativo del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "entre el 0,5% y el 10% del precio o presupuesto máximo limitativo del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the declarations of solvency go with the bid",
+   "data": {
+    "first": "Relación de documentos que deben obrar en este sobre",
+    "second": "optativos"
+   },
+   "note": "The same happens with annexes II.2, II.5 and II.11",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Relación de documentos que deben obrar en este sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Declaración responsable en materia de solvencia económica y financiera, según el modelo que figura en el ANEXO II.10"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "no marcados ☐ que se incluyen, son optativos por las particularidades y necesidades concretas"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "☐ ANEXO II.10. DECLARACIÓN RESPONSABLE EN MATERIA DE SOLVENCIA ECONÓMICA Y FINANCIERA"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "100",
+    "formula": "lowest / bid * 100",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three or more, more than 10 below the average, leaving out the highest bids for the average; with three, also any cut of more than 25 points"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "1.1 Precio: cuya ponderación será de 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Al resto de ofertas se le asignará la puntuación proporcional que le corresponda en función de la oferta más ventajosa"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "inferior al presupuesto base de licitación en más de veinticinco (25) unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "la que sea inferior en más de veinte (20) unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "las que sean inferiores en más de diez (10) unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En cualquier caso, se considerará desproporcionada la baja superior a veinticinco (25) unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Application to take part, annex II.0",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.0. SOLICITUD DE PARTICIPACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration (DEUC), annex II.1",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.1. DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Documento Europeo Único de Contratación (DEUC) del operador económico debidamente cumplimentado"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Companies of the same group, annex II.6",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.6. DECLARACIÓN RESPONSABLE SOBRE PERTENENCIA O NO A GRUPO EMPRESARIAL"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about capacity and other legal matters, annex II.9",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.9. DECLARACIÓN RESPONSABLE SOBRE CAPACIDAD Y OTROS ASPECTOS LEGALES"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about data protection, annex II.12",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.12. DECLARACIÓN RESPONSABLE DEL CUMPLIMIENTO EN MATERIA PROTECCIÓN DE DATOS"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about compliance, annex II.14",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.14. DECLARACIÓN RESPONSABLE EN MATERIA DE COMPLIANCE"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of no conflict of interest, annex II.15",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.15. DECLARACIÓN DE AUSENCIA DE CONFLICTO DE INTERÉS"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with disabilities and equality, annex II.16",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "ANEXO II.16. DECLARACIÓN DEL CUMPLIMIENTO DE LA OBLIGACIÓN DE CONTAR CON UN DOS POR CIENTO"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about information security and confidentiality, annex II.17",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "DECLARACIÓN RESPONSABLE EN MATERIA DE SEGURIDAD DE LA INFORMACIÓN Y CONFIDENCIALIDAD"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Platinum Partner certificate of Tenable",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "OTROS. Certificado Platinum Partner del fabricante Tenable"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Certificado Platinum Partner del fabricante Tenable"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declarations of solvency, annexes II.10 and II.11",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The table of page 65 leaves them as optional. See the risks",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Declaración responsable en materia de solvencia económica y financiera, según el modelo que figura en el ANEXO II.10"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Declaración responsable en materia de solvencia técnica o profesional, según el modelo que figura en el ANEXO II.11"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form a joint bid, annex II.4",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Compromiso de constituirse formalmente en UTE que figura en el ANEXO II.4"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What is confidential in the bid, annex II.3",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that want to keep something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Designación como confidencial de informaciones facilitadas por el operador económico"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "EN EL SOBRE 1:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex III.1",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ANEXO III.1. PROPOSICIÓN ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Oferta económica con arreglo al modelo que figura en el ANEXO III.1"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "EN EL SOBRE 2:"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "OTROS OFERTA TÉCNICA"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Oferta técnica conforme al PPT"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "EN EL SOBRE 2:"
+    }
+   ]
+  }
+ ]
+}

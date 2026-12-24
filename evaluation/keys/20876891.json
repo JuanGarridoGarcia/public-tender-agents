@@ -1,0 +1,394 @@
+{
+ "tender": "20876891",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "amount": "32.400 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Acreditar un volumen de negocios correspondiente al mejor de los tres últimos ejercicios disponibles por un importe mínimo de 32.400 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the last three years",
+   "data": {
+    "contracts": "tres"
+   },
+   "note": "Companies younger than five years prove it with the degrees of the people in charge (page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Haber realizado tres suministros en los últimos tres años, de igual o similar naturaleza en importe y duración"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001, or the answers to the questionnaire of annex IV",
+   "data": {
+    "standard": "ISO 9001",
+    "alternative": "cuestionario IV"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "ISO 9001 en vigor y cuyo alcance comprenda actividades relacionadas con el objeto del contrato o contestar al cuestionario IV"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001, or the answers to the questionnaire of annex V",
+   "data": {
+    "standard": "ISO 27001",
+    "alternative": "cuestionario V"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Certificado ISO 27001 en vigor y cuyo alcance comprenda actividades relacionados con el objeto del contrato o contestar al cuestionario V"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract whenever it wants, without paying for it",
+   "data": {
+    "notice": "60 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "INFORMA podrá cancelar el Contrato, sin necesidad de justa causa y a su conveniencia, mediante preaviso escrito dirigido al adjudicatario con una antelación mínima de 60 días naturales"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "INFORMA no quedará obligada a satisfacer al PROVEEDOR ninguna indemnización por dicho desistimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract if the company changes hands or merges",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "INFORMA podrá optar por la continuidad o la resolución anticipada y con justa causa"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bidder: more than 25 points below the budget. Two: more than 20 below the other bid. Three or more: more than 10 below the average, leaving out the highest bids for the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Precio (hasta 100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "P=PM x OMB/O"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración responsable según modelo del Anexo I que deberá estar firmada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company and commitment to form the joint bid, annex Ac",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "cada uno de los empresarios que la componen deberán aportar una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la participación de cada uno de ellos, el compromiso de constituirse formalmente en unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the other companies whose solvency is used, annex Ad",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Using the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información solicitada en el Anexo AD"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Submission to the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of having paid taxes and Social Security",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificaciones acreditativas de estar al corriente en el cumplimiento de las Obligaciones Tributarias y de la Seguridad Social"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the compliance system",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the company has one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación de haber adaptado un Sistema de Gestión de Cumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of accepting the code of ethics, annex Ai",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "declaración de conocer y aceptar el Código Ético del Grupo Cesce"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with a disability and the equality plan, annex Aj, with the registration of the plan",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable relativa al compromiso de tener contratados trabajadores con discapacidad y plan de igualdad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Yearly accounts filed at the register",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Las cuentas anuales presentadas en el Registro Mercantil"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the similar supplies",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los suministros efectuados se acreditarán mediante certificados expedidos o visados por el órgano competente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 9001, or annex IV filled in",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "o contestar al cuestionario IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 27001, or annex V filled in",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "o contestar al cuestionario V"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical offer",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Oferta técnica, que contenga todo lo indicado en el apartado 4 del PPT"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La oferta técnica deberá contener como mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of having enough resources, annex Ab",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "con la firma del representante legal que se dispone de una organización de elementos materiales y personales suficientes"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about data protection, annex III",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Anexo III del PCAP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Where the servers are and who is subcontracted, annex A of the technical document",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Anexo A del PPT"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Anexo para la declaración de ubicación de servidores y subcontratistas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex II",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se presentará la oferta económica tal y como se indica en el Anexo II"
+    }
+   ]
+  }
+ ]
+}

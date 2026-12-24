@@ -1,0 +1,229 @@
+{
+ "tender": "21008355",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector, or the application filed before the deadline",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Todos los licitadores deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "A document that shows that the manufacturer knows that these licences are for RTVE",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "aportar un documento que refleje el expreso conocimiento del fabricante respecto a que las licencias ofertadas se van a suministrar a RTVE"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "dicha información se requerirá antes de la formalización del contrato y será imprescindible para poder formalizarlo"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Late delivery: up to 1 % a week of what is late, which is 1.43 € a day for each 1,000 €",
+   "data": {
+    "amount": "1 % semanal"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "una penalización de hasta un 1 % semanal, calculada día a día, sobre el importe de los suministros cuya entrega se ha retrasado"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "en la cláusula 21ª de este pliego, será objeto de una penalización de hasta el 10% del precio del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "points * lowest / bid",
+    "abnormal": "a total mark more than 25 points above the average of the other bids"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Criterios de valoración automáticos - Precio 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Puntos oferta X= PM (Oferta más baja/Oferta X)"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "cuya valoración total supere en más de 25 puntos la puntuación media del resto de las ofertas valoradas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "en un ÚNICO SOBRE con la documentación administrativa (Anexo II), proposición técnica y proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO II. OFERTA ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "cada empresa presentará individualmente esta información"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report of the solution",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "incluirán una memoria técnica cuyo texto describa claramente la solución propuesta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Official technical information of the manufacturer",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "se deberá adjuntar la información técnica oficial publicada por los fabricantes"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is supplied, without prices",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "incluirán una detallada relación de la composición del suministro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document of the manufacturer",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "If it is missing, it can still be asked for before signing",
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "aportar un documento que refleje el expreso conocimiento del fabricante"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El contratista deberá indicar en su oferta qué parte de la prestación tiene previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "proposición económica según el Anexo I"
+    }
+   ]
+  }
+ ]
+}

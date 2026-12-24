@@ -6,8 +6,8 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-from evaluation.measure_cost import Documents, in_one_call, with_a_tool
 
+from evaluation.measure_cost import Documents, in_one_call, with_a_tool
 from tender_agents.budget import Budget
 from tender_agents.model import Answer, Model
 from tender_agents.pdf import read_pages

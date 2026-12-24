@@ -1,0 +1,394 @@
+{
+ "tender": "20958240",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, in the best of the last three years",
+   "data": {
+    "amount": "1.537.466,32 euros"
+   },
+   "note": "The classification L-3, category 4, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "el licitador deberá acreditar un volumen anual de negocios en el ámbito al que se refiere el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se fija en 1,3 veces el valor estimado del contrato (1.537.466,32 euros)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "827.866,48 €"
+   },
+   "note": "The classification L-3, category 4, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "importe anual acumulado en el año de mayor ejecución sea igual o superior a la siguiente cantidad 827.866,48 €"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the budget",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Importe: 5%, IVA excluido, del importe del presupuesto base de licitación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Late work, or not reaching in time the share of answers",
+   "data": {
+    "amount": "1,50 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "imposición de las penalidades diarias en la proporción de 1,50 euros por cada 1.000"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "hasta que se realice la tarea o se alcance la tasa de cobertura señalada"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each breach of the environmental, social or labour rules, above all paying the salaries late",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Para cada uno de estos incumplimientos la penalidad será de un10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Less than 65 % of finished companies in the innovation survey",
+   "data": {
+    "limit": "65%"
+   },
+   "note": "Between 65 % and 75 % each unit is paid 1 % less for each point that is missing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "si no se alcanzase una tasa del 65% en la Encuesta sobre Innovación en las Empresas, el órgano de contratación podrá proceder a la rescisión del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Alcanzar una tasa de cobertura mínima del 65%"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "si no se alcanzase una tasa del 65% en la Encuesta sobre Innovación en las Empresas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not following the orders about repeated mistakes more than three times",
+   "data": {
+    "limit": "más de tres ocasiones"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El incumplimiento, en más de tres ocasiones, de las órdenes del responsable del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Fewer than half of the workers of the contract are women",
+   "data": {
+    "limit": "50%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "que sean mujeres al menos el 50% de los trabajadores que la empresa adjudicataria asigne a la ejecución de este contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El cumplimiento de las condiciones especiales de ejecución de acuerdo al artículo 202"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "A secure web page to pass files, two weeks after the first meeting",
+   "data": {
+    "time": "2 semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "en el plazo máximo de 2 semanas desde la reunión inicial, una página web segura"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there are deadlines for parts of the work",
+   "data": {
+    "first": "No",
+    "second": "plazos, total y parciales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Programa de trabajo. No. 8.3.- Plazos parciales. No. 9.- Lugar de prestación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "así como a los plazos, total y parciales, señalados para su ejecución en la cláusula 8 del Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Al menos el 30% de la muestra de Unidades Finalizadas y Entregadas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price for each finished unit",
+   "data": {
+    "points": "55",
+    "formula": "points * (lowest - (bid - lowest)) / lowest",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three or more, more than 10 below the average, leaving out the highest bids for the average"
+   },
+   "note": "The formula is a picture. Saying that it cannot be read, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "El criterio objetivo del precio tiene una valoración máxima de 55 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "otorga la puntuación a los licitadores en proporción lineal a la oferta más baja de las presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Tres licitadores: las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also says whether part of the work is going to be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán indicar en el DEUC si tienen o no previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "cada una de ellas deberán presentar la declaración responsable debidamente cumplimentada y firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Additional declaration, annex 2",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "presentar firmado el Anexo 2 del presente PCAP relativo a la declaración responsable complementaria"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid, with the commitment to form it",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Project, of 250 pages at most, with the work plan, the training and the selection of the staff",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Se elaborará un único proyecto que comprenderá el conjunto de los criterios que dependen de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "no podrá exceder de 250 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE Nº 2, CRITERIOS DE ADJUDICACIÓN CUYA CUANTIFICACION DEPENDE DE UN JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex 3",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "La oferta económica se ajustará al modelo incluido como anexo 3 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE Nº 3, CRITERIOS DE ADJUDICACIÓN CUANTIFICABLES MEDIANTE LA APLICACIÓN DE FÓRMULAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Which parts of the offer are confidential, and why",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Los licitadores deberán especificar qué partes de sus ofertas son confidenciales"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "tender": "20897374",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector",
+   "data": {},
+   "note": "Unless Recommendation 6/2018, which allowed bids without it, is still in force",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "los licitadores deberán acreditar estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "se declarará que la empresa está inscrita en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Consultant",
+   "data": {
+    "people": "al menos 1 consultor/a",
+    "degree": "Graduado universitario y formación específica de recursos humanos y organización",
+    "years": "5 años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "al menos 1 consultor/a con al menos 5 años de experiencia como consultor/a"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Graduado universitario y formación específica de recursos humanos y organización"
+    },
+    {
+     "document": "administrative",
+     "page": 86,
+     "quote": "Consultor/a con la experiencia y formación descrita en el pliego de prescripciones técnicas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "deadline",
+   "what": "The keys of the licences, the day the contract starts",
+   "data": {
+    "time": "el primer día"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "el primer día de ejecución del contrato, pondrá a disposición de MC MUTUAL las claves de acceso"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points for answering incidents sooner",
+   "data": {
+    "first": "30",
+    "second": "20 puntos"
+   },
+   "note": "With 20, the criteria other than the price add up to 50 and not to 60",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Mejoras en los tiempos de respuesta de las incidencias 30"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "se asignará una puntuación entre 0 y 20 puntos en función de la reducción"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "en menos de 12 horas: 20 puntos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price for the first year",
+   "data": {
+    "points": "40",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation, and more than 90% of the points of the other criteria"
+   },
+   "note": "The formula is drawn, and its text comes out in pieces. Saying that it cannot be read, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Oferta económica: (40 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "O = Importe total de la oferta más económica presentada"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Oi = Importe total, impuestos excluidos, de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "de acuerdo con los parámetros del citado artículo 85, y que la puntuación acumulada obtenida en los restantes criterios de adjudicación sea superior al 90%"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declarations, in the form",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "formulada conforme al modelo contenido del FORMULARIO DE DECLARACIONES RESPONSABLES"
+    },
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "El presente documento deberá aportarse por todos los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declarations of the companies that lend their resources",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "deberá ser aportado, además, por cada una de las empresas a cuya capacidad recurra el licitador"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Form that says if the company bids alone or in a joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "In a joint bid it has the commitment to form it, signed by all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "formulada conforme al modelo contenido del “Formulario de concurrencia o no en UTE”"
+    },
+    {
+     "document": "administrative",
+     "page": 128,
+     "quote": "El presente documento deberá aportarse por todos los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Form of the technical bid",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Para su acreditación será preciso aportar el FORMULARIO DE OFERTA TÉCNICA OBJETIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Form of the price, and the amount in the platform",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "deberá adjuntarse documento cuyo contenido se ajustará estrictamente al modelo que figura en el FORMULARIO DE OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Form that says what is confidential, with a second version of the document without it",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "Aportación de la segunda versión del documento una vez excluida la información confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "cumplimentación del correspondiente FORMULARIO DE IDENTIFICACIÓN DE LA DOCUMENTACIÓN APORTADA DESIGNADA COMO CONFIDENCIAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the group that also bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Several companies of a group with different bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "en la que se identifiquen las Sociedades que, integradas en dicho grupo, participan en la licitación"
+    }
+   ]
+  }
+ ]
+}

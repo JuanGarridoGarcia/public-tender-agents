@@ -1,0 +1,336 @@
+{
+ "tender": "21026894",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover: in one of the last three years, 1.5 times the budget or more",
+   "data": {
+    "times": "1,5",
+    "years": "tres (3) últimos ejercicios"
+   },
+   "note": "The budget is 11,000 € without VAT, so it is 16,500 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "volumen anual de negocios de los tres (3) últimos ejercicios, de los cuales al menos uno deberá ser igual o superior a una vez y media (1,5) el presupuesto base de licitación"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, ISO 27001 or equivalent",
+   "data": {
+    "standard": "ISO 27001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "deberá contar con la certificación ISO 27001 o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "The platform makes automatic backups, shown with a signed declaration",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "la plataforma deberá contar con copias de seguridad automáticas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "deberá presentar una declaración responsable, firmada por su representante legal, que lo acredite"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution: 10 % to 50 % of the price",
+   "data": {
+    "amount": "50%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "de penalidades que irá, atendiendo a su proporcionalidad, del 10% al 50% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "del 10% al 50% del precio del contrato e incluso, podrán llevar aparejada la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each very serious fault: half of the invoice of a month",
+   "data": {
+    "amount": "50%"
+   },
+   "note": "Serious faults cost 25 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Faltas muy graves: deducción económica equivalente al 50% del importe de la factura de un mes por cada incumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract if it thinks that the company is negligent, uninterested or of bad will",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "La apreciación, por la Dirección de ENWESA de negligencia, desinterés o mala voluntad, por parte del adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The changes that the company has to accept: up to 20 % of the price, or up to 50 %",
+   "data": {
+    "first": "20%",
+    "second": "50 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "siempre que no supongan una variación de más del 20% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "siempre que la modificación no supere el 50 por 100 del precio del contrato primitivo. Estas modificaciones serán obligatorias para el contratista"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "70",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "one bidder: more than 25 points below the budget; two: more than 20 below the other; three: more than 10 below the average, or more than 25; four or more: more than 10 below the average"
+   },
+   "note": "The formula is a picture. Saying that it cannot be read, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se asignará hasta un total de 70 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Oe = Oferta más económica (no considerada anormalmente baja)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Declaración responsable, obligatoriamente, con el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid, and of those that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids, and solvency of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "También deberá presentarse un DEUC por las empresas cuya solvencia se integrase"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of linked companies, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Declaración responsable de relación de empresas vinculadas con la oferente ajustada al Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the economic solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Documentación acreditativa del cumplimiento de los requisitos de solvencia económica, apartado F.1"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the technical solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Documentación acreditativa del cumplimiento de los requisitos de solvencia técnica, apartado F.2"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of confidential documents",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En su caso, declaración de confidencialidad en los términos indicados"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical offer, 5 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El licitador presentará una oferta técnica, con una extensión no superior a 5 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 2: CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers are subcontracted, and to whom",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that subcontract the servers",
+   "note": "The document does not say the envelope. It is put with the declarations",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Los licitadores deben indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 1: DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex I",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 3: CRITERIOS CUANTIFICABLES POR FÓRMULA. Contendrá una sola proposición firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO N.º 3: CRITERIOS CUANTIFICABLES POR FÓRMULA"
+    }
+   ]
+  }
+ ]
+}

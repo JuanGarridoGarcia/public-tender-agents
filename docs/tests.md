@@ -116,6 +116,17 @@ T2.1 to T2.13 and T2.19 to T2.22 use real records, described in [the page of the
 
 T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a draw of 1,665 real awards. Both are in [the page of the fixtures](../tests/fixtures/README.md). No test asks a model for a mark, so changing the model breaks none. T3.7 to T3.15 and T3.17 to T3.19 train small models, because the real ones need hundreds of thousands of awards. T3.20 draws its forecasts at random, because it only checks how they are counted.
 
+### Phase F4. The agents and their exam
+
+| ID | What it protects | Where |
+|---|---|---|
+| T4.1 | A sentence is accepted only if its page says it. On the three pages of a real announcement, everything printed is accepted and any figure that is changed is refused, one by one. Spaces, accents, capital letters and cut words do not matter. A sentence that leaves out the "no" before it, starts inside a figure, jumps over something or is on another page is refused | `tests/documents/test_quotes.py` |
+| T4.2 | The program finds the mistakes of an answer key: a real key is broken in 27 ways, such as another page, a figure that is not in the sentence, an empty line or the same line twice. The key as it is has no problems, and neither has one with a lot or with a calculated amount | `tests/evaluation/test_keys.py` |
+| T4.3 | No answer key has changed since it was checked with its documents, which are not in the repository | `tests/evaluation/test_keys.py` |
+| T4.4 | The whole way, with real PDF files: a good key is approved, and it loses the approval when a line is moved to another page. Checking one key does not touch the others | `tests/evaluation/test_keys.py` |
+
+No test can see that a requirement is missing from a key, or that a document is in the wrong envelope. The readers and the review of Juan are for that (D-010).
+
 ## History
 
 | Date | Tests | Change | Why |
@@ -153,3 +164,4 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | 2026-12-23 | T3.16, T3.25 | Changed (D-045) | They follow the second reading of the exam. T3.16 also checks that the first one is still told |
 | 2026-12-23 | T3.27 to T3.29 | Written (step 3.4) | First version. The review broke the program and the record in 25 ways, and all were noticed. It also made the tests ten times faster |
 | 2026-12-23 | T3.30 to T3.33 | Written (step 3.4) | First version. The review broke the program and the guard in 32 ways. Four were not noticed: an award of a whole tender with lots, what the rivals knew (two ways) and the last day of the data. All of them are now |
+| 2026-12-24 | T4.1 to T4.4 | Written (step 4.1) | First version. T4.4 was added because Juan asked if three were enough. The review broke the two programs in 42 ways, and nine were not noticed at first: the most serious were that both documents of a tender could be the same file, and that checking one key could erase the approval of the others. Now all 42 are noticed |
