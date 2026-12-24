@@ -270,6 +270,8 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 - **Formulas** are compared by what they calculate for three bids. The text is never run as a program: only the four operations are allowed.
 - **Who stays.** `python -m evaluation.score RUNS PDF --winner NEW OLD` applies the rule of section 9 of the [protocol](evaluation.md). It refuses if there are doubts, or if the two systems did not read the same tenders the same times.
 
+**Another AI settles the doubts** (D-064). [`evaluation/judge.py`](../evaluation/judge.py) asks it, with the files of [`evaluation/judges`](../evaluation/judges). **It spends money.** `python -m evaluation.judge NAME DOUBTS PDF --work FOLDER --limit DOLLARS` shows what it would send, and only pays with `--spend`. With `--against SAMPLE` it says how often the judge agrees with a sample that is already settled. The answers of all the judges are in the same folder, and the limit counts them together.
+
 ## 12. The single agent
 
 | File | What it does |

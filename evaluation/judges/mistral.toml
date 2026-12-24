@@ -3,7 +3,7 @@
 model = "mistralai/mistral-5-flash"
 max_output_tokens = 16000
 reasoning = "low"
-temperature = 1.0
+# It has no temperature: this model refuses the question if it gets one (E-036)
 
 report_limit = 0.06 # dollars, for one doubt. A line without a page needs the whole tender
 report_calls = 4

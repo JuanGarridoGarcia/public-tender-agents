@@ -39,6 +39,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-033](#e-033-the-differences-between-the-readers-were-settled-without-juan) | 2026-12-24 | The differences between the readers were settled without Juan | Solved |
 | [E-034](#e-034-the-answers-were-cut-and-the-trial-cost-more-than-double) | 2026-12-24 | The answers were cut, and the trial cost more than double | Solved. The trial cost 0.145 $ |
 | [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
+| [E-036](#e-036-a-judge-refused-every-question-because-of-a-setting) | 2026-12-24 | A judge refused every question because of a setting | Solved. It cost nothing |
 
 ## E-001. Old document links are refused
 
@@ -310,3 +311,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it cost.** 0.006 $.
 - **What was done.** `evaluation.run` refuses a level that is not in its list. The comparison was made again with `none` and `high`.
 - **What changed.** Before paying for a new setting, the record of the model is read to see that it exists.
+
+## E-036. A judge refused every question because of a setting
+
+- **What happened.** Mistral 5 Flash answered with the error 404 to its first eight questions, and the program stopped.
+- **Why.** The client always sent the temperature, and this model does not accept one. The client also asks that no setting is ignored in silence, so the provider refused the question. The list of what a model accepts is in its record at OpenRouter (`supported_parameters`). Claude had read the levels of thinking in the record, and not this list.
+- **How it was seen.** The program stops after three questions without an answer. Eight failed because it asks several at the same time.
+- **What it cost.** Nothing. The provider does not charge for a question that it refuses.
+- **What was done.** The temperature is not sent if the file of the model does not have one. T4.26 checks what each judge gets.
+- **What changed.** The rehearsal with the imitation cannot see this, because it accepts everything. Before the first call to a model, every setting that is sent is compared with its record.

@@ -350,8 +350,9 @@ def test_the_limit_is_of_all_the_judges_together(
         "mistral/zdr": reply(says("ignored"), name="Mistral"),
     }
     assert run("--spend", doubts=DOUBTS) == 0
-    spent, asked = openrouter.bill, len(openrouter.questions)
-    assert run("--spend", doubts=DOUBTS, name="mistral", limit=spent + 0.001) == 1
+    asked = len(openrouter.questions)
+    # There would be room for a question of the second judge if the first had not spent.
+    assert run("--spend", doubts=DOUBTS, name="mistral", limit=0.01) == 1
     assert len(openrouter.questions) == asked
     assert "the round" in capsys.readouterr().out
     assert run("--spend", doubts=DOUBTS, name="mistral") == 0  # with room, it goes on
@@ -398,3 +399,13 @@ def test_the_texts_of_the_tenders_stay_out_of_the_repository(
     with pytest.raises(SystemExit):
         run("--spend", "--work", str(judge.REPOSITORY / "work"))
     assert not openrouter.questions
+
+
+# T4.26
+@pytest.mark.parametrize("name", ["deepseek", "mistral"])
+def test_each_judge_only_gets_what_it_accepts(openrouter: Imitation, run: Run, name: str) -> None:
+    """Mistral refuses the temperature, and the others need the one that was measured (E-036)."""
+    openrouter.plan = [reply(says("ignored"), name={"mistral": "Mistral"}.get(name, "Parasail"))]
+    assert run("--spend", name=name) == 0
+    assert openrouter.questions[0].get("temperature") == (None if name == "mistral" else 1.0)
+    assert ("temperature" in openrouter.questions[0]) == (name == "deepseek")
