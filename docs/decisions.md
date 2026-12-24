@@ -59,6 +59,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-049](#d-049-half-the-mark-for-seeing-a-requirement-and-half-for-its-data) | 2026-12-24 | 4.1 | Half the mark for seeing a requirement, and half for its data | Active |
 | [D-050](#d-050-only-what-is-asked-of-the-company-is-marked) | 2026-12-24 | 4.1 | Only what is asked of the company is marked | Active |
 | [D-051](#d-051-five-kinds-of-risk-are-marked-with-a-rule-for-each-one) | 2026-12-24 | 4.1 | Five kinds of risk are marked, with a rule for each one | Active |
+| [D-052](#d-052-a-free-program-reads-the-pages-that-come-out-empty-and-they-carry-a-mark) | 2026-12-24 | 4.1 | A free program reads the pages that come out empty, and they carry a mark | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -834,3 +835,20 @@ When it ends was fixed on 24 December 2026, before any answer was known:
 - **What is lost.** A risk of another kind is not marked. It stays in the report for the person, and it does not add or take away. The list can grow until the keys of the test tenders are closed.
 - **Limits that are ours.** The law does not say when a penalty is heavy or a deadline is short. The limits, 10 % and 15 days, come from reading the development tenders.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+
+## D-052. A free program reads the pages that come out empty, and they carry a mark
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** The pages marked `unread` (D-027) are read again from their picture with Tesseract, and they carry the mark `recognised`. The report has to say which pages they are, so that a person checks their figures. If the program is not sure, the page stays `unread` and nothing of what it read is used.
+- **Alternatives.** Qwen looking at the picture. Leaving those pages unread.
+- **Why.** Of the first 100 tenders, 6 have a whole document without text, and two of the 20 of the exam are among them. Tesseract is free and works without network. Qwen would cost about 0.03 $ for each of those tenders, which is the whole average of D-020, and it can also copy a figure wrong.
+- **What it gets wrong.** In 60 real pages whose text is known, 12 of 455 amounts and percentages came out different, 2.6 %. In 20876933 it read "28,345,509" where the paper says 28.345,59. A page upside down is not read, and stays `unread`. A line of white letters on a grey band can be left out without any warning, which is one more reason for the mark.
+
+How it works:
+
+- `tesserocr` brings the program inside a Python package, fixed in `uv.lock` like the others. What it knows of Spanish is a file of 2.3 MB of the Tesseract project (Apache 2.0 license), kept in the repository, so the image needs no other download.
+- The pages are drawn at 300 dots per inch. The limit to trust a page, 85 of 100, comes from real pages: those that a person reads well get 86 or more, and a blurred cover and a drawing get 72 and 77.
+- Being sure is not enough, because the program can be sure of three words and miss the rest (E-030). What it reads has to explain the ink of the page: at least one word for each 250 changes between paper and ink. A normal page has one for each 85, and the emptiest of 514 pages with text, a cover, one for each 197. So a page that loses some two thirds of its words stays `unread`. A smaller loss is not seen.
+- If the page also has text of its own that is not garbled, such as a stamp, it goes first.
+- A document of 99 pages takes 33 seconds with four processors and 343 MB of memory.

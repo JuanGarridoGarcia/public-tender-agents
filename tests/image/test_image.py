@@ -22,6 +22,7 @@ import pytest
 from tender_agents.lambda_handler import handler
 from tender_agents.pdf import read_pages
 from tender_agents.settings import read_settings
+from tests.documents.pages import make
 from tests.repository.files import ROOT, repository_files
 
 IMAGE = os.environ.get("IMAGE", "tender-agents:local")
@@ -44,12 +45,28 @@ def docker(*arguments: str) -> str:
     return result.stdout
 
 
-def pages_in_the_image(path: Path) -> list[str]:
-    printed = docker(
+def printed_in_the_image(path: Path) -> str:
+    return docker(
         "run", *AS_LAMBDA, "--network", "none", "--volume", f"{path}:/document.pdf:ro",
         "--entrypoint", "python", IMAGE, "-m", "tender_agents.pdf", "/document.pdf",
     )  # fmt: skip
-    return re.split(r"^--- page \d+\n", printed, flags=re.MULTILINE)[1:]
+
+
+def pages_in_the_image(path: Path) -> list[str]:
+    return re.split(r"^--- page \d+\b.*\n", printed_in_the_image(path), flags=re.MULTILINE)[1:]
+
+
+def assert_facts(pages: list[str]) -> None:
+    """Each fact of the announcement is on its page, and only there."""
+    pages = [" ".join(page.split()) for page in pages]
+    assert len(pages) == 3
+    facts = {
+        "the reference": ("030/26-AF", 1),
+        "the deadline": ("13 de enero de 2027", 2),
+        "the day it was sent": ("Fecha de envío del anuncio: 11 de diciembre de 2026", 3),
+    }
+    for fact, (text, page) in facts.items():
+        assert [n for n, words in enumerate(pages, 1) if text in words] == [page], fact
 
 
 # T1.5
@@ -59,15 +76,16 @@ def pages_in_the_image(path: Path) -> list[str]:
     ids=["here", "image"],
 )
 def test_a_real_document_is_read_page_by_page(read: Callable[[Path], list[str]]) -> None:
-    pages = [" ".join(page.split()) for page in read(ANNOUNCEMENT)]
-    assert len(pages) == 3
-    facts = {
-        "the reference": ("030/26-AF", 1),
-        "the deadline": ("13 de enero de 2027", 2),
-        "the day it was sent": ("Fecha de envío del anuncio: 11 de diciembre de 2026", 3),
-    }
-    for fact, (text, page) in facts.items():
-        assert [n for n, words in enumerate(pages, 1) if text in words] == [page], fact
+    assert_facts(read(ANNOUNCEMENT))
+
+
+# T4.8
+@pytest.mark.image
+def test_photos_of_paper_are_read_inside_the_image(tmp_path: Path) -> None:
+    photos = make("photo", tmp_path)
+    assert_facts(pages_in_the_image(photos))
+    marks = re.findall(r"^--- page (\d+) (.*)$", printed_in_the_image(photos), flags=re.MULTILINE)
+    assert marks == [("1", "RECOGNISED"), ("2", "RECOGNISED"), ("3", "RECOGNISED")]
 
 
 @pytest.fixture(scope="module")

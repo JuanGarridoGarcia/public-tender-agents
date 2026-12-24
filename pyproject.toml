@@ -10,6 +10,7 @@ dependencies = [
     "duckdb>=2.0",
     "httpx>=0.29",
     "pypdfium2>=5.16",
+    "tesserocr>=2.13",
 ]
 
 [dependency-groups]
@@ -93,7 +94,7 @@ warn_unreachable = true
 
 [[tool.mypy.overrides]]
 # Libraries without type information.
-module = ["catboost.*", "pypdfium2.*", "scipy.*", "sklearn.*"]
+module = ["catboost.*", "pypdfium2.*", "scipy.*", "sklearn.*", "tesserocr.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

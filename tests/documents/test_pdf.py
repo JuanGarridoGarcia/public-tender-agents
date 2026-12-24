@@ -11,7 +11,7 @@ from tests.documents.pages import ANNOUNCEMENT, make
 
 # T2.14
 @pytest.mark.parametrize(
-    ("kind", "unread"),
+    ("kind", "marked"),
     [
         ("photo", [1, 2, 3]),
         ("photo with a stamp", [1, 2, 3]),
@@ -21,19 +21,19 @@ from tests.documents.pages import ANNOUNCEMENT, make
         ("one photo", [2]),
     ],
 )
-def test_a_page_that_cannot_be_read_has_a_mark(
-    kind: str, unread: list[int], tmp_path: Path
-) -> None:
+def test_a_page_without_its_text_has_a_mark(kind: str, marked: list[int], tmp_path: Path) -> None:
     pages = read_document(make(kind, tmp_path))
-    assert [page.number for page in pages if page.unread] == unread
+    # Which of the two marks is the subject of T4.5 and T4.6.
+    assert [page.number for page in pages if page.unread or page.recognised] == marked
+    assert not any(page.unread and page.recognised for page in pages)
 
 
 # T2.14
 @pytest.mark.parametrize("kind", ["as it is", "turned", "trimmed", "photo with its text"])
 def test_a_page_that_is_read_well_has_no_mark(kind: str, tmp_path: Path) -> None:
     pages = read_document(ANNOUNCEMENT if kind == "as it is" else make(kind, tmp_path))
-    assert [(page.number, page.unread, page.pictures) for page in pages] == [
-        (number, False, 0) for number in (1, 2, 3)
+    assert [(page.number, page.unread, page.recognised, page.pictures) for page in pages] == [
+        (number, False, False, 0) for number in (1, 2, 3)
     ]
     assert "030/26-AF" in pages[0].text
 
@@ -42,14 +42,14 @@ def test_a_page_that_is_read_well_has_no_mark(kind: str, tmp_path: Path) -> None
 def test_what_is_on_every_page_gives_no_marks(tmp_path: Path) -> None:
     pages = read_document(make("logo and bar code", tmp_path))
     assert pages[3].text.split() == ["ANEXO", "II"]
-    assert not any(page.unread or page.pictures for page in pages)
+    assert not any(page.unread or page.recognised or page.pictures for page in pages)
 
 
 # T2.14
 def test_a_table_pasted_as_a_picture_has_its_own_mark(tmp_path: Path) -> None:
     pages = read_document(make("pasted table", tmp_path))
     assert [page.pictures for page in pages] == [1, 0, 0]
-    assert not any(page.unread for page in pages)
+    assert not any(page.unread or page.recognised for page in pages)
 
 
 # T2.14

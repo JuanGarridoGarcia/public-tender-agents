@@ -48,7 +48,7 @@ def count(path: Path) -> dict[str, object]:
     return {
         "document": name,
         "pages": len(pages),
-        "unread": [page.number for page in pages if page.unread],
+        "unread": [page.number for page in pages if page.unread or page.recognised],
         "with_pictures": [page.number for page in pages if page.pictures],
         "words": words,
         "words_only_in_second": sum(lost.values()),
