@@ -25,7 +25,11 @@ from tender_agents.quotes import is_on_page, pieces
 
 KEYS = Path(__file__).parent / "keys"
 CHECKED = Path(__file__).parent / "checked.json"
-DOCUMENTS = {"administrative": "pcap.pdf", "technical": "ppt.pdf"}
+# The development tenders were downloaded for the audit, with the short Spanish names.
+DOCUMENTS = {
+    "administrative": ("administrative.pdf", "pcap.pdf"),
+    "technical": ("technical.pdf", "ppt.pdf"),
+}
 KINDS = {
     "requirements": {
         "economic solvency",
@@ -62,7 +66,13 @@ def fingerprint(path: Path) -> str:
 
 
 def pages_of(folder: Path) -> Pages:
-    return {name: read_pages(folder / file) for name, file in DOCUMENTS.items()}
+    pages = {}
+    for name, files in DOCUMENTS.items():
+        found = [folder / file for file in files if (folder / file).exists()]
+        if len(found) != 1:
+            raise FileNotFoundError(f"{folder}: it needs one of {files}, and it has {len(found)}")
+        pages[name] = read_pages(found[0])
+    return pages
 
 
 def problems(key: dict[str, Any], pages: Pages) -> list[str]:

@@ -13,7 +13,7 @@ Does a team of agents read a tender better than one agent with the same budget? 
 | Level | What it checks | Where the correct answer comes from | Report blocks |
 |---|---|---|---|
 | 1. Automatic | Budget, duration, criteria and weights | Fields of the public record, hidden from the agents | A, B |
-| 2. Answer keys | Requirements, evidence to provide, risks, price formula | Lists written by three readers and settled by Juan | B, C, G, I |
+| 2. Answer keys | Requirements, evidence to provide, risks, price formula | Lists written by two readers and settled by Juan | B, C, G, I |
 | 3. Judge | Clarity and usefulness of the text | A model that is not Qwen, used only after its agreement with Juan has been measured | H |
 | 4. The future | Number of bids, winning discount, false rejections | The award, weeks or months later | D, E, F |
 
@@ -42,10 +42,9 @@ Who writes them, and the limits on cost, are in D-010. In short:
 1. Two models from different companies write their lists separately.
 2. A program checks that every quote is on the page it cites.
 3. What both agree on is accepted. Juan settles the rest.
-4. A third model goes page by page looking for what is missing. Everything it adds goes to Juan.
-5. Juan reviews 3 test tenders in full. The share of requirements missing from their keys is published next to the results.
+4. Juan reviews 3 test tenders in full. The share of requirements missing from their keys is published next to the results.
 
-**Known limits.** Something that all three readers miss is not in the key, so recall can look better than it is. This affects every system in the same way, and point 5 measures it. With only 3 tenders, that measure is rough. When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
+**Known limits.** Something that both readers miss is not in the key, so recall can look better than it is. This affects every system in the same way, and point 4 measures it. With only 3 tenders, that measure is rough. When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
 
 The [labelling guide](labelling_guide.md) says what counts as one requirement, which ones go in and how each one is marked. It was written before the first key.
 
@@ -170,7 +169,7 @@ During development this rule is applied on the development set. Repeated compari
 
 | Item | Calculation | Cost |
 |---|---|---|
-| Answer keys | 20 test tenders, once | About 6 $, limit 10 $ |
+| Answer keys | 20 test tenders, once | About 3.70 $, limit 5 $ (D-055) |
 | One development round | 20 tenders, 3 runs, 2 systems, one read of the documents | 0.43 $ |
 | The same, if the agents read the documents five times | 5 times as much | 2.13 $ |
 | One automatic round | 200 tenders, 1 run, 2 systems, one read | 1.42 $ |

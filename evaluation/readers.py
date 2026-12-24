@@ -1,23 +1,21 @@
-"""Two paid readers look for what is missing in an answer key (D-010). THIS SPENDS MONEY.
+"""A paid reader looks for what is missing in the answer keys (D-010, D-055). THIS SPENDS MONEY.
 
 1. Gemini reads the whole tender with the labelling guide, without seeing the key.
 2. A program throws away the lines whose sentence is not on its page.
 3. Its list is compared with the key (`compare.py`).
-4. Mistral gets both lists joined and looks for what is missing, twenty pages at a time. It has to
-   say something about every page.
 
 Nothing changes the key. The doubts are written in WORK/<tender>.json for a person. Every paid
 answer is saved in WORK/answers, and it is never paid twice: when the program is run again, it goes
 on where it stopped. Without `--spend` it only shows the most that it could cost.
 
 Usage: python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS [--spend]
+The keys of the exam are not in the repository (D-054): `--keys FOLDER` says where they are.
 """
 
 import argparse
 import json
 import sys
 from dataclasses import dataclass, field, replace
-from itertools import batched
 from pathlib import Path
 from typing import Any
 
@@ -29,9 +27,10 @@ from tender_agents.quotes import is_on_page
 from tender_agents.recordings import NotRecordedError, Recordings
 from tender_agents.settings import Settings, read_settings
 
-GUIDE = Path(__file__).parents[1] / "docs/labelling_guide.md"
+REPOSITORY = Path(__file__).resolve().parents[1]
+GUIDE = REPOSITORY / "docs/labelling_guide.md"
 CONFIGURATION = Path(__file__).parent / "readers"
-PAGES_AT_A_TIME = 20
+READER = "gemini"
 
 type Lists = dict[str, list[Line]]
 
@@ -47,7 +46,6 @@ class Reading:
     lines: Lists = field(default_factory=lambda: {part: [] for part in KINDS})
     refused: list[dict[str, Any]] = field(default_factory=list)
     faults: list[dict[str, Any]] = field(default_factory=list)
-    pages_without_answer: list[str] = field(default_factory=list)
     output_tokens: int = 0
     thinking_tokens: int = 0
 
@@ -144,30 +142,9 @@ def read_whole(model: Model, tender: str, pages: Pages) -> Reading:
     )
     reading = Reading()
     check(ask(model, instructions("whole", tender), question, reading), pages, reading)
-    if not reading.lines["requirements"]:
-        raise AnswerError("no requirement of the answer can be used")  # before paying the next one
+    if not any(reading.lines.values()):
+        raise AnswerError("nothing of the answer can be used")  # before paying the next one
     return reading
-
-
-def look_for_more(model: Model, tender: str, pages: Pages, known: Lists) -> Reading:
-    # The list goes before the pages: what does not change is cheaper when it is first.
-    listed = json.dumps(known, ensure_ascii=False)
-    task = f"{instructions('missing', tender)}\n\n# The list\n\n{listed}"
-    reading = Reading()
-    for name, texts in pages.items():
-        for numbers in batched(range(1, len(texts) + 1), PAGES_AT_A_TIME):
-            content = ask(model, task, shown(name, numbers, pages), reading)
-            check(content, pages, reading)
-            about = content.get("pages")
-            told = {str(one.get("page")) for one in about or [] if isinstance(one, dict)}
-            reading.pages_without_answer += [f"{name} {n}" for n in numbers if str(n) not in told]
-    return reading
-
-
-def both(first: Lists, second: Lists) -> tuple[dict[str, Comparison], Lists]:
-    """How two lists compare, and the two joined without what both have."""
-    compared = {part: compare(first[part], second[part]) for part in KINDS}
-    return compared, {part: first[part] + compared[part].only_second for part in KINDS}
 
 
 def summary(reading: Reading, compared: dict[str, Comparison], cost: float) -> dict[str, Any]:
@@ -176,7 +153,6 @@ def summary(reading: Reading, compared: dict[str, Comparison], cost: float) -> d
         "cost": round(cost, 6),
         "output_tokens": reading.output_tokens,
         "thinking_tokens": reading.thinking_tokens,
-        "pages_without_answer": reading.pages_without_answer,
         "refused": reading.refused,
         "faults": reading.faults,
         "lines": reading.lines,  # to compare them again without asking again
@@ -192,28 +168,22 @@ def summary(reading: Reading, compared: dict[str, Comparison], cost: float) -> d
     }
 
 
-def read_tender(folder: Path, tender: str, models: dict[str, Model]) -> dict[str, Any]:
-    pages = pages_of(folder / tender)
-    key = read_key(KEYS / f"{tender}.json")
-    own: Lists = {part: key[part] for part in KINDS}
-    whole = read_whole(models["gemini"], tender, pages)
-    compared, joined = both(own, whole.lines)
-    more = look_for_more(models["mistral"], tender, pages, joined)
-    return {
-        "gemini": summary(whole, compared, models["gemini"].budget.spent()),
-        "mistral": summary(more, both(joined, more.lines)[0], models["mistral"].budget.spent()),
-    }
+def read_tender(folder: Path, keys: Path, tender: str, model: Model) -> dict[str, Any]:
+    key = read_key(keys / f"{tender}.json")
+    reading = read_whole(model, tender, pages_of(folder / tender))
+    compared = {part: compare(key[part], reading.lines[part]) for part in KINDS}
+    return {READER: summary(reading, compared, model.budget.spent())}
 
 
-def new_model(settings: Settings, tender: str, reader: str, work: Path, limit: float) -> Model:
+def new_model(settings: Settings, tender: str, work: Path, limit: float) -> Model:
     budget = Budget(
         work / "ledger.jsonl",
-        f"{tender}, {reader}",
+        f"{tender}, {READER}",
         settings.report_limit,
         settings.report_calls,
         limit,
     )
-    return Model(settings, budget, Recordings(work / "answers" / tender / reader))
+    return Model(settings, budget, Recordings(work / "answers" / tender / READER))
 
 
 def main(arguments: list[str]) -> int:
@@ -223,37 +193,35 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--limit", type=float, required=True, help="dollars, for all the runs")
     parser.add_argument("--spend", action="store_true")
+    parser.add_argument("--keys", type=Path, default=KEYS, help="where the keys are")
     parser.add_argument("--address", help="another address, to rehearse with an imitation")
     options = parser.parse_args(arguments)
-    settings = {
-        name: read_settings(CONFIGURATION / f"{name}.toml") for name in ("gemini", "mistral")
-    }
+    if options.work.resolve().is_relative_to(REPOSITORY):
+        parser.error("--work has to be out of the repository: it will have the answers (D-054)")
+    settings = read_settings(CONFIGURATION / f"{READER}.toml")
     if options.address:
-        settings = {name: replace(one, address=options.address) for name, one in settings.items()}
-    most = len(options.tenders) * sum(one.report_limit for one in settings.values())
-    print(f"{len(options.tenders)} tenders, {min(most, options.limit):.2f} $ at most")
+        settings = replace(settings, address=options.address)
+    most = min(len(options.tenders) * settings.report_limit, options.limit)
+    print(f"{len(options.tenders)} tenders, {most:.2f} $ at most")
     if not options.spend:
         return 0
     for tender in options.tenders:
-        models = {
-            name: new_model(one, tender, name, options.work, options.limit)
-            for name, one in settings.items()
-        }
+        model = new_model(settings, tender, options.work, options.limit)
         try:
-            result = read_tender(options.folder, tender, models)
+            result = read_tender(options.folder, options.keys, tender, model)
         except (AnswerError, LimitReachedError, ModelError) as error:
             print(f"{tender}: {error}\nStopped: look at the problem before going on")
             return 1
         file = options.work / f"{tender}.json"
         file.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-        whole, more = (one["lists"]["requirements"] for one in result.values())
+        found = result[READER]["lists"]["requirements"]
+        refused = len(result[READER]["refused"])
         print(
-            f"{tender}, requirements. Gemini: {whole['agreed']} agreed, {len(whole['different'])} "
-            f"different, {len(whole['only_known'])} not seen, {len(whole['only_reader'])} new. "
-            f"Mistral: {len(more['only_reader'])} new, {len(more['different'])} different. "
-            f"{sum(one['cost'] for one in result.values()):.4f} $"
+            f"{tender}, requirements: {found['agreed']} agreed, {len(found['different'])} "
+            f"different, {len(found['only_known'])} not seen, {len(found['only_reader'])} new. "
+            f"In all the lists, {refused} refused. {result[READER]['cost']:.4f} $"
         )
-    print(f"{models['gemini'].budget.round_spent():.4f} $ in total")
+    print(f"{model.budget.round_spent():.4f} $ in total")
     return 0
 
 
