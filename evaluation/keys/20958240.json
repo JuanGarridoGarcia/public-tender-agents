@@ -37,6 +37,25 @@
    ]
   },
   {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), with a signed declaration",
+   "data": {
+    "level": "nivel MEDIO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración responsable del cumplimiento del ENS, anexo III.1 del PPT"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "por el que se regula el Esquema Nacional de Seguridad para un sistema categorizado como de nivel MEDIO"
+    }
+   ]
+  },
+  {
    "kind": "guarantee",
    "what": "Final guarantee, of the budget",
    "data": {

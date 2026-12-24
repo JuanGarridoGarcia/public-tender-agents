@@ -95,6 +95,18 @@
    ]
   },
   {
+   "kind": "technical solvency",
+   "what": "Servers of the service in the European Union, shown before signing",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 89,
+     "quote": "acreditar antes de la formalización del contrato que los servidores desde donde se van a prestar los servicios asociados al contrato están ubicados en territorio de la UE"
+    }
+   ]
+  },
+  {
    "kind": "team",
    "what": "Technician certified by the manufacturer",
    "data": {
@@ -117,6 +129,23 @@
      "document": "administrative",
      "page": 43,
      "quote": "a disponer de al menos del equipo humano conforme al detalle del apartado 8.5 del PPT"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Experience in connecting other sources of telemetry",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Contar con experiencia en integración de fuentes de telemetría mediante APIs, Syslog, CEF, LEEF o mecanismos equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "deberá acreditar que el equipo humano adscrito al contrato cumple con los requisitos indicados en el apartado 8.5 del Pliego técnico"
     }
    ]
   },
