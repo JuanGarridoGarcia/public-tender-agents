@@ -340,3 +340,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it cost.** Nothing more: the answers were saved, and the report was made again from them. In 941 paid answers it had happened twice. The other one was in the first trial, and the notes of twelve pages were lost.
 - **What was done.** If the answer is empty, the program looks at what the model thinks, and takes it only if it is a finished JSON object and nothing else. Lists that are half written among the thoughts are never taken, because they are drafts.
 - **What changed.** Before counting a failure against a model, its saved answer is read.
+
+## E-039. The highest mark that was told was too low
+
+- **What happened.** Before the judge, the program said that reading the whole tender would find between 81 % and 86 % of the requirements. The final figure is 88 %. Claude had told Juan the first one.
+- **Why.** The program thought that a line in doubt could only be the same as the line of the key that looks most like it. The judge can say that it is the same as any other one (D-064), and the range did not change when that was added.
+- **How it was seen.** The marks after the judge were compared with the range told before. T4.15 did not see it, because its random answers never named another line.
+- **What it cost.** Nothing. No way of reading was chosen with the range: the program refuses to say who wins while there are doubts.
+- **What was done.** The highest mark now sends each line in doubt to the best place that is left, and the lowest one supposes that it spoils something that was right. That range was from 81 % to 94 %. It is wider, and it is true.
+- **What changed.** When a new kind of answer is added, the random answers of T4.15 get it too.

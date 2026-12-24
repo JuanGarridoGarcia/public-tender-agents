@@ -1,0 +1,185 @@
+{
+ "day": "2026-12-24",
+ "tenders": 20,
+ "repetitions": 3,
+ "thinking": "low",
+ "judge": "mistralai/mistral-5-flash",
+ "dollars": {
+  "agent": 1.0645,
+  "judge": 0.5857
+ },
+ "ways": {
+  "whole": {
+   "runs": 60,
+   "tenders": 20,
+   "doubts": 13,
+   "settled by": {
+    "mistralai/mistral-5-flash": 798
+   },
+   "marks": {
+    "recall": {
+     "from": 0.8806,
+     "to": 0.8814
+    },
+    "recall of what leaves out": {
+     "from": 0.8736,
+     "to": 0.8745
+    },
+    "precision": {
+     "from": 0.9716,
+     "to": 0.9788
+    },
+    "citations": {
+     "mark": 0.9585,
+     "interval": [
+      0.9442,
+      0.9712
+     ]
+    },
+    "serious risks": {
+     "from": 0.6092,
+     "to": 0.6205
+    },
+    "minor risks": {
+     "from": 0.6111,
+     "to": 0.6389
+    },
+    "true risks": {
+     "from": 0.7904,
+     "to": 0.8235
+    },
+    "price": {
+     "from": 0.7879,
+     "to": 0.803
+    },
+    "documents": {
+     "from": 0.7142,
+     "to": 0.7228
+    },
+    "abstention": {
+     "mark": 0.8585,
+     "interval": [
+      0.7784,
+      0.9289
+     ]
+    }
+   },
+   "mean recall of the tenders": 0.8561,
+   "stability": 0.8942,
+   "cost per tender": 0.003,
+   "seconds per tender": 50.8258
+  },
+  "searching": {
+   "runs": 60,
+   "tenders": 20,
+   "doubts": 482,
+   "settled by": {
+    "mistralai/mistral-5-flash": 289
+   },
+   "marks": {
+    "recall": {
+     "from": 0.8884,
+     "to": 0.8892
+    },
+    "recall of what leaves out": {
+     "from": 0.8826,
+     "to": 0.8836
+    },
+    "precision": {
+     "from": 0.9682,
+     "to": 0.9754
+    },
+    "citations": {
+     "mark": 0.9481,
+     "interval": [
+      0.934,
+      0.9611
+     ]
+    },
+    "abstention": {
+     "mark": 0.8704,
+     "interval": [
+      0.8095,
+      0.9244
+     ]
+    }
+   },
+   "mean recall of the tenders": 0.8573,
+   "stability": 0.9231,
+   "cost per tender": 0.0039,
+   "seconds per tender": 43.6662
+  },
+  "groups": {
+   "runs": 60,
+   "tenders": 20,
+   "doubts": 1028,
+   "settled by": {
+    "mistralai/mistral-5-flash": 371
+   },
+   "marks": {
+    "recall": {
+     "from": 0.9121,
+     "to": 0.9137
+    },
+    "recall of what leaves out": {
+     "from": 0.9067,
+     "to": 0.9086
+    },
+    "precision": {
+     "from": 0.9205,
+     "to": 0.9381
+    },
+    "citations": {
+     "mark": 0.9441,
+     "interval": [
+      0.9089,
+      0.9681
+     ]
+    },
+    "abstention": {
+     "mark": 0.7,
+     "interval": [
+      0.615,
+      0.7843
+     ]
+    }
+   },
+   "mean recall of the tenders": 0.8948,
+   "stability": 0.9231,
+   "cost per tender": 0.0109,
+   "seconds per tender": 185.4783
+  }
+ },
+ "differences": {
+  "groups against whole": {
+   "recall": [
+    0.0315,
+    0.0307
+   ],
+   "interval": [
+    -0.0018,
+    0.0746
+   ]
+  },
+  "groups against searching": {
+   "recall": [
+    0.0238,
+    0.023
+   ],
+   "interval": [
+    -0.0137,
+    0.0894
+   ]
+  },
+  "searching against whole": {
+   "recall": [
+    0.0077,
+    0.0077
+   ],
+   "interval": [
+    -0.0241,
+    0.0323
+   ]
+  }
+ }
+}

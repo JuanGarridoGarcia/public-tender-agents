@@ -991,6 +991,7 @@ What came out, after checking every doubt in the documents:
 - **What is the same in the three.** The model, the instructions about what goes in the report, the limit of money and the second chance when an answer cannot be used.
 - **Cost.** About 1.20 $ for the 180 runs. It is an estimate, and no money is spent until Juan accepts it.
 - **Corrected.** That estimate is not valid. The trial cost more than double what was expected (E-034), and it has to be calculated again with the level of D-063.
+- **Result.** The whole tender in one call stays. Reading in groups finds 3.1 points more, but the interval of the difference includes zero, it costs four times as much and it does not reach the minimum of citations. The round cost 1.06 $, and the judge 0.59 $. The figures are in section 9 of the [protocol](evaluation.md).
 
 ## D-063. The agent thinks little, with room to finish
 

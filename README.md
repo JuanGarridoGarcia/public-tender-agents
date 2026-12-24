@@ -6,7 +6,7 @@ A small company that wants to work for the public sector has to read long docume
 
 ## Status
 
-The project is being built, phase by phase. There are no agents and no results yet.
+The project is being built, phase by phase. There is a single agent, which is still being improved, and no team yet. Its first figures are in the [protocol](docs/evaluation.md#the-first-round-of-the-single-agent).
 
 | Phase | Content | Status |
 |---|---|---|
