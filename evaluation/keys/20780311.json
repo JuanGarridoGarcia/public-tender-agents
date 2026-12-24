@@ -402,6 +402,26 @@
      "quote": "debiendo figurar en cada uno de ellos una hoja independiente en la que se relacione su contenido"
     }
    ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "además de un escrito de compromiso solidario en el que se indicarán"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
+    }
+   ]
   }
  ]
 }
