@@ -1,4 +1,4 @@
-"""A paid reader looks for what is missing in the answer keys (D-010, D-055). THIS SPENDS MONEY.
+"""A paid reader looks for what is missing in the answer keys (D-010, D-056). THIS SPENDS MONEY.
 
 1. Gemini reads the whole tender with the labelling guide, without seeing the key.
 2. A program throws away the lines whose sentence is not on its page.

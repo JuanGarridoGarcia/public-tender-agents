@@ -238,7 +238,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
 | `src/tender_agents/quotes.py` | Says if a page has a sentence |
 | `evaluation/compare.py` | Pairs the lines of two lists of the same tender, and says which ones agree, differ or are only in one |
-| `evaluation/readers.py` | A paid reader looks for what is missing in a key (D-055). **It spends money** |
+| `evaluation/readers.py` | A paid reader looks for what is missing in a key (D-056). **It spends money** |
 | `evaluation/readers/` | The model, the price and the brakes of the reader, and what it is asked |
 
 `python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The keys of the exam are not in the repository (D-054), so `--keys FOLDER` says where they are, and WORK has to be out of the repository too.

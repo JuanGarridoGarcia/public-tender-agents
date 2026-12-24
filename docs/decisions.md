@@ -62,7 +62,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-052](#d-052-a-free-program-reads-the-pages-that-come-out-empty-and-they-carry-a-mark) | 2026-12-24 | 4.1 | A free program reads the pages that come out empty, and they carry a mark | Active |
 | [D-053](#d-053-the-paid-readers-are-tried-first-with-three-development-tenders) | 2026-12-24 | 4.1 | The paid readers are tried first with three development tenders | Active |
 | [D-054](#d-054-the-keys-of-the-exam-stay-out-of-the-repository-until-the-exam) | 2026-12-24 | 4.1 | The keys of the exam stay out of the repository until the exam | Active |
-| [D-055](#d-055-only-gemini-reviews-the-keys-of-the-exam) | 2026-12-24 | 4.1 | Only Gemini reviews the keys of the exam | Active |
+| [D-056](#d-056-only-gemini-reviews-the-keys-of-the-exam) | 2026-12-24 | 4.1 | Only Gemini reviews the keys of the exam | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -181,7 +181,7 @@ Conditions:
 - The automatic tenders use the budget, the duration and the weights of the record, which are hidden from the agents.
 - The work is done in phase F4. Expected cost: about 6 $, with a limit of 10 $. Models and prices are checked again before spending. Expected time for Juan: about 6 hours, measured with the first three.
 
-- **Changed.** Since step 4.1, Mistral is not used, and the expected cost is about 3.70 $ with a limit of 5 $ (D-055). The rest stays as it is here.
+- **Changed.** Since step 4.1, Mistral is not used, and the expected cost is about 3.70 $ with a limit of 5 $ (D-056). The rest stays as it is here.
 
 ## D-011. Two main metrics and three limits
 
@@ -894,7 +894,7 @@ What came out, after checking every doubt in the documents:
 - **When a key is corrected.** The first version is written by Claude. The other readers and Juan can still change it (D-010). Each correction updates the fingerprint in a pull request that says why, without giving the answer away.
 - **Limit.** Nothing stops someone with access to the files of the project from opening the keys. The rule is that whoever builds the agents does not.
 
-## D-055. Only Gemini reviews the keys of the exam
+## D-056. Only Gemini reviews the keys of the exam
 
 2026-12-24 · Step 4.1 · Active
 

@@ -171,7 +171,7 @@ During development this rule is applied on the development set. Repeated compari
 
 | Item | Calculation | Cost |
 |---|---|---|
-| Answer keys | 20 test tenders, once | About 3.70 $, limit 5 $ (D-055) |
+| Answer keys | 20 test tenders, once | About 3.70 $, limit 5 $ (D-056) |
 | One development round | 20 tenders, 3 runs, 2 systems, one read of the documents | 0.43 $ |
 | The same, if the agents read the documents five times | 5 times as much | 2.13 $ |
 | One automatic round | 200 tenders, 1 run, 2 systems, one read | 1.42 $ |
