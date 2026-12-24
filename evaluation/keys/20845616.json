@@ -287,6 +287,7 @@
   {
    "kind": "contradiction",
    "what": "The amount of the similar services does not match its explanation: 70 % of the yearly service is 7,700 €",
+   "level": "serious",
    "data": {
     "first": "10.220 euros",
     "second": "11.000 €"
@@ -308,6 +309,7 @@
   {
    "kind": "contradiction",
    "what": "When the security certificate has to be shown",
+   "level": "serious",
    "data": {
     "first": "en el momento de presentar su oferta",
     "second": "Antes del inicio de la prestación"

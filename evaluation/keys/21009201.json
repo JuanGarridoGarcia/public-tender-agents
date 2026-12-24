@@ -193,6 +193,7 @@
   {
    "kind": "contradiction",
    "what": "The days that the winner has to send its documents: ten, or seven",
+   "level": "serious",
    "data": {
     "first": "diez (10) días hábiles",
     "second": "siete días"

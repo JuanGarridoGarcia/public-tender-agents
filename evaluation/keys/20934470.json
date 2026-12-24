@@ -262,6 +262,7 @@
   {
    "kind": "contradiction",
    "what": "The turnover does not match its own calculation",
+   "level": "serious",
    "data": {
     "first": "una vez y media el valor estimado del contrato",
     "second": "58.500,00 €"
@@ -283,6 +284,7 @@
   {
    "kind": "contradiction",
    "what": "Who the project that follows the National Security Scheme was for",
+   "level": "serious",
    "data": {
     "first": "con independencia de la naturaleza pública o privada del destinatario",
     "second": "para una Administración Pública, empresa pública u organización sometida al Esquema Nacional de Seguridad"
@@ -303,6 +305,7 @@
   {
    "kind": "contradiction",
    "what": "Whether the ISO 27001 certificate is compulsory",
+   "level": "serious",
    "data": {
     "first": "mejora voluntaria",
     "second": "adicional al mínimo exigido"
@@ -323,6 +326,7 @@
   {
    "kind": "contradiction",
    "what": "The platform where the bid is sent",
+   "level": "serious",
    "data": {
     "first": "Plataforma de Contratación del Sector Público",
     "second": "Plataforma VORTAL"

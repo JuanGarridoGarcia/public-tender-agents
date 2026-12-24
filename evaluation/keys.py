@@ -47,6 +47,8 @@ KINDS = {
 # Besides these, a line can have a lot, a condition and a note.
 FIELDS = {"kind", "what", "data", "where"}
 EXTRA = {"lot", "condition", "note", "calculated"}
+# A contradiction also says how much it matters. Only the serious ones have a mark (D-058).
+LEVELS = {"serious", "minor"}
 PLACE = {"document", "page", "quote"}
 WITH_DATA = {"economic solvency", "guarantee", "penalty", "deadline", "price", "document"}
 # The data of these lists are copied from the document, word by word. The others are in English.
@@ -82,10 +84,23 @@ def problems(key: dict[str, Any], pages: Pages) -> list[str]:
     found = []
     for part in KINDS:
         for number, line in enumerate(key[part], 1):
-            found += [f"{part} {number}: {one}" for one in line_problems(line, part, pages)]
+            wrong = level_problems(line) + line_problems(_without_level(line), part, pages)
+            found += [f"{part} {number}: {one}" for one in wrong]
         names = [(line.get("what"), line.get("lot")) for line in key[part]]
         found += [f"{part}: {name[0]!r} is twice" for name in set(names) if names.count(name) > 1]
     return found
+
+
+def _without_level(line: Line) -> Line:
+    return {field: value for field, value in line.items() if field != "level"}
+
+
+def level_problems(line: Line) -> list[str]:
+    """Only the keys have a level. A reader or an agent does not give it."""
+    if line.get("kind") == "contradiction":
+        good = line.get("level") in LEVELS
+        return [] if good else [f"a contradiction needs its level: {sorted(LEVELS)}"]
+    return ["only a contradiction has a level"] if "level" in line else []
 
 
 def line_problems(line: Line, part: str, pages: Pages) -> list[str]:
