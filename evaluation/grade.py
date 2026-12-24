@@ -229,8 +229,8 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
         return RIGHT if same_value(value, str(data[name])) else None
     # The name of a datum is free: "number" and "contracts" can be the same.
     free = {other: str(said) for other, said in data.items() if other not in known["data"]}
-    if article and _cites(value, " ".join(free.values())):
-        return RIGHT
+    if article and free:
+        return RIGHT if any(_cites(value, said) for said in free.values()) else None
     if not free:
         # "ISO 9001, or equivalent" already says the standard.
         named = _numbers(value)[0] and set(pieces(value)) <= set(pieces(line["what"]))

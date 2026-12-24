@@ -331,6 +331,13 @@ def test_the_limit_of_low_bids_can_only_cite_the_same_article(said: str, right: 
     assert (mark.data.get("abnormal") == RIGHT) == right
     assert [doubt.datum for doubt in graded.doubts] == ([] if right else ["abnormal"])
 
+    def rename(line: Line) -> None:
+        del line["data"]["abnormal"]
+        line["data"]["limit of low bids"] = said
+
+    mark, _ = _with("21008660", "price", 0, rename)
+    assert (mark.data.get("abnormal") == RIGHT) == right
+
 
 # T4.14
 def test_what_another_tender_asks_never_has_a_wrong_datum_as_right() -> None:
@@ -359,6 +366,22 @@ def test_a_datum_that_the_key_does_not_have_needs_its_sentence() -> None:
     mark, graded = _with("20846195", "requirements", number, change)
     assert mark.value == 1  # the key is complete
     assert [doubt.datum for doubt in graded.doubts] == ["years of life of the company"]
+
+
+# T4.14
+def test_saying_it_right_and_wrong_finds_it_and_is_false() -> None:
+    key = REAL["20897195"]["documents"]
+    wrong = copy.deepcopy(key[0])
+    wrong["data"]["envelope"] = "2"
+    for report in ([*key, wrong], [wrong, *key]):
+        graded = _grade("20897195", "documents", report)
+        assert (_total(graded), graded.true, graded.false) == (len(key), len(key) - 1, 1)
+
+
+# T4.14
+def test_a_list_that_does_not_exist_is_told() -> None:
+    with pytest.raises(ValueError, match="'prices' is not a list of the key"):
+        grade("20897195", "prices", [], [], lambda _: None)
 
 
 # T4.14
@@ -486,6 +509,9 @@ def test_the_points_are_the_ones_of_the_document() -> None:
     """20867219 gives 100 points to the lowest bid, and 0 to one that is the budget."""
     points = points_of("100 * (budget - bid) / (budget - lowest)", 100)
     assert points == pytest.approx([25, 50, 100])
+    # The bids are 95,000, 90,000 and 80,000.
+    assert points_of("-bid + average", 100) == pytest.approx([-20_000 / 3, -5_000 / 3, 25_000 / 3])
+    assert points_of("highest - bid", 100) == pytest.approx([0, 5_000, 15_000])
 
 
 # T4.17

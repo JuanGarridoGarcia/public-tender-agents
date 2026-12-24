@@ -67,6 +67,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-057](#d-057-what-the-program-cannot-mark-is-settled-once-with-the-document) | 2026-12-24 | 4.2 | What the program cannot mark is settled once, with the document | Active |
 | [D-058](#d-058-the-mark-of-the-risks-only-looks-at-the-serious-ones) | 2026-12-24 | 4.2 | The mark of the risks only looks at the serious ones | Active |
 | [D-059](#d-059-every-requirement-is-worth-the-same-in-the-final-mark) | 2026-12-24 | 4.2 | Every requirement is worth the same in the final mark | Active |
+| [D-060](#d-060-each-run-of-an-agent-leaves-a-file-of-our-own) | 2026-12-24 | 4.2 | Each run of an agent leaves a file of our own | Active |
+| [D-061](#d-061-the-agent-says-expressly-what-is-not-asked-for) | 2026-12-24 | 4.2 | The agent says expressly what is not asked for | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -930,6 +932,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** Some lines need to be understood. Gemini said that 10 % of the price can be kept if the bid was abnormally low (20897195, page 43). The sentence exists and the figure is right, but it is not a requirement, because nothing has to be shown to bid. Counting it as false would also punish an agent that finds something true that the key had missed, which happened with 3 risks in the trial (D-053). A judge costs cents, but it is also wrong sometimes, and Juan would have to mark a sample first to know how often.
 - **What was measured.** In a draft, with the answers of Gemini for the three tenders of the trial, the program paired 40 of the 42 requirements and risks of the keys and accepted 48 of their 55 data. Of the other 7, 4 were really missing and 3 were a matter of words. Another 3 lines were not in the keys. It is an optimistic test: the program that makes the pairs was written with these same tenders in sight.
 - **What it costs.** Time of Juan: about 20 doubts for the first run over 20 tenders, and later only the new ones.
+- **Corrected.** They will be about 100, not 20. With the finished program, the answers of Gemini left 15 doubts in only three tenders. It is still a guess, because the agents of the project do not exist yet.
 - **In the exam.** The thread that keeps the keys proposes the answers, because the one that builds the agents does not see them (D-054).
 - **It can grow.** If the doubts are too many, a judge can be added and compared with what is already settled.
 
@@ -952,3 +955,23 @@ What came out, after checking every doubt in the documents:
 - **Why.** The 20 development tenders have 104 requirements, from 1 to 14 each, and nine of them have three or fewer. With the mean of the tenders, missing the only requirement of 20867499 costs 5 points of the final mark, and missing one of the 14 of 20846195 costs 0.4. With this decision each one costs 1 point. It also depends less on luck: with the sizes of the exam, a real improvement of 10 points is seen 8 times in 10, and 7 in 10 with the mean of the tenders. Leaving out the short ones would lose nine of the 20.
 - **What is lost.** The three longest development tenders are a third of the mark. The mean of the tenders is given to see if a system fails in the short ones.
 - **The interval does not change.** It still comes from a bootstrap over tenders, because the requirements of one tender look like each other.
+
+## D-060. Each run of an agent leaves a file of our own
+
+2026-12-24 · Step 4.2 · Active
+
+- **Decision.** Each run of an agent writes one file with every step: what it called, which pages it opened, the tokens, the cost and the time. It keeps the numbers of the pages and not the text of the tender. A page made from that file lets Juan see a run step by step. It is written in step 4.3, together with the first agent.
+- **Alternatives.** MLflow, a free program that shows runs. Langfuse, a service that does the same.
+- **Why.** What is needed is to know where an agent failed and what it cost, and one file per run has it. The documents are not published (D-008), so a tool that copies their text in each run is a risk.
+- **What was tried.** MLflow 3.19 works with LangGraph 1.3.6 and needs no server. But it does not see the calls that this project makes to Qwen, it copies the text of the documents, it sends data about its use unless `MLFLOW_DISABLE_TELEMETRY=true`, and it takes more than 600 MB. Langfuse needs six services running.
+- **It can change.** MLflow can load runs that were recorded by another program, so these files could be shown in it later.
+
+## D-061. The agent says expressly what is not asked for
+
+2026-12-24 · Step 4.2 · Active
+
+- **Decision.** The report has a list with the kinds of requirement that the tender does not ask for, out of the seven kinds of the [labelling guide](labelling_guide.md). The mark of abstention is how many it says rightly, divided by all the kinds that it says or that are really not asked for.
+- **Alternatives.** Taking silence as "it is not asked for". Making up questions whose answer is not in the documents.
+- **Why.** Silence can mean "it is not there" or "I did not look". 20897374 (page 8) does not ask for any solvency, and a company needs to read that, not to guess it. Made-up questions would not be real data.
+- **It cannot be won by saying always the same.** Saying that nothing is asked for finds all the absent kinds, but the kinds that are asked for count against it.
+- **It does not decide.** It is reported apart, as the protocol says (D-011).

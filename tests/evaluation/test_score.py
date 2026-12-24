@@ -103,6 +103,20 @@ def test_a_minor_risk_does_not_change_the_mark_of_the_serious_ones() -> None:
     assert (without_minor["serious risks"], without_minor["minor risks"]) == ((3, 3), (0, 2))
 
 
+# T4.14
+def test_the_annex_says_how_far_each_wrong_figure_was() -> None:
+    """20897195 asks for a coordinator with a degree and three years."""
+    key = REAL["20897195"]
+    report = copy.deepcopy(key)
+    report["requirements"][3]["data"]["years"] = "5 años"
+    (row,) = _mark("20897195", report, lambda _: "wrong").mistakes
+    assert (row["mark"], row["not right"]) == (0.75, {"years": "wrong"})
+    assert row["how far"] == {"years": pytest.approx(2 / 3, abs=0.001)}
+    del report["requirements"][3]
+    (row,) = _mark("20897195", report).mistakes
+    assert (row["mark"], row["the report says"], row["how far"]) == (0, [], {})
+
+
 def _spoiled(tender: str) -> Report:
     """A report with doubts of every kind."""
     report = copy.deepcopy(REAL[tender])
@@ -338,6 +352,21 @@ def test_the_whole_way_from_the_reports_to_the_winner(
     row, _ = json.loads((desk / "runs/old.mistakes.json").read_text())
     assert (row["not right"], row["where"]) == ({"amount": "wrong"}, [["administrative", 1]])
     assert row["how far"] == {"amount": 0.118}
+
+
+# T4.15
+def test_what_has_nothing_to_measure_is_not_a_number(desk: Path) -> None:
+    """The only requirement that it says is not in the key, and nobody has looked at it yet."""
+    other = VALUE | {"kind": "team", "what": "A driver", "data": {}}
+    other["where"] = [VALUE["where"][0] | {"page": 2, "quote": "Fecha de envío del anuncio"}]
+    for path in (desk / "runs/new").iterdir():
+        path.write_text(
+            json.dumps(json.loads(path.read_text()) | {"report": {**KEY, "requirements": [other]}})
+        )
+    score.main([str(desk / "runs"), str(desk / "pdf"), "--keys", str(desk / "keys")])
+    text = (desk / "runs/new.score.json").read_text()
+    assert "NaN" not in text
+    assert json.loads(text)["marks"]["precision"] is None
 
 
 # T4.16

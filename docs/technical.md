@@ -31,7 +31,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, a few real records of tenders, and a draw of real awards |
-| `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost and the draw of the tenders for the exam. They are not part of the system |
+| `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost the draw of the tenders for the exam, the answer keys and the program that gives the marks. They are not part of the system |
 | `docs/` | These documents |
 
 ## 3. Working on it
@@ -248,6 +248,28 @@ What the model is for, how much it misses in each kind of tender and where it sh
 - **It stops at the first useless answer:** cut, without a list, or with nothing that can be used.
 - **It changes no key.** The doubts are written in `WORK/<tender>.json`, and a person settles them with the document.
 
-## 11. Private data
+## 11. The marks
+
+| File | What it does |
+|---|---|
+| `evaluation/grade.py` | Compares one list of a report with the key, line by line, and says what is right, wrong, missing or in doubt |
+| `evaluation/score.py` | The marks of a system in all the tenders, with their intervals, and the rule that says which system stays |
+| `evaluation/verdicts.json` | The doubts that are already settled, with their reasons. It does not exist until the first one |
+
+`make eval RUNS=folder PDF=folder` marks every system. RUNS has a folder for each system, and in it a file for each tender and repetition, such as `single/20846195.1.json`:
+
+```json
+{"report": {"requirements": [], "risks": [], "price": [], "documents": [], "absent": []}, "cost": 0.004, "seconds": 41}
+```
+
+The four lists have the same format as the keys, and `absent` has the kinds of requirement that are not asked for (D-061). It spends nothing.
+
+- **What it writes in RUNS.** For each system, `<system>.score.json` with the marks and `<system>.mistakes.json` with the annex of mistakes. For all of them, `doubts.json`.
+- **To settle a doubt,** its `answer` and `why` are filled in and it is copied to `evaluation/verdicts.json`. An answer without a reason is refused. The doubt does not say which system wrote the line. If two systems say the same, it is asked once.
+- **When the program is sure.** It accepts another way of writing a value ("un (1) perfil" is 1), and never another figure. When it is not clear, it is a doubt and not a mistake.
+- **Formulas** are compared by what they calculate for three bids. The text is never run as a program: only the four operations are allowed.
+- **Who stays.** `python -m evaluation.score RUNS PDF --winner NEW OLD` applies the rule of section 9 of the [protocol](evaluation.md). It refuses if there are doubts, or if the two systems did not read the same tenders the same times.
+
+## 12. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).
