@@ -49,6 +49,8 @@ Who writes them, and the limits on cost, are in D-010. In short:
 
 The [labelling guide](labelling_guide.md) says what counts as one requirement, which ones go in and how each one is marked. It was written before the first key.
 
+The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054).
+
 ## 5. Metrics
 
 Chosen in D-011.

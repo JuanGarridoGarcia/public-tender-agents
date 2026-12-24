@@ -61,6 +61,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-051](#d-051-five-kinds-of-risk-are-marked-with-a-rule-for-each-one) | 2026-12-24 | 4.1 | Five kinds of risk are marked, with a rule for each one | Active |
 | [D-052](#d-052-a-free-program-reads-the-pages-that-come-out-empty-and-they-carry-a-mark) | 2026-12-24 | 4.1 | A free program reads the pages that come out empty, and they carry a mark | Active |
 | [D-053](#d-053-the-paid-readers-are-tried-first-with-three-development-tenders) | 2026-12-24 | 4.1 | The paid readers are tried first with three development tenders | Active |
+| [D-054](#d-054-the-keys-of-the-exam-stay-out-of-the-repository-until-the-exam) | 2026-12-24 | 4.1 | The keys of the exam stay out of the repository until the exam | Active |
+| [D-055](#d-055-the-minimum-score-to-continue-is-marked-with-the-price) | 2026-12-24 | 4.1 | The minimum score to continue is marked with the price | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -878,3 +880,25 @@ What came out, after checking every doubt in the documents:
 - **What was left out, and why.** Keeping 10 % of the price if the bid was abnormally low (20897195, page 43) is not shown before signing (D-050). Rules about subcontractors next to a sentence that forbids subcontracting (20846195, pages 11 and 13) do not say when it would be allowed. The certificate of the register and the questionnaire of data protection (20897195, pages 41 and 91) are only asked of the winner.
 - **What it does not say.** Three tenders are few. The share of requirements missing from the keys of the exam is measured by Juan, who reviews three of them in full (D-010).
 - **What the exam would cost.** It has 1,742 pages, 7.3 times the trial: about 3.70 $ with Gemini and 3.50 $ with Mistral. Most of it is what they think: 83 % of what Gemini writes, and 95 % of what Mistral does.
+
+## D-054. The keys of the exam stay out of the repository until the exam
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** The answer keys of the 20 test tenders are kept outside the repository until the final exam. The repository only has the fingerprint of each one (SHA-256), in `evaluation/exam_keys.txt`, in the order of the numbers of the tenders. The numbers are not written, because a test does not let a tender of the exam appear in any other file (T2.18). The keys are published after the exam.
+- **Alternatives.** A second repository, private, only for the keys. Publishing them now, next to the development keys.
+- **Why.** This repository is public, and it is the one used to build the agents. With the keys in sight, an instruction could be written for a trap of one tender, even without meaning to, and the mark would go up without a better system. D-010 says that the test tenders are not used to adjust anything, but not where their keys are kept. A second repository protects a little more, and is one more thing to maintain.
+- **What the fingerprint proves.** It changes if a single letter of a key changes. Once the keys are published, anyone can check that they are the ones of that date, with `sha256sum *.json | cut -c1-64`, and the history of the file shows how many times each one was corrected.
+- **When a key is corrected.** The first version is written by Claude. The other readers and Juan can still change it (D-010). Each correction updates the fingerprint in a pull request that says why, without giving the answer away.
+- **Limit.** Nothing stops someone with access to the files of the project from opening the keys. The rule is that whoever builds the agents does not.
+
+## D-055. The minimum score to continue is marked with the price
+
+2026-12-24 · Step 4.1 · Active
+
+- **Decision.** When a tender leaves out the bids whose technical part does not reach a minimum, that minimum is a fourth datum of the price line. It is only there if the document sets one.
+- **Alternatives.** A sixth kind of risk. Not marking it.
+- **Why.** The minimum can leave a company out even with the best price, and whoever decides if it is worth bidding has to know. The guide did not have it, and it appeared in 8 of the 20 test tenders and in 2 of the 20 development ones. The risks are about what costs money after winning (D-051), and this happens before. As a datum it is checked with one figure.
+- **What it costs.** It is a rule of the award and not of the price, so the price line now says a little more than its name.
+- **When.** Before the paid readers get the guide, because changing it later means paying again.
+- **What changed.** The keys of 20845616 and 21009201, the keys of the test tenders that have a minimum, and their fingerprints. The main metric, the recall of requirements, does not change (D-011).

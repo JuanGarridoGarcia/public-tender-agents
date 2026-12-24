@@ -234,6 +234,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | File | What it does |
 |---|---|
 | `evaluation/keys/` | One key for each development tender, written with the [labelling guide](labelling_guide.md) |
+| `evaluation/exam_keys.txt` | The fingerprint of the key of each test tender. The keys are published after the final exam (D-054) |
 | `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
 | `src/tender_agents/quotes.py` | Says if a page has a sentence |
 | `evaluation/compare.py` | Pairs the lines of two lists of the same tender, and says which ones agree, differ or are only in one |
