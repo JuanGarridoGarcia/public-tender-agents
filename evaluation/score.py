@@ -1,16 +1,18 @@
 """Measures a system: its marks in every tender, with their intervals and what they cost.
 
-Usage: python -m evaluation.score RUNS PDF_FOLDER [--keys FOLDER] [--verdicts FILE]
+Usage: python -m evaluation.score RUNS PDF_FOLDER [--keys FOLDER] [--verdicts FILE...]
 
 RUNS has a folder for each system, and in it a file for each tender and repetition, such as
-`single/20846195.1.json`. The doubts that nobody has settled are written next to the runs.
+`single/20846195.1.json`. The doubts that nobody has settled are written next to the runs. If
+there are several files of verdicts, the first one wins, so what a person says goes before what a
+judge says (D-064).
 """
 
 import argparse
 import json
 import math
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from functools import cache
@@ -25,6 +27,7 @@ from evaluation.grade import (
     IGNORED,
     RIGHT,
     SAME,
+    SAME_AS,
     WRONG,
     Doubt,
     Graded,
@@ -38,6 +41,7 @@ from evaluation.grade import (
 from evaluation.keys import KEYS, KINDS, Pages, pages_of, read_key
 
 VERDICTS = Path(__file__).with_name("verdicts.json")
+PERSON, UNSURE = "a person", "unsure"
 SAMPLES = 10_000
 SAME_QUESTION = ("tender", "list", "question", "datum", "key")
 SAID = ("kind", "lot", "what", "data", "where")
@@ -62,11 +66,20 @@ def settled(verdicts: dict[str, dict[str, Any]]) -> Settle:
     """The answer to a doubt, or to another one that asks the same with other words."""
 
     def answer(doubt: Doubt) -> str | None:
-        name = doubt.id if doubt.id in verdicts else already_asked(doubt, verdicts)
-        found: str | None = verdicts[name]["answer"] if name else None
-        return found
+        verdict = verdict_of(doubt, verdicts)
+        if verdict is None:
+            return None
+        known, line = doubt.known and doubt.known["what"], verdict.get("line")
+        if verdict["answer"] == SAME and line and line != known:
+            return f"{SAME_AS}{line}"
+        return str(verdict["answer"])
 
     return answer
+
+
+def verdict_of(doubt: Doubt, verdicts: dict[str, dict[str, Any]]) -> dict[str, Any] | None:
+    name = doubt.id if doubt.id in verdicts else already_asked(doubt, verdicts)
+    return verdicts[name] if name else None
 
 
 def already_asked(doubt: Doubt, questions: dict[str, dict[str, Any]]) -> str | None:
@@ -218,8 +231,9 @@ def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
 
 
 def _answers(question: dict[str, Any]) -> list[str]:
-    """A line cannot be the same as one of the key if there is none like it."""
-    return sorted(ANSWERS[question["question"]] - (set() if question["key"] else {SAME}))
+    """A line cannot be the same as one of the key without saying which one."""
+    known = question["key"] or question.get("line")
+    return sorted(ANSWERS[question["question"]] - (set() if known else {SAME}))
 
 
 def as_question(doubt: Doubt) -> dict[str, Any]:
@@ -233,12 +247,19 @@ def as_question(doubt: Doubt) -> dict[str, Any]:
         "key": doubt.known and {name: doubt.known[name] for name in ("what", "data", "where")},
         "answers": _answers({"question": doubt.question, "key": doubt.known}),
         "answer": None,
+        "line": "",
         "why": "",
     }
 
 
-def read_verdicts(path: Path) -> dict[str, dict[str, Any]]:
-    verdicts: dict[str, dict[str, Any]] = json.loads(path.read_text()) if path.exists() else {}
+def read_verdicts(*paths: Path) -> dict[str, dict[str, Any]]:
+    """The answers of every file. If two of them have the same doubt, the first file wins."""
+    verdicts: dict[str, dict[str, Any]] = {}
+    for path in paths:
+        content = json.loads(path.read_text()) if path.exists() else {}
+        # What the judge does not know is still a doubt.
+        known = {name: one for name, one in content.items() if one["answer"] != UNSURE}
+        verdicts = known | verdicts
     for name, verdict in verdicts.items():
         if verdict["answer"] not in _answers(verdict) or not verdict["why"].strip():
             raise ValueError(f"{name}: it needs a reason, and one of these: {_answers(verdict)}")
@@ -283,11 +304,14 @@ def measure(
     """The figures of a system, the doubts that are left, and its marks one by one."""
     settle = settled(verdicts)
     doubts: dict[str, Any] = {}
+    by: Counter[str] = Counter()
 
     def ask(doubt: Doubt) -> str | None:
         answer = settle(doubt)
         if answer is None and not already_asked(doubt, doubts):
             doubts[doubt.id] = as_question(doubt)
+        if verdict := verdict_of(doubt, verdicts):
+            by[verdict.get("by", PERSON)] += 1
         return answer
 
     ways = {"now": ask, "worst": assuming(settle, best=False), "best": assuming(settle, best=True)}
@@ -311,6 +335,7 @@ def measure(
         "runs": len(runs),
         "tenders": len(got),
         "doubts": len(doubts),
+        "settled by": dict(by),
         "marks": figures,
         "mean recall of the tenders": float(np.mean(got[total > 0] / total[total > 0])),
         "stability": stability(runs),
@@ -334,10 +359,10 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("runs", type=Path)
     parser.add_argument("documents", type=Path)
     parser.add_argument("--keys", type=Path, default=KEYS)
-    parser.add_argument("--verdicts", type=Path, default=VERDICTS)
+    parser.add_argument("--verdicts", type=Path, nargs="+", default=[VERDICTS])
     parser.add_argument("--winner", nargs=2, metavar=("NEW", "OLD"), help="apply the rule")
     args = parser.parse_args(arguments)
-    verdicts = read_verdicts(args.verdicts)
+    verdicts = read_verdicts(*args.verdicts)
     left: dict[str, Any] = {}
     marked: dict[str, list[Run]] = {}
     for folder in sorted(path for path in args.runs.iterdir() if path.is_dir()):
@@ -348,6 +373,8 @@ def main(arguments: list[str]) -> int:
         text = json.dumps(mistakes, indent=1, ensure_ascii=False)
         (args.runs / f"{folder.name}.mistakes.json").write_text(text + "\n")
         print(f"{folder.name}: {summary['runs']} runs, {summary['doubts']} doubts to settle")
+        for who, many in summary["settled by"].items():
+            print(f"  {many} settled by {who}")
         for name, mark in summary["marks"].items():
             print(f"  {name:26} {_as_text(mark)}")
         print(f"  cost {summary['cost per tender']:.4f} $, {summary['seconds per tender']:.0f} s")

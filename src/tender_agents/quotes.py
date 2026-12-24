@@ -26,6 +26,9 @@ def pieces(text: str) -> list[str]:
     return [_NO_CENTS.sub("", one) for one in _PIECE.findall(plain.casefold())]
 
 
+MOST_SKIPPED = 5  # words of another column in the middle of a sentence
+
+
 def is_on_page(quote: str, page: str) -> bool:
     """Whether the sentence is on the page, whole and in the same order."""
     wanted = pieces(quote)
@@ -48,4 +51,32 @@ def is_on_page(quote: str, page: str) -> bool:
         if found in starts and found + len(sentence) in ends:
             return True
         found = text.find(sentence, found + 1)
+    return False
+
+
+def is_across_columns(quote: str, page: str) -> bool:
+    """Whether the sentence is on the page with a few words of another column in the middle.
+
+    The text of a table can come with its columns mixed. What is skipped can never be a figure or a
+    "no", because that would change what the sentence says. It is weaker than `is_on_page`: it shows
+    that somebody read the page, and it is not enough to accept the sentence of an agent.
+    """
+    wanted, printed = pieces(quote), pieces(page)
+    if len(wanted) < SHORTEST:
+        return False
+    for start, piece in enumerate(printed):
+        if piece != wanted[0] or (start and printed[start - 1] in _DENIALS):
+            continue
+        found, skipped = 1, 0
+        for other in printed[start + 1 :]:
+            if found == len(wanted):
+                break
+            if other == wanted[found]:
+                found += 1
+                continue
+            skipped += 1
+            if skipped > MOST_SKIPPED or other in _DENIALS or any(one.isdigit() for one in other):
+                break
+        if found == len(wanted):
+            return True
     return False

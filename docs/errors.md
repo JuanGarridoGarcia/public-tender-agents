@@ -40,6 +40,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-034](#e-034-the-answers-were-cut-and-the-trial-cost-more-than-double) | 2026-12-24 | The answers were cut, and the trial cost more than double | Solved. The trial cost 0.145 $ |
 | [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
 | [E-036](#e-036-a-judge-refused-every-question-because-of-a-setting) | 2026-12-24 | A judge refused every question because of a setting | Solved. It cost nothing |
+| [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
 
 ## E-001. Old document links are refused
 
@@ -320,3 +321,13 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it cost.** Nothing. The provider does not charge for a question that it refuses.
 - **What was done.** The temperature is not sent if the file of the model does not have one. T4.26 checks what each judge gets.
 - **What changed.** The rehearsal with the imitation cannot see this, because it accepts everything. Before the first call to a model, every setting that is sent is compared with its record.
+
+## E-037. Right answers of the judges were refused because of a table
+
+- **What happened.** Both judges said that a line was not true (20876933, page 4 of the technical document), and they were right. The program changed their answer to "unsure", because it did not find their sentence on the page. With that, both were just below the 90 % that they needed.
+- **Why.** The sentence is inside a table. When the text of the page is taken out, the words of the next column come in the middle: "La actualización del servicio digitales automática deberá producirse". The check asks for the whole sentence, in the same order and without anything else.
+- **How it was seen.** Juan said that 89.7 % against 90 % was noise. Looking at the mistakes one by one showed this one.
+- **What it cost.** Nothing. The paid answers were read again.
+- **What was done.** For the judge, a sentence can have up to five words of another column in the middle, and never a figure or a "no". With the 628 sentences of the development keys, it refuses all of them when one word is changed, and it finds none of them in 3,033 other pages.
+- **What does not change.** The sentences of the agents and of the keys still have to be whole. It was looked at in eight reports: of 28 sentences that were refused, one was because of a table.
+- **What changed.** Before saying that a model fails, its mistakes are read one by one.

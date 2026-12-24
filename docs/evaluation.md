@@ -86,7 +86,7 @@ How the three metrics that are reported apart are measured:
 - **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
 - **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
 
-A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt, and a person settles it with the document (D-057). While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
+A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt (D-057). Another AI, which was measured first, settles it with the document, and a person settles what the AI does not know (D-064). This makes the precision look about 3 points better than it is. While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
 
 There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
 

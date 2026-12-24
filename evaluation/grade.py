@@ -1,8 +1,8 @@
 """Gives the mark of a report: compares its lines with the answer key of the tender.
 
-The program only decides what is clear. Everything else is a doubt: a person settles it once, with
-the document, and the answer is kept for every system (D-057). While there are doubts, the mark is
-a range. The rules are in docs/labelling_guide.md.
+The program only decides what is clear. Everything else is a doubt. It is settled once, with the
+document, by a person or by another AI (D-057, D-064), and the answer is kept for every system.
+While there are doubts, the mark is a range. The rules are in docs/labelling_guide.md.
 """
 
 import ast
@@ -19,8 +19,9 @@ from evaluation.keys import KINDS, Line, Pages
 from tender_agents.quotes import is_on_page, pieces
 
 RIGHT, WRONG, MISSING, IN_DOUBT = "right", "wrong", "missing", "in doubt"
-SAME, IGNORED, FALSE = "same", "ignored", "false"
-ANSWERS = {"line": {SAME, IGNORED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
+# MISSED is true and should be in the key. It does not change the mark until the key is corrected.
+SAME, IGNORED, MISSED, FALSE = "same", "ignored", "missed", "false"
+ANSWERS = {"line": {SAME, IGNORED, MISSED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
 
 # What a value says besides its figures. These words do not change it.
 FILLERS = set(pieces("de del la el los las un una uno en con para por y al a que nivel durante"))
@@ -33,13 +34,15 @@ ENVELOPE = re.compile(r"\b(\d+|I{1,3}|IV|V|[A-D])\b")
 ROMAN = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5"}
 NOWHERE = "the document does not say"
 
-# Answers a doubt, or None if nobody has settled it.
+# Answers a doubt, or None if nobody has settled it. A line that is the same as another one of the
+# key, and not as the one that the program thought, is SAME_AS and what that one says.
 type Settle = Callable[["Doubt"], str | None]
+SAME_AS = "same as "
 
 
 @dataclass(frozen=True)
 class Doubt:
-    """A question for a person. It does not say which system wrote the line."""
+    """A question for whoever settles it. It does not say which system wrote the line."""
 
     tender: str
     part: str
@@ -408,6 +411,9 @@ def grade(
             answer = settle(doubt)
             if answer is None:
                 result.doubts.append(doubt)
+            elif answer.startswith(SAME_AS):
+                mine = _number_of(answer.removeprefix(SAME_AS), key)
+                answer = SAME
         if answer == SAME and mine is not None:
             owners.setdefault(mine, []).append(line)
         elif answer == FALSE:
@@ -426,6 +432,13 @@ def grade(
         else:
             result.true += 1
     return result
+
+
+def _number_of(what: str, key: list[Line]) -> int:
+    for number, known in enumerate(key):
+        if known["what"] == what:
+            return number
+    raise ValueError(f"the key has no line {what!r}: it changed after the doubt was settled")
 
 
 def _data_of(

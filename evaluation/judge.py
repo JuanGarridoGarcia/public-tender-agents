@@ -17,11 +17,13 @@ from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
-from evaluation.grade import FALSE, IGNORED, MISSING, RIGHT, SAME, WRONG, on_its_page
+from evaluation.grade import ANSWERS, FALSE, RIGHT, SAME, WRONG, on_its_page
 from evaluation.keys import KEYS, Pages, pages_of, read_key
 from evaluation.readers import GUIDE, shown
+from evaluation.score import UNSURE
 from tender_agents.budget import Budget, LimitReachedError
 from tender_agents.model import Message, Model, ModelError
+from tender_agents.quotes import is_across_columns
 from tender_agents.recordings import Recordings
 from tender_agents.report import ReportError
 from tender_agents.settings import Settings, read_settings
@@ -29,8 +31,6 @@ from tender_agents.trace import Trace
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 JUDGES = Path(__file__).with_name("judges")
-MISSED, UNSURE = "missed", "unsure"
-WORDS = {"line": {SAME, MISSED, IGNORED, FALSE}, "datum": {RIGHT, WRONG, MISSING}}
 CREDIT = {SAME, RIGHT}  # the answers that give marks to the system
 UNTRUE = {FALSE, WRONG}
 SECTIONS = {"requirements": (1, 2, 3, 5), "risks": (5, 7), "price": (3, 5, 8), "documents": (5, 9)}
@@ -112,6 +112,17 @@ def read_answers(
     ]
 
 
+def _was_read(place: dict[str, Any], pages: Pages) -> bool:
+    """The sentence shows that the judge read the page. In a table, its columns can be mixed."""
+    number, quote = place["page"], place["quote"]
+    if type(number) is not int or not isinstance(quote, str):
+        return False
+    texts = pages.get(place["document"], []) if isinstance(place["document"], str) else []
+    return on_its_page(place, pages) or (
+        1 <= number <= len(texts) and is_across_columns(quote, texts[number - 1])
+    )
+
+
 def _verdict(said: dict[str, Any], doubt: Doubt, lines: list[Any], pages: Pages) -> Verdict:
     answer, number = said.get("answer"), said.get("line")
     place = {name: said.get(name) for name in ("document", "page", "quote")}
@@ -119,18 +130,16 @@ def _verdict(said: dict[str, Any], doubt: Doubt, lines: list[Any], pages: Pages)
     problem = ""
     if answer == UNSURE:
         return verdict
-    if not isinstance(answer, str) or answer not in WORDS[doubt["question"]]:
+    if not isinstance(answer, str) or answer not in ANSWERS[doubt["question"]]:
         problem = f"{answer!r} is not an answer to this question"
     elif answer == SAME and not (isinstance(number, int) and 1 <= number <= len(lines)):
         problem = f"the key has no line {number!r}"
-    elif (
-        type(place["page"]) is not int
-        or not isinstance(place["quote"], str)
-        or not on_its_page(place, pages)
-    ):
+    elif not _was_read(place, pages):
         problem = "its sentence is not on its page"
+    elif not str(verdict["why"]).strip():
+        problem = "it gives no reason"
     if problem:
-        return verdict | {"answer": UNSURE, "problem": problem, "said": answer}
+        return verdict | {"answer": UNSURE, "problem": problem, "refused": answer}
     return verdict | ({"line": lines[number - 1]["what"]} if answer == SAME and number else {})
 
 
@@ -243,7 +252,8 @@ def main(arguments: list[str]) -> int:
         except (LimitReachedError, ModelError) as error:
             problems.append(f"{group}: {error}")
             return
-        done.update(zip(names, found, strict=True))
+        for name, verdict in zip(names, found, strict=True):
+            done[name] = doubts[name] | verdict | {"by": settings.model}
 
     if options.spend and left:
         with ThreadPoolExecutor(options.workers) as pool:

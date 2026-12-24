@@ -71,6 +71,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-061](#d-061-the-agent-says-expressly-what-is-not-asked-for) | 2026-12-24 | 4.2 | The agent says expressly what is not asked for | Active |
 | [D-062](#d-062-three-ways-of-giving-the-tender-to-the-agent-are-measured) | 2026-12-24 | 4.3 | Three ways of giving the tender to the agent are measured | Active |
 | [D-063](#d-063-the-agent-thinks-little-with-room-to-finish) | 2026-12-24 | 4.3 | The agent thinks little, with room to finish | Active |
+| [D-064](#d-064-another-ai-settles-the-doubts-after-being-measured) | 2026-12-24 | 4.3 | Another AI settles the doubts, after being measured | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -938,6 +939,7 @@ What came out, after checking every doubt in the documents:
 - **Corrected.** They will be many more than 100. The 15 readings of the trials of step 4.3, of only three tenders, left 280 different doubts: 73 about requirements, 121 about risks, 71 about documents and 15 about the price.
 - **In the exam.** The thread that keeps the keys proposes the answers, because the one that builds the agents does not see them (D-054).
 - **It can grow.** If the doubts are too many, a judge can be added and compared with what is already settled.
+- **Changed.** They were too many, and D-064 adds the judge.
 
 ## D-058. The mark of the risks only looks at the serious ones
 
@@ -999,3 +1001,24 @@ What came out, after checking every doubt in the documents:
 - **Why.** What the model thinks is paid like the answer and counts in its limit. With `high` and 16,000 tokens, 19 of 73 answers were cut (E-034). With 48,000 none of the 12 readings was cut, and the longest answer had 36,170.
 - **What was measured.** Three tenders (20846195, 20876933, 20897195), the whole tender in one call, once with each level. `none` finds from 28 % to 30 % of the requirements, and one of its three reports came without its lists. `low` finds from 81 % to 89 %, with 0.005 $ and 82 seconds for each tender. `high` finds from 85 % to 88 %, with 0.008 $ and 228 seconds. The ranges are there because the doubts are not settled.
 - **What it does not show.** Three tenders and one reading of each can only show a large difference. They do not prove that `low` and `high` are equal.
+
+## D-064. Another AI settles the doubts, after being measured
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** Mistral 5 Flash settles the doubts of the program that gives the marks. It gets one doubt, the rules, all the lines of the key and the pages, and it does not know which system wrote the line. What it does not know is left for a person, and what a person says goes before what it says.
+- **Alternatives.** Juan settles all of them. DeepSeek V4.1 Flash. Gemini 4 Hydrogen, which costs about eight times more.
+- **Why.** Fifteen readings of three tenders left 280 doubts, and the whole round would leave more than a thousand. Juan said that they are too many for a person, and asked for the usual procedure: clear rules first, then a judge, and a sample that measures the judge. The judge is not of the family of the model of the agents, because a model tends to like its own answers.
+- **Who measures the judge.** Juan did not want to answer the sample, because he has no training in public procurement. So 50 doubts were chosen at random. Claude and Gemini 4 Hydrogen answered them apart, and Juan settled what they did not agree on. They agreed on 44. Juan settled 3. The guide already had the answer of one, where Claude was wrong. The other two were left out, because no answer changed the mark.
+- **The condition.** At least 90 % right in the doubts that deserve the mark, and 90 % in those that do not. It was set before asking the judges.
+- **What was measured.**
+
+| Judge | Gives the mark when it should | Refuses it when it should | Sees that a line is not true |
+|---|---|---|---|
+| Mistral 5 Flash | 18 of 19 | 27 of 29 | 2 of 6 |
+| DeepSeek V4.1 Flash | 17 of 19 | 27 of 29 | 3 of 6 |
+
+- **A mistake of the program was corrected after seeing the answers** (E-037). Before that, both had 26 of 29 and neither was accepted. What the judges answered and what they were asked did not change, so Juan decided not to repeat it with another sample.
+- **What it does not show.** The sample is small: 27 of 29 can be anything from 78 % to 98 %, and the difference between the two judges can be luck. Agreeing with two AIs is not the same as being approved by an expert. Both could be wrong in the same way.
+- **Its weak point.** It says that most of the untrue lines are only lines that do not count. This does not change the recall, which is the main metric (D-011). It makes the precision look better than it is, by about 3 points. If a system passes the minimum of 85 % by little, its lines are read by hand.
+- **What it costs.** 0.001 $ for each doubt. The sample cost 0.48 $ with the three models.
