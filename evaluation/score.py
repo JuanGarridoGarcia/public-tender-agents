@@ -33,11 +33,14 @@ from evaluation.grade import (
     grade,
     how_far,
     on_its_page,
+    same_thing,
 )
 from evaluation.keys import KEYS, KINDS, Pages, pages_of, read_key
 
 VERDICTS = Path(__file__).with_name("verdicts.json")
 SAMPLES = 10_000
+SAME_QUESTION = ("tender", "list", "question", "datum", "key")
+SAID = ("kind", "lot", "what", "data", "where")
 LEAST_PRECISION, LEAST_CITATIONS, MOST_COST = 0.85, 0.95, 0.03  # D-011 and D-020
 
 
@@ -56,7 +59,25 @@ class Run:
 
 
 def settled(verdicts: dict[str, dict[str, Any]]) -> Settle:
-    return lambda doubt: verdicts.get(doubt.id, {}).get("answer")
+    """The answer to a doubt, or to another one that asks the same with other words."""
+
+    def answer(doubt: Doubt) -> str | None:
+        name = doubt.id if doubt.id in verdicts else already_asked(doubt, verdicts)
+        found: str | None = verdicts[name]["answer"] if name else None
+        return found
+
+    return answer
+
+
+def already_asked(doubt: Doubt, questions: dict[str, dict[str, Any]]) -> str | None:
+    """The question that asks the same as this doubt."""
+    mine = as_question(doubt)
+    for name, other in questions.items():
+        if all(mine[one] == other[one] for one in SAME_QUESTION) and same_thing(
+            mine["said"], other["said"]
+        ):
+            return name
+    return None
 
 
 def assuming(settle: Settle, best: bool) -> Settle:
@@ -208,7 +229,7 @@ def as_question(doubt: Doubt) -> dict[str, Any]:
         "list": doubt.part,
         "question": doubt.question,
         "datum": doubt.datum,
-        "said": {name: doubt.line[name] for name in ("kind", "what", "data", "where")},
+        "said": {name: doubt.line[name] for name in SAID if name in doubt.line},
         "key": doubt.known and {name: doubt.known[name] for name in ("what", "data", "where")},
         "answers": _answers({"question": doubt.question, "key": doubt.known}),
         "answer": None,
@@ -265,7 +286,7 @@ def measure(
 
     def ask(doubt: Doubt) -> str | None:
         answer = settle(doubt)
-        if answer is None:
+        if answer is None and not already_asked(doubt, doubts):
             doubts[doubt.id] = as_question(doubt)
         return answer
 

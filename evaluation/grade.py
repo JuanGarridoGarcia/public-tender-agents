@@ -116,6 +116,29 @@ def same_value(known: str, said: str) -> bool:
     return words <= more or more <= words
 
 
+def _within(part: list[str], whole: list[str]) -> bool:
+    size = len(part)
+    return any(whole[at : at + size] == part for at in range(len(whole) - size + 1))
+
+
+def copies_more(known: str, said: str, line: Line, pages: Pages | None) -> bool:
+    """The value of the key with more words around it, all of them copied from the document.
+
+    "Igual o superior a 90.560 €" is 90.560 € if the page says so. The words are not of the agent.
+    """
+    value = pieces(said)
+    return (
+        bool(pieces(known))
+        and _within(pieces(known), value)
+        and _numbers(known)[0] == _numbers(said)[0]
+        and any(
+            _within(value, pieces(place["quote"]))
+            for place in line["where"]
+            if pages is None or on_its_page(place, pages)
+        )
+    )
+
+
 def how_far(known: str, said: str) -> float | None:
     """0.5 is half as much again as the document says. None if there is not one figure in each."""
     figures = [_numbers(value)[0] for value in (known, said)]
@@ -201,9 +224,13 @@ def _same_formula(known: Line, line: Line) -> str | None:
     return RIGHT if near else WRONG
 
 
-def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
+def _datum(known: Line, line: Line, name: str, part: str, pages: Pages | None) -> str | None:
     """Whether the line has this datum of the key. None is a doubt."""
     value, data = str(known["data"][name]), line["data"]
+
+    def right(said: str) -> bool:
+        return same_value(value, said) or copies_more(value, said, line, pages)
+
     if name in data and pieces(str(data[name])) == pieces(value):
         return RIGHT
     if part == "documents":
@@ -216,7 +243,7 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
     if part == "price" and name == "formula":
         return _same_formula(known, line)
     if known["kind"] == "contradiction":  # its two values have no order, and any name is good
-        if any(same_value(value, str(said)) for said in data.values()):
+        if any(right(str(said)) for said in data.values()):
             return RIGHT
         others = [str(other) for key, other in known["data"].items() if key != name]
         unclear = [v for v in data.values() if not any(same_value(o, str(v)) for o in others)]
@@ -226,7 +253,7 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
     if name in data:
         if article:
             return RIGHT if _cites(value, str(data[name])) else None
-        return RIGHT if same_value(value, str(data[name])) else None
+        return RIGHT if right(str(data[name])) else None
     # The name of a datum is free: "number" and "contracts" can be the same.
     free = {other: str(said) for other, said in data.items() if other not in known["data"]}
     if article and free:
@@ -237,7 +264,7 @@ def _datum(known: Line, line: Line, name: str, part: str) -> str | None:
         return RIGHT if named else MISSING
     unnamed = [other for other in known["data"] if other not in data]
     clear = len(unnamed) == 1 or any(len(figure) >= AMOUNT for figure in _numbers(value)[0])
-    return RIGHT if clear and any(same_value(value, said) for said in free.values()) else None
+    return RIGHT if clear and any(right(said) for said in free.values()) else None
 
 
 def _is_same(line: Line, known: Line, rivals: list[Line]) -> bool:
@@ -265,6 +292,26 @@ def _is_same(line: Line, known: Line, rivals: list[Line]) -> bool:
         return len(names & theirs), len(names & theirs) / max(1, len(names | theirs))
 
     return not near or alike(ours) > max(alike(_names(one)) for one in near)
+
+
+def same_thing(one: Line, other: Line) -> bool:
+    """Whether two lines of the reports say the same, so that one answer is good for both.
+
+    It is strict, because nobody looks again: the same sentence, the same figures and values, and
+    names that share half of their words.
+    """
+    names, others = _names(one), _names(other)
+    values, more = (
+        {name: value for name, value in line["data"].items() if value} for line in (one, other)
+    )
+    return (
+        _is_same(one, other, [])
+        and same_sentence(one, other) >= SAME_SENTENCE
+        and figures_of(one) == figures_of(other)
+        and len(names & others) >= len(names | others) / 2
+        and all(same_value(str(values[name]), str(more[name])) for name in values.keys() & more)
+        and bool(values) == bool(more)
+    )
 
 
 def _names(line: Line) -> set[str]:
@@ -366,7 +413,7 @@ def _data_of(
     states = {}
     for name in {**known["data"], **line["data"]}:
         if name in known["data"]:
-            state = _datum(known, line, name, part)
+            state = _datum(known, line, name, part, pages)
         elif part in {"price", "documents"} or _supported(line, name, pages):
             continue
         else:
