@@ -27,6 +27,7 @@ from tests.documents.pages import ANNOUNCEMENT
 TENDER, OTHER = "20845616", "20876891"
 TEXT, FINISH = "choices.0.message.content", "choices.0.finish_reason"
 CALLS = "choices.0.message.tool_calls"
+THOUGHT = "choices.0.message.reasoning"
 LONG = 24  # pages of the administrative document: the announcement, eight times
 Launch = Callable[..., int]
 
@@ -404,6 +405,58 @@ def test_a_useless_answer_has_one_more_chance_and_then_counts_as_zero(
     score.main([*order, "--verdicts", str(desk / "none.json")])
     summary = json.loads((desk / "work/runs/whole.score.json").read_text())
     assert (summary["runs"], summary["marks"]["recall"]["mark"]) == (2, 0.5)
+
+
+# T4.20
+@pytest.mark.parametrize("empty", [None, "", " \n"])
+@pytest.mark.parametrize("shape", ["{}", "```json\n{}\n```", "\n```\n{}```\n"])
+def test_an_answer_that_arrives_where_the_model_thinks_is_not_lost(
+    empty: str | None, shape: str, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    whole = json.dumps(json.loads(GOOD[TEXT]), indent=1)  # in several lines, as the real ones
+    openrouter.plan = [{TEXT: empty, THOUGHT: shape.replace("{}", whole)}]
+    launch("whole", "--spend")
+    done = _done(desk, "whole")
+    assert (done["problem"], done["report"]["requirements"]) == ("", KEY["requirements"])
+    assert len(openrouter.questions) == 1  # there is no second chance to pay
+
+
+# T4.20
+@pytest.mark.parametrize(
+    "answer",
+    [
+        {THOUGHT: "Let me write it: " + GOOD[TEXT]},
+        {THOUGHT: GOOD[TEXT] + "\nWait, page 3 is wrong"},
+        {THOUGHT: GOOD[TEXT] * 2},
+        {THOUGHT: f"```json\n{GOOD[TEXT]}\n```\nNo.\n```json\n{GOOD[TEXT]}\n```"},
+        {THOUGHT: GOOD[TEXT][:-1]},
+        {THOUGHT: "[1]"},
+        {THOUGHT: None},
+        {THOUGHT: GOOD[TEXT], FINISH: "length"},
+        {THOUGHT: GOOD[TEXT], TEXT: "I cannot help with that"},
+    ],
+)
+def test_a_draft_among_the_thoughts_is_never_an_answer(
+    answer: dict[str, Any], openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    openrouter.plan = [{TEXT: None} | answer, USELESS]
+    launch("whole", "--spend")
+    assert "not JSON" in _done(desk, "whole")["problem"]
+    assert len(openrouter.questions) == 2
+
+
+# T4.20
+def test_what_is_answered_goes_before_what_is_thought(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    other = {THOUGHT: json.dumps({**KEY, "requirements": [], "absent": []})}
+    openrouter.plan = [GOOD | other]
+    launch("whole", "--spend")
+    assert _done(desk, "whole")["report"]["requirements"] == KEY["requirements"]
+    # Asking for a page is an answer too, although it has no text.
+    openrouter.plan = [_asks(_open("administrative", 1, 24)) | other, GOOD]
+    launch("searching", "--spend")
+    assert _done(desk, "searching")["report"]["requirements"] == KEY["requirements"]
 
 
 # T4.20

@@ -11,9 +11,9 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import judge, score
-from evaluation.grade import ANSWERS, Doubt
+from evaluation.grade import ANSWERS, SAME_AS, Doubt
 from evaluation.keys import DOCUMENTS, KEYS, KINDS, Pages, pages_of, read_key
-from evaluation.score import Run, assuming, interval, is_better, mark_run, settled, share, stability
+from evaluation.score import Run, interval, is_better, mark_run, settled, share, stability
 from tests.documents.pages import ANNOUNCEMENT
 
 REAL = {path.stem: read_key(path) for path in sorted(KEYS.glob("*.json"))}
@@ -31,9 +31,15 @@ def _pages(key: Report) -> Pages:
     return pages
 
 
-def _mark(tender: str, report: Report, settle: Any = NOBODY, repetition: str = "1") -> Run:
+def _mark(
+    tender: str,
+    report: Report,
+    settle: Any = NOBODY,
+    repetition: str = "1",
+    best: bool | None = None,
+) -> Run:
     run = {"report": report, "cost": 0.01, "seconds": 60}
-    return mark_run(tender, repetition, run, REAL[tender], _pages(REAL[tender]), settle)
+    return mark_run(tender, repetition, run, REAL[tender], _pages(REAL[tender]), settle, best)
 
 
 def _absent(key: Report) -> list[str]:
@@ -133,17 +139,19 @@ def _spoiled(tender: str) -> Report:
 # T4.15
 @pytest.mark.parametrize("tender", ["20846195", "20897195", "21025398"])
 def test_the_final_mark_is_inside_the_range_that_was_told(tender: str) -> None:
+    """Whatever is answered. A judge can say that a line is the same as any one of the key."""
     chance = random.Random(0)  # noqa: S311
     report = _spoiled(tender)
     assert _mark(tender, report).doubts > 10
-    worst = _mark(tender, report, assuming(NOBODY, best=False))
-    best = _mark(tender, report, assuming(NOBODY, best=True))
+    worst, best = (_mark(tender, report, best=best) for best in (False, True))
     assert worst.got["recall"] < best.got["recall"]
     for _ in range(50):
         answers: dict[str, str] = {}
 
         def answer(doubt: Doubt, answers: dict[str, str] = answers) -> str:
             possible = sorted(ANSWERS[doubt.question] - (set() if doubt.known else {"same"}))
+            if doubt.question == "line":
+                possible += [SAME_AS + line["what"] for line in REAL[tender][doubt.part]]
             return answers.setdefault(doubt.id, chance.choice(possible))
 
         final = _mark(tender, report, answer)
@@ -152,6 +160,39 @@ def test_the_final_mark_is_inside_the_range_that_was_told(tender: str) -> None:
             if final.got[name][1]:
                 low, mark, high = (share([run], name) for run in (worst, final, best))
                 assert low - 1e-9 <= mark <= high + 1e-9, name
+
+
+# T4.15
+def test_each_open_line_can_be_worth_one_line_of_the_key_and_no_more() -> None:
+    """20845616 without its first three requirements, and with three doubts."""
+    tender, places = "20845616", [{"document": "administrative", "page": 999, "quote": "un taller"}]
+    key = copy.deepcopy(REAL[tender])
+    unknown: list[dict[str, Any]] = [
+        {"kind": "team", "what": what, "data": {}, "where": places}
+        for what in ("A driver", "Somebody for the van")
+    ]
+    kept, first = key["requirements"][3:], key["price"][0]
+    kept[0]["data"]["amount"] = "hasta " + kept[0]["data"]["amount"]
+    report = key | {"requirements": [*kept, *unknown], "price": [*key["price"][1:], unknown[0]]}
+    runs = [_mark(tender, report, best=best) for best in (None, False, True)]
+    assert runs[0].doubts == 4
+    many = len(REAL[tender]["requirements"])
+    # The amount is half of its line, and each unknown line can be one of the three that are left.
+    assert [run.got["recall"] for run in runs] == [
+        (many - 3.5, many),
+        (many - 3.5, many),
+        (many - 1, many),
+    ]
+    # At their worst, the amount is wrong and each line has a mistake about one that was right.
+    assert [run.got["precision"] for run in runs[1:]] == [
+        (many - 6, many - 3),
+        (many - 1, many - 1),
+    ]
+    datums = sum(len(line["data"]) for line in key["price"])
+    assert [datums - run.got["price"][0] for run in runs] == [len(first["data"])] * 2 + [0]
+    # With nothing else in the report, there is nothing to spoil: the lines are just not true.
+    alone = _mark(tender, key | {"requirements": unknown}, best=False)
+    assert (alone.got["recall"], alone.got["precision"]) == ((0, many), (0, 2))
 
 
 # T4.15
@@ -416,6 +457,20 @@ def test_the_judge_can_name_another_line_of_the_key(two: Path) -> None:
         found = _measure(two, path)
         assert found["marks"]["recall"]["mark"] == recall
         assert found["settled by"] == {"a judge": 2}  # once for each repetition
+
+
+# T4.15
+def test_the_range_that_is_told_has_the_mark_that_comes_after(two: Path) -> None:
+    """A line that looks like nothing in the key, and the judge says which one it is (E-039)."""
+    path = _settle(two, STRANGE, answer="same", line="A driver")
+    for run in (two / "runs/new").iterdir():
+        content = json.loads(run.read_text())
+        content["report"]["requirements"].append(VALUE)
+        run.write_text(json.dumps(content))
+    before, after = _measure(two)["marks"], _measure(two, path)["marks"]
+    assert before["recall"] == {"from": 0.5, "to": 1.0}
+    assert before["precision"] == {"from": 0.0, "to": 1.0}
+    assert (after["recall"]["mark"], after["precision"]["mark"]) == (1.0, 1.0)
 
 
 # T4.27

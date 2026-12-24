@@ -41,6 +41,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
 | [E-036](#e-036-a-judge-refused-every-question-because-of-a-setting) | 2026-12-24 | A judge refused every question because of a setting | Solved. It cost nothing |
 | [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
+| [E-038](#e-038-a-good-answer-was-taken-as-an-empty-one) | 2026-12-24 | A good answer was taken as an empty one | Solved |
+| [E-039](#e-039-the-highest-mark-that-was-told-was-too-low) | 2026-12-24 | The highest mark that was told was too low | Solved |
 
 ## E-001. Old document links are refused
 
@@ -331,3 +333,21 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** For the judge, a sentence can have up to five words of another column in the middle, and never a figure or a "no". With the 628 sentences of the development keys, it refuses all of them when one word is changed, and it finds none of them in 3,033 other pages.
 - **What does not change.** The sentences of the agents and of the keys still have to be whole. It was looked at in eight reports: of 28 sentences that were refused, one was because of a table.
 - **What changed.** Before saying that a model fails, its mistakes are read one by one.
+
+## E-038. A good answer was taken as an empty one
+
+- **What happened.** In the round of 180 runs, one report (20897195, the whole tender, second time) came out empty and counted as a failure. The model had written a complete report.
+- **Why.** The model gives two texts: what it thinks and what it answers. This time the whole answer was inside the first one, and the second one was empty. The program only looked at the second one.
+- **How it was seen.** The program tells every report that fails and its reason. The two answers of that report were read one by one.
+- **What it cost.** Nothing more: the answers were saved, and the report was made again from them. In 1,272 paid answers it had happened twice. The other one was in the first trial, and the notes of twelve pages were lost.
+- **What was done.** If the answer is empty, the program looks at what the model thinks, and takes it only if it is JSON from the beginning to the end. Lists that are half written among the thoughts are never taken, because they are drafts.
+- **What changed.** Before counting a failure against a model, its saved answer is read.
+
+## E-039. The highest mark that was told was too low
+
+- **What happened.** Before the judge, the program said that reading the whole tender would find between 81 % and 86 % of the requirements. The final figure is 88 %. Claude had told Juan the first one.
+- **Why.** The program thought that a line in doubt could only be the same as the line of the key that looks most like it. The judge can say that it is the same as any other one (D-064), and the range did not change when that was added.
+- **How it was seen.** The marks after the judge were compared with the range told before. T4.15 did not see it, because its random answers never named another line.
+- **What it cost.** Nothing. No way of reading was chosen with the range: the program refuses to say who wins while there are doubts.
+- **What was done.** The highest mark now sends each line in doubt to the best place that is left, and the lowest one supposes that it spoils something that was right. That range was from 81 % to 94 %. It is wider, and it is true.
+- **What changed.** When a new kind of answer is added, the random answers of T4.15 get it too.

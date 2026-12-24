@@ -86,7 +86,7 @@ How the three metrics that are reported apart are measured:
 - **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
 - **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
 
-A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt (D-057). Another AI, which was measured first, settles it with the document, and a person settles what the AI does not know (D-064). This makes the precision look about 3 points better than it is. While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
+A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt (D-057). Another AI, which was measured first, settles it with the document, and a person settles what the AI does not know (D-064). This makes the precision look about 3 points better than it is. While a metric has doubts, the program gives the lowest and the highest mark that it could get, whatever line of the key the judge names (E-039), and it refuses to say which system wins.
 
 There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
 
@@ -199,6 +199,28 @@ A new version replaces the current one only if all of this is true:
 
 During development this rule is applied on the development set. Repeated comparisons on the same 20 tenders will sooner or later produce a lucky win, so those results are used to choose, never to claim. The only result that is published as a claim is the one on the test set.
 
+### The first round of the single agent
+
+24 December 2026, step 4.3: the 20 development tenders, three times with each way of reading (D-062). The doubts were settled by the judge of D-064.
+
+| | Whole | Searching | In groups | Minimum |
+|---|---|---|---|---|
+| Recall of requirements | 88.1 % | 88.8 % | 91.2 % | |
+| Precision | 97 % | 97 % | 92 to 94 % | 85 % |
+| Citations | 95.9 % | 94.8 % | 94.4 % | 95 % |
+| Cost per tender | 0.0030 $ | 0.0039 $ | 0.0109 $ | 0.03 $ at most |
+| Time per tender | 51 s | 44 s | 185 s | |
+
+**The whole tender in one call stays.** Reading in groups finds 3.1 points more, and the 95 % interval of that difference goes from -0.2 to 7.5 points, so it is a tie and the cheapest one wins. It is also the only one that reaches the minimum of citations.
+
+Its other marks: serious risks 61 to 62 %, minor risks 61 to 64 %, true risks 79 to 82 %, price 79 to 80 %, documents 71 to 72 % and abstention 86 %. For the other two ways only the requirements were settled, to spend less. The ranges are there because the judge did not know 13 doubts.
+
+- **What it does not show.** That reading in groups is not better. With 20 tenders, a difference of 3 points cannot be told from luck.
+- **Two tenders have half of what it misses.** In 21009201 it never sees the workshop, the platform for tests or the equipment for remote maintenance.
+- **It is the development set.** These figures are used to choose, never to claim.
+
+All the figures are in [`evaluation/results/single_agent.json`](../evaluation/results/single_agent.json). The 180 runs cost 1.06 $, and the judge 0.59 $.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |
@@ -222,7 +244,7 @@ Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $
 | Second | Whole | low | 0.0050 $ |
 | Second | Whole | high | 0.0082 $ |
 
-Reading in groups passed the maximum of 0.03 $ per tender (D-020). It has not been measured with `low`.
+Reading in groups passed the maximum of 0.03 $ per tender (D-020) in that trial. With `low`, in the first round, it costs 0.0109 $.
 
 ## 11. What this protocol cannot answer
 

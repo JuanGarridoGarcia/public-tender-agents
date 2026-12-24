@@ -13,7 +13,7 @@ import json
 import math
 import sys
 from collections import Counter, defaultdict
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
 from functools import cache
 from pathlib import Path
@@ -23,8 +23,6 @@ import numpy as np
 
 from evaluation.grade import (
     ANSWERS,
-    FALSE,
-    IGNORED,
     RIGHT,
     SAME,
     SAME_AS,
@@ -38,7 +36,7 @@ from evaluation.grade import (
     on_its_page,
     same_thing,
 )
-from evaluation.keys import KEYS, KINDS, Pages, pages_of, read_key
+from evaluation.keys import KEYS, KINDS, Line, Pages, pages_of, read_key
 
 VERDICTS = Path(__file__).with_name("verdicts.json")
 PERSON, UNSURE = "a person", "unsure"
@@ -93,16 +91,35 @@ def already_asked(doubt: Doubt, questions: dict[str, dict[str, Any]]) -> str | N
 
 
 def assuming(settle: Settle, best: bool) -> Settle:
-    """The doubts without an answer all go for the system, or all against it."""
+    """The data without an answer are all right, or all wrong. The lines are still open."""
 
-    def answer(doubt: Doubt) -> str:
-        if (known := settle(doubt)) is not None:
-            return known
-        if doubt.question == "datum":
+    def answer(doubt: Doubt) -> str | None:
+        known = settle(doubt)
+        if known is None and doubt.question == "datum":
             return RIGHT if best else WRONG
-        return (SAME if doubt.known else IGNORED) if best else FALSE
+        return known
 
     return answer
+
+
+def _most(marks: Sequence[tuple[float, float]], lines: int) -> tuple[float, float]:
+    """The most that some lines of the key can get, if each open line goes to the best place.
+
+    A line in doubt can be the same as any line of the key, not only as the one that looks like
+    it (E-039).
+    """
+    left = sorted((total - got for got, total in marks), reverse=True)
+    return sum(got for got, _ in marks) + sum(left[:lines]), sum(total for _, total in marks)
+
+
+def _precision(graded: Graded, best: bool | None) -> tuple[float, float]:
+    """Its worst is that each open line has a mistake about something that was right."""
+    lines = len(graded.doubts) if best is not None else 0  # the data have an answer
+    true, false = graded.true, graded.false
+    if best:
+        return true + lines, true + lines + false
+    spoiled = min(true, lines)
+    return true - spoiled, true + false + lines - spoiled
 
 
 def mark_run(
@@ -112,7 +129,11 @@ def mark_run(
     key: dict[str, Any],
     pages: Pages,
     settle: Settle,
+    best: bool | None = None,
 ) -> Run:
+    """The marks of a report. With `best`, the highest or the lowest that it can end with."""
+    if best is not None:
+        settle = assuming(settle, best)
     report = run["report"]
     lists: dict[str, Graded] = {
         part: grade(tender, part, key[part], report.get(part, []), settle, pages) for part in KINDS
@@ -125,26 +146,32 @@ def mark_run(
         for mark in graded.marks
         if mark.value < 1
     ]
-    needs = lists["requirements"]
-    result.seen = tuple(mark.seen for mark in needs.marks)
-    leaves_out = [mark for mark in needs.marks if mark.line["kind"] != "guarantee"]
-    risks = lists["risks"].marks
+    result.seen = tuple(mark.seen for mark in lists["requirements"].marks)
+
+    def lines_of(part: str, wanted: Callable[[Line], bool] = lambda _: True) -> tuple[float, float]:
+        marks = [(mark.value, 1.0) for mark in lists[part].marks if wanted(mark.line)]
+        return _most(marks, len(lists[part].doubts) if best else 0)
+
+    prices = [
+        (sum(state == RIGHT for state in mark.data.values()), len(mark.line["data"]))
+        for mark in lists["price"].marks
+    ]
     places = [place for part in KINDS for line in report.get(part, []) for place in line["where"]]
     nowhere = sum(not line["where"] for part in KINDS for line in report.get(part, []))
-    prices = [state == RIGHT for mark in lists["price"].marks for state in mark.data.values()]
-    datums = sum(len(line["data"]) for line in key["price"])
     absent = set(KINDS["requirements"]) - {line["kind"] for line in key["requirements"]}
     said = set(report.get("absent", []))
     result.got = {
-        "recall": _of(mark.value for mark in needs.marks),
-        "recall of what leaves out": _of(mark.value for mark in leaves_out),
-        "precision": (needs.true, needs.true + needs.false),
+        "recall": lines_of("requirements"),
+        "recall of what leaves out": lines_of(
+            "requirements", lambda line: line["kind"] != "guarantee"
+        ),
+        "precision": _precision(lists["requirements"], best),
         "citations": (sum(on_its_page(place, pages) for place in places), len(places) + nowhere),
-        "serious risks": _of(m.value for m in risks if m.line.get("level") != "minor"),
-        "minor risks": _of(m.value for m in risks if m.line.get("level") == "minor"),
-        "true risks": (lists["risks"].true, lists["risks"].true + lists["risks"].false),
-        "price": (sum(prices), datums),
-        "documents": _of(mark.value for mark in lists["documents"].marks),
+        "serious risks": lines_of("risks", lambda line: line.get("level") != "minor"),
+        "minor risks": lines_of("risks", lambda line: line.get("level") == "minor"),
+        "true risks": _precision(lists["risks"], best),
+        "price": _most(prices, len(lists["price"].doubts) if best else 0),
+        "documents": lines_of("documents"),
         "abstention": (len(absent & said), len(absent | said)),  # saying that all is absent fails
     }
     return result
@@ -169,11 +196,6 @@ def _mistake(tender: str, repetition: str, part: str, mark: Mark) -> dict[str, A
         },
         "where": [[place["document"], place["page"]] for place in mark.line["where"]],
     }
-
-
-def _of(values: Any) -> tuple[float, float]:
-    found = list(values)
-    return sum(found), len(found)
 
 
 def _by_tender(runs: Sequence[Run], name: str) -> tuple[np.ndarray, np.ndarray]:
@@ -313,20 +335,20 @@ def measure(
             by[verdict.get("by", PERSON)] += 1
         return answer
 
-    ways = {"now": ask, "worst": assuming(settle, best=False), "best": assuming(settle, best=True)}
+    ways = {"now": (ask, None), "worst": (settle, False), "best": (settle, True)}
     marked: dict[str, list[Run]] = {way: [] for way in ways}
     for (tender, repetition), run in read_runs(folder).items():
         key, pages = read_key(keys / f"{tender}.json"), _pages(documents / tender)
-        for way, answer in ways.items():
-            marked[way].append(mark_run(tender, repetition, run, key, pages, answer))
+        for way, (answer, best) in ways.items():
+            marked[way].append(mark_run(tender, repetition, run, key, pages, answer, best))
     runs = marked["now"]
     figures: dict[str, Any] = {}
     for name in NAMES:
-        worst, best = share(marked["worst"], name), share(marked["best"], name)
-        if math.isnan(worst) or math.isnan(best):
+        low, high = share(marked["worst"], name), share(marked["best"], name)
+        if math.isnan(share(runs, name)):
             figures[name] = None  # there was nothing to measure
-        elif best - worst > 1e-9:  # it is not a mark until its doubts are settled
-            figures[name] = {"from": worst, "to": best}
+        elif high - low > 1e-9:  # it is not a mark until its doubts are settled
+            figures[name] = {"from": low, "to": high}
         else:
             figures[name] = {"mark": share(runs, name), "interval": interval(runs, name)}
     got, total = _by_tender(runs, "recall")
