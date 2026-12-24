@@ -22,6 +22,7 @@ from unicodedata import category
 import pypdfium2
 from pypdfium2.raw import FPDF_PAGEOBJ_IMAGE
 
+from tender_agents.alphabet import is_wrong, put_back
 from tender_agents.ocr import DOTS_PER_INCH, Picture, recognise
 
 # The limits come from the 4,228 pages of the first 103 documents.
@@ -118,9 +119,10 @@ def _place(box: Box) -> tuple[int, ...]:
 
 
 def _garbled(text: str) -> bool:
-    """Some files do not say which letter each drawing is, and the text comes as control codes."""
+    """Some files do not say which letter each drawing is: the text is control codes, or others."""
     printed = [letter for letter in text if not letter.isspace()]
-    return sum(category(letter) == "Cc" for letter in printed) > GARBLED * len(printed)
+    codes = sum(category(letter) == "Cc" for letter in printed)
+    return codes > GARBLED * len(printed) or is_wrong(text)
 
 
 def read_document(path: Path) -> list[Page]:
@@ -155,6 +157,8 @@ def _read(document: pypdfium2.PdfDocument) -> tuple[list[Page], list[int]]:
         boxes.append([_place(box) for box in _pictures(page, words)])
         words.close()
         page.close()
+    if any(map(is_wrong, texts)):
+        texts = put_back(document, texts)
     # Stamps, bar codes and logos are ink too. What every page with text has is not counted.
     stamps = min((out for (under, out) in inks if under > out), default=0)
     places = Counter(box for page_boxes in boxes for box in set(page_boxes))
