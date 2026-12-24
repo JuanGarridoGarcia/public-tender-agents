@@ -48,6 +48,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-043](#e-043-the-agent-gave-the-printed-number-of-the-page) | 2026-12-24 | The agent gave the printed number of the page | Solved |
 | [E-044](#e-044-the-agent-was-not-asked-for-everything-that-is-marked) | 2026-12-24 | The agent was not asked for everything that is marked | Solved |
 | [E-045](#e-045-the-draft-took-the-place-of-the-answer) | 2026-12-25 | The draft took the place of the answer | Solved |
+| [E-046](#e-046-contradictions-that-another-page-explained) | 2026-12-25 | Contradictions that another page explained | Solved |
 
 ## E-001. Old document links are refused
 
@@ -397,3 +398,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** The program tells when a second look is lost. The saved answers were read, and the same fault was in the ones that had been solved by asking again.
 - **What it cost.** Eight calls that were not needed, less than 0.01 $.
 - **What was done.** The draft was taken out of the instructions. The answer has only the list of contradictions, and each one has a sentence that says why both things cannot be true at once. With the same 20 tenders, 60 of the 60 second looks could be read at the first attempt.
+
+## E-046. Contradictions that another page explained
+
+- **What happened.** Four of the 25 contradictions of the development keys were not contradictions: another part of the document explained them. In 20934470 the key said that the bid was sent through one platform or through another. Page 6 says that the tool is in the profile of the buyer, and pages 44 and 73 say that the bid goes only through the other platform, which is opened from that profile.
+- **Why.** Each contradiction was checked by reading the pages of its two sentences, and not the rest. The program that checks the keys looks for each sentence on its page. It cannot know that a third page explains them.
+- **How it was seen.** Juan asked how the tenders could have so many contradictions, and whether we were missing the context. He was right in one that had just been proposed, so the 25 old ones were read again, looking for their topic in the two whole documents.
+- **What it changed.** The agent lost marks for not seeing three serious contradictions that did not exist, and in one tender for not naming two optional documents.
+- **What was done.** The four are out of the keys, each one accepted by Juan (D-069). The other 21 have nothing that explains them. The guide now asks to search the whole document before writing one.

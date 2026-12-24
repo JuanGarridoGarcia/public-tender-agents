@@ -98,15 +98,15 @@ def test_a_guarantee_does_not_leave_anybody_out() -> None:
 
 # T4.14
 def test_a_minor_risk_does_not_change_the_mark_of_the_serious_ones() -> None:
-    """The example of D-058, with 21025398: four serious risks and two minor ones."""
+    """The example of D-058, with 21025398: four serious risks and a minor one."""
     key = REAL["21025398"]
     minor = [line for line in key["risks"] if line.get("level") == "minor"]
     serious = [line for line in key["risks"] if line.get("level") != "minor"]
-    assert (len(serious), len(minor)) == (4, 2)
+    assert (len(serious), len(minor)) == (4, 1)
     without_one = _mark("21025398", key | {"risks": [*serious[1:], *minor]}).got
-    assert (without_one["serious risks"], without_one["minor risks"]) == ((3, 4), (2, 2))
+    assert (without_one["serious risks"], without_one["minor risks"]) == ((3, 4), (1, 1))
     without_minor = _mark("21025398", key | {"risks": serious}).got
-    assert (without_minor["serious risks"], without_minor["minor risks"]) == ((4, 4), (0, 2))
+    assert (without_minor["serious risks"], without_minor["minor risks"]) == ((4, 4), (0, 1))
 
 
 # T4.14
