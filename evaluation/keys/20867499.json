@@ -171,20 +171,6 @@
      "quote": "La oferta deberá explicar igualmente el mecanismo contractual mediante el que se garantiza la continuidad de los derechos"
     }
    ]
-  },
-  {
-   "kind": "document",
-   "what": "How the licences are counted",
-   "data": {
-    "envelope": "single"
-   },
-   "where": [
-    {
-     "document": "technical",
-     "page": 42,
-     "quote": "La oferta deberá explicar la aplicación de las métricas de licenciamiento al alcance requerido"
-    }
-   ]
   }
  ]
 }

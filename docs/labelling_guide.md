@@ -197,7 +197,7 @@ One line for each document that the company has to send **with its bid**. The da
 |---|---|
 | The responsible declaration (`DEUC`) | What is only asked of the winner, such as the certificates of solvency. It is already in the requirements |
 | The price, in the model of the annex | The files that the platform creates by itself, such as the spreadsheet of 21025398 (page 8) |
-| The answers to the other criteria, and the documents that prove them | The sections and the format inside a document |
+| The answers to the other criteria, and the documents that prove them | The sections and the format inside a document. What has to be explained about the product, when a document of the bid already answers it point by point, such as the table of 20867499 (page 25) |
 | The proof of a requirement, when the document asks every bidder for it (20934470, page 44) | |
 | What is only for some companies, such as the commitment of a joint bid, with its condition | |
 
