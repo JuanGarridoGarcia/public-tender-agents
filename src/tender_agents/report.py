@@ -1,0 +1,76 @@
+"""The report of an agent: its lists, read from what the model wrote.
+
+What does not have the shape of a line is thrown away and told. Nothing is corrected here: a wrong
+page or a wrong figure stays as the model wrote it, so that the evaluation can see it.
+"""
+
+import json
+from dataclasses import dataclass, field
+from typing import Any
+
+LISTS = ("requirements", "risks", "price", "documents")
+OPTIONAL = ("lot", "condition")
+
+type Documents = dict[str, list[str]]
+
+
+class ReportError(RuntimeError):
+    """The answer was paid and it is not a report."""
+
+
+@dataclass
+class Report:
+    lists: dict[str, list[dict[str, Any]]] = field(default_factory=dict)
+    absent: list[str] = field(default_factory=list)
+    refused: list[str] = field(default_factory=list)  # what had no shape, and why
+
+    def content(self) -> dict[str, Any]:
+        return {**self.lists, "absent": self.absent}
+
+
+def shown(documents: Documents) -> str:
+    """Every page of the documents, each one with its mark."""
+    return "\n\n".join(
+        f"[{name} document, page {number}]\n{text}"
+        for name, pages in documents.items()
+        for number, text in enumerate(pages, 1)
+    )
+
+
+def read_report(text: str) -> Report:
+    start, end = text.find("{"), text.rfind("}")
+    try:
+        content = json.loads(text[start : end + 1])
+    except ValueError as error:
+        raise ReportError(f"the answer is not JSON: {error}") from None
+    if not isinstance(content, dict) or not all(
+        isinstance(content.get(one), list) for one in LISTS
+    ):
+        raise ReportError(f"the answer does not have its lists: {', '.join(LISTS)}")
+    report = Report({name: [] for name in LISTS})
+    for name in LISTS:
+        for line in content[name]:
+            try:
+                report.lists[name].append(_line(line))
+            except (AttributeError, KeyError, TypeError, ValueError) as error:
+                report.refused.append(f"{name}: {error!r} in {json.dumps(line)[:200]}")
+    absent = content.get("absent")
+    report.absent = [str(kind) for kind in absent] if isinstance(absent, list) else []
+    return report
+
+
+def _line(line: Any) -> dict[str, Any]:
+    return {
+        **{name: str(line[name]) for name in OPTIONAL if line.get(name)},
+        "kind": str(line["kind"]),
+        "what": str(line["what"]),
+        "data": {str(name): str(value) for name, value in (line.get("data") or {}).items()},
+        "where": [
+            {
+                "document": str(place["document"]),
+                "page": int(place["page"]),
+                "quote": str(place["quote"]),
+            }
+            for place in line["where"]
+        ],
+    }
