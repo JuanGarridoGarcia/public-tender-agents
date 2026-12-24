@@ -121,7 +121,7 @@ def _verdict(said: dict[str, Any], doubt: Doubt, lines: list[Any], pages: Pages)
         return verdict
     if not isinstance(answer, str) or answer not in WORDS[doubt["question"]]:
         problem = f"{answer!r} is not an answer to this question"
-    elif answer == SAME and not (type(number) is int and 1 <= number <= len(lines)):
+    elif answer == SAME and not (isinstance(number, int) and 1 <= number <= len(lines)):
         problem = f"the key has no line {number!r}"
     elif (
         type(place["page"]) is not int
@@ -131,7 +131,7 @@ def _verdict(said: dict[str, Any], doubt: Doubt, lines: list[Any], pages: Pages)
         problem = "its sentence is not on its page"
     if problem:
         return verdict | {"answer": UNSURE, "problem": problem, "said": answer}
-    return verdict | ({"line": lines[number - 1]["what"]} if answer == SAME else {})
+    return verdict | ({"line": lines[number - 1]["what"]} if answer == SAME and number else {})
 
 
 def settle(
@@ -229,7 +229,7 @@ def main(arguments: list[str]) -> int:
     )
     pages = {one: pages_of(options.documents / one) for one in {doubts[n]["tender"] for n in left}}
     keys = {one: read_key(options.keys / f"{one}.json") for one in pages}
-    problems = []
+    problems: list[str] = []
 
     def attend(group: str) -> None:
         if len(problems) >= FAILURES:

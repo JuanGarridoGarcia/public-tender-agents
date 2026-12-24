@@ -113,6 +113,7 @@ source = [
     "training",
     "evaluation.keys",
     "evaluation.compare",
+    "evaluation.judge",
     "evaluation.readers",
     "evaluation.grade",
     "evaluation.score",
