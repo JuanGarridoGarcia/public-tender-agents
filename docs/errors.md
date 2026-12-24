@@ -36,6 +36,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-030](#e-030-a-page-full-of-noise-passed-as-read-with-four-letters) | 2026-12-24 | A page full of noise passed as read with four letters | Solved |
 | [E-031](#e-031-a-document-changed-its-accented-letters-and-nothing-warned) | 2026-12-24 | A document changed its accented letters and nothing warned | Solved |
 | [E-032](#e-032-mistral-spent-its-whole-answer-thinking) | 2026-12-24 | Mistral spent its whole answer thinking | Solved. It cost 0.13 $ |
+| [E-033](#e-033-the-differences-between-the-readers-were-settled-without-juan) | 2026-12-24 | The differences between the readers were settled without Juan | Solved |
 
 ## E-001. Old document links are refused
 
@@ -280,3 +281,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** It reads 20 pages at a time, so it thinks fewer times, and each answer can have 16,000 tokens. The longest one of the rest of the trial had 15,172.
 - **How it was seen.** The program does not accept an answer that was cut (T4.11), and it was watched while it spent.
 - **What changed.** The program writes how many tokens of each answer were thinking.
+
+## E-033. The differences between the readers were settled without Juan
+
+- **What happened.** Claude compared its keys of the exam with the reading of Gemini, corrected twelve of them and told Juan afterwards. D-010 says that the differences go to Juan, with the sentence and the page.
+- **Why.** Most differences looked settled by the documents or by the guide, so only one was sent to him.
+- **How it was seen.** Juan asked which lines had been taken out, and if that should be done at all.
+- **What was done.** Nothing had been merged. The keys went back to the version before, and Juan got every change with its sentence and its page, together with 13 doubts of the first version. He decided them one by one, and only what he accepted was applied. He refused two that Claude had already applied.
+- **What it means.** No agent had been examined yet, so no result was affected.
+- **What changed.** A key is not touched until Juan has decided the change.
