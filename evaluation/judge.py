@@ -66,7 +66,7 @@ def near(doubts: Iterable[Doubt], pages: Pages) -> dict[str, tuple[int, ...]]:
                 }
     if not any(found.values()):
         return {name: tuple(range(1, len(texts) + 1)) for name, texts in pages.items()}
-    return {name: tuple(sorted(numbers)) for name, numbers in found.items() if numbers}
+    return {name: tuple(sorted(numbers)) for name, numbers in found.items()}
 
 
 def question(doubts: list[Doubt], key: dict[str, Any], pages: Pages, whole: bool) -> list[Message]:
