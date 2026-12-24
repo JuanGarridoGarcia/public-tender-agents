@@ -58,6 +58,7 @@ class Answer:
     prompt_tokens: int
     cached_tokens: int
     output_tokens: int
+    thinking_tokens: int  # part of the output, and paid as such
     # What was charged, and what our prices say. They should be the same.
     cost: float
     expected_cost: float
@@ -255,6 +256,7 @@ def _read(answer: dict[str, Any], route: Route) -> Answer:
         prompt_tokens=prompt,
         cached_tokens=cached,
         output_tokens=output,
+        thinking_tokens=(usage.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0,
         cost=usage["cost"],
         expected_cost=route.price(prompt, cached, output),
     )

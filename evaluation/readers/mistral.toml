@@ -1,0 +1,24 @@
+# Reader 3 of the answer keys (D-010). It looks for what is missing, a few pages at a time.
+# The keys mean the same as in src/tender_agents/model.toml, which also has the address.
+
+model = "mistralai/mistral-large-4-0"
+
+# It thinks between 4,000 and 8,000 tokens before each answer, with 2 pages or with 5 (E-032).
+max_output_tokens = 16000
+reasoning = "low"
+temperature = 0.3
+
+# The brakes of one tender. The longest one needs some 15 calls.
+report_limit = 1.00 # dollars
+report_calls = 30
+
+waits = [5, 20, 60]
+timeout = 600
+
+# Prices in dollars per million tokens, read on 24 December 2026.
+[[routes]]
+endpoint = "mistral/zdr"
+provider = "Mistral"
+input = 0.70
+cached = 0.07
+output = 2.10

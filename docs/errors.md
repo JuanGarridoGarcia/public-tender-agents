@@ -34,6 +34,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-028](#e-028-the-settings-of-the-model-were-older-than-one-of-its-facts) | 2026-12-23 | The settings of the model were older than one of its facts | Solved |
 | [E-029](#e-029-the-image-did-not-have-what-the-program-knows-of-spanish) | 2026-12-24 | The image did not have what the program knows of Spanish | Solved |
 | [E-030](#e-030-a-page-full-of-noise-passed-as-read-with-four-letters) | 2026-12-24 | A page full of noise passed as read with four letters | Solved |
+| [E-032](#e-032-mistral-spent-its-whole-answer-thinking) | 2026-12-24 | Mistral spent its whole answer thinking | Solved. It cost 0.13 $ |
 
 ## E-001. Old document links are refused
 
@@ -260,3 +261,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The program gives a mark of 95 of 100 to the pieces where it finds nothing, and they count in the mean of the page. The mean also says nothing about what was left out.
 - **What was done.** What was read is also compared with the ink of the page (D-052). The 201 real pages without text that were looked at again are not affected: those that were read have more than twice the words needed.
 - **How it was seen.** Trying several amounts of noise while T4.6 was being written, before the change was published.
+
+## E-032. Mistral spent its whole answer thinking
+
+- **What happened.** In the first tender of the trial (D-053), Mistral read the documents 5 pages at a time, with a limit of 8,000 tokens for each answer. Two of the seven answers that were paid used all of them to think, and arrived without any text. The program stopped each time, as it should.
+- **Why.** What a model thinks is paid and counts in the limit. Mistral thinks between 4,000 and 8,000 tokens before each answer, with 2 pages or with 5, even with the lowest level that it accepts. Asking it not to think is refused with an error 400, which costs nothing.
+- **What it cost.** 0.13 $: 0.04 $ for the two empty answers, and 0.09 $ for the five good ones, which were asked again when the size of the groups changed.
+- **What was done.** It reads 20 pages at a time, so it thinks fewer times, and each answer can have 16,000 tokens. The longest one of the rest of the trial had 15,172.
+- **How it was seen.** The program does not accept an answer that was cut (T4.11), and it was watched while it spent.
+- **What changed.** The program writes how many tokens of each answer were thinking.

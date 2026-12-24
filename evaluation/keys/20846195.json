@@ -298,6 +298,26 @@
      "quote": "Consultor de Formación On-site, con una dedicación exclusiva de 80 horas"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the security clearance of the people can still be in process",
+   "data": {
+    "first": "en proceso de tramitación",
+    "second": "en vigor a la fecha de la presentación de la oferta"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "en posesión, o en proceso de tramitación, de la habilitación personal de seguridad nacional de nivel mínimo Confidencial"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "en vigor a la fecha de la presentación de la oferta, tanto de la empresa como de los diferentes perfiles ofertados"
+    }
+   ]
   }
  ],
  "price": [
@@ -630,6 +650,22 @@
      "document": "technical",
      "page": 17,
      "quote": "El licitador deberá aportar certificado acreditativo de este requisito para esta licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof that the equality plan is registered, or that its registration was asked for",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with 50 workers or more",
+   "note": "It is in annex I, among the documents for all the bidders, and not in the list of envelope 1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Para las empresas de 50 trabajadores o más acreditación de inscripción del plan de igualdad en el registro laboral correspondiente"
     }
    ]
   }

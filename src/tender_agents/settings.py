@@ -40,6 +40,8 @@ class Settings:
 
 def read_settings(path: Path = DEFAULT) -> Settings:
     values: dict[str, Any] = tomllib.loads(path.read_text())
+    if "address" not in values:  # it is written only once, in the file of the system
+        values["address"] = tomllib.loads(DEFAULT.read_text())["address"]
     routes = tuple(Route(**route) for route in values.pop("routes"))
     if not routes:
         raise ValueError(f"{path} has no routes")

@@ -72,13 +72,14 @@ def problems(key: dict[str, Any], pages: Pages) -> list[str]:
     found = []
     for part in KINDS:
         for number, line in enumerate(key[part], 1):
-            found += [f"{part} {number}: {one}" for one in _problems(line, part, pages)]
+            found += [f"{part} {number}: {one}" for one in line_problems(line, part, pages)]
         names = [(line.get("what"), line.get("lot")) for line in key[part]]
         found += [f"{part}: {name[0]!r} is twice" for name in set(names) if names.count(name) > 1]
     return found
 
 
-def _problems(line: Line, part: str, pages: Pages) -> list[str]:
+def line_problems(line: Line, part: str, pages: Pages) -> list[str]:
+    """What is wrong in one line."""
     if not FIELDS <= line.keys() <= FIELDS | EXTRA:
         return [f"it needs {sorted(FIELDS)} and can have {sorted(EXTRA)}"]
     if any(place.keys() != PLACE or type(place["page"]) is not int for place in line["where"]):
