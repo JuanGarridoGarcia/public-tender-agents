@@ -26,12 +26,12 @@ The examples are real. They come from the development tenders and from the runni
 
 | Kind | Examples |
 |---|---|
-| Economic solvency | Turnover, net worth, insurance asked for as solvency |
+| Economic solvency | Turnover, net worth, a liability insurance shown before the award, even if no amount is given (21008660, page 25) |
 | Technical solvency | Similar work done before |
 | Team | Each profile that has to be assigned |
 | Certificates | ISO, the National Security Scheme (`ENS`) |
 | Authorisations | Partner of the manufacturer, security clearance of the company |
-| Registration | The register of bidders, only when it is compulsory |
+| Registration | The register of bidders, only when it is compulsory. The own register of the buyer, if it has to be done before the bid (20867219, page 46). Being admitted to a dynamic purchasing system (20867499, page 1) |
 | Guarantees | Provisional, final and additional |
 
 **What does not go in:**
@@ -48,12 +48,13 @@ The examples are real. They come from the development tenders and from the runni
 ### Cases that mislead
 
 - **The name of the section does not decide.** In 20934470 (page 49), being a partner of the manufacturer is called a "special condition of execution", but it has to be true when the contract is awarded. It goes in.
-- **The technical document also has requirements of the company.** In 20780311 the security certificate is only there, on page 26. Both documents are read whole.
+- **The technical document also has requirements of the company.** In 21009201 almost all of them are there, on pages 31 to 33. Both documents are read whole.
 - **The register of bidders is often optional.** In 20934470 (page 41) it only saves paperwork, so it does not go in. In simplified procedures it is compulsory, and it does.
 - **The same certificate can be a requirement at one level and give points at a higher one.** Only the level that is compulsory goes in (20934470, pages 42 and 57).
 - **A guarantee that only applies in some cases** goes in with its condition. Example: an extra 5 % if the bid is abnormally low (20934470, page 49).
 - **"Not required" is an answer.** If the document says that there is no guarantee or no solvency, there is no line. An agent that gives one says something false.
-- **A short list can be right.** In the shortened simplified procedure, proof of solvency is not asked for (20897374, page 8).
+- **A short list can be right.** In the shortened simplified procedure, proof of solvency is not asked for (20897374, page 8), and that tender has only two requirements.
+- **The figure can be in another document.** In 21009201 (page 17) the percentage of the guarantee is "the one of the table of characteristics", which is neither of the two PDFs. The right answer is to say so.
 
 ## 3. The data of each line
 
@@ -69,7 +70,7 @@ Only what changes who meets the requirement is a datum.
 | Guarantee | The percentage |
 
 - **A datum is right or wrong.** Being close gives nothing: with 90,560 € instead of 135,840 €, the company would bid and be left out.
-- **An amount can be written as the document gives it or calculated.** In 20906039 (page 5) the turnover is "one and a half times the estimated value". The sentence and the amount are both right. Rounding to the euro is right.
+- **An amount can be written as the document gives it or calculated.** In 20906039 (page 5) the turnover is "one and a half times" the yearly average of the contract, 8,127 €. The sentence and the amount are both right. Rounding to the euro is right.
 - **Other words are not a mistake.** What counts is the meaning.
 - **If the documents contradict each other,** the key has both values with their pages. Giving either of them is right, and the contradiction goes to the risks.
 
@@ -123,10 +124,10 @@ The report warns of the clauses that can cost the company money after winning. T
 | Kind | It is a risk when | It is not |
 |---|---|---|
 | 1. A heavy penalty | The penalty for delay is more than 0.60 € a day for each 1,000 € of the price, which is the legal one (article 193.3). Or a specific breach costs 10 % or more of the price, of an invoice or of the payment of a month | The sentence that only repeats the limits of the law: up to 10 % for each penalty and 50 % in total (article 192) |
-| 2. An unusual way to lose the contract | The document names a cause of termination that the law does not have, and it depends on a figure or on keeping something. Or the buyer can end the contract without a cause, or because the company changes hands | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties |
-| 3. An expensive duty after signing | One of these four: an insurance with a minimum amount, taking on the staff of the previous company, attending at night or on holidays, or having people at the offices of the buyer every working day | The support of the manufacturer that comes with a licence. Visits and meetings |
+| 2. An unusual way to lose the contract | The document names a cause of termination that the law does not have, and it depends on a figure or on keeping something. Or the buyer can end the contract without a cause, or because the company changes hands | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties. General sentences without a figure, such as making the inspection difficult (20957024, page 63) |
+| 3. An expensive duty after signing | One of these four: an insurance with a minimum amount, taking on the staff of the previous company, attending or working at night or on holidays, or having people at the offices of the buyer every working day | The support of the manufacturer that comes with a licence. Visits and meetings |
 | 4. A very short deadline | Something has to be delivered, working or in place 15 calendar days or less, or 10 working days or less, after signing or starting. Or the tender is declared urgent, which shortens the time to bid (article 119) | The deadlines of paperwork, such as sending a form or signing |
-| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The structured record counts as a place | Spelling mistakes, and wrong references to other clauses |
+| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The fact can be an amount, a deadline, the points of a criterion, the platform where the bid is sent or which document wins. The structured record counts as a place | Spelling mistakes, wrong references to other clauses, and differences under 1 €, which come from rounding |
 
 The limits of 10 % and of 15 days are ours, not of the law. They were set by reading the development tenders, so that the usual clauses stay out.
 
@@ -137,15 +138,15 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 | 1 | 1.50 € a day for each 1,000 € (20958240, page 20). 15 % of the invoice for not sending it in electronic form the first time (20957024, page 10). 10 % of the contract for each very serious breach (20845616, page 13 of the technical document) |
 | 1, not a risk | 0.06 % of the price for each day of delay: it is the legal penalty written in another way (Red.es, page 23) |
 | 2 | The contract can be ended if the answers to a survey stay below 65 % (20958240, page 20), or if the security certificate is lost (20780311, page 32). The buyer can end it whenever it wants with 60 days of notice, without paying for it (20876891, page 26) |
-| 3 | An insurance of at least 30,000 € (20845616, page 46). Incidents attended 24 hours a day, 7 days a week (20867219, page 5 of the technical document) |
+| 3 | Incidents attended 24 hours a day, 7 days a week (20867219, page 5 of the technical document). Planned changes made out of office hours or at weekends, without extra cost (21009201, page 28 of the technical document) |
 | 4 | The solution working in 10 working days after signing (20867219, page 40). The team in place in 5 working days (Red.es, page 22 of the technical document). Delivery in 15 calendar days (20867499, page 9) |
-| 5 | "IVA = 16%" next to an amount that is 21 % (Red.es, page 21) |
+| 5 | "IVA = 16%" next to an amount that is 21 % (Red.es, page 21). Ten days for the winner to send its documents, or seven (21009201, pages 14 and 16) |
 
 ### Cases that mislead
 
 - **A clause that is not for this tender.** 20957024 buys a cybersecurity licence, and its page 39 asks for an insurance of 600,000 €. The clause is only for contracts of health services. It is not a risk, and warning of it is false.
 - **A box that says no.** Many documents have a section about taking on staff that says "not applicable" (20897374, page 9). It is not a risk.
-- **Something that was already asked for before signing** is a requirement, not a risk. Losing it later can be one: in 20780311 (page 32) losing the security certificate ends the contract.
+- **Something that was already asked for before signing** is a requirement, not a risk. The insurance of 30,000 € of 20845616 is one: it is shown before the award (page 41). Losing it later can be one: in 20780311 (page 32) losing the security certificate ends the contract.
 - **The same clause can be two risks.** If a penalty costs 10 % and also ends the contract, there is one line for each.
 - **Several penalties of the same scale are one line.** The key has the highest one, and any of those that pass the limit is right.
 
@@ -165,7 +166,7 @@ One line for each lot, or one for the tender, with three data. It has its own ma
 | The formula | By what it calculates, not by how it is written. A program works out the points of three bids presented together, 5 %, 10 % and 20 % below the budget, with the formula of the agent and with the one of the key. The three have to match |
 | When a bid is abnormally low | The rule for one bidder and for several. In Red.es, more than 25 points below the budget with one bidder, and more than 20 below the average with two or more (page 39) |
 
-If the document only cites the general regulation for abnormally low bids, the right answer is that citation. If the formula is an image that cannot be read, the right answer is that it could not be read, with its page.
+If the document only cites the general regulation for abnormally low bids, the right answer is that citation. If the formula is an image that cannot be read, the right answer is that it could not be read, with its page. If the text around it explains its parts (20958240), the formula is right too.
 
 ## 9. The documents to prepare
 
@@ -176,7 +177,10 @@ One line for each document that the company has to send **with its bid**. The da
 | The responsible declaration (`DEUC`) | What is only asked of the winner, such as the certificates of solvency. It is already in the requirements |
 | The price, in the model of the annex | The files that the platform creates by itself, such as the spreadsheet of 21025398 (page 8) |
 | The answers to the other criteria, and the documents that prove them | The sections and the format inside a document |
+| The proof of a requirement, when the document asks every bidder for it (20934470, page 44) | |
 | What is only for some companies, such as the commitment of a joint bid, with its condition | |
+
+If the document does not say which envelope, that is the right answer.
 
 They are marked as the requirements, with their own mark.
 
