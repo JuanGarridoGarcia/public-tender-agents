@@ -312,7 +312,7 @@ def desk(tmp_path: Path) -> Path:
     return tmp_path
 
 
-# T4.15 and T4.16
+# T4.16
 def test_the_whole_way_from_the_reports_to_the_winner(
     desk: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
