@@ -73,7 +73,7 @@ def run(job: Job, documents: Documents, model: Model, folder: Path) -> str:
     done: dict[str, Any] = {
         "report": report.content(),
         "cost": model.budget.spent(),
-        "seconds": model.budget.seconds(),
+        "seconds": round(model.budget.seconds(), 3),
         "problem": problem,
     }
     _write(folder / "traces" / f"{job.name}.json", steps)

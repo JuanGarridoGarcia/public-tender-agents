@@ -195,7 +195,7 @@ class Model:
             "prompt_tokens": read.prompt_tokens,
             "cached_tokens": read.cached_tokens,
             "output_tokens": read.output_tokens,
-            "seconds": round(seconds, 1),
+            "seconds": round(seconds, 3),
         }
         self.budget.settle(number, charged, **details)
         log.info("%s: %.6f $ %s", self.budget.report, charged, details)

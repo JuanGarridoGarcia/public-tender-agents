@@ -135,12 +135,17 @@ def read_searching(trace: Trace, documents: Documents) -> Report:
     messages = _asked(prompt("report", "search"), f"The documents:\n{index}")
     for turn in range(1, MOST_TURNS + 1):
         answer = trace.ask(f"turn {turn}", messages, TOOLS)
-        if not answer.tool_calls:
+        if not answer.tool_calls and trace.pages():
             return _whole(trace, "report", messages, answer, read_report)
         messages = [*messages, answer.message]
+        if not answer.tool_calls:  # it answers about a tender that it has not read (E-012)
+            again = "You have not opened any page. Read the documents with the tools first."
+            messages.append({"role": "user", "content": again})
         for call in answer.tool_calls:
             given = _use(trace, documents, call)
             messages.append({"role": "tool", "tool_call_id": call["id"], "content": given})
+    if not trace.pages():
+        raise ReportError("it did not open any page")
     messages.append({"role": "user", "content": "Stop reading. Write the report now."})
     return _whole(trace, "report", messages, trace.ask("report", messages), read_report)
 

@@ -187,6 +187,7 @@ def test_the_whole_way_from_the_documents_to_the_mark(
     for name in ("recall", "precision", "citations", "price", "abstention"):
         assert summary["marks"][name]["mark"] == 1, name
     assert summary["cost per tender"] == pytest.approx(openrouter.bill)
+    assert summary["seconds per tender"] > 0
 
 
 # T4.18
@@ -196,7 +197,9 @@ def test_in_one_call_it_gets_every_page_once_and_in_order(
     openrouter.plan = [GOOD]
     launch("whole", "--spend")
     [question] = openrouter.questions
-    assert _marks(question["messages"][1]["content"]) == EVERY_PAGE
+    text = question["messages"][1]["content"]
+    assert _marks(text) == EVERY_PAGE
+    assert "Ponderación: 60%" in text.split("[administrative document, page 2]")[1].split("\n[")[0]
     pages = {"administrative": list(range(1, LONG + 1)), "technical": [1, 2, 3]}
     assert _steps(desk, "whole")["pages read"] == pages
 
@@ -210,6 +213,9 @@ def test_in_groups_no_page_and_no_clause_between_two_pages_is_lost(
     *readings, last = openrouter.questions
     given = [_marks(question["messages"][1]["content"]) for question in readings]
     assert sorted({page for group in given for page in group}) == EVERY_PAGE
+    # Each call knows what it is getting.
+    assert all("You only get some pages" in q["messages"][0]["content"] for q in readings)
+    assert "you get the notes of every group" in last["messages"][0]["content"]
     # The last call gets what every group noted down.
     notes = last["messages"][1]["content"]
     assert all(line["where"][0]["quote"] in notes for line in (VALUE, SENT, PRICE))
@@ -232,6 +238,7 @@ def test_searching_it_is_written_down_which_pages_it_opened(
     ]
     launch("searching", "--spend")
     steps = _steps(desk, "searching")
+    assert "You do not get the pages" in openrouter.questions[0]["messages"][0]["content"]
     # It asked for 896 pages, and it gets 12.
     assert steps["pages read"] == {"administrative": list(range(5, 17)), "technical": [1]}
     given = [m for m in openrouter.questions[-1]["messages"] if m["role"] == "tool"]
@@ -241,6 +248,22 @@ def test_searching_it_is_written_down_which_pages_it_opened(
     assert _marks(opened) == [("administrative", n) for n in range(5, 17)]
     assert _marks(one) == [("technical", 1)]
     assert all("Wrong request" in text or "no tool" in text for text in wrong)
+
+
+# T4.18
+def test_a_report_about_documents_that_it_did_not_open_is_not_accepted(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    """It happened in the first measurement of phase F1 (E-012)."""
+    openrouter.plan = [GOOD, _asks(_open("administrative", 1, 1)), GOOD]
+    launch("searching", "--spend", tenders=(TENDER,))
+    assert "not opened any page" in openrouter.questions[1]["messages"][-1]["content"]
+    assert _done(desk, "searching")["problem"] == ""
+    openrouter.plan = [GOOD] * MOST_TURNS
+    launch("searching", "--spend", tenders=(OTHER,))
+    failed = _done(desk, "searching", OTHER)
+    assert "did not open any page" in failed["problem"]
+    assert not any(failed["report"].values())
 
 
 # T4.18
@@ -281,6 +304,7 @@ def test_an_agent_that_never_stops_reading_is_stopped(
     assert launch("searching", "--spend") == 0
     assert len(openrouter.questions) == MOST_TURNS + 1
     assert "tools" not in openrouter.questions[-1]
+    assert "Stop reading" in openrouter.questions[-1]["messages"][-1]["content"]
     assert _done(desk, "searching")["report"]["requirements"] == KEY["requirements"]
 
 
@@ -301,7 +325,7 @@ def test_the_limit_of_one_report_is_never_passed(
 
 # T4.19
 def test_the_limit_of_all_the_runs_stops_everything_and_is_not_a_failure_of_the_agent(
-    openrouter: Imitation, launch: Launch, desk: Path
+    openrouter: Imitation, launch: Launch, desk: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     openrouter.always = {"primeintellect/flex": GOOD}
     assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3, limit=0.006) == 1
@@ -311,8 +335,10 @@ def test_the_limit_of_all_the_runs_stops_everything_and_is_not_a_failure_of_the_
     # With more money it goes on, and it does not repeat the first ones.
     assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3) == 0
     assert len(openrouter.questions) == 6
+    capsys.readouterr()
     assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3) == 0
     assert len(openrouter.questions) == 6
+    assert "6 runs, 0 left" in capsys.readouterr().out
 
 
 # T4.19
@@ -371,6 +397,7 @@ def test_a_useless_answer_has_one_more_chance_and_then_counts_as_zero(
     assert why in failed["problem"]
     assert failed["cost"] == pytest.approx(openrouter.bill / 2)
     again = openrouter.questions[1]["messages"]
+    assert again[-2] == {"role": "assistant", "content": answer[TEXT]}
     assert why in again[-1]["content"]  # it is told what was wrong
     # The one that failed is in the mean.
     order = [str(desk / "work/runs"), str(desk / "pdf"), "--keys", str(desk / "keys")]
@@ -444,7 +471,12 @@ def test_the_instructions_ask_for_what_is_marked() -> None:
     told = prompt("report")
     for part, kinds in KINDS.items():
         section = told.split(f"\n# {part}\n")[1].split("\n# ")[0]
-        assert all(kind in section for kind in kinds), part
+        if part in {"requirements", "risks"}:
+            assert set(re.findall(r"^\| ([a-z ]+) \|", section, flags=re.MULTILINE)) == kinds | {
+                "kind"
+            }
+        else:
+            assert all(f'"{kind}"' in section for kind in kinds), part
     [example] = [json.loads(one) for one in told.splitlines() if one.startswith('{"kind"')]
     page = [""] * 9 + ["cifra de negocios por importe igual o superior a 135.840 euros."]
     assert line_problems(example, "requirements", {"administrative": page, "technical": []}) == []

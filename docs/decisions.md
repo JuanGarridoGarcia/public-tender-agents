@@ -69,6 +69,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-059](#d-059-every-requirement-is-worth-the-same-in-the-final-mark) | 2026-12-24 | 4.2 | Every requirement is worth the same in the final mark | Active |
 | [D-060](#d-060-each-run-of-an-agent-leaves-a-file-of-our-own) | 2026-12-24 | 4.2 | Each run of an agent leaves a file of our own | Active |
 | [D-061](#d-061-the-agent-says-expressly-what-is-not-asked-for) | 2026-12-24 | 4.2 | The agent says expressly what is not asked for | Active |
+| [D-062](#d-062-three-ways-of-giving-the-tender-to-the-agent-are-measured) | 2026-12-24 | 4.3 | Three ways of giving the tender to the agent are measured | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -975,3 +976,13 @@ What came out, after checking every doubt in the documents:
 - **Why.** Silence can mean "it is not there" or "I did not look". 20897374 (page 8) does not ask for any solvency, and a company needs to read that, not to guess it. Made-up questions would not be real data.
 - **It cannot be won by saying always the same.** Saying that nothing is asked for finds all the absent kinds, but the kinds that are asked for count against it.
 - **It does not decide.** It is reported apart, as the protocol says (D-011).
+
+## D-062. Three ways of giving the tender to the agent are measured
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** The single agent is measured with three ways of reading, over the 20 development tenders and three times each: the whole tender in one call, looking for pages with tools, and a few pages at a time with a last call that joins the notes. The one with the highest recall of requirements stays. With a tie, the cheapest one.
+- **Alternatives.** Measuring only the first two. Using only the whole tender in one call.
+- **Why.** It is what can change the mark the most. In 20897195 the requirements are on 6 of its 136 pages. In one call nothing is out of sight, but something can be missed among so much text, and there is no second look. An agent that searches can look again, and what it does not open does not exist for it: in step 1.5 it once opened nothing, and in the other four tenders it read between 54 % and 93 % of the pages (E-012). In groups every page gets more attention, but two pages that contradict each other are never seen together.
+- **What is the same in the three.** The model, the instructions about what goes in the report, the limit of money and the second chance when an answer cannot be used.
+- **Cost.** About 1.20 $ for the 180 runs. It is an estimate, and no money is spent until Juan accepts it.

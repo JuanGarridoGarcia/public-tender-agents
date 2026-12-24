@@ -116,6 +116,7 @@ source = [
     "evaluation.readers",
     "evaluation.grade",
     "evaluation.score",
+    "evaluation.run",
 ]
 branch = true
 
