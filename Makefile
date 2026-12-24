@@ -31,8 +31,9 @@ format: ## Fix what can be fixed automatically
 	$(UV) ruff check --fix .
 	$(UV) ruff format .
 
+# Each core of the machine takes tests, so a model that is trained in one of them uses only one.
 test: ## Run the tests that do not need Docker
-	COVERAGE_FILE=.coverage.unit $(UV) pytest -m "not image" --cov --cov-report=
+	OMP_NUM_THREADS=1 COVERAGE_FILE=.coverage.unit $(UV) pytest -m "not image" --numprocesses auto --dist worksteal --cov --cov-report=
 
 build: ## Build the image
 	docker build $(DOCKER_BUILD_FLAGS) -t $(IMAGE) .

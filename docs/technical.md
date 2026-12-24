@@ -44,7 +44,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 
 ## 4. What a pull request must pass
 
-Three jobs run in parallel, and each one stops after 10 minutes (D-042). The rules of main ask for the three, for a branch that is up to date with main, and for a pull request. Nobody can skip them.
+Three jobs run in parallel, and each one stops after 10 minutes (D-042). The tests are shared among the cores of the machine (D-066). The rules of main ask for the three, for a branch that is up to date with main, and for a pull request. Nobody can skip them.
 
 | Job | What it checks | The same on your machine |
 |---|---|---|

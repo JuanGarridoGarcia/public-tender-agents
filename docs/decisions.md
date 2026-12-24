@@ -73,6 +73,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-063](#d-063-the-agent-thinks-little-with-room-to-finish) | 2026-12-24 | 4.3 | The agent thinks little, with room to finish | Active |
 | [D-064](#d-064-another-ai-settles-the-doubts-after-being-measured) | 2026-12-24 | 4.3 | Another AI settles the doubts, after being measured | Active |
 | [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
+| [D-066](#d-066-the-tests-are-shared-among-the-cores) | 2026-12-24 | 4.3 | The tests are shared among the cores | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -718,6 +719,7 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **Alternatives.** Sharing the tests among the four cores of the machine. Moving the tests of the image to another job.
 - **Why.** The limit is only there so that a job that hangs does not run for hours, and 10 minutes still do that. With 5, a slow machine of GitHub stopped a pull request without any failure (E-027). It costs nothing, because these machines are free for a public repository.
 - **What is left for later.** Sharing the tests takes them from 4:45 to 2:00 on our machine, with one core for each model that is trained (`OMP_NUM_THREADS=1`). It needs one more library, `pytest-xdist`. It can be done if waiting becomes a problem.
+- **Changed.** It is done, because the tests did not fit in 10 minutes on a slow machine (D-066). The limit is the same.
 
 ## D-043. The exam of the price model is opened before the agents are built
 
@@ -1039,3 +1041,13 @@ What came out, after checking every doubt in the documents:
 - **What is lost.** A contradiction of this kind can also leave a company out, and nobody knows if the agents see it. If an agent warns of one, it stays in the report and does not change the mark.
 - **How many is not what it is like.** Two different numbers of units do count, because they change the price.
 - **The test tenders.** Their keys were checked with this rule the same day, in the thread that keeps them. No line changed, and the fingerprints are the same.
+
+## D-066. The tests are shared among the cores
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** `make test` shares the tests among all the cores of the machine, with `pytest-xdist`. Each model that is trained in a test uses one core.
+- **Alternatives.** A higher limit of time, which only waits for the next slow machine. Several jobs, each one with a part of the tests: the rules of main ask for the job by its name, and the coverage would have to be joined between machines.
+- **Why.** The tests took 9:38 of the 10 minutes on a slow machine, and the job was stopped (E-042). They ran in one core of four. On our machine the same 796 tests take 3:14, and the coverage is the same, 97.6 % of the branches.
+- **Cost.** One more library, only for the tests. It is not in the image.
+- **What to look at.** The tests no longer run in order, and two can run at the same time. A test cannot count on what another one left.
