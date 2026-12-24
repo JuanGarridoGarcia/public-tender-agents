@@ -37,6 +37,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-031](#e-031-a-document-changed-its-accented-letters-and-nothing-warned) | 2026-12-24 | A document changed its accented letters and nothing warned | Solved |
 | [E-032](#e-032-mistral-spent-its-whole-answer-thinking) | 2026-12-24 | Mistral spent its whole answer thinking | Solved. It cost 0.13 $ |
 | [E-033](#e-033-the-differences-between-the-readers-were-settled-without-juan) | 2026-12-24 | The differences between the readers were settled without Juan | Solved |
+| [E-034](#e-034-the-answers-were-cut-and-the-trial-cost-more-than-double) | 2026-12-24 | The answers were cut, and the trial cost more than double | Solved. The trial cost 0.145 $ |
+| [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
 
 ## E-001. Old document links are refused
 
@@ -290,3 +292,21 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** Nothing had been merged. The keys went back to the version before, and Juan got every change with its sentence and its page, together with 13 doubts of the first version. He decided them one by one, and only what he accepted was applied. He refused two that Claude had already applied.
 - **What it means.** No agent had been examined yet, so no result was affected.
 - **What changed.** A key is not touched until Juan has decided the change.
+
+## E-034. The answers were cut, and the trial cost more than double
+
+- **What happened.** In the first trial of the single agent, 19 of its 73 answers reached the limit of 16,000 tokens and were cut. With the whole tender in one call, the first answer was cut in the three tenders. The nine readings cost 0.145 $, and 0.06 $ had been estimated.
+- **Why.** The limit was set in step 1.5 for a shorter task, and it counts what the model thinks. With the level `high`, about 80 % of what was paid was thinking. The estimate did not count it, although E-032 had already shown the same with Mistral.
+- **What stopped it.** The limit of the round, 0.30 $, was not reached. All the readings gave a report, because a cut answer has a second chance. One of them lost 12 pages, and it said so.
+- **How it was seen.** The program writes how each answer ended and how much of it was thinking.
+- **What was done.** The limit is now 48,000 tokens and the level is `low` (D-063). It is only a ceiling: what is paid is what is used.
+- **What it means.** The marks of that trial are not used to compare the ways of reading.
+
+## E-035. A level of thinking that the model does not have was paid for
+
+- **What happened.** Claude proposed to compare `low` and `medium`. Three readings were paid with `medium`, and this model does not have that level. They cannot be compared with anything.
+- **Why.** The provider takes the word without any error or warning, and does not say what it used instead. The levels are in the record of the model at OpenRouter (`supported_efforts`: none, low, high, xhigh), and nobody looked at it before.
+- **How it was seen.** `medium` thought less than `low` in two of the three tenders, so the record of the model was read.
+- **What it cost.** 0.006 $.
+- **What was done.** `evaluation.run` refuses a level that is not in its list. The comparison was made again with `none` and `high`.
+- **What changed.** Before paying for a new setting, the record of the model is read to see that it exists.

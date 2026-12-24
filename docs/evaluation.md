@@ -212,6 +212,18 @@ Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $
 
 **Measured in step 1.5**, on 22 December 2026, with 5 tenders of 56 to 137 pages and the provider of D-018: reading a whole tender in one call costs 0.0036 $ on average, between 0.0022 $ and 0.0045 $, with 72,000 input tokens and 7,700 output tokens. When an agent sends the same text again, between 97 % and 99 % of it comes from the cache. The data is in [`evaluation/results/cost.json`](../evaluation/results/cost.json), and the program is [`evaluation/measure_cost.py`](../evaluation/measure_cost.py). An agent that asked for pages did not read them all (E-012), so its cost is not comparable.
 
+**Measured in step 4.3**, on 24 December 2026, with the single agent, three tenders of the development set and one reading of each. The first trial had the level `high` of thinking and answers of at most 16,000 tokens, and many were cut (E-034), so its marks do not count. The second one had 48,000 tokens (D-063). The costs of the second one are without the savings of the cache.
+
+| Trial | Way of reading | Thinking | Cost per tender |
+|---|---|---|---|
+| First | Whole | high, cut | 0.0067 $ |
+| First | Looking for pages | high, cut | 0.0092 $ |
+| First | In groups | high, cut | 0.0326 $ |
+| Second | Whole | low | 0.0050 $ |
+| Second | Whole | high | 0.0082 $ |
+
+Reading in groups passed the maximum of 0.03 $ per tender (D-020). It has not been measured with `low`.
+
 ## 11. What this protocol cannot answer
 
 - Whether the recommendation was right. Nobody publishes what would have happened with a bid that was not made.

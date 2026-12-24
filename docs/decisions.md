@@ -70,6 +70,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-060](#d-060-each-run-of-an-agent-leaves-a-file-of-our-own) | 2026-12-24 | 4.2 | Each run of an agent leaves a file of our own | Active |
 | [D-061](#d-061-the-agent-says-expressly-what-is-not-asked-for) | 2026-12-24 | 4.2 | The agent says expressly what is not asked for | Active |
 | [D-062](#d-062-three-ways-of-giving-the-tender-to-the-agent-are-measured) | 2026-12-24 | 4.3 | Three ways of giving the tender to the agent are measured | Active |
+| [D-063](#d-063-the-agent-thinks-little-with-room-to-finish) | 2026-12-24 | 4.3 | The agent thinks little, with room to finish | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -934,6 +935,7 @@ What came out, after checking every doubt in the documents:
 - **What was measured.** In a draft, with the answers of Gemini for the three tenders of the trial, the program paired 40 of the 42 requirements and risks of the keys and accepted 48 of their 55 data. Of the other 7, 4 were really missing and 3 were a matter of words. Another 3 lines were not in the keys. It is an optimistic test: the program that makes the pairs was written with these same tenders in sight.
 - **What it costs.** Time of Juan: about 20 doubts for the first run over 20 tenders, and later only the new ones.
 - **Corrected.** They will be about 100, not 20. With the finished program, the answers of Gemini left 15 doubts in only three tenders. It is still a guess, because the agents of the project do not exist yet.
+- **Corrected.** They will be many more than 100. The 15 readings of the trials of step 4.3, of only three tenders, left 280 different doubts: 73 about requirements, 121 about risks, 71 about documents and 15 about the price.
 - **In the exam.** The thread that keeps the keys proposes the answers, because the one that builds the agents does not see them (D-054).
 - **It can grow.** If the doubts are too many, a judge can be added and compared with what is already settled.
 
@@ -986,3 +988,14 @@ What came out, after checking every doubt in the documents:
 - **Why.** It is what can change the mark the most. In 20897195 the requirements are on 6 of its 136 pages. In one call nothing is out of sight, but something can be missed among so much text, and there is no second look. An agent that searches can look again, and what it does not open does not exist for it: in step 1.5 it once opened nothing, and in the other four tenders it read between 54 % and 93 % of the pages (E-012). In groups every page gets more attention, but two pages that contradict each other are never seen together.
 - **What is the same in the three.** The model, the instructions about what goes in the report, the limit of money and the second chance when an answer cannot be used.
 - **Cost.** About 1.20 $ for the 180 runs. It is an estimate, and no money is spent until Juan accepts it.
+- **Corrected.** That estimate is not valid. The trial cost more than double what was expected (E-034), and it has to be calculated again with the level of D-063.
+
+## D-063. The agent thinks little, with room to finish
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** The three ways of D-062 are measured with the level `low` of thinking and at most 48,000 tokens in each answer. The level `high` is tried afterwards, only in the way that wins, and with a new permission to spend.
+- **Alternatives.** `high` in everything. Both levels in the whole round, which more than doubles its cost. `none`.
+- **Why.** What the model thinks is paid like the answer and counts in its limit. With `high` and 16,000 tokens, 19 of 73 answers were cut (E-034). With 48,000 none of the 12 readings was cut, and the longest answer had 36,170.
+- **What was measured.** Three tenders (20846195, 20876933, 20897195), the whole tender in one call, once with each level. `none` finds from 28 % to 30 % of the requirements, and one of its three reports came without its lists. `low` finds from 81 % to 89 %, with 0.005 $ and 82 seconds for each tender. `high` finds from 85 % to 88 %, with 0.008 $ and 228 seconds. The ranges are there because the doubts are not settled.
+- **What it does not show.** Three tenders and one reading of each can only show a large difference. They do not prove that `low` and `high` are equal.
