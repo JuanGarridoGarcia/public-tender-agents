@@ -99,6 +99,7 @@
   {
    "kind": "contradiction",
    "what": "The changes that the company has to accept: up to 20 % of the price, or up to 50 %",
+   "level": "serious",
    "data": {
     "first": "20%",
     "second": "50 por 100"

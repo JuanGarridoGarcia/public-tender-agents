@@ -281,6 +281,7 @@
   {
    "kind": "contradiction",
    "what": "Hours of the training consultant",
+   "level": "serious",
    "data": {
     "first": "800 horas",
     "second": "80 horas"
@@ -302,6 +303,7 @@
   {
    "kind": "contradiction",
    "what": "Whether the security clearance of the people can still be in process",
+   "level": "serious",
    "data": {
     "first": "en proceso de tramitación",
     "second": "en vigor a la fecha de la presentación de la oferta"

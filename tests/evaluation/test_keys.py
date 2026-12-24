@@ -29,6 +29,9 @@ def _pages(key: Key) -> dict[str, list[str]]:
 
 
 PAGES = _pages(REAL)
+# It has contradictions of the two levels.
+GRADED = read_key(KEYS / "21025398.json")
+CONTRADICTIONS = [n for n, one in enumerate(GRADED["risks"]) if one["kind"] == "contradiction"]
 
 
 # T4.2
@@ -118,6 +121,35 @@ def test_what_is_correct_and_unusual_is_accepted() -> None:
     turnover["calculated"] = {"amount": "one and a half times 18.000 €"}
     key["risks"] = []
     assert problems(key, PAGES) == []
+
+
+# T4.2
+def test_a_key_with_serious_and_minor_contradictions_is_accepted() -> None:
+    assert {GRADED["risks"][n]["level"] for n in CONTRADICTIONS} == {"serious", "minor"}
+    assert problems(GRADED, _pages(GRADED)) == []
+
+
+# T4.2
+@pytest.mark.parametrize("level", [None, "", "leve", "Minor"])
+@pytest.mark.parametrize("number", CONTRADICTIONS)
+def test_a_contradiction_without_a_good_level_is_found(number: int, level: str | None) -> None:
+    key = copy.deepcopy(GRADED)
+    if level is None:
+        del key["risks"][number]["level"]
+    else:
+        key["risks"][number]["level"] = level
+    (problem,) = problems(key, _pages(GRADED))
+    assert problem.startswith(f"risks {number + 1}: a contradiction needs its level")
+
+
+# T4.2
+@pytest.mark.parametrize("part", KINDS)
+def test_nothing_else_can_be_minor(part: str) -> None:
+    key = copy.deepcopy(GRADED)
+    line = next(line for line in key[part] if line["kind"] != "contradiction")
+    line["level"] = "minor"
+    (problem,) = problems(key, _pages(GRADED))
+    assert problem.endswith("only a contradiction has a level")
 
 
 # T4.3

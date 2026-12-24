@@ -195,6 +195,7 @@
   {
    "kind": "contradiction",
    "what": "How often the services are invoiced",
+   "level": "minor",
    "data": {
     "first": "trimestralmente",
     "second": "mensual"
@@ -215,6 +216,7 @@
   {
    "kind": "contradiction",
    "what": "How long before a change in the team it has to be asked for",
+   "level": "serious",
    "data": {
     "first": "2 meses",
     "second": "15 días"
@@ -235,6 +237,7 @@
   {
    "kind": "contradiction",
    "what": "Whether a liability insurance is needed",
+   "level": "serious",
    "data": {
     "first": "No aplica",
     "second": "mantener vigente y al corriente de pago el seguro"
@@ -269,6 +272,7 @@
   {
    "kind": "contradiction",
    "what": "Handover when somebody of the team is replaced and the two people overlap",
+   "level": "serious",
    "data": {
     "first": "5 jornadas laborables",
     "second": "10 jornadas laborables"

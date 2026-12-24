@@ -64,6 +64,7 @@
   {
    "kind": "contradiction",
    "what": "Points for answering incidents sooner",
+   "level": "serious",
    "data": {
     "first": "30",
     "second": "20 puntos"

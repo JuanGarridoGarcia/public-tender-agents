@@ -72,6 +72,7 @@
   {
    "kind": "contradiction",
    "what": "Which document wins if the two of them disagree: the one that suits the buyer, or the administrative one",
+   "level": "serious",
    "data": {
     "first": "el que más beneficie a los intereses municipales",
     "second": "el criterio que prevalece es el del PCAP"
