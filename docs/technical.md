@@ -270,6 +270,24 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 - **Formulas** are compared by what they calculate for three bids. The text is never run as a program: only the four operations are allowed.
 - **Who stays.** `python -m evaluation.score RUNS PDF --winner NEW OLD` applies the rule of section 9 of the [protocol](evaluation.md). It refuses if there are doubts, or if the two systems did not read the same tenders the same times.
 
-## 12. Private data
+## 12. The single agent
+
+| File | What it does |
+|---|---|
+| `src/tender_agents/single.py` | The three ways of reading a tender: `whole`, `searching` and `groups` (D-062) |
+| `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for the three |
+| `src/tender_agents/report.py` | Reads the report from the answer of the model. It corrects nothing |
+| `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
+| `evaluation/run.py` | Runs the agent over the development tenders. **It spends money** |
+
+`python -m evaluation.run PDF --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The reports are left in `FOLDER/runs`, ready for `make eval`.
+
+- **Nothing is paid twice.** A run that is finished is not repeated. One that was cut goes on with the answers that it had already paid.
+- **It stops** when the limit of all the runs is reached, when the provider does not answer, or when more than three runs fail.
+- **A useless answer has one more chance.** Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
+- **What the agent did** is in `FOLDER/runs/<way>/traces/`: the pages, the tokens and the cost of each step, without the text of the tender. The answers of the model are in `FOLDER/answers`, out of the repository.
+- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used.
+
+## 13. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).
