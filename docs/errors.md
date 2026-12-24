@@ -34,6 +34,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-028](#e-028-the-settings-of-the-model-were-older-than-one-of-its-facts) | 2026-12-23 | The settings of the model were older than one of its facts | Solved |
 | [E-029](#e-029-the-image-did-not-have-what-the-program-knows-of-spanish) | 2026-12-24 | The image did not have what the program knows of Spanish | Solved |
 | [E-030](#e-030-a-page-full-of-noise-passed-as-read-with-four-letters) | 2026-12-24 | A page full of noise passed as read with four letters | Solved |
+| [E-031](#e-031-a-document-changed-its-accented-letters-and-nothing-warned) | 2026-12-24 | A document changed its accented letters and nothing warned | Solved |
 | [E-032](#e-032-mistral-spent-its-whole-answer-thinking) | 2026-12-24 | Mistral spent its whole answer thinking | Solved. It cost 0.13 $ |
 
 ## E-001. Old document links are refused
@@ -261,6 +262,15 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The program gives a mark of 95 of 100 to the pieces where it finds nothing, and they count in the mean of the page. The mean also says nothing about what was left out.
 - **What was done.** What was read is also compared with the ink of the page (D-052). The 201 real pages without text that were looked at again are not affected: those that were read have more than twice the words needed.
 - **How it was seen.** Trying several amounts of noise while T4.6 was being written, before the change was published.
+
+## E-031. A document changed its accented letters and nothing warned
+
+- **What happened.** In one document of 68 pages, "contratación" came as "contrataciÛn" and "BÚSQUEDA" as "B⁄SQUEDA". The pages had no mark, because they were full of words. An agent that looked for a word with an accent would not have found it.
+- **Why.** The file keeps the number of each letter and does not say which alphabet it uses. PDFium takes the one of old Macs, and the numbers were the ones of Windows.
+- **How it was seen.** Reading the 200 saved documents with a second program (`audit/documents.py`) and looking for letters that Spanish does not use.
+- **What was done.** `alphabet.py` finds those documents by "ó" and "ú", which come as signs that no Spanish word has inside, and puts back the letters of the fonts that do not say their alphabet. The fonts that say it are not touched. The table was measured with a file that has all the letters. If a page is still wrong after that, it counts as a page without text (D-052).
+- **What was found.** Of 160 documents, without the ones of the exam, it is the only one. After the repair, its accents and signs are the same as in the second program, on all the pages.
+- **What changed.** T2.23.
 
 ## E-032. Mistral spent its whole answer thinking
 
