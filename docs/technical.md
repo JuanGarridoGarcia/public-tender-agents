@@ -284,7 +284,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 | `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-083). It also adds the fixed warning of D-085 |
 | `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
 | `evaluation/companies.py` | Writes the contracts of the companies that won the practice tenders, or with `--excluded` the ones of the companies that were excluded. It is free |
-| `evaluation/excluded.json` | The 40 companies that did not meet a requirement, with what they lacked and the document that says it (D-084) |
+| `evaluation/excluded.json` | The practice companies that did not meet a requirement, with what they lacked and the document that says it (D-084) |
 | `evaluation/business.py` | Turns the advices into the business figures (D-077). It is free |
 | `evaluation/run.py` | Runs the agent over the development tenders, or over the practice ones with `--companies`. **It spends money** |
 

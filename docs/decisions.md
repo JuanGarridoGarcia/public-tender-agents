@@ -1318,6 +1318,10 @@ What came out, after checking every doubt in the documents:
   - A company without public contracts never gets "bid" (D-083), so with it the first figure is right without any merit. In the practice there is one, in 16459313.
   - About 11 of the 40 are of information technology. The rest are other services and supplies.
   - The 40 were chosen because their reason was clear. The real mix of reasons can be another one.
+- **Corrected** (2026-12-25, Juan). The 40 companies had been looked for in every sector, and the agents only read tenders of information technology (D-006). By the first code of the tender, as D-006 says, only 7 companies in 6 tenders are: 17580421, 19357524, 18098043, 17510206, 17061210 and 19163108. It matters because each sector asks for other things. In a tender of glasses, warning that an accredited optician is needed says nothing about a tender of software.
+  - Juan decided that the practice has 40 companies of information technology, and that the ones of other sectors are taken out of the project. `evaluation/excluded.json` has the 7 of now, 4 without experience and 3 without something not public. It grows as the minutes are read.
+  - 17 of the 37 tenders had already been read by the agent, for 0.15 $. 14 of them were of other sectors, about 0.12 $. Those readings are deleted, and no figure comes out of them.
+  - A tender can have a code of information technology and be about something else, such as a night of cultural events. Those are left out by hand.
 
 ## D-085. Every company is told to check its corporate purpose
 
@@ -1329,3 +1333,4 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Asking the model to look for it: all the readings would have to be paid again, and the lists of the agent would change. Leaving it out: the company would not be warned of something that really excludes companies.
 - **It is not a merit of the agent.** The line is always there, so it is always right. The figure of D-084 is given with it and without it. It is not in the lists of the report either, so the marks do not change.
 - **What was measured.** In 35 of the 40 practice tenders the program finds the page, and the 35 sentences were read one by one: all of them speak of this. In the other five only the law is cited. It costs nothing.
+- **Made clearer** (2026-12-25). The 7 companies that were excluded for this were of other sectors, and they are not in the practice any more (D-084). The line stays: the law asks the same of every company, and 34 of the 40 practice tenders of D-078, which are all of information technology, say it.
