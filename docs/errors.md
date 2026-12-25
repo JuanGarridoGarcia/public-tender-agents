@@ -51,6 +51,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-046](#e-046-contradictions-that-another-page-explained) | 2026-12-25 | Contradictions that another page explained | Solved |
 | [E-047](#e-047-the-same-mistake-in-the-keys-of-the-test-tenders) | 2026-12-25 | The same mistake in the keys of the test tenders | Solved |
 | [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
+| [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 
 ## E-001. Old document links are refused
 
@@ -427,3 +428,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it caused.** The limit stopped the judge with 39 doubts without an answer. Claude settled them, and the 19 that the judge did not know, by reading the tenders.
 - **On the way.** With 12 questions at once the provider refused some of them, and the judge stopped early. Nothing was paid twice, because each answer is saved when it arrives. With 5 at once it finished.
 - **What was done.** From now on, the estimate of a judge comes from counting the doubts of the most similar reports that are already paid, and the questions go 5 at once.
+
+## E-049. An example that left out a contract
+
+- **What happened.** D-029 gave 20697894, selling theatre tickets, as an example of a company that won without enough public contracts: about 41,000 € were asked for, and its best year had 37,500 €. The company also had a contract of 74,615 € for two years, awarded in May 2024, for selling the tickets of a concert hall.
+- **Why.** The count of that table only looked at the first code of each contract. The one of the concert hall has five codes, and the first one is of another kind. The program that gives the contracts of a company (`contracts_at`) was right and gave it.
+- **How it was seen.** The contracts of the winners of the 40 tenders of D-078 were taken out, this one is among them, and its figure did not match.
+- **What it caused.** Juan was told this example three times while he decided the business figures (D-077). None of the decisions depends on it: 8 of the 40 winners have no similar public contract at all.
+- **What was done.** D-029 has its correction and Juan was told. The count for the agent has to look at all the codes of a contract, and share its price among its years.

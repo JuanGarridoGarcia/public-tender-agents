@@ -509,6 +509,8 @@ What is not seen is "information is missing", never "it does not meet it". Two r
 | 19429129, a new intranet | Similar work for about 28,900 € in the best of the last three years | About 997,000 € in 2025 |
 | 20697894, selling theatre tickets | The same, for about 41,000 € | 37,500 € in its best year, and it won |
 
+**Corrected** (2026-12-25). The second row is wrong (E-049). That company also had a contract of 74,615 € for two years, awarded in May 2024, for the same work. With it, it reaches what was asked for. The rule does not change: of the 40 tenders drawn in D-078, eight were won by a company without any similar public contract in the three years before.
+
 Of the 194 winners with a company number in the tenders of the evaluation, 174 had a public computing contract in the three years before, and 145 had one of the same type, that is, with the same first three digits of the code. This is only a count over all of them: no rule was adjusted with the tenders of the exam.
 
 How the contracts are counted (`contracts_at`, in `past.py`):
@@ -1201,7 +1203,7 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Only the first one: a system that always says "bid" would get 100 %. None of them, and leaving only the whole tenders, the time and the cost.
 - **Why.** The first two are what the company wins or loses, and the third one keeps the first one honest.
 - **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
-- **When.** At the end of F5, because the single agent of F4 reads the tender and does not look at the company yet. D-078 says with which tenders.
+- **Who.** The single agent also has to look at the company, in step 4.3, and practise with the same tenders. If only the team did it, the comparison would not be fair. D-078 says with which tenders.
 - **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
 
 ## D-078. The business figures come from the test, and from a trial close to real use
@@ -1210,10 +1212,10 @@ What came out, after checking every doubt in the documents:
 
 - **Decision.** Juan set the order:
   1. The single agent and the team read the 20 test tenders. They get their marks, and it is decided which one wins. The three figures of D-077 are calculated on those same 20.
-  2. Only the winner reads 122 automatic tenders, once. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
-- **The two results are given apart.** The first one has 20 tenders, and one mistake is worth 5 points. With 122, a figure of 95 % would have an interval of about 90 % to 98 %.
+  2. Only the winner reads 119 automatic tenders, once. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
+- **The two results are given apart.** The first one has 20 tenders, and one mistake is worth 5 points. With 119, a figure of 95 % would have an interval of about 90 % to 98 %.
 - **40 automatic tenders are for practice.** Looking at the company is a new task, and it has to be corrected while it is built. The 20 development tenders cannot be used, because none of them has a winner yet. The figures of these 40 are never shown as a result.
 - **Alternatives.** Putting the test and the automatic tenders together in one figure: it would mix what has a key with what has not. No tenders for practice: the first mistakes with companies would come up in the test.
-- **How they were drawn.** 164 of the 200 automatic tenders have a winner, and two of them do not give its tax number, so 162 can be used. Eight go to practice because their exclusions are going to be read (D-077). The other 32 are the ones with the lowest SHA-256 of `D-078` and the number of the tender. No document was opened.
-- **The 40.** 15875871, 16440076, 16505514, 16567378, 16615944, 16658087, 16701761, 16722768, 16831096, 16944362, 17382174, 17382292, 17518058, 17534069, 17565444, 17595538, 17761140, 17907831, 17916474, 17942287, 17942398, 18006675, 18330055, 18516821, 18876911, 18972434, 19026322, 19067236, 19217411, 19257750, 19357524, 19534341, 19579787, 19821292, 19845948, 19924985, 20050414, 20098311, 20328826, 20359050.
+- **How they were drawn.** 164 of the 200 automatic tenders have a winner, and two of them do not give its tax number, so 162 can be used. The documents of 82 of them were already downloaded, with dates similar to the others, and Juan preferred to draw among those and start the same day. A first draw among the 162 was discarded for it, before anybody opened a document. Eight tenders go to practice because their exclusions are going to be read (D-077): five are in the 40 and three wait for their documents, 17565444, 18876911, 19357524. The other 35 are the ones with the lowest SHA-256 of `D-078` and the number of the tender.
+- **The 40.** 16567378, 16615944, 16701761, 16831096, 16944362, 17147677, 17223009, 17231926, 17275189, 17283095, 17382174, 17382292, 17394875, 17534069, 17595538, 17672149, 17761140, 17776989, 17788179, 17916561, 17999276, 18006675, 18516821, 18561275, 18934408, 18972434, 19026322, 19067236, 19217275, 19534341, 19746294, 19786759, 19845948, 19924985, 20050414, 20098311, 20098363, 20276273, 20328826, 20697894.
 - **The cost** of the second step would be between 1.20 $ and 3.70 $, and it needs permission.
