@@ -7029,65 +7029,6 @@
   "why": "Another part of the document explains it, so it is not a contradiction (D-069, decided by Juan). The amount is exactly 70 % of the mean of the five years, as the same page asks.",
   "by": "a person"
  },
- "53de83e167a1588a": {
-  "tender": "20846195",
-  "list": "risks",
-  "question": "datum",
-  "datum": "second",
-  "said": {
-   "kind": "contradiction",
-   "what": "Whether the delivery model of managed threat hunting is scored",
-   "data": {
-    "first": "Siendo la puntuación obtenida final la suma de los criterios económicos más los criterios técnicos, pudiéndose obtener una puntuación máxima de 100 puntos.",
-    "second": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
-   },
-   "where": [
-    {
-     "document": "administrative",
-     "page": 9,
-     "quote": "Siendo la puntuación obtenida final la suma de los criterios económicos más los criterios técnicos, pudiéndose obtener una puntuación máxima de 100 puntos."
-    },
-    {
-     "document": "technical",
-     "page": 15,
-     "quote": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
-    }
-   ]
-  },
-  "key": {
-   "what": "Whether the way of giving the service of looking for threats gives points: the technical document values it, and the criteria are only the price, 70 points, and the computers, 30 points",
-   "data": {
-    "first": "Se valorará el modelo de prestación de este servicio",
-    "second": "70 puntos, 30 puntos"
-   },
-   "where": [
-    {
-     "document": "technical",
-     "page": 15,
-     "quote": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
-    },
-    {
-     "document": "administrative",
-     "page": 8,
-     "quote": "La mejor oferta obtendrá 70 puntos"
-    },
-    {
-     "document": "administrative",
-     "page": 9,
-     "quote": "La mejor oferta obtendrá 30 puntos"
-    }
-   ]
-  },
-  "answers": [
-   "missing",
-   "right",
-   "wrong"
-  ],
-  "answer": "right",
-  "line": "",
-  "why": "It says that the points are only the sum of the two criteria, 100 in total, which is the same as 70 and 30.",
-  "by": "a person"
- },
  "29fa8fdd8c48bac2": {
   "tender": "20934470",
   "list": "risks",
@@ -7381,9 +7322,9 @@
    "missed",
    "same"
   ],
-  "answer": "missed",
+  "answer": "ignored",
   "line": "",
-  "why": "The same answer as before: it is true, and it is not in the key.",
+  "why": "Annex II.9 already has this declaration inside (page 96), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
   "by": "a person"
  },
  "e4ea2eda2ed51a0b": {
@@ -8261,6 +8202,415 @@
    "document": "administrative",
    "page": 17,
    "quote": "Precio unitario por unidad muestral finalizada (unidad muestral encuestada, validada y aceptada por el INE."
+  },
+  "by": "a person"
+ },
+ "300edaa465b56b47": {
+  "tender": "20846195",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Submission to Spanish courts and tribunals",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración de sometimiento a los Juzgados y Tribunales españoles de cualquier orden, de ser empresa extranjera, si el contrato va a ejecutarse en España."
+    }
+   ]
+  },
+  "key": {
+   "what": "Commitment to form the joint bid, with a declaration of each company",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Compromiso de constitución de UTE (sólo será adjuntado por los que así concurran)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "estas habrán de presentar otra declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex III, page 22), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "b0c1b7ab1b39b488": {
+  "tender": "20846195",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Declaration of submission to Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración de sometimiento a los Juzgados y Tribunales españoles de cualquier orden, de ser empresa extranjera, si el contrato va a ejecutarse en España."
+    }
+   ]
+  },
+  "key": {
+   "what": "Declaration of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "de recurrir a la solvencia o medios de otras empresas, estas habrán de presentar otra declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex III, page 22), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "6398a88b718d735f": {
+  "tender": "20846195",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Table of services or works carried out with description, year, amount, identification and recipient",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se presentará una tabla con las siguientes columnas: descripción de los trabajos realizados, año del servicio, importe valorado en euros, identificación de contrato y destinatario."
+    }
+   ]
+  },
+  "key": {
+   "what": "Security clearance of the company and conformity with the ENS",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Habilitación empresarial o profesional, conforme al apartado 7.5 de este cuadro"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It proves the solvency (page 6), which the bid states in the DEUC. It is not in the list of documents of the bid, as was answered before for the same table.",
+  "by": "a person"
+ },
+ "8eed1b6636ef1661": {
+  "tender": "20958240",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Submission to Spanish courts and tribunals",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden, para todas las incidencias que de modo directo o indirecto pudieran surgir del contrato"
+    }
+   ]
+  },
+  "key": {
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán indicar en el DEUC si tienen o no previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex 2, page 62), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "732ae9e04320926d": {
+  "tender": "20958240",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Foreign undertakings: submission to Spanish jurisdiction",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden, para todas las incidencias que de modo directo o indirecto pudieran surgir del contrato"
+    }
+   ]
+  },
+  "key": {
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán indicar en el DEUC si tienen o no previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex 2, page 62), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "1409eb000bad7f38": {
+  "tender": "20958240",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Foreign company: submission to Spanish jurisdiction",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden, para todas las incidencias que de modo directo o indirecto pudieran surgir del contrato"
+    }
+   ]
+  },
+  "key": {
+   "what": "Declaration of each company of the joint bid, with the commitment to form it",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex 2, page 62), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "005289856672cd2b": {
+  "tender": "21008660",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Declaration of submission to Spanish courts and tribunals",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Además de esta declaración responsable, las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles para las incidencias que pudieran surgir del contrato."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex II, page 29), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "c34fed06a5b51263": {
+  "tender": "21008660",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Declaration of submission to the jurisdiction of the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Además de esta declaración responsable, las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles para las incidencias que pudieran surgir del contrato."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "A model of the bid already has this declaration inside (annex II, page 29), so it is not one more document to prepare (rule decided by Juan, guide, section 9).",
+  "by": "a person"
+ },
+ "281fd53401377711": {
+  "tender": "20846195",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Whether the delivery model of managed threat hunting is scored",
+   "data": {
+    "first": "Siendo la puntuación obtenida final la suma de los criterios económicos más los criterios técnicos, pudiéndose obtener una puntuación máxima de 100 puntos.",
+    "second": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Siendo la puntuación obtenida final la suma de los criterios económicos más los criterios técnicos, pudiéndose obtener una puntuación máxima de 100 puntos."
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "A loose \"se valorará\" is something desirable. It does not promise points and does not name the criteria, so it does not clash with them (D-071, decided by Juan).",
+  "where": {
+   "document": "technical",
+   "page": 15,
+   "quote": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
   },
   "by": "a person"
  }
