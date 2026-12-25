@@ -82,6 +82,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-072](#d-072-a-version-can-also-win-with-the-serious-risks) | 2026-12-25 | 4.3 | A version can also win with the serious risks | Active |
 | [D-073](#d-073-the-agent-thinks-a-lot) | 2026-12-25 | 4.3 | The agent thinks a lot | Active |
 | [D-074](#d-074-two-figures-say-in-how-many-tenders-a-company-can-trust-the-report) | 2026-12-25 | 4.3 | Two figures say in how many tenders a company can trust the report | Active |
+| [D-075](#d-075-the-time-of-the-agent-is-compared-with-juan-and-with-the-words) | 2026-12-25 | 4.3 | The time of the agent is compared with Juan and with the words | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1158,3 +1159,14 @@ What came out, after checking every doubt in the documents:
 - **Made clearer** (2026-12-25). The README will only carry the final figures of the test tenders, which are the ones that judge this work. Until that exam is opened it has no figure of the agents.
 - **What it says in development.** 85 % and 70 %, to check that the measure works. With 20 tenders the intervals are wide: from 70 % to 100 %, and from 50 % to 90 %.
 - **What it does not say.** How much time or money it saves. There is nothing measured to compare it with yet.
+
+## D-075. The time of the agent is compared with Juan and with the words
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The time that the agent saves is given with two comparisons, and both come from the test tenders. One is the real time that Juan takes with 3 of them, against the time of the agent with those same 3. The other is the least that a person needs to read each of the 20, calculated from its words.
+- **The same task.** Juan reads the whole tender and writes down the requirements, the risks, the price and the documents, without seeing the key before. The time that he spends afterwards comparing his notes with the key is not counted, and neither are the pauses.
+- **Alternatives.** Only the real time, which is only 3 tenders. Only the words, which count reading and not looking for anything. Asking companies, and there is nobody to ask.
+- **Why.** "It saves time" cannot be said without something to compare it with. The words give a minimum for every tender, and the real time says how far from it a person is.
+- **The words.** 238 words a minute, the average for non-fiction of a review of 190 studies in English ([Brysbaert, 2019](https://doi.org/10.1016/j.jml.2019.104047)). No figure for Spanish tenders was found.
+- **What it does not say.** Juan is one person and does not work in public procurement, so an expert can be faster. With 3 tenders there is no useful interval: the three times are given as they are.

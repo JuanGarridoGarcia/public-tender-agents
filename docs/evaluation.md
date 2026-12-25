@@ -81,6 +81,8 @@ Chosen in D-011, and changed in D-072.
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
 
+The time is compared with that of a person in two ways: Juan doing the same task with 3 test tenders, and the least that is needed to read the words of each one (D-075).
+
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 
 How the metrics that are reported apart are measured:
