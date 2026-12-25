@@ -369,26 +369,6 @@
   },
   {
    "kind": "document",
-   "what": "Declaration that accepts the Spanish courts",
-   "data": {
-    "envelope": "1"
-   },
-   "condition": "Foreign companies",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 34,
-     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción"
-    },
-    {
-     "document": "administrative",
-     "page": 32,
-     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
-    }
-   ]
-  },
-  {
-   "kind": "document",
    "what": "Project, of 250 pages at most, with the work plan, the training and the selection of the staff",
    "data": {
     "envelope": "2"

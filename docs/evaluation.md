@@ -273,18 +273,19 @@ The figures are in [`evaluation/results/single_agent_3.json`](../evaluation/resu
 
 ### The fourth version: leaving out what the document explains
 
-25 December 2026, step 4.3: the same 20 tenders, three times, with the same keys. Only the instructions of the second look changed. They now ask it to look in the rest of the tender for something that explains the contradiction, and to leave it out if there is (D-069).
+25 December 2026, step 4.3: the same 20 tenders, three times. Only the instructions of the second look changed. They now ask it to look in the rest of the tender for something that explains the contradiction, and to leave it out if there is (D-069).
 
 | | Third version | With the rule | 95 % interval of the difference, in points |
 |---|---|---|---|
 | True risks | 75.1 % (145 of 193) | 78.8 % (149 of 189) | -0.9 to 8.8 |
-| Serious contradictions seen | 53.6 % | 53.3 % | |
-| Serious risks | 64.6 % | 64.5 % | -3.9 to 4.2 |
+| Serious contradictions seen | 56.1 % | 55.7 % | |
+| Serious risks | 65.4 % | 65.3 % | -3.9 to 4.2 |
 | Citations | 97.7 % | 97.7 % | -0.3 to 0.2 |
 | Cost per tender | 0.0043 $ | 0.0043 $ | |
 
 - **It is not shown that it helps.** The true warnings go up a little, but the interval has the zero inside, so it can be chance. Juan decided to keep the rule because nothing gets worse, it costs the same, and the agent is told the rule that it is marked with.
 - **Telling it is not enough.** In some of its readings it still warns of things that the tender explains, such as the 10,220 € of 20845616 or the stations of 21009201. Finding the explanation means going back over the whole document for each contradiction, and one reading does not do it well. A separate check of each contradiction is an idea for the team of agents, and it has not been measured.
+- **The keys changed again.** They have three documents less (D-070) and one serious contradiction less (D-071). Both columns are marked with these keys, so the first one is not the same as in the table above: the serious risks were 64.6 %, and the documents go from 87.9 % to 87.7 % in the two versions.
 - **The last change to these instructions.** More changes would end up made for these 20 tenders.
 
 The figures are in [`evaluation/results/single_agent_4.json`](../evaluation/results/single_agent_4.json). The measure cost 0.11 $, and the judge 0.01 $.
