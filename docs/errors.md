@@ -55,6 +55,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 | [E-052](#e-052-the-fingerprint-of-an-empty-file) | 2026-12-25 | The fingerprint of an empty file | Solved. One tender was left out |
+| [E-054](#e-054-the-signature-in-the-margin-made-clear-pages-look-badly-read) | 2026-12-25 | The signature in the margin made clear pages look badly read | Solved |
+| [E-055](#e-055-two-letters-drawn-as-one-came-as-a-code) | 2026-12-25 | Two letters drawn as one came as a code | Solved |
 
 ## E-001. Old document links are refused
 
@@ -471,3 +473,20 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** For those two, the platform publishes the SHA-1 of an empty file. It does so in 761,227 of the 14,119,716 records of documents that are kept, 5 %. The program saves only what it can check (T2.17), so it refused them.
 - **What was decided.** Juan chose to go on without that tender. The list of `evaluation/tenders.csv` has no document with that fingerprint.
 - **What changed.** Nothing in the program, which did what it should. The next lists leave out the documents with that fingerprint before the download starts.
+
+## E-054. The signature in the margin made clear pages look badly read
+
+- **What happened.** 17061210 has 41 scanned pages in its two documents, and 14 of them stayed `unread`, although a person reads them without effort. Pages of other tenders had the same problem.
+- **Why.** The limit of D-052 was the average of the whole page. The signature goes up the margin in small letters, the program reads it as "euibed eidoo ejse", and those words lower the average of a page that is clear.
+- **How it was seen.** The documents of 25 December that came out `unread` were looked at one by one. T4.6 did not see it: its photos have nothing in the margins.
+- **What was done.** Only the words between the margins count, for the average and for the ink that they have to explain. Without the second part, a plan with a signature and no words passed as read.
+- **What came out.** It was tried with the 27 documents that had doubtful pages, without the ones of the exam. In 17061210 one page is still `unread`, and at least six pages of other six tenders are read now. One page that was read before is not now: an empty form, the last page of 20611867.
+- **What changed.** T4.5 has a photo signed on each side, and T4.6 a signed drawing.
+
+## E-055. Two letters drawn as one came as a code
+
+- **What happened.** In a technical document, "plástico" came without its "ti", and so did other words, 154 times. It is the fault of E-040 with another disguise: here the file says that the drawing is the code 28, which is not a letter and is not seen when the text is printed.
+- **Why.** Only one of the two disguises was known. Pages full of codes get a mark, but these had less than 1 %.
+- **How it was seen.** Looking for codes inside words in the documents of 25 December. No other document has it among those that are read well.
+- **What was done.** That code is read as "ti" when it touches a letter. All 154 were looked at, and all of them are "ti".
+- **What changed.** T2.23 has a page with it.

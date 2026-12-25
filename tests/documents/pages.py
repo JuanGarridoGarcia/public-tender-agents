@@ -8,7 +8,7 @@ import ctypes
 import random
 import re
 import struct
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Iterator, Sequence
 from pathlib import Path
 
 import pypdfium2 as pdfium
@@ -63,15 +63,19 @@ def _shapes(page: pdfium.PdfPage, source: pdfium.PdfPage) -> None:
 
 
 def _write(document: pdfium.PdfDocument, page: pdfium.PdfPage, words: str, lines: int) -> None:
-    font = raw.FPDFText_LoadStandardFont(document, b"Helvetica")
     for line in range(lines):
-        text = raw.FPDFPageObj_CreateTextObj(document, font, 7)
-        letters = (words + "\0").encode("utf-16-le")
-        raw.FPDFText_SetText(
-            text, (ctypes.c_ushort * (len(letters) // 2)).from_buffer_copy(letters)
-        )
-        raw.FPDFPageObj_Transform(text, 1, 0, 0, 1, 40, 20 + 8 * line)
-        raw.FPDFPage_InsertObject(page, text)
+        _line(document, page, words, 7, (1, 0, 0, 1, 40, 20 + 8 * line))
+
+
+def _line(
+    document: pdfium.PdfDocument, page: pdfium.PdfPage, words: str, size: int, place: Sequence[int]
+) -> None:
+    font = raw.FPDFText_LoadStandardFont(document, b"Helvetica")
+    text = raw.FPDFPageObj_CreateTextObj(document, font, size)
+    letters = (words + "\0").encode("utf-16-le")
+    raw.FPDFText_SetText(text, (ctypes.c_ushort * (len(letters) // 2)).from_buffer_copy(letters))
+    raw.FPDFPageObj_Transform(text, *place)
+    raw.FPDFPage_InsertObject(page, text)
 
 
 def _every_page(
@@ -173,10 +177,10 @@ def _another_alphabet() -> bytes:
     return _by_hand(f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET", font)
 
 
-def _joined_letters() -> bytes:
-    """Word draws "ti" as one letter, and the file says that it is one that is not Spanish."""
-    text = "El contra\\001sta, sep\\001embre y ac\\001vidad"
-    meaning = "1 beginbfchar <01> <019F> endbfchar"
+def _joined_letters(meaning: str) -> bytes:
+    """Word draws "ti" as one letter, and the file says that it is another thing."""
+    text = "El contra\\001sta, \\001empo, sep\\001embre y an\\001"
+    meaning = f"1 beginbfchar <01> <{meaning}> endbfchar"
     return _by_hand(
         f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET",
         "/Subtype /Type1 /BaseFont /Helvetica /ToUnicode 6 0 R",
@@ -189,6 +193,37 @@ def _upside_down(
 ) -> None:
     _photo(document, page, source)
     page.set_rotation(180)
+
+
+def _drawing(document: pdfium.PdfDocument, page: pdfium.PdfPage, source: pdfium.PdfPage) -> None:
+    """The heading of the page and, under it, a plan without words."""
+    _photo(document, page, source, 0.1)
+    for line in range(10):
+        for box in (
+            raw.FPDFPageObj_CreateNewRect(100 + 40 * line, 100, 1, 600),
+            raw.FPDFPageObj_CreateNewRect(100, 100 + 60 * line, 400, 1),
+        ):
+            raw.FPDFPath_SetDrawMode(box, raw.FPDF_FILLMODE_WINDING, 0)
+            raw.FPDFPage_InsertObject(page, box)
+
+
+def _signed_and_scanned(
+    draw: Callable[..., None], right: bool = False
+) -> Iterator[pdfium.PdfDocument]:
+    """The signature goes up a side margin, small, as many offices print it."""
+    start, height, lines = (541, 250, 3) if right else (12, 100, 5)
+    words = f"{STAMP}  {STAMP}"
+
+    def scan(document: pdfium.PdfDocument, page: pdfium.PdfPage, source: pdfium.PdfPage) -> None:
+        with pdfium.PdfDocument.new() as paper:
+            sheet = paper.new_page(*source.get_size())
+            draw(paper, sheet, source)
+            for line in range(lines):
+                _line(paper, sheet, words, 5, (0, 1, -1, 0, start + 6 * line, height))
+            sheet.gen_content()
+            _photo(document, page, sheet)
+
+    return _every_page(scan)
 
 
 def _codes() -> bytes:
@@ -279,6 +314,9 @@ def _changed(change: Callable[[pdfium.PdfPage], None]) -> Iterator[pdfium.PdfDoc
 KINDS: dict[str, Callable[[], bytes | Iterator[pdfium.PdfDocument]]] = {
     "photo": lambda: _every_page(_photo),
     "photo with a stamp": lambda: _every_page(_photo, stamp=True),
+    "photo signed on the left": lambda: _signed_and_scanned(_photo),
+    "photo signed on the right": lambda: _signed_and_scanned(_photo, right=True),
+    "signed drawing": lambda: _signed_and_scanned(_drawing),
     "photo of a few lines": lambda: _every_page(lambda d, p, s: _photo(d, p, s, 0.2)),
     "many photos": lambda: _every_page(_photo, copies=3),
     "giant photos": lambda: _every_page(_photo, size=20),
@@ -293,7 +331,8 @@ KINDS: dict[str, Callable[[], bytes | Iterator[pdfium.PdfDocument]]] = {
     "codes": _codes,
     "photo with codes": _photo_with_codes,
     "another alphabet": _another_alphabet,
-    "joined letters": _joined_letters,
+    "joined letters": lambda: _joined_letters("019F"),
+    "joined letters as a code": lambda: _joined_letters("001C"),
     "two lines": _two_lines,
     "one photo": _mixed,
     "pasted table": _with_table,

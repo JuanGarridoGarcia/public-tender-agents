@@ -90,9 +90,12 @@ def test_a_page_that_cannot_be_put_right_has_a_mark(tmp_path: Path) -> None:
 
 
 # T2.23
-def test_two_letters_joined_in_one_drawing_are_two(tmp_path: Path) -> None:
-    file = make("joined letters", tmp_path)
-    assert "contraƟsta" in pdfium.PdfDocument(file)[0].get_textpage().get_text_range()
+@pytest.mark.parametrize(
+    ("kind", "letter"), [("joined letters", "Ɵ"), ("joined letters as a code", "\x1c")]
+)
+def test_two_letters_joined_in_one_drawing_are_two(kind: str, letter: str, tmp_path: Path) -> None:
+    file = make(kind, tmp_path)
+    assert f"contra{letter}sta" in pdfium.PdfDocument(file)[0].get_textpage().get_text_range()
     [page] = read_document(file)
-    assert page.text == "El contratista, septiembre y actividad"
+    assert page.text == "El contratista, tiempo, septiembre y anti"
     assert (page.unread, page.recognised) == (False, False)

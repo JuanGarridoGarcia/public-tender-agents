@@ -889,6 +889,7 @@ How it works:
 
 - `tesserocr` brings the program inside a Python package, fixed in `uv.lock` like the others. What it knows of Spanish is a file of 2.3 MB of the Tesseract project (Apache 2.0 license), kept in the repository, so the image needs no other download.
 - The pages are drawn at 300 dots per inch. The limit to trust a page, 85 of 100, comes from real pages: those that a person reads well get 86 or more, and a blurred cover and a drawing get 72 and 77.
+- Only the words between the side margins count for that limit, and for the next one. Many offices print the signature there from bottom to top, and it is read badly although the page is clear (E-054). The margin is a tenth of the width at each side. What is printed in it stays in the text.
 - Being sure is not enough, because the program can be sure of three words and miss the rest (E-030). What it reads has to explain the ink of the page: at least one word for each 250 changes between paper and ink. A normal page has one for each 85, and the emptiest of 514 pages with text, a cover, one for each 197. So a page that loses some two thirds of its words stays `unread`. A smaller loss is not seen.
 - If the page also has text of its own that is not garbled, such as a stamp, it goes first.
 - A document of 99 pages takes 33 seconds with four processors and 343 MB of memory.
