@@ -30,11 +30,12 @@ The table of characteristics says "yes" or "no" to many things. Compare each ans
 - A general rule and its exception, or two values that are for different things: two lots, two profiles, two kinds of incident.
 - What the product is like: its functions, its versions, or where it runs. How many units are bought does count.
 
-The most common mistake is to join two sentences that are about different things. Before you write a contradiction, check these four:
+The most common mistake is to join two sentences that are about different things. Before you write a contradiction, check these five:
 
 - **The same thing.** Two deadlines that start on different days, a service and its telephone hours, or the years of the budget and the years of the work are different facts.
 - **The same tax.** An amount with VAT and the same amount without it are not a contradiction. Do the calculation before saying that they are.
 - **Both apply.** A clause that says "en su caso" or "si procede" does not say that it happens.
+- **Nothing explains it.** Look for the same topic in the rest of both documents: the table of characteristics, the calendar, the notes, the instructions for sending the bid. If one of them says which value is the one of this contract, or shows that the two are the same, it is explained: leave it out. A general clause that only says which document wins does not explain anything.
 - **It matters to the company.** Leave out who signs, who decides inside the buyer, and how it is organised.
 
 If you cannot say in one sentence why both things cannot be true at once, leave it out. If there are none, the list is empty.
@@ -44,7 +45,7 @@ If you cannot say in one sentence why both things cannot be true at once, leave 
 Answer only with a JSON object with one list, "contradictions". It has one object for each contradiction, with:
 
 - "what": the fact, in English and in a few words.
-- "why": one sentence that says why both cannot be true at once.
+- "why": one sentence that says why both cannot be true at once, and that nothing else in the tender explains it.
 - "data": {"first": "...", "second": "..."}, the two values, copied from the document word by word and as short as possible: "10 días hábiles", and not the whole clause. In a calculation, "first" is the figure that is written, and "second" is what it should come from.
 - "where": both places. Each one has "document" ("administrative" or "technical"), "page" (the number in the mark before the page) and "quote", a sentence of 3 to 40 words copied from that page without changing or skipping anything. Each value has to be in its quote.
 
