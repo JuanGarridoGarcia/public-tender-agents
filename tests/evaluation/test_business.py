@@ -43,7 +43,8 @@ def _line(quote: str, **more: Any) -> dict[str, Any]:
 
 
 def _case(missing: str = "not public", **more: Any) -> Excluded:
-    return Excluded("1", COMPANY, missing, "why", "source", **more)
+    about: dict[str, Any] = {"tender": "1", "company": COMPANY, "why": "why", "source": "source"}
+    return Excluded(missing=missing, **about | more)
 
 
 # T4.36
@@ -89,6 +90,31 @@ def test_the_interval_is_the_one_of_wilson() -> None:
             assert low - 1e-9 <= good / n <= high + 1e-9
     assert str(Figure(27, 28)) == "27 of 28, 96% (82% to 99%)"
     assert "%" not in str(Figure(0, 0))
+
+
+# T4.36
+def test_the_figures_come_out_of_the_saved_reports(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """The same tender read twice is not two tenders, and one that was not read is told."""
+    first, second = {"": BID}, {"": NOT_ENOUGH}
+    for name, advice in (("7.1", first), ("8.1", first), ("7.2", second), ("8.2", first)):
+        (tmp_path / f"{name}.json").write_text(json.dumps(_run(advice)))
+    checked = {f"{tender} {COMPANY}": {"advice": first, "right": True} for tender in "78"}
+    (tmp_path / "checked").write_text(json.dumps(checked))
+    cases = [_case("experience", tender=tender) for tender in "79"]
+    monkeypatch.setattr(business, "read_excluded", lambda: cases)
+    folder = str(tmp_path)
+    assert business.main([folder, "--checked", f"{folder}/checked", "--excluded", folder]) == 0
+    parts = capsys.readouterr().out.split("repetition ")[1:]
+    assert [part[0] for part in parts] == ["1", "2", "1", "2"]
+    assert f"{ENOUGH}: 2 of 2" in parts[0]
+    assert f"{RIGHT}: 2 of 2" in parts[0]
+    assert f"{ENOUGH}: 1 of 2" in parts[1]
+    assert f"{TRUE}: 1 of 1 have to be checked" in parts[1]
+    assert all("not read: 9" in part for part in parts[2:])
+    assert "(experience): 0 of 1" in parts[2]
+    assert "(experience): 1 of 1" in parts[3]
 
 
 # T4.37
