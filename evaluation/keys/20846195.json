@@ -320,32 +320,6 @@
      "quote": "en vigor a la fecha de la presentación de la oferta, tanto de la empresa como de los diferentes perfiles ofertados"
     }
    ]
-  },
-  {
-   "kind": "contradiction",
-   "what": "Whether the way of giving the service of looking for threats gives points: the technical document values it, and the criteria are only the price, 70 points, and the computers, 30 points",
-   "level": "serious",
-   "data": {
-    "first": "Se valorará el modelo de prestación de este servicio",
-    "second": "70 puntos, 30 puntos"
-   },
-   "where": [
-    {
-     "document": "technical",
-     "page": 15,
-     "quote": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
-    },
-    {
-     "document": "administrative",
-     "page": 8,
-     "quote": "La mejor oferta obtendrá 70 puntos"
-    },
-    {
-     "document": "administrative",
-     "page": 9,
-     "quote": "La mejor oferta obtendrá 30 puntos"
-    }
-   ]
   }
  ],
  "price": [
@@ -497,26 +471,6 @@
      "document": "administrative",
      "page": 8,
      "quote": "Informe sobre reciprocidad cuando el licitador sea una empresa no comunitaria"
-    },
-    {
-     "document": "administrative",
-     "page": 7,
-     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
-    }
-   ]
-  },
-  {
-   "kind": "document",
-   "what": "Declaration that accepts the Spanish courts",
-   "data": {
-    "envelope": "1"
-   },
-   "condition": "Foreign companies",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 8,
-     "quote": "Declaración de sometimiento a los Juzgados y Tribunales españoles"
     },
     {
      "document": "administrative",

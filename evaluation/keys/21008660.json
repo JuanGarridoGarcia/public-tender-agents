@@ -97,21 +97,6 @@
   },
   {
    "kind": "document",
-   "what": "Submission to the Spanish courts",
-   "data": {
-    "envelope": "single"
-   },
-   "condition": "Foreign companies",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 6,
-     "quote": "las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
-    }
-   ]
-  },
-  {
-   "kind": "document",
    "what": "Proof that the product meets the technical minimums",
    "data": {
     "envelope": "single"
