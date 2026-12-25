@@ -52,6 +52,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-047](#e-047-the-same-mistake-in-the-keys-of-the-test-tenders) | 2026-12-25 | The same mistake in the keys of the test tenders | Solved |
 | [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
+| [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 
 ## E-001. Old document links are refused
 
@@ -437,3 +438,19 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it caused.** Juan was told this example three times while he decided the business figures (D-077). None of the decisions depends on it: seven of the 40 winners have no public contract with the same first three digits of the code in the years that count.
 - **The first correction was wrong too.** Juan was told that with this contract the company did reach the 41,000 €. That counted its whole price in one year. Shared between its two years, and added to the other contract for selling tickets, the best year is 2025, with about 37,600 €. He was told the same morning.
 - **What was done.** D-029 has its correction. The count for the agent has to look at all the codes of a contract, and share its price among its years.
+
+## E-050. Seven wrong advices in the practice with companies
+
+- **What happened.** The agent read the 40 practice tenders (D-078) and said what each company that won should do: 42 advices. They were checked by hand, with the tender in front, and seven were wrong.
+- **Three said "review this first" and had to say "bid":**
+  - 17275189 asks for three contracts that add up to 141,606.63 €. The program asked for that amount in each one.
+  - 17283095 asks for an amount "equal to the estimated value". The model gave the right figure, and the program refused it because it is not in that sentence.
+  - 17595538 asks for a list of the work of the last three years. It was taken for three years of experience.
+- **Four said "bid" and had to say "review this first", which is worse:**
+  - 17999276 and 19746294 had requirements with a condition, such as "the proof is not handed in, but it has to be met". The program took every condition for something that is only for other companies, and left them out.
+  - 17223009 asks for five projects with generative artificial intelligence, and 27 contracts of digital tourism were counted. 17147677 asks for a program installed in three water services, and remote control works were counted.
+- **Other mistakes without effect on the advice.** The amount that the tender writes was not used when the model also said how it was worked out, in seven tenders. "27674.16€" was read as 2.7 million. That one was seen in the draft of the correction, before it was used.
+- **What was done.** The program and the instructions of the model were corrected (D-080, D-081), and the step was repeated with the readings that were already paid. The first six are right now, and T4.35 has them. 17147677 is still wrong: the titles do not say that those works are something else.
+- **A new one.** The first repetition made 16615944 wrong, which was right before. It is the reason for D-082, and with it that advice is right again: 41 of 42.
+- **A wrong figure told to Juan.** He was told that 34 of the 42 advices were right, and they were 35. In 17761140 a similar supply is asked for in each of the last three years, only one can be seen, and "review this first" was right. He was told an hour later.
+- **The limit of this check.** The corrections were made looking at these same tenders, so with others it will be worse. None of these figures is a result (D-078).

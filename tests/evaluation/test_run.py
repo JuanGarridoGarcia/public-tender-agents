@@ -838,7 +838,7 @@ def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
     openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
 ) -> None:
     more = ("--companies", cases(PRACTICE_ONE, companies=(COMPANY, ANOTHER)), "--spend")
-    openrouter.plan = [GOOD, COMPARED, COMPARED]
+    openrouter.plan = [GOOD, *[COMPARED] * 4]
     assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
     done = _done(desk, "whole", PRACTICE_ONE)
     assert done["report"] == KEY | {"absent": ABSENT}
@@ -848,14 +848,14 @@ def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
         assert [check["requirement"] for check in one["checks"]] == [0, 1]
     assert (done["problem"], done["cost"]) == ("", pytest.approx(openrouter.bill))
     # The model cannot know which company it is, nor which buyers paid it.
-    reading, first, second = (json.dumps(q, ensure_ascii=False) for q in openrouter.questions)
+    asked = [json.dumps(q, ensure_ascii=False) for q in openrouter.questions]
     buyers = {contract["buyer_name"] for contract in CASE["contracts"]}
-    for question in (reading, first, second):
+    for question in asked:
         assert not [name for name in (COMPANY, ANOTHER, *buyers) if name in question]
-    assert first != second
-    assert "Palau de la Música" in first
+    assert len(set(asked)) == 5  # the report, and each company twice
+    assert "Palau de la Música" in asked[1]
     assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
-    assert len(openrouter.questions) == 3
+    assert len(openrouter.questions) == 5
 
 
 # T4.34
@@ -896,9 +896,9 @@ def test_when_all_the_money_is_spent_the_company_waits_for_another_day(
     assert launch("whole", *more, tenders=(PRACTICE_ONE,), limit=enough) == 1
     assert openrouter.questions == []
     assert not (desk / f"work/runs/whole/{PRACTICE_ONE}.1.json").exists()
-    openrouter.plan = [COMPARED]
+    openrouter.plan = [COMPARED, COMPARED]
     assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
-    assert len(openrouter.questions) == 1
+    assert len(openrouter.questions) == 2
 
 
 # T4.34

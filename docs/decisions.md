@@ -89,6 +89,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-079](#d-079-do-not-bid-only-when-it-is-certain) | 2026-12-25 | 4.3 | "Do not bid" only when it is certain | Active |
 | [D-080](#d-080-the-model-chooses-the-similar-contracts-and-the-program-adds-them-up) | 2026-12-25 | 4.3 | The model chooses the similar contracts, and the program adds them up | Active |
 | [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
+| [D-082](#d-082-a-contract-counts-as-similar-only-if-it-is-chosen-twice) | 2026-12-25 | 4.3 | A contract counts as similar only if it is chosen twice | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1242,6 +1243,7 @@ What came out, after checking every doubt in the documents:
 - **What it can get wrong.** The model can mark a wrong contract. The report shows which ones were counted, so that the company can see it.
 - **What is taken as true.** A contract starts on the day it was awarded, because the record does not give the real start. If it says neither its length nor its last day, it counts as one year. The model gets the 200 largest contracts of the last ten years. For the 43 practice tenders, with the code, the result is the same as with all of them.
 - **The turnover** is compared with all the public contracts. If they reach it, it is shown. If not, the company is asked, because private clients are not public.
+- **Made clearer** (2026-12-25, after the practice, E-050). If one requirement asks for a more specific kind of work than the others, the model gives that requirement its own list of contracts. The amount that the tender writes goes before the one that the program works out. "Three contracts that add up to an amount" is one more thing that can be asked for: the three largest ones are added up. Juan decided that two contracts that reach the amount are not enough, because the tender asks for three. The advice is then "review this first", and it says how many there are, how much they add up to and how many are missing.
 
 ## D-081. "Bid" comes with what the company has to confirm
 
@@ -1252,3 +1254,15 @@ What came out, after checking every doubt in the documents:
 - **Why.** It says nothing that is not known, and it tells the company what to check.
 - **In real use** the company fills in once its certificates, its turnover and its team (D-029), and then both "bid" and "do not bid" can be defended.
 - **The limit of the evaluation.** It only has the public contracts of the companies. It can say if the agent finds what is asked for, if it adds up the similar work well and if it asks the right questions. It cannot say if it is right about a certificate that nobody publishes. It is not taken for granted that the winner had it, because that would be giving the answer.
+- **Made clearer** (2026-12-25, after the practice, E-050). A requirement with a condition can also stop the advice. The model says if this company has to meet it. It can only say no if the tender puts a condition on it, for example that it is only for new companies.
+
+## D-082. A contract counts as similar only if it is chosen twice
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. The model is asked twice which contracts of the company are similar, and only the ones that are in both answers count. The second time the contracts go the other way round, and it does not know what it said before. If one of the two answers is lost, nothing is taken as shown, and the advice is "review this first".
+- **Why.** In 16615944, handling documents for a control office, the model chose 1 contract the first time and 185 the second time, with software development among them. The second answer turned "review this first" into "bid", which is the serious mistake: it sends a company to prepare a bid without any ground. In the other tenders the two answers were much alike.
+- **Alternatives.** Asking once: it is simpler, and a slip like that one passes without anybody noticing. Asking three times and keeping what is in two: it loses fewer good contracts, and it costs one more question. It can be looked at again if good contracts are lost.
+- **What it can get wrong.** A good contract that is forgotten once does not count, so sometimes the advice will be "review this first" without need.
+- **What it costs.** About 0.0012 $ more for each report on average, and 0.003 $ in the most expensive one. The whole report with its company cost 0.0099 $ on average in the practice, and 0.022 $ at most. The limit is still 0.10 $.
+- **Result.** The second question was asked for the 40 practice tenders. The advice of 16615944 is "review this first" again, with one similar contract, and no other advice changed. 41 of the 42 advices are right. It is practice, and it was corrected with these same tenders, so it is not a result (D-078).
