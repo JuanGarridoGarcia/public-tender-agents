@@ -84,6 +84,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-074](#d-074-two-figures-say-in-how-many-tenders-a-company-can-trust-the-report) | 2026-12-25 | 4.3 | Two figures say in how many tenders a company can trust the report | Active |
 | [D-075](#d-075-the-time-of-the-agent-is-compared-with-juan-and-with-the-words) | 2026-12-25 | 4.3 | The time of the agent is compared with Juan and with the words | Active |
 | [D-076](#d-076-a-rehearsal-with-five-new-tenders-comes-just-before-the-exam) | 2026-12-25 | 4.3 | A rehearsal with five new tenders comes just before the exam | Active |
+| [D-077](#d-077-three-figures-say-what-a-company-would-have-won-and-lost) | 2026-12-25 | 4.3 | Three figures say what a company would have won and lost | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1182,3 +1183,22 @@ What came out, after checking every doubt in the documents:
 - **It does not give a mark.** Five tenders have about 25 requirements, and one that is missed moves the recall by 4 points. It would only show a very large fall.
 - **What can change after it.** What fails is corrected, and then these five are development tenders. No result of the project comes from them.
 - **The cost** is given, with its limit, before asking for permission.
+
+## D-077. Three figures say what a company would have won and lost
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose them from the side of the company that uses the system:
+
+| Figure | What it means for the company |
+|---|---|
+| Of the tenders that it won, in how many the system said "bid" | Money that it would have won |
+| Of the tenders that it won, in how many the system said "do not bid" | Money that it would have lost |
+| In how many the system said "bid" to a company that did not meet the requirements | Time that its team would have lost |
+
+- **"Information is missing" is counted apart.** It is the right answer when the public contracts of the company do not reach what is asked for (D-029).
+- **Alternatives.** Only the first one: a system that always says "bid" would get 100 %. None of them, and leaving only the whole tenders, the time and the cost.
+- **Why.** The first two are what the company wins or loses, and the third one keeps the first one honest.
+- **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
+- **When.** At the end of F5, because the single agent of F4 reads the tender and does not look at the company yet. Only tenders that were not used to build the system count.
+- **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
