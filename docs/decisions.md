@@ -509,7 +509,7 @@ What is not seen is "information is missing", never "it does not meet it". Two r
 | 19429129, a new intranet | Similar work for about 28,900 € in the best of the last three years | About 997,000 € in 2025 |
 | 20697894, selling theatre tickets | The same, for about 41,000 € | 37,500 € in its best year, and it won |
 
-**Corrected** (2026-12-25). The second row is wrong (E-049). That company also had a contract of 74,615 € for two years, awarded in May 2024, for the same work. With it, it reaches what was asked for. The rule does not change: of the 40 tenders drawn in D-078, eight were won by a company without any similar public contract in the three years before.
+**Corrected** (2026-12-25). The second row is wrong (E-049). That company also had a contract of 74,615 € for two years, awarded in May 2024, for the same work. If the price is shared between its two years, and only the contracts for selling tickets are added up, its best year is 2025, with about 37,600 €. So it still falls short, for another reason. The rule does not change: of the 40 tenders drawn in D-078, seven were won by a company without any public contract with the same first three digits of the code in the years that count.
 
 Of the 194 winners with a company number in the tenders of the evaluation, 174 had a public computing contract in the three years before, and 145 had one of the same type, that is, with the same first three digits of the code. This is only a count over all of them: no rule was adjusted with the tenders of the exam.
 
@@ -1219,3 +1219,12 @@ What came out, after checking every doubt in the documents:
 - **How they were drawn.** 164 of the 200 automatic tenders have a winner, and two of them do not give its tax number, so 162 can be used. The documents of 82 of them were already downloaded, with dates similar to the others, and Juan preferred to draw among those and start the same day. A first draw among the 162 was discarded for it, before anybody opened a document. Eight tenders go to practice because their exclusions are going to be read (D-077): five are in the 40 and three wait for their documents, 17565444, 18876911, 19357524. The other 35 are the ones with the lowest SHA-256 of `D-078` and the number of the tender.
 - **The 40.** 16567378, 16615944, 16701761, 16831096, 16944362, 17147677, 17223009, 17231926, 17275189, 17283095, 17382174, 17382292, 17394875, 17534069, 17595538, 17672149, 17761140, 17776989, 17788179, 17916561, 17999276, 18006675, 18516821, 18561275, 18934408, 18972434, 19026322, 19067236, 19217275, 19534341, 19746294, 19786759, 19845948, 19924985, 20050414, 20098311, 20098363, 20276273, 20328826, 20697894.
 - **The cost** of the second step would be between 1.20 $ and 3.70 $, and it needs permission.
+
+## D-079. "Do not bid" only when it is certain
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. The advice has three values, as block H of the [problem](problem.md) says: "bid", "review this first" and "do not bid". "Do not bid" is only for what is certain, for example when the company itself says that it does not have a certificate that is asked for. If the proof is missing, the advice is "review this first", and it says what is missing: "41,000 € of similar work are asked for, and only 20,000 € can be seen".
+- **Alternatives.** "Do not bid" also when the public contracts do not reach what is asked for. It is more direct, but it would have cost a contract to companies that won.
+- **Why.** The public contracts of the winners of the 40 practice tenders were added up, as they were on the day of publication. It is an approximate count: contracts with the same first three digits of the code, each price shared along the length of the contract, against 70 % of the budget in the best year. 28 reach it, 5 have similar contracts and do not reach it, and 7 have none. All of them won. Certificates, insurance and staff are never in the public data.
+- **What it means for the figures of D-077.** With public data the advice will almost never be "do not bid", so the money lost will be near zero without any merit. What measures the system is in how many it says "bid" with proof, and in how many it sends the company to review.
