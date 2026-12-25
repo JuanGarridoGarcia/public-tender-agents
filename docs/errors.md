@@ -50,6 +50,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-045](#e-045-the-draft-took-the-place-of-the-answer) | 2026-12-25 | The draft took the place of the answer | Solved |
 | [E-046](#e-046-contradictions-that-another-page-explained) | 2026-12-25 | Contradictions that another page explained | Solved |
 | [E-047](#e-047-the-same-mistake-in-the-keys-of-the-test-tenders) | 2026-12-25 | The same mistake in the keys of the test tenders | Solved |
+| [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
 
 ## E-001. Old document links are refused
 
@@ -417,3 +418,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it could have caused.** In the final exam, the agents would have lost marks for not warning of 26 contradictions that do not exist. None of them has taken that exam yet, so no mark has to be corrected.
 - **What was done.** Juan decided them with the sentences and the pages: first 21 together, and then the doubtful ones and the new ones. The keys had then 32 contradictions, 27 serious and 5 minor. The rest of their lines did not change. A copy of the old keys is kept with them, outside the repository.
 - **The last five tenders.** They had no contradiction left in their keys, so they were not read again at first, and one had been checked only by looking for its topic. Juan asked why. They were then read from start to end too, with their drawings, 248 pages. The one that was taken out stays out, and one minor contradiction was missing. Juan added it, so the keys have 33 contradictions, 27 serious and 6 minor. The 20 tenders have now been read whole.
+
+## E-048. The judge cost double what was told
+
+- **What happened.** Before the last measure of reading in groups, Juan was told that the judge would cost about 0.40 $, and the whole measure 1.05 $. The judge cost 0.79 $, and the measure 1.46 $. The limit that he had allowed, 1.50 $, was not passed.
+- **Why.** The estimate used the number of doubts of the whole tender, about 600. Reading in groups writes many more lines, and it left 1,101 doubts. The first round already had reports in groups, so their doubts could have been counted for free before giving a figure.
+- **How it was seen.** The doubts are counted before asking the judge, and Juan was told then, before most of that money was spent.
+- **What it caused.** The limit stopped the judge with 39 doubts without an answer. Claude settled them, and the 19 that the judge did not know, by reading the tenders.
+- **On the way.** With 12 questions at once the provider refused some of them, and the judge stopped early. Nothing was paid twice, because each answer is saved when it arrives. With 5 at once it finished.
+- **What was done.** From now on, the estimate of a judge comes from counting the doubts of the most similar reports that are already paid, and the questions go 5 at once.

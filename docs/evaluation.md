@@ -277,7 +277,7 @@ The figures are in [`evaluation/results/single_agent_3.json`](../evaluation/resu
 
 | | Third version | With the rule | 95 % interval of the difference, in points |
 |---|---|---|---|
-| True risks | 75.1 % (145 of 193) | 78.8 % (149 of 189) | -0.9 to 8.8 |
+| True risks | 74.7 % (145 of 194) | 78.4 % (149 of 190) | -0.8 to 8.8 |
 | Serious contradictions seen | 56.1 % | 55.7 % | |
 | Serious risks | 65.4 % | 65.3 % | -3.9 to 4.2 |
 | Citations | 97.7 % | 97.7 % | -0.3 to 0.2 |
@@ -286,9 +286,39 @@ The figures are in [`evaluation/results/single_agent_3.json`](../evaluation/resu
 - **It is not shown that it helps.** The true warnings go up a little, but the interval has the zero inside, so it can be chance. Juan decided to keep the rule because nothing gets worse, it costs the same, and the agent is told the rule that it is marked with.
 - **Telling it is not enough.** In some of its readings it still warns of things that the tender explains, such as the 10,220 € of 20845616 or the stations of 21009201. Finding the explanation means going back over the whole document for each contradiction, and one reading does not do it well. A separate check of each contradiction is an idea for the team of agents, and it has not been measured.
 - **The keys changed again.** They have three documents less (D-070) and one serious contradiction less (D-071). Both columns are marked with these keys, so the first one is not the same as in the table above: the serious risks were 64.6 %, and the documents go from 87.9 % to 87.7 % in the two versions.
+- **One warning more is false.** The judge had said that the two ways of calculating the guarantee of 20958240 (pages 13 and 41) were a contradiction. Page 41 sends to the section of the table that gives the one of this contract, so it is explained. The true risks were 75.1 % and 78.8 % before.
 - **The last change to these instructions.** More changes would end up made for these 20 tenders.
 
 The figures are in [`evaluation/results/single_agent_4.json`](../evaluation/results/single_agent_4.json). The measure cost 0.11 $, and the judge 0.01 $.
+
+### In groups again, with the same improvements
+
+25 December 2026, step 4.3: the last measure of the ways of reading (D-062). The first round of reading in groups had the old instructions and no check of the pages. It was measured again with both, and compared with the whole tender in one call. Neither of the two has the second look, so the comparison is only about the way of reading.
+
+| | Whole | In groups | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 92.3 % | 94.8 % | -2.7 to 7.2 |
+| Precision | 98.4 % | 96.6 % | -3.4 to 0.0 |
+| Citations | 97.8 % | 97.5 % | -1.2 to 0.7 |
+| Serious risks | 58.9 % | 66.6 % | -0.9 to 16.4 |
+| Serious contradictions seen | 33.0 % | 33.0 % | |
+| True risks | 84.9 % (135 of 159) | 72.0 % (144 of 200) | -20.7 to -6.0 |
+| Price | 81.3 % | 80.8 % | -5.0 to 4.6 |
+| Documents | 87.7 % | 84.2 % | -7.7 to 0.8 |
+| Abstention | 89.1 % | 72.5 % | -27.5 to -7.4 |
+| Cost per tender | 0.0025 $ | 0.0111 $ | |
+| Seconds per tender | 25.5 | 119.3 | |
+
+**The whole tender stays.** Reading in groups now reaches the three minimums. It finds 2.5 points more, but the interval has the zero inside, so it is a tie, and a tie is won by the simpler and cheaper one.
+
+- **A tie is not a proof that they are equal.** With 20 tenders, a real improvement of 5 points usually looks like a tie (section 7).
+- **It warns more and is wrong more.** It says 200 warnings that count, and 56 are false. The whole tender says 159, and 24 are false.
+- **It says less often that something is not asked for.** In 53 cases it did not say it, against 20 of the whole tender. That is why its abstention is lower. It was wrong when it said it in 3 cases, and the whole tender in none.
+- **Some pages were lost.** In 3 of the 489 groups the answer could not be read, even after asking again. Those pages count as not read.
+- **The second look could be added to it too.** It was not measured, because the way of reading is chosen with the requirements, and the second look does not change them.
+- **Who settled the doubts.** The judge settled 1,107. Claude settled the 58 that were left, with the pages of each tender, and changed five answers of the judge that did not follow D-069, one of them of the whole tender. None of them can change the winner: before them the requirements were 94.5 %, with an interval from -3.1 to 7.0.
+
+The figures are in [`evaluation/results/single_agent_5.json`](../evaluation/results/single_agent_5.json). The 60 readings cost 0.67 $, and the judge 0.79 $ (E-048).
 
 ## 10. Expected cost
 
