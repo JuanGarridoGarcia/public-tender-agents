@@ -1210,6 +1210,13 @@ What came out, after checking every doubt in the documents:
 - **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
 - **Who.** The single agent also has to look at the company, in step 4.3, and practise with the same tenders. If only the team did it, the comparison would not be fair. D-078 says with which tenders.
 - **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
+- **Changed (2026-12-25, Juan).** "Bid" to the winner in 64 % of the cases was not a good figure: it mixed how often the system can give an advice with how often the advice is right. Now they are three questions, always given together:
+  1. In how many cases does it see enough public information to advise?
+  2. Of those, in how many is the advice right?
+  3. When it says "not enough public information", in how many is it true?
+
+  The second one alone would give 100 % to a system that advises once and is right.
+- **What the second question still needs.** In the practice every company is the winner, and "do not bid" is almost never said, so "bid" is nearly always right. It also has to be asked with companies that did not meet a requirement. To lose is not the same: a company that met everything and lost by its price got a good advice.
 
 ## D-078. The business figures come from the test, and from a trial close to real use
 
