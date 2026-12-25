@@ -15,6 +15,7 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import run, score
+from evaluation.companies import practice
 from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
 from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
@@ -807,3 +808,140 @@ def test_a_first_look_that_was_paid_is_not_paid_again(
     assert [_is_second(question) for question in openrouter.questions] == [False] * 2 + [True] * 3
     for time in (1, 2):
         assert len(_done(desk, "twice", time=time)["report"]["risks"]) == 1
+
+
+CASE = json.loads((KEYS.parents[1] / "tests/fixtures/contracts.json").read_text())
+PRACTICE_ONE, COMPANY, ANOTHER = CASE["tender"], "B00000001", "B00000002"
+COMPARED = {
+    TEXT: json.dumps({"requirements": [{"requirement": 1, "asks": "other"}], "similar": []})
+}
+
+
+@pytest.fixture
+def cases(desk: Path) -> Callable[..., str]:
+    """The file of the companies, with the real contracts of one and a made-up number."""
+    shutil.copytree(desk / "pdf" / TENDER, desk / "pdf" / PRACTICE_ONE)
+
+    def write(*tenders: str, companies: tuple[str, ...] = (COMPANY,)) -> str:
+        about = {name: value for name, value in CASE.items() if name != "contracts"}
+        # Each company has one contract less than the one before, so the questions are different.
+        won = {nif: CASE["contracts"][: -n or None] for n, nif in enumerate(companies)}
+        content = [about | {"tender": tender, "companies": won} for tender in tenders]
+        (desk / "cases.json").write_text(json.dumps(content))
+        return str(desk / "cases.json")
+
+    return write
+
+
+# T4.34
+def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
+    openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
+) -> None:
+    more = ("--companies", cases(PRACTICE_ONE, companies=(COMPANY, ANOTHER)), "--spend")
+    openrouter.plan = [GOOD, COMPARED, COMPARED]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
+    done = _done(desk, "whole", PRACTICE_ONE)
+    assert done["report"] == KEY | {"absent": ABSENT}
+    assert set(done["companies"]) == {COMPANY, ANOTHER}
+    for one in done["companies"].values():
+        assert one["advice"] == {"": "bid if confirmed"}
+        assert [check["requirement"] for check in one["checks"]] == [0, 1]
+    assert (done["problem"], done["cost"]) == ("", pytest.approx(openrouter.bill))
+    # The model cannot know which company it is, nor which buyers paid it.
+    reading, first, second = (json.dumps(q, ensure_ascii=False) for q in openrouter.questions)
+    buyers = {contract["buyer_name"] for contract in CASE["contracts"]}
+    for question in (reading, first, second):
+        assert not [name for name in (COMPANY, ANOTHER, *buyers) if name in question]
+    assert first != second
+    assert "Palau de la Música" in first
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
+    assert len(openrouter.questions) == 3
+
+
+# T4.34
+@pytest.mark.parametrize("failure", ["useless", "limit"])
+def test_if_the_company_fails_the_report_that_was_paid_stays(
+    failure: str,
+    openrouter: Imitation,
+    launch: Launch,
+    desk: Path,
+    cases: Callable[..., str],
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    if failure == "limit":
+        settings = replace(read_settings(), report_calls=1)
+        monkeypatch.setattr(run, "read_settings", lambda: settings)
+    openrouter.plan = [GOOD, USELESS, USELESS]
+    launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
+    done = _done(desk, "whole", PRACTICE_ONE)
+    assert done["report"] == KEY | {"absent": ABSENT}
+    assert "company" in done["problem"]
+    advised = [one["advice"] for one in done["companies"].values()]
+    assert advised == ([] if failure == "limit" else [{"": "review first"}])
+    assert len(openrouter.questions) == (1 if failure == "limit" else 3)
+
+
+# T4.34
+def test_when_all_the_money_is_spent_the_company_waits_for_another_day(
+    openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
+) -> None:
+    """The run is not done, so it goes on later with the report that was already paid."""
+    more = ("--companies", cases(PRACTICE_ONE), "--spend")
+    openrouter.plan = [GOOD, 402]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 1
+    assert not (desk / f"work/runs/whole/{PRACTICE_ONE}.1.json").exists()
+    # The same with the limit of all the runs: there is only enough for the report.
+    openrouter.questions.clear()
+    enough = openrouter.bill + 0.001
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,), limit=enough) == 1
+    assert openrouter.questions == []
+    assert not (desk / f"work/runs/whole/{PRACTICE_ONE}.1.json").exists()
+    openrouter.plan = [COMPARED]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
+    assert len(openrouter.questions) == 1
+
+
+# T4.34
+def test_a_tender_that_could_not_be_read_has_no_advice(
+    openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
+) -> None:
+    """An empty report asks for nothing, and "bid" would come out of it."""
+    openrouter.plan = [USELESS, USELESS]
+    launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
+    done = _done(desk, "whole", PRACTICE_ONE)
+    assert done["problem"].startswith("ReportError")
+    assert done["companies"] == {}
+    assert len(openrouter.questions) == 2
+
+
+# T4.34
+def test_only_the_practice_tenders_can_be_read_with_a_company(
+    openrouter: Imitation,
+    launch: Launch,
+    cases: Callable[..., str],
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """The others are closed until the end (D-078), and the exam is never read here."""
+    allowed = set(practice())
+    with (KEYS.parent / "tenders.csv").open() as file:
+        groups = {row["tender"]: row["group"] for row in csv.DictReader(file)}
+    assert len(allowed) == 43
+    assert {groups[tender] for tender in allowed} == {"automatic"}
+    for tender in sorted(set(groups) - allowed):
+        with pytest.raises(ValueError, match="not one of the practice tenders"):
+            launch("whole", "--companies", cases(PRACTICE_ONE, tender), "--spend")
+    # Without the companies a practice tender has no key, and with them a key is not used.
+    with pytest.raises(SystemExit):
+        launch("whole", "--spend", tenders=(PRACTICE_ONE,))
+    with pytest.raises(SystemExit):
+        launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(TENDER,))
+    assert "invalid choice" in capsys.readouterr().err
+    assert openrouter.questions == []
+
+
+# T4.34
+def test_the_practice_tenders_are_the_ones_of_the_decision() -> None:
+    text = (KEYS.parents[1] / "docs/decisions.md").read_text(encoding="utf-8")
+    decision = text[text.index("## D-078") : text.index("## D-079")]
+    drawn = set(re.findall(r"\b\d{8}\b", decision))
+    assert set(practice()) == drawn

@@ -82,6 +82,13 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-072](#d-072-a-version-can-also-win-with-the-serious-risks) | 2026-12-25 | 4.3 | A version can also win with the serious risks | Active |
 | [D-073](#d-073-the-agent-thinks-a-lot) | 2026-12-25 | 4.3 | The agent thinks a lot | Active |
 | [D-074](#d-074-two-figures-say-in-how-many-tenders-a-company-can-trust-the-report) | 2026-12-25 | 4.3 | Two figures say in how many tenders a company can trust the report | Active |
+| [D-075](#d-075-the-time-of-the-agent-is-compared-with-juan-and-with-the-words) | 2026-12-25 | 4.3 | The time of the agent is compared with Juan and with the words | Active |
+| [D-076](#d-076-a-rehearsal-with-five-new-tenders-comes-just-before-the-exam) | 2026-12-25 | 4.3 | A rehearsal with five new tenders comes just before the exam | Active |
+| [D-077](#d-077-three-figures-say-what-a-company-would-have-won-and-lost) | 2026-12-25 | 4.3 | Three figures say what a company would have won and lost | Active |
+| [D-078](#d-078-the-business-figures-come-from-the-test-and-from-a-trial-close-to-real-use) | 2026-12-25 | 4.3 | The business figures come from the test, and from a trial close to real use | Active |
+| [D-079](#d-079-do-not-bid-only-when-it-is-certain) | 2026-12-25 | 4.3 | "Do not bid" only when it is certain | Active |
+| [D-080](#d-080-the-model-chooses-the-similar-contracts-and-the-program-adds-them-up) | 2026-12-25 | 4.3 | The model chooses the similar contracts, and the program adds them up | Active |
+| [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -504,6 +511,8 @@ What is not seen is "information is missing", never "it does not meet it". Two r
 |---|---|---|
 | 19429129, a new intranet | Similar work for about 28,900 € in the best of the last three years | About 997,000 € in 2025 |
 | 20697894, selling theatre tickets | The same, for about 41,000 € | 37,500 € in its best year, and it won |
+
+**Corrected** (2026-12-25). The second row is wrong (E-049). That company also had a contract of 74,615 € for two years, awarded in May 2024, for the same work. If the price is shared between its two years, and only the contracts for selling tickets are added up, its best year is 2025, with about 37,600 €. So it still falls short, for another reason. The rule does not change: of the 40 tenders drawn in D-078, seven were won by a company without any public contract with the same first three digits of the code in the years that count.
 
 Of the 194 winners with a company number in the tenders of the evaluation, 174 had a public computing contract in the three years before, and 145 had one of the same type, that is, with the same first three digits of the code. This is only a count over all of them: no rule was adjusted with the tenders of the exam.
 
@@ -984,6 +993,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** What is needed is to know where an agent failed and what it cost, and one file per run has it. The documents are not published (D-008), so a tool that copies their text in each run is a risk.
 - **What was tried.** MLflow 3.19 works with LangGraph 1.3.6 and needs no server. But it does not see the calls that this project makes to Qwen, it copies the text of the documents, it sends data about its use unless `MLFLOW_DISABLE_TELEMETRY=true`, and it takes more than 600 MB. Langfuse needs six services running.
 - **It can change.** MLflow can load runs that were recorded by another program, so these files could be shown in it later.
+- **Made clearer** (2026-12-25). The page exists and Juan has seen it. It stays out of the repository: it shows development tenders with sentences of their documents (D-008), and it is a tool to find mistakes, not a result.
 
 ## D-061. The agent says expressly what is not asked for
 
@@ -1154,5 +1164,91 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Only the first one, which is easier to tell but hides that a datum can be missing. Only the second one, where a detail weighs the same as a requirement that nobody saw.
 - **Why.** For Juan, a technical result has to come with what it means for a business. A recall of 94 % counts requirements one by one, and a company does not live that: one that is missed can leave it out.
 - **Only the test set counts.** Juan decided that every figure used to present the project comes from the test tenders, and never from the development ones, which were used to improve the agent.
+- **Made clearer** (2026-12-25). The README will only carry the final figures of the test tenders, which are the ones that judge this work. Until that exam is opened it has no figure of the agents.
 - **What it says in development.** 85 % and 70 %, to check that the measure works. With 20 tenders the intervals are wide: from 70 % to 100 %, and from 50 % to 90 %.
 - **What it does not say.** How much time or money it saves. There is nothing measured to compare it with yet.
+
+## D-075. The time of the agent is compared with Juan and with the words
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The time that the agent saves is given with two comparisons, and both come from the test tenders. One is the real time that Juan takes with 3 of them, against the time of the agent with those same 3. The other is the least that a person needs to read each of the 20, calculated from its words.
+- **The same task.** Juan reads the whole tender and writes down the requirements, the risks, the price and the documents, without seeing the key before. The time that he spends afterwards comparing his notes with the key is not counted, and neither are the pauses.
+- **Alternatives.** Only the real time, which is only 3 tenders. Only the words, which count reading and not looking for anything. Asking companies, and there is nobody to ask.
+- **Why.** "It saves time" cannot be said without something to compare it with. The words give a minimum for every tender, and the real time says how far from it a person is.
+- **The words.** 238 words a minute, the average for non-fiction of a review of 190 studies in English ([Brysbaert, 2019](https://doi.org/10.1016/j.jml.2019.104047)). No figure for Spanish tenders was found.
+- **What it does not say.** Juan is one person and does not work in public procurement, so an expert can be faster. With 3 tenders there is no useful interval: the three times are given as they are.
+
+## D-076. A rehearsal with five new tenders comes just before the exam
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** At the end of F5, just before the exam, the single agent and the team read five tenders that nobody has used. They are drawn from the automatic set and leave it. Their keys are written before anything reads them.
+- **Alternatives.** Doing it now with the single agent, for about 0.35 $: the team would need another five later. Not doing it: any surprise would come up in the exam, which is opened once.
+- **Why.** It looks for technical surprises. In development, one tender of 20 was scanned and could not be read until a program read its picture (D-052). The same five serve for both systems, so the keys are written once.
+- **It does not give a mark.** Five tenders have about 25 requirements, and one that is missed moves the recall by 4 points. It would only show a very large fall.
+- **What can change after it.** What fails is corrected, and then these five are development tenders. No result of the project comes from them.
+- **The cost** is given, with its limit, before asking for permission.
+
+## D-077. Three figures say what a company would have won and lost
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose them from the side of the company that uses the system:
+
+| Figure | What it means for the company |
+|---|---|
+| Of the tenders that it won, in how many the system said "bid" | Money that it would have won |
+| Of the tenders that it won, in how many the system said "do not bid" | Money that it would have lost |
+| In how many the system said "bid" to a company that did not meet the requirements | Time that its team would have lost |
+
+- **"Information is missing" is counted apart.** It is the right answer when the public contracts of the company do not reach what is asked for (D-029).
+- **Alternatives.** Only the first one: a system that always says "bid" would get 100 %. None of them, and leaving only the whole tenders, the time and the cost.
+- **Why.** The first two are what the company wins or loses, and the third one keeps the first one honest.
+- **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
+- **Who.** The single agent also has to look at the company, in step 4.3, and practise with the same tenders. If only the team did it, the comparison would not be fair. D-078 says with which tenders.
+- **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
+
+## D-078. The business figures come from the test, and from a trial close to real use
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan set the order:
+  1. The single agent and the team read the 20 test tenders. They get their marks, and it is decided which one wins. The three figures of D-077 are calculated on those same 20.
+  2. Only the winner reads 119 automatic tenders, once. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
+- **The two results are given apart.** The first one has 20 tenders, and one mistake is worth 5 points. With 119, a figure of 95 % would have an interval of about 90 % to 98 %.
+- **40 automatic tenders are for practice.** Looking at the company is a new task, and it has to be corrected while it is built. The 20 development tenders cannot be used, because none of them has a winner yet. The figures of these 40 are never shown as a result.
+- **Alternatives.** Putting the test and the automatic tenders together in one figure: it would mix what has a key with what has not. No tenders for practice: the first mistakes with companies would come up in the test.
+- **How they were drawn.** 164 of the 200 automatic tenders have a winner, and two of them do not give its tax number, so 162 can be used. The documents of 82 of them were already downloaded, with dates similar to the others, and Juan preferred to draw among those and start the same day. A first draw among the 162 was discarded for it, before anybody opened a document. Eight tenders go to practice because their exclusions are going to be read (D-077): five are in the 40 and three wait for their documents, 17565444, 18876911, 19357524. The other 35 are the ones with the lowest SHA-256 of `D-078` and the number of the tender.
+- **The 40.** 16567378, 16615944, 16701761, 16831096, 16944362, 17147677, 17223009, 17231926, 17275189, 17283095, 17382174, 17382292, 17394875, 17534069, 17595538, 17672149, 17761140, 17776989, 17788179, 17916561, 17999276, 18006675, 18516821, 18561275, 18934408, 18972434, 19026322, 19067236, 19217275, 19534341, 19746294, 19786759, 19845948, 19924985, 20050414, 20098311, 20098363, 20276273, 20328826, 20697894.
+- **The cost** of the second step would be between 1.20 $ and 3.70 $, and it needs permission.
+
+## D-079. "Do not bid" only when it is certain
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. The advice has three values, as block H of the [problem](problem.md) says: "bid", "review this first" and "do not bid". "Do not bid" is only for what is certain, for example when the company itself says that it does not have a certificate that is asked for. If the proof is missing, the advice is "review this first", and it says what is missing: "41,000 € of similar work are asked for, and only 20,000 € can be seen".
+- **Alternatives.** "Do not bid" also when the public contracts do not reach what is asked for. It is more direct, but it would have cost a contract to companies that won.
+- **Why.** The public contracts of the winners of the 40 practice tenders were added up, as they were on the day of publication. It is an approximate count: contracts with the same first three digits of the code, each price shared along the length of the contract, against 70 % of the budget in the best year. 28 reach it, 5 have similar contracts and do not reach it, and 7 have none. All of them won. Certificates, insurance and staff are never in the public data.
+- **What it means for the figures of D-077.** With public data the advice will almost never be "do not bid", so the money lost will be near zero without any merit. What measures the system is in how many it says "bid" with proof, and in how many it sends the company to review.
+
+## D-080. The model chooses the similar contracts, and the program adds them up
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. A tender usually asks for an amount of similar work in the best of the last three years. The model reads what is asked for and marks which contracts of the company are similar, by their titles. The program shares each price along the length of its contract and adds them up. If the tender says that the code decides, as 7 of the 40 practice tenders do, the program does it alone.
+- **Alternatives.** Everything by the program, with the code of each contract: it is free and always gives the same, but the code does not say what was done. Everything by the model: it understands the titles, but it adds up badly, and some companies won more than 900 contracts in three years.
+- **Why.** In 20697894, selling theatre tickets, about 41,000 € are asked for. By the code, the winner has about 46,900 € in its best year, because running the computers of a town hall has the same code as selling tickets. Only with the tickets it has about 37,500 €.
+- **What it can get wrong.** The model can mark a wrong contract. The report shows which ones were counted, so that the company can see it.
+- **What is taken as true.** A contract starts on the day it was awarded, because the record does not give the real start. If it says neither its length nor its last day, it counts as one year. The model gets the 200 largest contracts of the last ten years. For the 43 practice tenders, with the code, the result is the same as with all of them.
+- **The turnover** is compared with all the public contracts. If they reach it, it is shown. If not, the company is asked, because private clients are not public.
+
+## D-081. "Bid" comes with what the company has to confirm
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan asked how "bid" could be defended if not enough is known to say "do not bid", and chose this form. "Bid if you confirm this" means that what can be checked is shown, and that the rest is a short list of questions, each with its page. "Review this first" means that something that should be seen was looked for, such as similar work, and it does not reach what is asked for.
+- **Alternatives.** "Bid" only when everything is shown. With public data it would almost never come out: 19 of the 20 development tenders ask for a certificate, a team, an authorisation or a register, which are not in the public contracts.
+- **Why.** It says nothing that is not known, and it tells the company what to check.
+- **In real use** the company fills in once its certificates, its turnover and its team (D-029), and then both "bid" and "do not bid" can be defended.
+- **The limit of the evaluation.** It only has the public contracts of the companies. It can say if the agent finds what is asked for, if it adds up the similar work well and if it asks the right questions. It cannot say if it is right about a certificate that nobody publishes. It is not taken for granted that the winner had it, because that would be giving the answer.

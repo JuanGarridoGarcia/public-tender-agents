@@ -10,6 +10,10 @@ It is the only PDF of the repository (D-014). T1.3 accepts it by its fingerprint
 
 `answers/` has what the model answered about that announcement on 22 December 2026, without changes, and the configuration of that day. T1.17 repeats it without paying. The text was written by a model and can be wrong: it is not a source of anything.
 
+## The contracts of a company
+
+`contracts.json` has the tender 20697894, selling the tickets of a theatre, and the public contracts that the company that won it had on the day it was published. `evaluation/companies.py` wrote it on 25 December 2026 from the monthly files of the platform, without changes. T4.31 to T4.34 use it. Origin of the data: Ministerio de Hacienda.
+
 ## Records of tenders
 
 `months/` has a small part of some monthly files, downloaded on 22 December 2026. `months/make.py` cuts it from the originals. The records are copied letter by letter, except for the contact persons of each buyer, which are taken out: they are personal data and no test needs them.

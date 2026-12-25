@@ -25,7 +25,8 @@ The record can be wrong. In the [data audit](data_audit.md), budget and weights 
 |---|---|---|
 | Development | 20 tenders, the ones of the data audit | Find mistakes and adjust the agents, as often as needed |
 | Test | 20 new tenders | The final comparison. Never used to adjust anything |
-| Automatic | About 200 tenders | Level 1 only |
+| Automatic | About 200 tenders | Level 1. Of the ones with a known winner, 43 are for practising with companies and 119 for a last trial close to real use (D-078) |
+| Rehearsal | 5 tenders, taken from the automatic set | Once, just before the final comparison, to find technical surprises (D-076) |
 
 Rules:
 
@@ -80,6 +81,10 @@ Chosen in D-011, and changed in D-072.
 | Abstention | When the information is not there, does the system say so? | Reported apart |
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
+
+The time is compared with that of a person in two ways: Juan doing the same task with 3 test tenders, and the least that is needed to read the words of each one (D-075).
+
+When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
 
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 

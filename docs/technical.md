@@ -149,7 +149,7 @@ with open_past(Path("data/store/state")) as db:
 - **Allowed fields.** Only the fields of a list are shown. A new field of the reader stays hidden until somebody adds it to the list.
 - **No other way in.** A test fails if another program of `src/` reads the store or uses DuckDB (T2.11). Loading and checking the months are the only exceptions.
 - **The history.** To use `awards` for a tender, compare its `known_from` with the one of the tender. An award that arrived later was not known.
-- **A company.** `contracts_at(db, "B99344319", moment)` gives the public contracts that a company had won at a moment: date, title, lots, codes, buyer and price. What counts and what cannot be seen is in D-029. The national platform and the regions are two stores, so it is asked twice. It takes about 10 seconds and 600 MB with all the months.
+- **A company.** `contracts_at(db, "B99344319", moment)` gives the public contracts that a company had won at a moment: date, title, lots, codes, buyer, price and length in days. What counts and what cannot be seen is in D-029. The national platform and the regions are two stores, so it is asked twice. It takes about 10 seconds and 600 MB with all the months.
 
 With the 107 months of the national platform, `published` has 599,309 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
 
@@ -281,8 +281,10 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 | `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for all of them, and `contradictions.md` is only for the second look |
 | `src/tender_agents/report.py` | Reads the report from the answer of the model. It corrects nothing |
 | `src/tender_agents/citations.py` | Puts each sentence on the page where it really is, and says what it moved (D-067) |
+| `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-081) |
 | `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
-| `evaluation/run.py` | Runs the agent over the development tenders. **It spends money** |
+| `evaluation/companies.py` | Writes the contracts of the companies that won the practice tenders. It is free |
+| `evaluation/run.py` | Runs the agent over the development tenders, or over the practice ones with `--companies`. **It spends money** |
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The reports are left in `FOLDER/runs`, ready for `make eval`.
 
@@ -290,7 +292,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 - **It stops** when the limit of all the runs is reached, when the provider does not answer, or when more than three runs fail.
 - **A useless answer has one more chance.** Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
 - **What the agent did** is in `FOLDER/runs/<way>/traces/`: the pages, the tokens and the cost of each step, without the text of the tender. The answers of the model are in `FOLDER/answers`, out of the repository.
-- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used.
+- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` with `--companies` (D-078).
 
 ## 13. Private data
 
