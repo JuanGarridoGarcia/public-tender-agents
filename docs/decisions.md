@@ -1004,6 +1004,7 @@ What came out, after checking every doubt in the documents:
 - **Result.** The whole tender in one call stays. Reading in groups finds 3.1 points more, but the interval of the difference includes zero, it costs four times as much and it does not reach the minimum of citations. The round cost 1.06 $, and the judge 0.59 $. The figures are in section 9 of the [protocol](evaluation.md).
 - **Corrected.** It is not a tie. With the five requirements that were missing from the keys, reading in groups finds 4.2 points more, and the interval goes from 0.3 to 8.5. It still does not reach the minimum of citations, 94.4 % of 95 %, so the rule of section 9 keeps the whole tender.
 - **Changed.** Juan decided to go on with the whole tender and to measure reading in groups once more at the end. The instructions are the same for both, so what is improved helps the two. A round of the 20 tenders costs 0.18 $ with the whole tender and 0.65 $ in groups.
+- **Result of the last measure** (2026-12-25). With the same improvements for both, reading in groups finds 94.8 % of the requirements and the whole tender 92.3 %. The interval goes from -2.7 to 7.2 points, so it is a tie, and it costs four times as much. The whole tender in one call stays, now for good in this step.
 
 ## D-063. The agent thinks little, with room to finish
 
@@ -1092,6 +1093,7 @@ What came out, after checking every doubt in the documents:
 - **It also counts for the agent.** If it warns of a contradiction that the document explains, the warning is false. Ten answers of the judge said that they were true and missing from the key. They were read again, and Juan accepted the change.
 - **Result** (2026-12-25, step 4.3). The instructions of the second look now have this rule. The true warnings go from 75.1 % to 78.8 %, with a difference between -0.9 and 8.8 points, so it is not shown that it helps. The rest is the same. Juan decided to keep it. The agent still warns of some contradictions that the tender explains.
 - **Made clearer** (2026-12-25). The guide now says that what the document leaves as optional does not go in the list of documents of the bid, as was decided with 20957024.
+- **Corrected** (2026-12-25). One warning more was false, about the guarantee of 20958240: the true warnings go from 74.7 % to 78.4 %, with a difference between -0.8 and 8.8 points. The conclusion does not change.
 
 ## D-070. A declaration that a model already has is not one more document
 

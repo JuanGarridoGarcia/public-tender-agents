@@ -8613,5 +8613,46 @@
    "quote": "Se valorará el modelo de prestación de este servicio, considerando de valor propuestas que detallen la forma en la que se presta éste"
   },
   "by": "a person"
+ },
+ "7508f44856aaefad": {
+  "tender": "20958240",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Base used to calculate the 5% final guarantee",
+   "data": {
+    "first": "5% del presupuesto base de licitación, IVA excluido",
+    "second": "5 % del precio final ofertado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sí. Importe: 5%, IVA excluido, del importe del presupuesto base de licitación al determinarse los precios por precios unitarios."
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "deberá acreditar la constitución de una garantía a disposición del órgano de contratación de un 5 % del precio final ofertado o, en su caso, del lote o lotes adjudicados, excluido el IVA"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The clause of page 41 sends to section 14.2 of the table, which says that it is of the budget because the prices are per unit (D-069).",
+  "where": {
+   "document": "administrative",
+   "page": 13,
+   "quote": "Sí. Importe: 5%, IVA excluido, del importe del presupuesto base de licitación al determinarse los precios por precios unitarios."
+  },
+  "by": "Claude"
  }
 }
