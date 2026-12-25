@@ -12,6 +12,8 @@ import pytest
 from evaluation import run
 from evaluation.keys import KEYS, KINDS, read_key
 from tender_agents.company import (
+    BID,
+    NOT_ENOUGH,
     SEEN_BY_CONTRACTS,
     Tender,
     advice,
@@ -108,9 +110,9 @@ def ask(openrouter: Imitation, tmp_path: Path) -> Ask:  # noqa: F811
         trace = Trace(run.new_model(settings, run.Job("whole", "1", 1), tmp_path / str(number), 1))
         report = Report({"requirements": lines, "risks": [], "price": [], "documents": []})
         before = json.dumps(report.content())
-        checks = compare(trace, report, tender, contracts)
+        checks, similar = compare(trace, report, tender, contracts)
         assert json.dumps(report.content()) == before
-        return checks, advice(report, checks), openrouter.questions
+        return checks, advice(report, checks, similar), openrouter.questions
 
     return compared
 
@@ -241,7 +243,7 @@ def test_contracts_that_have_to_add_up(
     assert (check["state"], check.get("missing")) == (state, missing)
     best = sorted(prices, reverse=True)[:number]
     assert check["seen"] == pytest.approx(sum(best))  # it is told also if one is missing
-    assert advised == {"": "bid if confirmed" if state == "shown" else "review first"}
+    assert advised == {"": BID if state == "shown" else NOT_ENOUGH}
 
 
 # T4.32
@@ -282,9 +284,10 @@ def test_the_amount_that_the_tender_writes_goes_first(
 @pytest.mark.parametrize("more", [{"times": 20, "of": "value"}, {"amount": 5}, {"years": 99}])
 def test_the_figures_of_what_is_not_added_up_do_not_matter(more: Line, ask: Ask) -> None:
     """An insurance of twenty times the value is a question for the company."""
-    said = {"requirements": [{"requirement": 1, "asks": "other", **more}], "similar": []}
+    answer = {"requirement": 1, "asks": "other", **more}
+    said = {"requirements": [answer], "similar": _given(CONCERTS)}
     [check], advised, _ = ask([WORK], said)
-    assert (check["state"], advised) == ("confirm", {"": "bid if confirmed"})
+    assert (check["state"], advised) == ("confirm", {"": BID})
 
 
 # T4.32
@@ -335,7 +338,7 @@ def test_a_strange_requirement_is_never_shown(change: Line, state: str, ask: Ask
     said = {"requirements": [ANSWER | change], "similar": similar}
     [check], advised, _ = ask([WORK], said, contracts=plenty)
     assert check["state"] == state, check
-    assert advised == {"": "bid if confirmed" if state == "shown" else "review first"}
+    assert advised == {"": BID if state == "shown" else NOT_ENOUGH}
 
 
 # T4.32
@@ -364,7 +367,7 @@ def test_a_contract_that_does_not_exist_or_is_repeated_does_not_help(
     said = {"requirements": [ANSWER], "similar": similar}
     [check], advised, _ = ask([WORK], said, said)
     assert check["state"] in ("not shown", "unclear")
-    assert advised == {"": "review first"}
+    assert advised == {"": NOT_ENOUGH}
 
 
 # T4.32
@@ -386,7 +389,7 @@ def test_a_requirement_that_is_forgotten_or_answered_twice_is_told(
 ) -> None:
     said = {"requirements": requirements, "similar": _given(CONCERTS, ELDA, TOWN_HALL)}
     [check], advised, _ = ask([WORK], said, said)
-    assert (check["state"], advised) == ("unclear", {"": "review first"})
+    assert (check["state"], advised) == ("unclear", {"": NOT_ENOUGH})
     assert check["why"]
 
 
@@ -396,7 +399,7 @@ def test_a_record_with_a_budget_of_zero_does_not_make_it_easy(ask: Ask) -> None:
     said = ANSWER | {"amount": None, "times": 1, "of": "budget"}
     answer = {"requirements": [said], "similar": _given(CONCERTS)}
     [check], advised, _ = ask([WORK], answer, tender=replace(THEATRE, budget=0.0))
-    assert (check["state"], advised) == ("unclear", {"": "review first"})
+    assert (check["state"], advised) == ("unclear", {"": NOT_ENOUGH})
 
 
 # T4.32
@@ -417,7 +420,7 @@ def test_the_code_decides_only_if_the_tender_says_so(ask: Ask) -> None:
     [by_title], advised, _ = ask([WORK], {"requirements": [ANSWER], "similar": similar})
     assert (by_title["seen"], by_title["state"]) == (37544.42, "not shown")
     assert sorted(by_title["contracts"]) == [CONCERTS, ELDA]
-    assert advised == {"": "review first"}
+    assert advised == {"": NOT_ENOUGH}
     [by_code], advised, _ = ask([WORK], {"requirements": [ANSWER | {"digits": 3}], "similar": []})
     assert (by_code["seen"], by_code["state"]) == (46913.0, "shown")
     assert TOWN_HALL in by_code["contracts"]
@@ -476,7 +479,7 @@ def test_only_what_is_chosen_twice_counts(
 def test_if_the_second_look_is_lost_nothing_is_shown(again: Any, ask: Ask) -> None:
     good = {"requirements": [ANSWER | {"digits": 3}], "similar": _given(CONCERTS)}
     [check], advised, _ = ask([WORK], good, again, again)
-    assert (check["state"], advised) == ("unclear", {"": "review first"})
+    assert (check["state"], advised) == ("unclear", {"": NOT_ENOUGH})
 
 
 # T4.32
@@ -517,13 +520,12 @@ def test_with_real_tenders_nothing_that_is_not_public_is_taken_for_granted(
     states = {n: check["state"] for n, check in enumerate(checks)}
     expected = "shown" if asks == "contracts" else "confirm"
     assert states == {n: expected if n in seen else "confirm" for n in range(len(lines))}
-    assert set(advised.values()) == {"bid if confirmed"}
+    assert set(advised.values()) == {BID}
     assert set(advised) == ({line["lot"] for line in lines if "lot" in line} or {""})
-    assert len(questions) == 2 * bool(seen)  # with nothing to compare, nothing is paid
+    assert len(questions) == 2  # also if it does not ask for earlier work (D-083)
     nobody, advised, _ = ask(lines, {"requirements": said, "similar": []}, contracts=[])
     assert {check["state"] for check in nobody} <= {"confirm", "not shown"}
-    if asks == "contracts" and seen:
-        assert "review first" in advised.values()
+    assert set(advised.values()) == {NOT_ENOUGH}
 
 
 # T4.33
@@ -541,28 +543,29 @@ def test_each_lot_has_its_own_advice(ask: Ask) -> None:
     contract = _of(CONCERTS)[0] | {"price": 24000.0, "awarded": date(2024, 1, 1)}  # 12,000 a year
     answer = {"requirements": said, "similar": [1]}
     _, advised, _ = ask(lines, answer, contracts=[contract])
-    assert advised == {"1": "bid if confirmed", "2": "review first"}
+    assert advised == {"1": BID, "2": NOT_ENOUGH}
 
 
 # T4.33
 def test_the_advice_of_each_situation(ask: Ask) -> None:
     good, bad = _given(CONCERTS, ELDA, TOWN_HALL), _given(ELDA)
     work = {"requirements": [ANSWER], "similar": good}
-    assert ask([WORK, CERTIFICATE], work)[1] == {"": "bid if confirmed"}
-    assert ask([WORK, CERTIFICATE], work | {"similar": bad})[1] == {"": "review first"}
+    assert ask([WORK, CERTIFICATE], work)[1] == {"": BID}
+    assert ask([WORK, CERTIFICATE], work | {"similar": bad})[1] == {"": NOT_ENOUGH}
     # What only some companies need is asked, and it does not stop the others.
     only_some = WORK | {"condition": "If the company is new"}
     checks, advised, _ = ask([only_some], work | {"similar": bad})
-    assert (checks[0]["state"], advised) == ("not shown", {"": "bid if confirmed"})
+    assert (checks[0]["state"], advised) == ("not shown", {"": BID})
     # Private clients are not public, so a turnover that is not reached is only a question.
     turnover = {"requirement": 1, "asks": "turnover", "amount": 58534.84}
-    checks, advised, _ = ask([TURNOVER], {"requirements": [turnover], "similar": []})
+    said = {"requirements": [turnover], "similar": bad}
+    checks, advised, _ = ask([TURNOVER], said)
     assert (checks[0]["state"], checks[0]["seen"]) == ("confirm", 46913.0)
-    assert advised == {"": "bid if confirmed"}
+    assert advised == {"": BID}
     rich = [c | {"price": c["price"] * 2} for c in CONTRACTS]
-    checks, _, _ = ask([TURNOVER], {"requirements": [turnover], "similar": []}, contracts=rich)
+    checks, advised, _ = ask([TURNOVER], said | {"similar": []}, contracts=rich)
     assert checks[0]["state"] == "shown"
-    assert ask([])[1] == {"": "bid if confirmed"}
+    assert advised == {"": NOT_ENOUGH}  # a lot of money of another kind of work is not enough
     assert set(KINDS["requirements"]) > SEEN_BY_CONTRACTS
 
 
@@ -570,18 +573,18 @@ def test_the_advice_of_each_situation(ask: Ask) -> None:
 @pytest.mark.parametrize(
     ("applies", "with_condition", "without"),
     [
-        (True, "review first", "review first"),
-        (False, "bid if confirmed", "review first"),  # only a condition of the tender excuses it
-        (None, "bid if confirmed", "review first"),
-        ("no", "bid if confirmed", "review first"),
-        (0, "bid if confirmed", "review first"),
+        (True, NOT_ENOUGH, NOT_ENOUGH),
+        (False, BID, NOT_ENOUGH),  # only a condition of the tender excuses it
+        (None, BID, NOT_ENOUGH),
+        ("no", BID, NOT_ENOUGH),
+        (0, BID, NOT_ENOUGH),
     ],
 )
 @pytest.mark.parametrize("answer", [ANSWER, {"requirement": 1, "asks": "luck"}])
 def test_a_condition_does_not_hide_what_the_company_has_to_meet(
     answer: Line, applies: Any, with_condition: str, without: str, ask: Ask
 ) -> None:
-    said = {"requirements": [answer | {"applies": applies}], "similar": []}
+    said = {"requirements": [answer | {"applies": applies}], "similar": _given(ELDA)}
     condition = {"condition": "The proof is not handed in, but it has to be met"}
     _, advised, [question, _] = ask([WORK | condition], said)
     assert advised == {"": with_condition}
@@ -614,10 +617,67 @@ def test_the_contracts_of_one_requirement_do_not_change_the_others(ask: Ask) -> 
     assert counted == [[CONCERTS, ELDA], [ELDA], [], [CONCERTS, ELDA], []]
 
 
+# T4.33
+@pytest.mark.parametrize("path", sorted(KEYS.glob("*.json")), ids=lambda path: path.stem)
+def test_nobody_gets_bid_without_similar_work(path: Path, ask: Ask) -> None:
+    """The model says the best thing for the company: that nothing can be looked for (D-083)."""
+    lines = [_plain(line) for line in read_key(path)["requirements"]]
+    seen = [line for line in lines if line["kind"] in SEEN_BY_CONTRACTS]
+    others = [{"requirement": n, "asks": "other"} for n in range(1, len(seen) + 1)]
+
+    def advised(similar: list[int], *contracts: dict[str, Any]) -> set[str]:
+        said = {"requirements": others, "similar": similar}
+        return set(ask(lines, said, contracts=list(contracts))[1].values())
+
+    [concerts] = _of(CONCERTS)
+    assert advised([1], concerts) == {BID}
+    assert advised([1]) == {NOT_ENOUGH}
+    assert advised([], concerts) == {NOT_ENOUGH}
+    assert advised([1], concerts | {"framework": True}) == {NOT_ENOUGH}
+    # It is 731 days long: the first one ended three years and one day before the tender.
+    assert advised([1], concerts | {"awarded": date(2021, 10, 14)}) == {NOT_ENOUGH}
+    assert advised([1], concerts | {"awarded": date(2021, 10, 18)}) == {BID}
+
+
+# T4.33
+def test_similar_work_is_also_what_the_code_of_the_tender_says(ask: Ask) -> None:
+    """The tender can say that the code decides, and then the list of the model is not needed."""
+    plenty = [c | {"price": c["price"] * 2} for c in CONTRACTS]
+    said = {"requirements": [ANSWER | {"digits": 3}], "similar": []}
+    assert ask([WORK], said, contracts=plenty)[1] == {"": BID}
+    assert ask([WORK], said)[1] == {"": BID}
+    assert ask([WORK], said, contracts=_of(ELDA))[1] == {"": NOT_ENOUGH}
+    # The list that counts is the one of the whole tender, and it has to be in the two looks.
+    other = {"requirement": 1, "asks": "other"}
+    of_one = {"requirements": [other | {"similar": _given(ELDA)}], "similar": []}
+    assert ask([WORK], of_one)[1] == {"": NOT_ENOUGH}
+    once = {"requirements": [other], "similar": _given(ELDA)}
+    assert ask([WORK], once, once | {"similar": []})[1] == {"": NOT_ENOUGH}
+    assert ask([WORK], once)[1] == {"": BID}
+
+
+# T4.34
+def test_a_tender_that_does_not_ask_for_earlier_work_is_also_compared(ask: Ask) -> None:
+    said = {"requirements": [], "similar": _given(ELDA)}
+    checks, advised, questions = ask([CERTIFICATE], said)
+    assert (len(questions), advised) == (2, {"": BID})
+    assert checks == [{"requirement": 0, "state": "confirm"}]
+    text = questions[0]["messages"][1]["content"]
+    assert "Nothing about earlier work" in text
+    assert CERTIFICATE["where"][0]["quote"] not in text
+    # A company without contracts: there is nothing to ask, so nothing is paid.
+    for contracts in ([], [c | {"framework": True} for c in CONTRACTS]):
+        _, advised, questions = ask([CERTIFICATE], said, contracts=contracts)
+        assert (len(questions), advised) == (0, {"": NOT_ENOUGH})
+    # And if the answers cannot be read, nobody says "bid".
+    _, advised, _ = ask([CERTIFICATE], "nothing", "nothing")
+    assert advised == {"": NOT_ENOUGH}
+
+
 # T4.35
 @pytest.mark.parametrize("case", PRACTICE, ids=lambda case: case["tender"])
 def test_the_mistakes_of_the_practice_do_not_come_back(case: dict[str, Any], ask: Ask) -> None:
-    """What seven real tenders ask for, the real contracts, and what the model really answered."""
+    """What nine real tenders ask for, the real contracts, and what the model really answered."""
     contracts = [c | {"awarded": date.fromisoformat(c["awarded"])} for c in case["contracts"]]
     day = date.fromisoformat(case["day"])
     record = [case[name] for name in ("value", "budget", "days")]

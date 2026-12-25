@@ -1,8 +1,8 @@
 """Compares what a tender asks for with what the public contracts of a company show (D-077).
 
 The model says what each requirement asks for, and which contracts are similar work. The program
-does the sums (D-080). What the public contracts do not show is never "it does not meet it": it is
-something that the company has to confirm, or to review before bidding (D-079).
+does the sums (D-080). What the public contracts do not show is never "it does not meet it": there
+is not enough public information to decide (D-079, D-083).
 """
 
 import math
@@ -21,6 +21,8 @@ MOST_YEARS = 10  # a longer period is a mistake of the model
 YEAR = 365.25
 WORK = {"best year", "total", "contracts", "time"}
 ASKS = WORK | {"turnover", "other"}
+RECENT = 3  # years. It is the usual limit in the law (D-083)
+BID, NOT_ENOUGH = "bid if confirmed", "not enough public information"
 SEEN_BY_CONTRACTS = {"economic solvency", "technical solvency"}
 
 type Contract = dict[str, Any]  # as `contracts_at` gives it
@@ -188,7 +190,7 @@ def _asked(said: dict[str, Any], line: dict[str, Any], tender: Tender) -> dict[s
 def _question(
     tender: Tender, lines: Sequence[dict[str, Any]], contracts: Sequence[Contract]
 ) -> str:
-    asked = [
+    asked = [  # if it asks for nothing, the similar contracts are still needed (D-083)
         f"{n}. {line['what']}. {_written(line)}"
         + (f" Condition: {line['condition']}." if "condition" in line else "")
         for n, line in enumerate(lines, 1)
@@ -203,7 +205,7 @@ def _question(
             f"The tender: {tender.title}",
             f"Its codes: {', '.join(tender.cpv)}",
             "\nWhat it asks for:",
-            *asked,
+            *(asked or ["Nothing about earlier work or turnover."]),
             "\nThe public contracts of the company:",
             *(won or ["None."]),
         ]
@@ -225,15 +227,18 @@ def _chosen(said: dict[str, Any], order: int) -> set[int]:
 
 def compare(
     trace: Trace, report: Report, tender: Tender, contracts: Sequence[Contract]
-) -> list[dict[str, Any]]:
-    """Each requirement of the report, with what the public contracts of the company show of it."""
+) -> tuple[list[dict[str, Any]], list[int]]:
+    """Each requirement, with what the public contracts of the company show of it.
+
+    And its recent contracts that are similar work, even if the tender does not ask for any (D-083).
+    """
     lines = report.lists["requirements"]
     checks = [{"requirement": n, "state": "confirm"} for n in range(len(lines))]
     places = [n for n, line in enumerate(lines) if line["kind"] in SEEN_BY_CONTRACTS]
-    if not places:
-        return checks
     given = sorted(usable(contracts, tender, MOST_YEARS), key=lambda one: -one["price"])
     given = given[:MOST_CONTRACTS]
+    if not places and not given:
+        return checks, []
 
     def look(name: str, won: Sequence[Contract]) -> dict[str, Any]:
         question = _question(tender, [lines[n] for n in places], won)
@@ -246,15 +251,18 @@ def compare(
     except ReportError as error:  # the report is still good
         trace.note("lost look", lost="company", why=str(error))
         said, other = {"requirements": [], "similar": []}, None
+
+    def chosen(order: int = 0) -> set[int]:
+        similar = _chosen(said, order)
+        return similar & {len(given) + 1 - n for n in _chosen(other, order)} if other else similar
+
     for order, place in enumerate(places, 1):
         applies = None
         try:
             [answer] = [one for one in said["requirements"] if one["requirement"] == order]
             applies = answer.get("applies")
             asked = _asked(answer, lines[place], tender)
-            similar = _chosen(said, order)
-            if other:
-                similar &= {len(given) + 1 - n for n in _chosen(other, order)}
+            similar = chosen(order)
         except (AttributeError, KeyError, TypeError, ValueError) as error:
             checks[place] = {"requirement": place, "state": "unclear", "why": repr(error)}
         else:
@@ -263,7 +271,8 @@ def compare(
         if "condition" in lines[place] and type(applies) is bool:
             checks[place]["applies"] = applies
     trace.note("compare", given=len(given), left_out=len(contracts) - len(given))
-    return checks
+    done = [one for n, one in enumerate(given, 1) if n in chosen()]
+    return checks, [one["tender"] for one in usable(done, tender, RECENT)]
 
 
 def _check(
@@ -293,19 +302,24 @@ def _check(
     }
 
 
-def advice(report: Report, checks: Sequence[dict[str, Any]]) -> dict[str, str]:
+def advice(
+    report: Report, checks: Sequence[dict[str, Any]], similar: Sequence[int]
+) -> dict[str, str]:
     """The advice for each lot, or for the whole tender if no requirement is of one lot.
 
-    It is never "do not bid": public contracts cannot show that a company fails (D-079).
+    It is never "do not bid": public contracts cannot show that a company fails (D-079). And it is
+    "bid" only if some similar work can be seen, so nobody gets it for free (D-083).
     """
     lines = report.lists["requirements"]
     lots = sorted({line["lot"] for line in lines if "lot" in line}) or [""]
     found = {}
     for lot in lots:
-        states = {
-            check["state"]
+        own = [
+            check
             for check, line in zip(checks, lines, strict=True)
             if line.get("lot", lot) == lot and check.get("applies", "condition" not in line)
-        }
-        found[lot] = "review first" if states & {"not shown", "unclear"} else "bid if confirmed"
+        ]
+        lost = {check["state"] for check in own} & {"not shown", "unclear"}
+        seen = similar or any(c["state"] == "shown" and c["asks"] in WORK for c in own)
+        found[lot] = BID if seen and not lost else NOT_ENOUGH
     return found

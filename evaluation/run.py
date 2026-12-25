@@ -104,12 +104,13 @@ def _advise(trace: Trace, report: Report, case: Case) -> tuple[dict[str, Any], s
     companies: dict[str, Any] = {}
     for nif, contracts in case.companies.items():
         try:
-            checks = compare(trace, report, case.tender, contracts)
+            checks, similar = compare(trace, report, case.tender, contracts)
         except RoundLimitError:
             raise
         except LimitReachedError as error:
             return companies, f"a company was not compared: {error}"
-        companies[nif] = {"advice": advice(report, checks), "checks": checks}
+        advised = advice(report, checks, similar)
+        companies[nif] = {"advice": advised, "similar": similar, "checks": checks}
     return companies, ""
 
 
