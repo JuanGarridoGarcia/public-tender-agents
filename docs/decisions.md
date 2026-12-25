@@ -81,6 +81,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-071](#d-071-a-loose-se-valorara-is-not-a-contradiction) | 2026-12-25 | 4.3 | A loose "se valorara" is not a contradiction | Active |
 | [D-072](#d-072-a-version-can-also-win-with-the-serious-risks) | 2026-12-25 | 4.3 | A version can also win with the serious risks | Active |
 | [D-073](#d-073-the-agent-thinks-a-lot) | 2026-12-25 | 4.3 | The agent thinks a lot | Active |
+| [D-074](#d-074-two-figures-say-in-how-many-tenders-a-company-can-trust-the-report) | 2026-12-25 | 4.3 | Two figures say in how many tenders a company can trust the report | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1144,3 +1145,14 @@ What came out, after checking every doubt in the documents:
 - **What it costs.** 0.010 $ for each tender and not 0.0043 $, and 122 seconds and not 41. The maximum is 0.03 $ (D-020).
 - **The limit of a report does not change.** It is still 0.10 $ (D-019). With longer answers, the longest tender fits 9 calls on the worst day, and before it fitted 10. The agent makes two, or four if both are asked again. When the team makes more calls, this has to be looked at again.
 - **What it does to the final question.** The team of agents will have a stronger rival.
+
+## D-074. Two figures say in how many tenders a company can trust the report
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Two figures are given together: in how many tenders no requirement that leaves a company out is missed, and in how many all of them also have their data right. They do not decide which version wins (D-072).
+- **Alternatives.** Only the first one, which is easier to tell but hides that a datum can be missing. Only the second one, where a detail weighs the same as a requirement that nobody saw.
+- **Why.** For Juan, a technical result has to come with what it means for a business. A recall of 94 % counts requirements one by one, and a company does not live that: one that is missed can leave it out.
+- **Only the test set counts.** Juan decided that every figure used to present the project comes from the test tenders, and never from the development ones, which were used to improve the agent.
+- **What it says in development.** 85 % and 70 %, to check that the measure works. With 20 tenders the intervals are wide: from 70 % to 100 %, and from 50 % to 90 %.
+- **What it does not say.** How much time or money it saves. There is nothing measured to compare it with yet.

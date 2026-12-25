@@ -75,15 +75,18 @@ Chosen in D-011, and changed in D-072.
 | Correct citations | Does the cited page say it? | Minimum 95 % |
 | Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |
 | Recall of requirements that exclude a bidder | How many of the ones that leave a company out were found? | Reported apart |
+| Tenders with nothing missed | In how many tenders were all the requirements that leave a company out found? (D-074) | Reported apart |
+| Tenders with all of it right | In how many were they found, and with all their data right? (D-074) | Reported apart |
 | Abstention | When the information is not there, does the system say so? | Reported apart |
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
 
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 
-How the three metrics that are reported apart are measured:
+How the metrics that are reported apart are measured:
 
 - **Requirements that exclude a bidder.** All of them except the guarantees, which are only asked of the winner. They are 94 of the 109 of the development set.
+- **Whole tenders.** The guarantees do not count here either. One requirement that is missed is enough for the whole tender not to count. This is what a company lives: either it can trust the report or it cannot.
 - **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
 - **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
 
@@ -205,7 +208,9 @@ These two marks are the mistakes that cost money to a company. A requirement tha
 
 **A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
 
-During development this rule is applied on the development set. Repeated comparisons on the same 20 tenders will sooner or later produce a lucky win, so those results are used to choose, never to claim. The only result that is published as a claim is the one on the test set.
+**Every figure below in this section comes from the development tenders.** The agent was improved while looking at them, so it will probably do worse with others. They must not be quoted as the result of the project.
+
+During development this rule is applied on the development set. Repeated comparisons on the same 20 tenders will sooner or later produce a lucky win, so those results are used to choose, never to claim. The only result that is published as a claim is the one on the test set. This includes what is told to a company, such as in how many tenders it can trust the report.
 
 ### The first round of the single agent
 
@@ -354,6 +359,31 @@ The figures are in [`evaluation/results/single_agent_5.json`](../evaluation/resu
 - **Who settled the doubts.** The judge settled 465 and did not know 10. Claude settled those with the pages, and changed 11 answers of the judge about contradictions that the tender explains or that had been answered before (D-069). The 11 went against `high`: before that, its true risks were 85.8 %.
 
 The figures are in [`evaluation/results/single_agent_6.json`](../evaluation/results/single_agent_6.json). The 60 readings cost 0.60 $ and the judge 0.33 $.
+
+### Whole tenders, and what still fails
+
+25 December 2026, step 4.3, with the agent of D-073. The readings are those of the section before, so this cost nothing.
+
+**These are development tenders, so the 85 % and the 70 % are not a result.** They show that the measure works. The figures for a company will be those of the test set.
+
+| | Mark | 95 % interval |
+|---|---|---|
+| Tenders with nothing missed | 85 % | 70 % to 100 % |
+| Tenders with all of it right | 70 % | 50 % to 90 % |
+
+In 17 of the 20 tenders the agent never missed a requirement that leaves a company out. In the other three it missed one in every reading, not always the same one: more than three years of equivalent services (20845616, page 57), a person of the team or the insurance (20876933), and the servers in the European Union (20934470, page 89).
+
+**Why it loses points.** The share of what is lost in the three readings:
+
+| | Requirements | Serious risks |
+|---|---|---|
+| It is never seen | 31 % | 40 % |
+| It is seen in some readings and not in others | 36 % | 54 % |
+| It is seen, with a datum wrong or missing | 33 % | 6 % |
+
+- **More than half of what is lost in the risks is seen in some reading.** Reading several times and joining what is found could recover a part. It would also join the false warnings. It has not been measured.
+- **What is never seen** in the risks is mostly contradictions, five of eight. The others are sentences in the middle of another subject.
+- **In the price, everything that is lost is a datum.** About half of them (14 of 29) are the limits of an abnormally low bid.
 
 ## 10. Expected cost
 
