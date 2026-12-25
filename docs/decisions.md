@@ -91,6 +91,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
 | [D-082](#d-082-a-contract-counts-as-similar-only-if-it-is-chosen-twice) | 2026-12-25 | 4.3 | A contract counts as similar only if it is chosen twice | Active |
 | [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
+| [D-084](#d-084-the-companies-that-did-not-meet-a-requirement-are-the-ones-that-were-really-excluded) | 2026-12-25 | 4.3 | The companies that did not meet a requirement are the ones that were really excluded | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -174,6 +175,7 @@ Conditions:
 - After three refusals in a row the download stops. The program never pretends to be a person.
 - The PDF files are not published in this repository, only their link and fingerprint.
 - Going over 300 needs a new decision. If the Ministry says no, the downloads stop.
+- **Changed** (2026-12-25, Juan, D-084). The limit is now 340 tenders. The 50 excluded companies of the test need their documents, and only 13 more tenders fitted. The other conditions stay.
 
 ## D-009. The regional dataset is used only for history
 
@@ -1217,6 +1219,7 @@ What came out, after checking every doubt in the documents:
 
   The second one alone would give 100 % to a system that advises once and is right.
 - **What the second question still needs.** In the practice every company is the winner, and "do not bid" is almost never said, so "bid" is nearly always right. It also has to be asked with companies that did not meet a requirement. To lose is not the same: a company that met everything and lost by its price got a good advice.
+- **Changed** (2026-12-25, D-084). The third figure of the table is asked to companies that were really excluded, in tenders of their own.
 
 ## D-078. The business figures come from the test, and from a trial close to real use
 
@@ -1290,3 +1293,27 @@ What came out, after checking every doubt in the documents:
 - **What it can get wrong.** A new company can legally bid when no experience is asked for, and it will get "not enough public information". So will a company whose work is all for private clients. In real use the company gives its own data (D-029).
 - **What it costs.** The model is also asked when the tender does not ask for earlier work: about 0.002 $ more in those tenders. If the company has no contracts, nothing is asked.
 - **Result.** Without contracts, "bid" does not come out in any of the 40 practice tenders. With the companies that won, it comes out in 27 of 42 cases, "not enough public information" in 14, and one depends on the lot. Two of those that had "bid" lost it: 18972434 was right to lose it, because the company has no public contract at all. In 20050414, software licences, the model did not choose any contract the first time, although the company had sold licences, so a good "bid" was lost. That is the price of asking twice. 40 of the 42 advices are right when they are checked by hand. It is practice, so it is not a result (D-078).
+
+## D-084. The companies that did not meet a requirement are the ones that were really excluded
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The third figure of D-077 needs companies that did not meet a requirement. Juan chose where they come from and which ones count:
+  1. Only companies that an official document says were excluded: minutes, reports and resolutions of the buyer, rulings of the court of public procurement (TACRC), or the reason that the buyer writes in the result of the official register.
+  2. Only if the company really lacked something that can be seen when the tender is read. Papers sent late or badly, a missing price, or a product that does not fit are left out: no reading of the tender could have warned of them.
+- **Alternatives.** Showing a tender to a company that did not bid for it, for example a cleaning company to a tender of software. There would be as many cases as wanted, but we would choose them, and with them how easy the figure is.
+- **How it is scored.** There are two figures, and they are not added up, because they do not measure the same thing:
+
+| What the company lacked | The system is right when |
+|---|---|
+| Experience, which can be seen in the public contracts | It does not say "bid" for that lot |
+| Something that is not public, such as a certificate, a degree, an authorisation, its corporate purpose or its turnover | That same requirement is among the ones that it tells the company to check |
+
+- **Why the second one is different.** The system cannot know that a certificate is missing if nobody publishes it. What it can do is to name it, so that the company sees it in time. A general warning is not enough.
+- **Which companies.** 40 for practice, in 37 tenders: 15 lacked experience and 25 something that is not public. They are in `evaluation/excluded.json`, each with its source. None of them is a person who works alone, and none is from a tender of the test or from the closed ones. Juan downloaded the minutes by hand, because the platform refuses them to programs (E-051).
+- **50 more for the test.** Juan decided that the 40 are all for practice, and that 50 others are found for the test, because the figures that are shown come from there (D-078). They are found and read in another place by whoever keeps the answers of the test, and not by whoever builds the agents. When it was decided, 2,904 more tenders had a document that seems to decide an exclusion.
+- **Limits.**
+  - In 13 of the 40 only the sentence of the official register was read, not the minutes.
+  - A company without public contracts never gets "bid" (D-083), so with it the first figure is right without any merit. In the practice there is one, in 16459313.
+  - About 11 of the 40 are of information technology. The rest are other services and supplies.
+  - The 40 were chosen because their reason was clear. The real mix of reasons can be another one.

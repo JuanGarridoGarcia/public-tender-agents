@@ -53,7 +53,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
-| [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Not solved |
+| [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
 
 ## E-001. Old document links are refused
 
@@ -462,3 +462,4 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The minutes have another kind of address than the tender documents, which the program can download. The platform does not say why it refuses them.
 - **What was wrong in the plan.** Juan was offered this way after counting the links, without trying a single one. One request would have been enough to know it.
 - **What was done.** Nothing to get around the refusal: the program does not pretend to be a person (D-008). The other way to find those companies is a decision of Juan.
+- **Result** (2026-12-25). Juan downloaded the minutes by hand, more than 50 files. The rulings of the court were also downloaded by hand, because its search page asks to prove that one is a person. To find one of them, the number of the ruling is not enough: the number of the appeal is needed too. Some reasons did not need any file, because the buyer writes them in the result of the official register, which is open data (D-084).
