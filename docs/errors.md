@@ -54,6 +54,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
+| [E-052](#e-052-the-fingerprint-of-an-empty-file) | 2026-12-25 | The fingerprint of an empty file | Solved. One tender was left out |
 
 ## E-001. Old document links are refused
 
@@ -463,3 +464,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **A new one.** The first repetition made 16615944 wrong, which was right before. It is the reason for D-082, and with it that advice is right again: 41 of 42.
 - **A wrong figure told to Juan.** He was told that 34 of the 42 advices were right, and they were 35. In 17761140 a similar supply is asked for in each of the last three years, only one can be seen, and "review this first" was right. He was told an hour later.
 - **The limit of this check.** The corrections were made looking at these same tenders, so with others it will be worse. None of these figures is a result (D-078).
+
+## E-052. The fingerprint of an empty file
+
+- **What happened.** The download of 25 December stopped after two documents that did not have the fingerprint that the platform publishes. Both were of tender 16255010.
+- **Why.** For those two, the platform publishes the SHA-1 of an empty file. It does so in 761,227 of the 14,119,716 records of documents that are kept, 5 %. The program saves only what it can check (T2.17), so it refused them.
+- **What was decided.** Juan chose to go on without that tender. The list of `evaluation/tenders.csv` has no document with that fingerprint.
+- **What changed.** Nothing in the program, which did what it should. The next lists leave out the documents with that fingerprint before the download starts.

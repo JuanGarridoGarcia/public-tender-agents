@@ -175,6 +175,8 @@ Conditions:
 - The PDF files are not published in this repository, only their link and fingerprint.
 - Going over 300 needs a new decision. If the Ministry says no, the downloads stop.
 
+- **200 a day for a few days** (2026-12-25, Juan). From that day, and only until the lists that exist are finished, at most 200 requests in 24 hours, counting the ones of all the programs. Then it goes back to 100, which is what the program has. The other conditions stay. Waiting one more day stopped the practice with the companies that were excluded.
+
 ## D-009. The regional dataset is used only for history
 
 2026-12-22 · Step 0.2 · Active
