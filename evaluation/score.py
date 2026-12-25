@@ -13,9 +13,12 @@ import json
 import math
 import sys
 from collections import Counter, defaultdict
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
+from difflib import SequenceMatcher
 from functools import cache
+from itertools import product
+from operator import itemgetter
 from pathlib import Path
 from typing import Any
 
@@ -23,8 +26,6 @@ import numpy as np
 
 from evaluation.grade import (
     ANSWERS,
-    FALSE,
-    IGNORED,
     RIGHT,
     SAME,
     SAME_AS,
@@ -38,14 +39,19 @@ from evaluation.grade import (
     on_its_page,
     same_thing,
 )
-from evaluation.keys import KEYS, KINDS, Pages, pages_of, read_key
+from evaluation.keys import KEYS, KINDS, Line, Pages, pages_of, read_key
+from tender_agents.quotes import pieces
 
 VERDICTS = Path(__file__).with_name("verdicts.json")
+QUESTION_KEY = ("what", "data", "where")
+SHARED = 8  # words in a row
 PERSON, UNSURE = "a person", "unsure"
 SAMPLES = 10_000
 SAME_QUESTION = ("tender", "list", "question", "datum", "key")
 SAID = ("kind", "lot", "what", "data", "where")
 LEAST_PRECISION, LEAST_CITATIONS, MOST_COST = 0.85, 0.95, 0.03  # D-011 and D-020
+DECIDE = ("recall", "serious risks")  # either of them can win, so each one has half of the 5 %
+SURE = 97.5  # D-072
 
 
 @dataclass
@@ -92,17 +98,70 @@ def already_asked(doubt: Doubt, questions: dict[str, dict[str, Any]]) -> str | N
     return None
 
 
-def assuming(settle: Settle, best: bool) -> Settle:
-    """The doubts without an answer all go for the system, or all against it."""
+def to_look_again(verdicts: dict[str, dict[str, Any]], keys: Path) -> dict[str, dict[str, Any]]:
+    """The lines that were left out, and have the same sentence as a line of the key of today.
 
-    def answer(doubt: Doubt) -> str:
-        if (known := settle(doubt)) is not None:
-            return known
-        if doubt.question == "datum":
+    An answer is about the key as it was. When a line is added to it, the old answers would still
+    say that the line is missing, or that it does not count (E-041).
+    """
+    found = {}
+    for name, verdict in verdicts.items():
+        path = keys / f"{verdict['tender']}.json"
+        if verdict["question"] != "line" or verdict["answer"] == SAME or not path.exists():
+            continue
+        said = verdict["said"]["where"]
+        alike = [(_shared(said, line["where"]), line) for line in read_key(path)[verdict["list"]]]
+        words, best = max(alike, key=itemgetter(0), default=(0, None))
+        if best and words:
+            found[name] = verdict | {"key": {part: best[part] for part in QUESTION_KEY}}
+    return found
+
+
+def _shared(some: list[dict[str, Any]], others: list[dict[str, Any]]) -> int:
+    """The most words in a row that two sentences of the same page share.
+
+    Fewer than eight do not count, unless one of the sentences is whole in the other.
+    """
+    most = 0
+    for one, other in product(some, others):
+        if (one["document"], one["page"]) == (other["document"], other["page"]):
+            first, second = pieces(one["quote"]), pieces(other["quote"])
+            shared = SequenceMatcher(None, first, second).find_longest_match().size
+            if shared >= min(len(first), len(second), SHARED):
+                most = max(most, shared)
+    return most
+
+
+def assuming(settle: Settle, best: bool) -> Settle:
+    """The data without an answer are all right, or all wrong. The lines are still open."""
+
+    def answer(doubt: Doubt) -> str | None:
+        known = settle(doubt)
+        if known is None and doubt.question == "datum":
             return RIGHT if best else WRONG
-        return (SAME if doubt.known else IGNORED) if best else FALSE
+        return known
 
     return answer
+
+
+def _most(marks: Sequence[tuple[float, float]], lines: int) -> tuple[float, float]:
+    """The most that some lines of the key can get, if each open line goes to the best place.
+
+    A line in doubt can be the same as any line of the key, not only as the one that looks like
+    it (E-039).
+    """
+    left = sorted((total - got for got, total in marks), reverse=True)
+    return sum(got for got, _ in marks) + sum(left[:lines]), sum(total for _, total in marks)
+
+
+def _precision(graded: Graded, best: bool | None) -> tuple[float, float]:
+    """Its worst is that each open line has a mistake about something that was right."""
+    lines = len(graded.doubts) if best is not None else 0  # the data have an answer
+    true, false = graded.true, graded.false
+    if best:
+        return true + lines, true + lines + false
+    spoiled = min(true, lines)
+    return true - spoiled, true + false + lines - spoiled
 
 
 def mark_run(
@@ -112,7 +171,11 @@ def mark_run(
     key: dict[str, Any],
     pages: Pages,
     settle: Settle,
+    best: bool | None = None,
 ) -> Run:
+    """The marks of a report. With `best`, the highest or the lowest that it can end with."""
+    if best is not None:
+        settle = assuming(settle, best)
     report = run["report"]
     lists: dict[str, Graded] = {
         part: grade(tender, part, key[part], report.get(part, []), settle, pages) for part in KINDS
@@ -125,26 +188,40 @@ def mark_run(
         for mark in graded.marks
         if mark.value < 1
     ]
-    needs = lists["requirements"]
-    result.seen = tuple(mark.seen for mark in needs.marks)
-    leaves_out = [mark for mark in needs.marks if mark.line["kind"] != "guarantee"]
-    risks = lists["risks"].marks
+    result.seen = tuple(mark.seen for mark in lists["requirements"].marks)
+
+    def lines_of(part: str, wanted: Callable[[Line], bool] = lambda _: True) -> tuple[float, float]:
+        marks = [(mark.value, 1.0) for mark in lists[part].marks if wanted(mark.line)]
+        return _most(marks, len(lists[part].doubts) if best else 0)
+
+    def whole(wrong: Callable[[Mark], bool]) -> tuple[float, float]:
+        """One tender, if none of what leaves a company out is wrong (D-074)."""
+        marks = [m for m in lists["requirements"].marks if m.line["kind"] != "guarantee"]
+        open_lines = len(lists["requirements"].doubts) if best else 0
+        return float(sum(map(wrong, marks)) <= open_lines), 1.0
+
+    prices = [
+        (sum(state == RIGHT for state in mark.data.values()), len(mark.line["data"]))
+        for mark in lists["price"].marks
+    ]
     places = [place for part in KINDS for line in report.get(part, []) for place in line["where"]]
     nowhere = sum(not line["where"] for part in KINDS for line in report.get(part, []))
-    prices = [state == RIGHT for mark in lists["price"].marks for state in mark.data.values()]
-    datums = sum(len(line["data"]) for line in key["price"])
     absent = set(KINDS["requirements"]) - {line["kind"] for line in key["requirements"]}
     said = set(report.get("absent", []))
     result.got = {
-        "recall": _of(mark.value for mark in needs.marks),
-        "recall of what leaves out": _of(mark.value for mark in leaves_out),
-        "precision": (needs.true, needs.true + needs.false),
+        "recall": lines_of("requirements"),
+        "recall of what leaves out": lines_of(
+            "requirements", lambda line: line["kind"] != "guarantee"
+        ),
+        "tenders with nothing missed": whole(lambda mark: not mark.seen),
+        "tenders with all of it right": whole(lambda mark: mark.value < 1),
+        "precision": _precision(lists["requirements"], best),
         "citations": (sum(on_its_page(place, pages) for place in places), len(places) + nowhere),
-        "serious risks": _of(m.value for m in risks if m.line.get("level") != "minor"),
-        "minor risks": _of(m.value for m in risks if m.line.get("level") == "minor"),
-        "true risks": (lists["risks"].true, lists["risks"].true + lists["risks"].false),
-        "price": (sum(prices), datums),
-        "documents": _of(mark.value for mark in lists["documents"].marks),
+        "serious risks": lines_of("risks", lambda line: line.get("level") != "minor"),
+        "minor risks": lines_of("risks", lambda line: line.get("level") == "minor"),
+        "true risks": _precision(lists["risks"], best),
+        "price": _most(prices, len(lists["price"].doubts) if best else 0),
+        "documents": lines_of("documents"),
         "abstention": (len(absent & said), len(absent | said)),  # saying that all is absent fails
     }
     return result
@@ -171,11 +248,6 @@ def _mistake(tender: str, repetition: str, part: str, mark: Mark) -> dict[str, A
     }
 
 
-def _of(values: Any) -> tuple[float, float]:
-    found = list(values)
-    return sum(found), len(found)
-
-
 def _by_tender(runs: Sequence[Run], name: str) -> tuple[np.ndarray, np.ndarray]:
     """What each tender got and out of how much, with all its repetitions together."""
     table: dict[str, np.ndarray] = defaultdict(lambda: np.zeros(2))
@@ -192,17 +264,19 @@ def share(runs: Sequence[Run], name: str) -> float:
 
 
 def interval(
-    runs: Sequence[Run], name: str, other: Sequence[Run] | None = None
+    runs: Sequence[Run], name: str, other: Sequence[Run] | None = None, sure: float = 95
 ) -> tuple[float, float]:
-    """95 %, choosing tenders at random. With another system, the interval of the difference."""
+    """Choosing tenders at random. With another system, the interval of the difference."""
     got, total = _by_tender(runs, name)
+    if not total.sum():
+        return math.nan, math.nan  # nothing to measure is neither better nor worse
     pick = np.random.default_rng(20261224).integers(0, len(got), (SAMPLES, len(got)))
     with np.errstate(invalid="ignore", divide="ignore"):
         values = got[pick].sum(1) / total[pick].sum(1)
         if other is not None:
             theirs, out_of = _by_tender(other, name)
             values = values - theirs[pick].sum(1) / out_of[pick].sum(1)
-    low, high = np.nanpercentile(values, [2.5, 97.5])
+    low, high = np.nanpercentile(values, [(100 - sure) / 2, (100 + sure) / 2])
     return float(low), float(high)
 
 
@@ -221,8 +295,10 @@ def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
         raise ValueError("the two systems have to read the same tenders, the same times")
     if left := sum(run.doubts for run in [*new, *old]):
         raise ValueError(f"nobody has won yet: {left} doubts have to be settled first")
+    changes = [interval(new, name, old, SURE) for name in DECIDE]
     return {
-        "recall": interval(new, "recall", old)[0] > 0,
+        "clearly better": any(low > 0 for low, _ in changes),
+        "nothing clearly worse": not any(high < 0 for _, high in changes),
         "precision": share(new, "precision") >= LEAST_PRECISION,
         "citations": share(new, "citations") >= LEAST_CITATIONS,
         "cost": sum(run.cost for run in new) / len(new) <= MOST_COST,
@@ -243,7 +319,7 @@ def as_question(doubt: Doubt) -> dict[str, Any]:
         "question": doubt.question,
         "datum": doubt.datum,
         "said": {name: doubt.line[name] for name in SAID if name in doubt.line},
-        "key": doubt.known and {name: doubt.known[name] for name in ("what", "data", "where")},
+        "key": doubt.known and {name: doubt.known[name] for name in QUESTION_KEY},
         "answers": _answers({"question": doubt.question, "key": doubt.known}),
         "answer": None,
         "line": "",
@@ -286,6 +362,8 @@ def _pages(folder: Path) -> Pages:
 NAMES = (
     "recall",
     "recall of what leaves out",
+    "tenders with nothing missed",
+    "tenders with all of it right",
     "precision",
     "citations",
     "serious risks",
@@ -313,20 +391,20 @@ def measure(
             by[verdict.get("by", PERSON)] += 1
         return answer
 
-    ways = {"now": ask, "worst": assuming(settle, best=False), "best": assuming(settle, best=True)}
+    ways = {"now": (ask, None), "worst": (settle, False), "best": (settle, True)}
     marked: dict[str, list[Run]] = {way: [] for way in ways}
     for (tender, repetition), run in read_runs(folder).items():
         key, pages = read_key(keys / f"{tender}.json"), _pages(documents / tender)
-        for way, answer in ways.items():
-            marked[way].append(mark_run(tender, repetition, run, key, pages, answer))
+        for way, (answer, best) in ways.items():
+            marked[way].append(mark_run(tender, repetition, run, key, pages, answer, best))
     runs = marked["now"]
     figures: dict[str, Any] = {}
     for name in NAMES:
-        worst, best = share(marked["worst"], name), share(marked["best"], name)
-        if math.isnan(worst) or math.isnan(best):
+        low, high = share(marked["worst"], name), share(marked["best"], name)
+        if math.isnan(share(runs, name)):
             figures[name] = None  # there was nothing to measure
-        elif best - worst > 1e-9:  # it is not a mark until its doubts are settled
-            figures[name] = {"from": worst, "to": best}
+        elif high - low > 1e-9:  # it is not a mark until its doubts are settled
+            figures[name] = {"from": low, "to": high}
         else:
             figures[name] = {"mark": share(runs, name), "interval": interval(runs, name)}
     got, total = _by_tender(runs, "recall")
@@ -375,18 +453,25 @@ def main(arguments: list[str]) -> int:
         for who, many in summary["settled by"].items():
             print(f"  {many} settled by {who}")
         for name, mark in summary["marks"].items():
-            print(f"  {name:26} {_as_text(mark)}")
+            print(f"  {name:28} {_as_text(mark)}")
         print(f"  cost {summary['cost per tender']:.4f} $, {summary['seconds per tender']:.0f} s")
     questions = dict(sorted(left.items(), key=lambda one: (one[1]["tender"], one[1]["list"])))
     text = json.dumps(questions, indent=1, ensure_ascii=False)
     (args.runs / "doubts.json").write_text(text + "\n")
+    again = to_look_again(verdicts, args.keys)
+    text = json.dumps(again, indent=1, ensure_ascii=False)
+    (args.runs / "look_again.json").write_text(text + "\n")
+    if again:
+        print(f"{len(again)} answers leave out a sentence that the key has: see look_again.json")
     if args.winner:
         new, old = args.winner
         rule = is_better(marked[new], marked[old])
-        low, high = interval(marked[new], "recall", marked[old])
-        print(f"{new} against {old}: recall from {low:+.1%} to {high:+.1%}")
+        print(f"{new} against {old}, {SURE} % of the times")
+        for name in DECIDE:
+            low, high = interval(marked[new], name, marked[old], SURE)
+            print(f"  {name:21} from {low:+.1%} to {high:+.1%}")
         for name, good in rule.items():
-            print(f"  {name:10} {'yes' if good else 'no'}")
+            print(f"  {name:21} {'yes' if good else 'no'}")
         print(f"{new if all(rule.values()) else old} stays")
     return 0
 

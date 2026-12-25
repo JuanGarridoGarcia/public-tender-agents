@@ -6,6 +6,7 @@ from typing import Any
 
 import pytest
 
+from evaluation import companies as cases
 from tender_agents.past import contracts_at, open_past
 from tests.ingest.conftest import MONTHS, arrival, load_pages
 
@@ -75,31 +76,35 @@ def test_each_contract_is_counted_well(store: Path, companies: list[str]) -> Non
     """The values were read by hand in the original records."""
     found = won(store, companies, MOMENTS[-1])
     counted = {
-        nif: [(c["awarded"], c["exact_date"], c["cpv"], c["price"], c["framework"]) for c in rows]
+        nif: [
+            (c["awarded"], c["exact_date"], c["cpv"], c["price"], c["framework"], c["days"])
+            for c in rows
+        ]
         for nif, rows in found.items()
         if rows
     }
-    framework = [(date(2024, 5, 18), False, ["72200000"], 121100, True)]
+    # Its last record gives the first and the last day, and not the length.
+    framework = [(date(2024, 5, 18), False, ["72200000"], 121100, True, 365)]
     assert counted == {
         # Loudspeakers for the beaches, and cabins for the lifeguards: a lot for each company.
-        "B30665400": [(date(2025, 9, 18), True, ["48952000", "51100000"], 58815.19, False)],
-        "B72226020": [(date(2025, 9, 18), True, ["44211100", "39100000"], 66750, False)],
+        "B30665400": [(date(2025, 9, 18), True, ["48952000", "51100000"], 58815.19, False, 60)],
+        "B72226020": [(date(2025, 9, 18), True, ["44211100", "39100000"], 66750, False, 60)],
         # The record repeats the award. It does not say if it belongs to a framework agreement.
-        "A08480519": [(date(2020, 2, 18), True, ["72000000"], 79541, None)],
+        "A08480519": [(date(2020, 2, 18), True, ["72000000"], 79541, None, 183)],
         # The record also has the vote of the board, before the award, with a price of zero.
-        "A35038900": [(date(2019, 10, 21), True, ["45316100"], 62851.11, None)],
+        "A35038900": [(date(2019, 10, 21), True, ["45316100"], 62851.11, None, 13)],
         # A framework agreement gives each of the three the same maximum, and it is not work.
         **dict.fromkeys(("B95745592", "B99418956", "B67220160"), framework),
         # The record says the year 0024.
-        "A50878842": [(date(2024, 7, 17), True, ["72267000"], 42890.05, False)],
+        "A50878842": [(date(2024, 7, 17), True, ["72267000"], 42890.05, False, 365)],
         # It has no date. It was known in 2022, and it came again two years later.
-        "B59383596": [(date(2022, 3, 26), False, ["72267000"], 2900, False)],
+        "B59383596": [(date(2022, 3, 26), False, ["72267000"], 2900, False, 365)],
         # The records say 2029 and 1926.
-        "B61622262": [(date(2023, 12, 13), False, ["79212000"], 21500, False)],
-        "A87385092": [(date(2026, 8, 3), False, ["66171000"], 50000, False)],
+        "B61622262": [(date(2023, 12, 13), False, ["79212000"], 21500, False, 365)],
+        "A87385092": [(date(2026, 8, 3), False, ["66171000"], 50000, False, 30)],
         # The record has the award twice: with a filler, and with the number of the joint venture.
-        "U01686161": [(date(2020, 9, 22), True, ["45233000"], 8471400.61, False)],
-        ITS_VENTURE: [(date(2019, 4, 5), False, ["72610000"], 168290.79, None)],
+        "U01686161": [(date(2020, 9, 22), True, ["45233000"], 8471400.61, False, 1126)],
+        ITS_VENTURE: [(date(2019, 4, 5), False, ["72610000"], 168290.79, None, 731)],
     }
     [cabins] = found["B72226020"]
     assert cabins["lots"] == [
@@ -130,3 +135,50 @@ def test_a_number_that_is_only_filler_is_not_a_company(
     """Many joint ventures share these numbers, and one would get the contracts of the others."""
     assert filler in companies
     assert won(store, [filler], MOMENTS[-1]) == {filler: []}
+
+
+# T4.34
+def test_the_file_of_the_companies_has_what_was_known_when_the_tender_was_published(
+    tiny_months: None, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """9297953 has three lots, two companies that won and another winner without a number."""
+    factory, winners = "9297953", ["A79153920", "B84043470"]
+    load_pages(sorted((MONTHS / "past").glob("*/*.atom")), tmp_path / "state")
+    load_pages(PAGES, tmp_path / "regions")
+    (tmp_path / "practice.txt").write_text(factory)
+    monkeypatch.setattr(cases, "PRACTICE", tmp_path / "practice.txt")
+    cases.main(tmp_path, tmp_path / "cases.json")
+    [(number, case)] = cases.read_cases(tmp_path / "cases.json").items()
+    assert (number, case.tender.day, case.tender.days) == (factory, date(2022, 2, 14), 304)
+    with open_past(tmp_path / "state") as db:
+        after = {nif: contracts_at(db, nif, datetime(2027, 1, 1, tzinfo=UTC)) for nif in winners}
+    # The award of this same tender came later: with it, the company would always have the work.
+    assert case.companies == {nif: [] for nif in winners}
+    assert {str(one["tender"]) for rows in after.values() for one in rows} == {factory}
+
+    # With contracts of another company, to see that both stores are asked about the same day.
+    def everis(db: Any, nif: str, moment: datetime) -> list[Contract]:
+        assert (nif in winners, moment.date()) == (True, date(2022, 2, 14))
+        return contracts_at(db, ITS_VENTURE, moment)
+
+    monkeypatch.setattr(cases, "contracts_at", everis)
+    cases.main(tmp_path, tmp_path / "cases.json")
+    found = cases.read_cases(tmp_path / "cases.json")[factory].companies
+    assert [[c["awarded"] for c in rows] for rows in found.values()] == [[date(2019, 4, 5)]] * 2
+
+
+# T4.34
+@pytest.mark.parametrize(
+    "number", ["12345678A", "X1234567A", "****1234*", "", "B1234567", "ESB82387770", "B88888888"]
+)
+def test_a_person_is_not_a_company(number: str) -> None:
+    assert not cases.is_company(number)
+    assert cases.is_company(EVERIS)
+
+
+# T4.34
+def test_the_winner_is_the_company_of_the_last_record(store: Path) -> None:
+    with open_past(store) as db:
+        assert cases.winners(db, 2354200) == [ITS_VENTURE]  # it was corrected, and it was Everis
+        assert cases.winners(db, 4475989) == ["U01686161"]  # it also came with a filler
+        assert cases.winners(db, 17494259) == ["B30665400", "B72226020"]

@@ -481,26 +481,6 @@
   },
   {
    "kind": "document",
-   "what": "Declaration that accepts the Spanish courts",
-   "data": {
-    "envelope": "1"
-   },
-   "condition": "Foreign companies",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 8,
-     "quote": "Declaración de sometimiento a los Juzgados y Tribunales españoles"
-    },
-    {
-     "document": "administrative",
-     "page": 7,
-     "quote": "SOBRE O ARCHIVO ELECTRÓNICO Nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
-    }
-   ]
-  },
-  {
-   "kind": "document",
    "what": "Declaration of being up to date in the payments to subcontractors",
    "data": {
     "envelope": "1"

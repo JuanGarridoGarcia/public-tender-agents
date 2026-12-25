@@ -25,7 +25,8 @@ The record can be wrong. In the [data audit](data_audit.md), budget and weights 
 |---|---|---|
 | Development | 20 tenders, the ones of the data audit | Find mistakes and adjust the agents, as often as needed |
 | Test | 20 new tenders | The final comparison. Never used to adjust anything |
-| Automatic | About 200 tenders | Level 1 only |
+| Automatic | About 200 tenders | Level 1. Of the ones with a known winner, 43 are for practising with companies and 119 for a last trial close to real use (D-078) |
+| Rehearsal | 5 tenders, taken from the automatic set | Once, just before the final comparison, to find technical surprises (D-076) |
 
 Rules:
 
@@ -57,7 +58,7 @@ The [labelling guide](labelling_guide.md) says what counts as one requirement, w
 | Documents | 179 | 20 | 38 | 15 |
 | Price | 1 | 18 | 1 | 0 |
 
-Most differences in the price are the same formula written in another way. Juan decided the 35 lines that only Gemini had, with the sentence and the page (E-033). He accepted 15: 8 requirements, 4 risks and 3 documents. Four of those requirements were already in the key, as risks. The keys ended with 142 requirements, 127 risks, 235 documents and 20 prices.
+Most differences in the price are the same formula written in another way. Juan decided the 35 lines that only Gemini had, with the sentence and the page (E-033). He accepted 15: 8 requirements, 4 risks and 3 documents. Four of those requirements were already in the key, as risks. The keys ended with 142 requirements, 127 risks, 235 documents and 20 prices. Two rules that Juan set later changed some lines (D-069 and D-070, with the story in E-047), and they now have 142 requirements, 105 risks, 233 documents and 20 prices.
 
 So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not known yet.
 
@@ -65,28 +66,36 @@ The keys of the test tenders are not in the repository until the final exam, so 
 
 ## 5. Metrics
 
-Chosen in D-011.
+Chosen in D-011, and changed in D-072.
 
 | Metric | Question | Role |
 |---|---|---|
 | **Recall of requirements** | Of the requirements in the key, how many were found, and with the right data? (D-049) | **Decides** |
+| **Serious risks** | Of the serious risks in the key, how many were found, and with the right data? (D-058) | **Decides** (D-072) |
 | Precision | Of the requirements given, how many are true? | Minimum 85 % |
 | Correct citations | Does the cited page say it? | Minimum 95 % |
 | Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |
 | Recall of requirements that exclude a bidder | How many of the ones that leave a company out were found? | Reported apart |
+| Tenders with nothing missed | In how many tenders were all the requirements that leave a company out found? (D-074) | Reported apart |
+| Tenders with all of it right | In how many were they found, and with all their data right? (D-074) | Reported apart |
 | Abstention | When the information is not there, does the system say so? | Reported apart |
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
 
+The time is compared with that of a person in two ways: Juan doing the same task with 3 test tenders, and the least that is needed to read the words of each one (D-075).
+
+When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
+
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 
-How the three metrics that are reported apart are measured:
+How the metrics that are reported apart are measured:
 
-- **Requirements that exclude a bidder.** All of them except the guarantees, which are only asked of the winner. They are 89 of the 104 of the development set.
+- **Requirements that exclude a bidder.** All of them except the guarantees, which are only asked of the winner. They are 94 of the 109 of the development set.
+- **Whole tenders.** The guarantees do not count here either. One requirement that is missed is enough for the whole tender not to count. This is what a company lives: either it can trust the report or it cannot.
 - **Abstention.** The agent lists the kinds of requirement that the tender does not ask for. The mark is how many it says rightly, out of all the kinds that it says or that are really absent (D-061).
 - **Stability.** The share of the requirements that are seen in all the repetitions, or in none.
 
-A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt (D-057). Another AI, which was measured first, settles it with the document, and a person settles what the AI does not know (D-064). This makes the precision look about 3 points better than it is. While a metric has doubts, the program gives the lowest and the highest mark that it could get, and it refuses to say which system wins.
+A program gives the marks ([`evaluation/score.py`](../evaluation/score.py)). What it cannot decide is a doubt (D-057). Another AI, which was measured first, settles it with the document, and a person settles what the AI does not know (D-064). This makes the precision look about 3 points better than it is. While a metric has doubts, the program gives the lowest and the highest mark that it could get, whatever line of the key the judge names (E-039), and it refuses to say which system wins.
 
 There is no single overall mark. An example with invented numbers: an agent with recall 70 %, precision 100 % and citations 100 %, and another with 90 %, 80 % and 80 %, both score 85 with weights of 50, 30 and 20. The first one misses almost 4 requirements out of 12 and the second one misses 1.
 
@@ -190,14 +199,196 @@ A third and simpler system, one call with the whole document, is also measured.
 
 A new version replaces the current one only if all of this is true:
 
-1. Its recall is higher, and the whole 95 % interval of the difference is above zero.
-2. Its precision is at least 85 %.
-3. Its citations are correct at least 95 % of the time.
-4. It stays within the maximum cost per tender.
+1. The recall of requirements or the mark of the serious risks is clearly better.
+2. Neither of the two is clearly worse.
+3. Its precision is at least 85 %.
+4. Its citations are correct at least 95 % of the time.
+5. It stays within the maximum cost per tender.
+
+"Clearly" means that the whole 97.5 % interval of the difference is on one side of zero. Two marks can win, so there are two chances of a lucky win. The 5 % of a 95 % interval is shared between the two, which is the correction of Bonferroni.
+
+These two marks are the mistakes that cost money to a company. A requirement that is missed can leave it out, and a serious risk that is missed can cost it penalties after winning.
+
+**Until 25 December 2026 only the recall counted,** with its 95 % interval (D-011). That rule was older than the mark of the risks. D-072 says why it changed and what it would have decided before. The comparisons below that are older than that day were judged with the first rule.
 
 **A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
 
-During development this rule is applied on the development set. Repeated comparisons on the same 20 tenders will sooner or later produce a lucky win, so those results are used to choose, never to claim. The only result that is published as a claim is the one on the test set.
+**Every figure below in this section comes from the development tenders.** The agent was improved while looking at them, so it will probably do worse with others. They must not be quoted as the result of the project.
+
+During development this rule is applied on the development set. Repeated comparisons on the same 20 tenders will sooner or later produce a lucky win, so those results are used to choose, never to claim. The only result that is published as a claim is the one on the test set. This includes what is told to a company, such as in how many tenders it can trust the report.
+
+### The first round of the single agent
+
+24 December 2026, step 4.3: the 20 development tenders, three times with each way of reading (D-062). The doubts were settled by the judge of D-064, and the ones that it did not know, by a person. The marks were calculated again the same day, when the keys got the lines that were missing.
+
+| | Whole | Searching | In groups | Minimum |
+|---|---|---|---|---|
+| Recall of requirements | 86.2 % | 87.0 % | 90.4 % | |
+| Precision | 97.9 % | 97.6 % | 92.7 % | 85 % |
+| Citations | 95.9 % | 94.8 % | 94.4 % | 95 % |
+| Cost per tender | 0.0030 $ | 0.0039 $ | 0.0109 $ | 0.03 $ at most |
+| Time per tender | 51 s | 44 s | 185 s | |
+
+**With the rule, the whole tender in one call stays.** Reading in groups finds 4.2 points more, and the 95 % interval of that difference goes from 0.3 to 8.5 points, so it is not a tie. But it does not reach the minimum of citations, and the whole tender is the only way that does.
+
+Its other marks: serious risks 61 %, minor risks 64 %, true risks 79 %, price 80 %, documents 72 % and abstention 87 %. For the other two ways only the requirements were settled, to spend less.
+
+- **The first table said that it was a tie.** The recall was 88.1 %, 88.8 % and 91.2 %, and the interval went from -0.2 to 7.5 points. Then the keys got five requirements that were missing, all of them accepted by Juan with the document. Reading in groups finds more of them.
+- **That helps the way that says more.** A line was added to the keys because an agent had said it. What no agent said is not looked for. Without the five new lines the interval includes zero again, so the difference is at the edge of what 20 tenders can show.
+- **More than a third of the wrong citations of the groups are in one tender,** 20897195: 70 of 193.
+- **Three tenders have more than half of what it misses:** 21009201, 20876933 and 20934470. In 21009201 it never sees the workshop, the platform for tests or the equipment for remote maintenance.
+- **It is the development set.** These figures are used to choose, never to claim.
+
+All the figures are in [`evaluation/results/single_agent.json`](../evaluation/results/single_agent.json). The 180 runs cost 1.06 $, and the judge 0.60 $.
+
+### The second version: complete instructions and checked pages
+
+24 December 2026, step 4.3: the same 20 tenders, three times, with the whole tender in one call. Two things changed. The instructions now ask for everything that the guide counts (E-044), and a program checks the page of each sentence (D-067).
+
+| | First version | Second version | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 86.2 % | 92.3 % | 1.8 to 11.8 |
+| Precision | 97.9 % | 98.4 % | -0.6 to 1.6 |
+| Citations | 95.9 % | 97.8 % | 0.6 to 3.5 |
+| Documents | 72.0 % | 87.8 % | 10.8 to 20.9 |
+| Serious risks | 61.0 % | 59.3 % | -6.8 to 2.8 |
+| True risks | 79.4 % | 87.7 % | 3.0 to 14.3 |
+| Price | 79.8 % | 81.3 % | -5.9 to 8.9 |
+| Abstention | 87.1 % | 89.1 % | -3.9 to 8.0 |
+| Cost per tender | 0.0030 $ | 0.0025 $ | |
+
+**The four conditions are met, so the second version stays.** Without the check of the pages it would not: its citations were 94.1 %.
+
+- **Part of the improvement may not be seen in other tenders.** The instructions were completed after looking at what was missing in these 20. Five requirements of three of them give about three quarters of the improvement. All the new instructions come from the guide, and none names a tender, but only the exam can say how much is left.
+- **The serious risks did not move.** The agent sees about a third of the contradictions. It is the next thing to improve.
+- **The minor risks went from 64 % to 33 %.** They are only three, so one of them is a third of the mark.
+
+The figures are in [`evaluation/results/single_agent_2.json`](../evaluation/results/single_agent_2.json). The 60 readings cost 0.15 $, and the judge 0.38 $.
+
+### The third version: a second look for contradictions
+
+25 December 2026, step 4.3: the same 20 tenders, three times. After the report, the agent reads the whole tender again with only one task, finding where it contradicts itself (D-068). The keys also changed: the contradictions that the document explains are out (D-069, E-046). So the second version was marked again with these keys, and its figures are not the ones of the table above.
+
+| | Second version | With the second look | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Serious contradictions seen | 31.5 % | 53.6 % | |
+| Serious risks | 58.1 % | 64.6 % | 2.5 to 11.1 |
+| True risks | 85.4 % | 75.1 % | -16.0 to -5.3 |
+| Citations | 97.8 % | 97.7 % | -0.2 to 0.0 |
+| Cost per tender | 0.0025 $ | 0.0043 $ | |
+| Seconds per tender | 25.5 | 43.3 | |
+
+The recall of requirements (92.3 %), the precision, the documents, the price and the abstention are the same, because the second look only adds contradictions.
+
+**The rule of this section does not accept it, and Juan decided to keep it.** The rule asks for a better recall of requirements, and the second look cannot change it. It was kept because it finds more of what costs money after winning, and a person reads the warnings before deciding.
+
+- **One warning in four is false.** The 60 reports have 193 warnings that count, and 145 are true. Before, they were 135 of 158. For each true warning that it adds, it adds two or three false ones.
+- **It was measured twice.** In the first try, two of the 60 second looks were lost (E-045). With the instructions corrected none is lost, and the serious risks are the same: 64.8 % and 64.6 %.
+- **Its instructions did not have the rule of D-069.** They did not ask the agent to look for a page that explains the contradiction. The fourth version has it.
+- **Changing the instructions more was left there.** They would end up made for these 20 tenders.
+
+The figures are in [`evaluation/results/single_agent_3.json`](../evaluation/results/single_agent_3.json). The two measures cost 0.23 $, and the judge 0.06 $.
+
+### The fourth version: leaving out what the document explains
+
+25 December 2026, step 4.3: the same 20 tenders, three times. Only the instructions of the second look changed. They now ask it to look in the rest of the tender for something that explains the contradiction, and to leave it out if there is (D-069).
+
+| | Third version | With the rule | 95 % interval of the difference, in points |
+|---|---|---|---|
+| True risks | 74.7 % (145 of 194) | 78.4 % (149 of 190) | -0.8 to 8.8 |
+| Serious contradictions seen | 56.1 % | 55.7 % | |
+| Serious risks | 65.4 % | 65.3 % | -3.9 to 4.2 |
+| Citations | 97.7 % | 97.7 % | -0.3 to 0.2 |
+| Cost per tender | 0.0043 $ | 0.0043 $ | |
+
+- **It is not shown that it helps.** The true warnings go up a little, but the interval has the zero inside, so it can be chance. Juan decided to keep the rule because nothing gets worse, it costs the same, and the agent is told the rule that it is marked with.
+- **Telling it is not enough.** In some of its readings it still warns of things that the tender explains, such as the 10,220 € of 20845616 or the stations of 21009201. Finding the explanation means going back over the whole document for each contradiction, and one reading does not do it well. A separate check of each contradiction is an idea for the team of agents, and it has not been measured.
+- **The keys changed again.** They have three documents less (D-070) and one serious contradiction less (D-071). Both columns are marked with these keys, so the first one is not the same as in the table above: the serious risks were 64.6 %, and the documents go from 87.9 % to 87.7 % in the two versions.
+- **One warning more is false.** The judge had said that the two ways of calculating the guarantee of 20958240 (pages 13 and 41) were a contradiction. Page 41 sends to the section of the table that gives the one of this contract, so it is explained. The true risks were 75.1 % and 78.8 % before.
+- **The last change to these instructions.** More changes would end up made for these 20 tenders.
+
+The figures are in [`evaluation/results/single_agent_4.json`](../evaluation/results/single_agent_4.json). The measure cost 0.11 $, and the judge 0.01 $.
+
+### In groups again, with the same improvements
+
+25 December 2026, step 4.3: the last measure of the ways of reading (D-062). The first round of reading in groups had the old instructions and no check of the pages. It was measured again with both, and compared with the whole tender in one call. Neither of the two has the second look, so the comparison is only about the way of reading.
+
+| | Whole | In groups | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 92.3 % | 94.8 % | -2.7 to 7.2 |
+| Precision | 98.4 % | 96.6 % | -3.4 to 0.0 |
+| Citations | 97.8 % | 97.5 % | -1.2 to 0.7 |
+| Serious risks | 58.9 % | 66.6 % | -0.9 to 16.4 |
+| Serious contradictions seen | 33.0 % | 33.0 % | |
+| True risks | 84.9 % (135 of 159) | 72.0 % (144 of 200) | -20.7 to -6.0 |
+| Price | 81.3 % | 80.8 % | -5.0 to 4.6 |
+| Documents | 87.7 % | 84.2 % | -7.7 to 0.8 |
+| Abstention | 89.1 % | 72.5 % | -27.5 to -7.4 |
+| Cost per tender | 0.0025 $ | 0.0111 $ | |
+| Seconds per tender | 25.5 | 119.3 | |
+
+**The whole tender stays.** Reading in groups now reaches the three minimums. It finds 2.5 points more, but the interval has the zero inside, so it is a tie, and a tie is won by the simpler and cheaper one.
+
+- **A tie is not a proof that they are equal.** With 20 tenders, a real improvement of 5 points usually looks like a tie (section 7).
+- **It warns more and is wrong more.** It says 200 warnings that count, and 56 are false. The whole tender says 159, and 24 are false.
+- **It says less often that something is not asked for.** In 53 cases it did not say it, against 20 of the whole tender. That is why its abstention is lower. It was wrong when it said it in 3 cases, and the whole tender in none.
+- **Some pages were lost.** In 3 of the 489 groups the answer could not be read, even after asking again. Those pages count as not read.
+- **The second look could be added to it too.** It was not measured, because the way of reading is chosen with the requirements, and the second look does not change them.
+- **Who settled the doubts.** The judge settled 1,107. Claude settled the 58 that were left, with the pages of each tender, and changed five answers of the judge that did not follow D-069, one of them of the whole tender. None of them can change the winner: before them the requirements were 94.5 %, with an interval from -3.1 to 7.0.
+
+The figures are in [`evaluation/results/single_agent_5.json`](../evaluation/results/single_agent_5.json). The 60 readings cost 0.67 $, and the judge 0.79 $ (E-048).
+
+### Thinking more
+
+25 December 2026, step 4.3: the level `high` of thinking, in the way that won (D-063). It is used in the two readings, with at most 48,000 tokens in each answer. The instructions, the tenders and the keys are those of the fourth version, which is the column `low`.
+
+| | `low` | `high` | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 92.3 % | 94.0 % | -0.4 to 3.8 |
+| Precision | 98.4 % | 98.7 % | -0.8 to 2.0 |
+| Citations | 97.7 % | 98.1 % | -0.3 to 1.1 |
+| Serious risks | 65.3 % | 75.9 % | 4.3 to 15.6 |
+| Serious contradictions seen | 55.7 % | 62.9 % | -2.2 to 16.4 |
+| True risks | 78.4 % (149 of 190) | 80.6 % (174 of 216) | -5.2 to 8.8 |
+| Price | 81.3 % | 85.4 % | -0.5 to 9.4 |
+| Documents | 87.7 % | 91.3 % | 0.8 to 6.9 |
+| Abstention | 89.1 % | 90.0 % | -3.3 to 5.0 |
+| Cost per tender | 0.0043 $ | 0.0100 $ | |
+| Seconds per tender | 41 | 122 | |
+
+- **`high` stays (D-073).** The requirements are a tie, and the serious risks are clearly better: with the 97.5 % interval of the rule, from 3.4 to 16.2 points. No mark is clearly worse.
+- **The rule was changed after seeing this.** With the one of before, which only looked at the requirements, `low` would have stayed (D-072).
+- **It is not what was expected.** Before the measure, the contradictions were the reason to try it, and their improvement can be luck. What improves most is the serious penalties, from 76.4 % to 90.3 %, with an interval from 3.0 to 25.2 points.
+- **Several marks were compared at once.** With ten intervals, one can leave the zero out by luck. That of the serious risks is far from it, and that of the documents is close.
+- **Some answers did not fit.** Three of the 120 first answers reached the 48,000 tokens. They were asked again, and no report was lost.
+- **Who settled the doubts.** The judge settled 465 and did not know 10. Claude settled those with the pages, and changed 11 answers of the judge about contradictions that the tender explains or that had been answered before (D-069). The 11 went against `high`: before that, its true risks were 85.8 %.
+
+The figures are in [`evaluation/results/single_agent_6.json`](../evaluation/results/single_agent_6.json). The 60 readings cost 0.60 $ and the judge 0.33 $.
+
+### Whole tenders, and what still fails
+
+25 December 2026, step 4.3, with the agent of D-073. The readings are those of the section before, so this cost nothing.
+
+**These are development tenders, so the 85 % and the 70 % are not a result.** They show that the measure works. The figures for a company will be those of the test set.
+
+| | Mark | 95 % interval |
+|---|---|---|
+| Tenders with nothing missed | 85 % | 70 % to 100 % |
+| Tenders with all of it right | 70 % | 50 % to 90 % |
+
+In 17 of the 20 tenders the agent never missed a requirement that leaves a company out. In the other three it missed one in every reading, not always the same one: more than three years of equivalent services (20845616, page 57), a person of the team or the insurance (20876933), and the servers in the European Union (20934470, page 89).
+
+**Why it loses points.** The share of what is lost in the three readings:
+
+| | Requirements | Serious risks |
+|---|---|---|
+| It is never seen | 31 % | 40 % |
+| It is seen in some readings and not in others | 36 % | 54 % |
+| It is seen, with a datum wrong or missing | 33 % | 6 % |
+
+- **More than half of what is lost in the risks is seen in some reading.** Reading several times and joining what is found could recover a part. It would also join the false warnings. It has not been measured.
+- **What is never seen** in the risks is mostly contradictions, five of eight. The others are sentences in the middle of another subject.
+- **In the price, everything that is lost is a datum.** About half of them (14 of 29) are the limits of an abnormally low bid.
 
 ## 10. Expected cost
 
@@ -222,7 +413,7 @@ Prices of [OpenRouter](https://openrouter.ai/models) on 22 December 2026: 0.02 $
 | Second | Whole | low | 0.0050 $ |
 | Second | Whole | high | 0.0082 $ |
 
-Reading in groups passed the maximum of 0.03 $ per tender (D-020). It has not been measured with `low`.
+Reading in groups passed the maximum of 0.03 $ per tender (D-020) in that trial. With `low`, in the first round, it costs 0.0109 $.
 
 ## 11. What this protocol cannot answer
 

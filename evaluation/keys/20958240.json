@@ -37,6 +37,25 @@
    ]
   },
   {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), with a signed declaration",
+   "data": {
+    "level": "nivel MEDIO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración responsable del cumplimiento del ENS, anexo III.1 del PPT"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "por el que se regula el Esquema Nacional de Seguridad para un sistema categorizado como de nivel MEDIO"
+    }
+   ]
+  },
+  {
    "kind": "guarantee",
    "what": "Final guarantee, of the budget",
    "data": {
@@ -182,6 +201,41 @@
      "quote": "Al menos el 30% de la muestra de Unidades Finalizadas y Entregadas"
     }
    ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The file of the companies of the survey, with the telephones and the addresses that are missing, two weeks after the first meeting",
+   "data": {
+    "time": "2 semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Dicha actualización deberá ser realizará en el plazo máximo de 2 semanas desde la reunión inicial"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bid can have variants: no, or a section of the bid for them",
+   "level": "serious",
+   "data": {
+    "first": "No",
+    "second": "apartado de variantes de la oferta"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "condiciones y elementos sobre los que puede recaer. No"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "pudiendo señalarse en el apartado de variantes de la oferta cualquier otro medio que se estime conveniente"
+    }
+   ]
   }
  ],
  "price": [
@@ -305,26 +359,6 @@
      "document": "administrative",
      "page": 33,
      "quote": "el compromiso de constituir la unión temporal"
-    },
-    {
-     "document": "administrative",
-     "page": 32,
-     "quote": "SOBRE Nº 1, DE DOCUMENTACIÓN ADMINISTRATIVA ACREDITATIVA DEL CUMPLIMIENTO DE REQUISITOS PREVIOS"
-    }
-   ]
-  },
-  {
-   "kind": "document",
-   "what": "Declaration that accepts the Spanish courts",
-   "data": {
-    "envelope": "1"
-   },
-   "condition": "Foreign companies",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 34,
-     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción"
     },
     {
      "document": "administrative",

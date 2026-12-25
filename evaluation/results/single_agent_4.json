@@ -1,0 +1,270 @@
+{
+ "day": "2026-12-25",
+ "tenders": 20,
+ "repetitions": 3,
+ "requirements in the keys": 109,
+ "serious contradictions in the keys": 22,
+ "thinking": "low",
+ "judge": "mistralai/mistral-5-flash",
+ "dollars": {
+  "agent": 0.109,
+  "judge": 0.013
+ },
+ "way": "twice",
+ "what changed": [
+  "the instructions of the second look: leave out what another part of the documents explains (D-069)",
+  "the keys: three declarations of foreign companies are out, because a model of the bid already has them (D-070), and one loose \"se valorará\" is not a contradiction (D-071)"
+ ],
+ "before": "single_agent_3.json, the same answers, marked again with the keys of this version",
+ "before, marked again": {
+  "runs": 60,
+  "marks": {
+   "recall": {
+    "mark": 0.9233,
+    "interval": [
+     0.8857,
+     0.9607
+    ]
+   },
+   "recall of what leaves out": {
+    "mark": 0.9199,
+    "interval": [
+     0.8714,
+     0.9654
+    ]
+   },
+   "precision": {
+    "mark": 0.9838,
+    "interval": [
+     0.9651,
+     1.0
+    ]
+   },
+   "citations": {
+    "mark": 0.977,
+    "interval": [
+     0.9652,
+     0.9874
+    ]
+   },
+   "serious risks": {
+    "mark": 0.6538,
+    "interval": [
+     0.5961,
+     0.7276
+    ]
+   },
+   "minor risks": {
+    "mark": 0.5,
+    "interval": [
+     0.0,
+     1.0
+    ]
+   },
+   "true risks": {
+    "mark": 0.7474,
+    "interval": [
+     0.6839,
+     0.8144
+    ]
+   },
+   "price": {
+    "mark": 0.8131,
+    "interval": [
+     0.7333,
+     0.8856
+    ]
+   },
+   "documents": {
+    "mark": 0.8774,
+    "interval": [
+     0.8133,
+     0.9263
+    ]
+   },
+   "abstention": {
+    "mark": 0.8911,
+    "interval": [
+     0.8208,
+     0.9491
+    ]
+   }
+  },
+  "serious contradictions seen": 0.5606,
+  "warnings that are true": [
+   145,
+   194
+  ],
+  "stability": 0.9358,
+  "cost per tender": 0.0043,
+  "seconds per tender": 43.3
+ },
+ "now": {
+  "runs": 60,
+  "marks": {
+   "recall": {
+    "mark": 0.9233,
+    "interval": [
+     0.8857,
+     0.9607
+    ]
+   },
+   "recall of what leaves out": {
+    "mark": 0.9199,
+    "interval": [
+     0.8714,
+     0.9654
+    ]
+   },
+   "precision": {
+    "mark": 0.9838,
+    "interval": [
+     0.9651,
+     1.0
+    ]
+   },
+   "citations": {
+    "mark": 0.9769,
+    "interval": [
+     0.9666,
+     0.9863
+    ]
+   },
+   "serious risks": {
+    "mark": 0.6528,
+    "interval": [
+     0.597,
+     0.7268
+    ]
+   },
+   "minor risks": {
+    "mark": 0.5,
+    "interval": [
+     0.0,
+     1.0
+    ]
+   },
+   "true risks": {
+    "mark": 0.7842,
+    "interval": [
+     0.708,
+     0.8636
+    ]
+   },
+   "price": {
+    "mark": 0.8131,
+    "interval": [
+     0.7333,
+     0.8856
+    ]
+   },
+   "documents": {
+    "mark": 0.8774,
+    "interval": [
+     0.8133,
+     0.9263
+    ]
+   },
+   "abstention": {
+    "mark": 0.8911,
+    "interval": [
+     0.8208,
+     0.9491
+    ]
+   }
+  },
+  "serious contradictions seen": 0.5568,
+  "warnings that are true": [
+   149,
+   190
+  ],
+  "stability": 0.9358,
+  "cost per tender": 0.0043,
+  "seconds per tender": 41.2,
+  "second looks lost": 0
+ },
+ "differences with before": {
+  "recall": [
+   0.0,
+   0.0
+  ],
+  "recall of what leaves out": [
+   0.0,
+   0.0
+  ],
+  "precision": [
+   0.0,
+   0.0
+  ],
+  "citations": [
+   -0.003,
+   0.002
+  ],
+  "serious risks": [
+   -0.039,
+   0.042
+  ],
+  "minor risks": [
+   0.0,
+   0.0
+  ],
+  "true risks": [
+   -0.008,
+   0.088
+  ],
+  "price": [
+   0.0,
+   0.0
+  ],
+  "documents": [
+   0.0,
+   0.0
+  ],
+  "abstention": [
+   0.0,
+   0.0
+  ]
+ },
+ "differences with one look": {
+  "recall": [
+   0.0,
+   0.0
+  ],
+  "recall of what leaves out": [
+   0.0,
+   0.0
+  ],
+  "precision": [
+   0.0,
+   0.0
+  ],
+  "citations": [
+   -0.003,
+   0.001
+  ],
+  "serious risks": [
+   0.031,
+   0.105
+  ],
+  "minor risks": [
+   0.0,
+   0.0
+  ],
+  "true risks": [
+   -0.105,
+   -0.03
+  ],
+  "price": [
+   0.0,
+   0.0
+  ],
+  "documents": [
+   0.0,
+   0.0
+  ],
+  "abstention": [
+   0.0,
+   0.0
+  ]
+ }
+}

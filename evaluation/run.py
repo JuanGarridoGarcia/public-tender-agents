@@ -1,11 +1,14 @@
 """Runs the single agent over the development tenders. THIS SPENDS MONEY.
 
 Usage: python -m evaluation.run PDF_FOLDER --work FOLDER --limit DOLLARS [--ways whole ...]
-       [--tenders 20846195 ...] [--times 3] [--workers 4] [--spend]
+       [--tenders 20846195 ...] [--times 3] [--workers 4] [--companies FILE] [--spend]
 
 Without `--spend` it only shows the most that it could cost. Each run leaves two files in
 WORK/runs/<way>: its report, which `evaluation.score` marks, and its steps, in `traces/`.
 Nothing is paid twice: a run that is done is not repeated, and one that was cut goes on.
+
+With `--companies`, it reads the practice tenders of D-078 instead, which have no key. The file is
+the one of `evaluation.companies`. Each report also says what the company that won should do.
 """
 
 import argparse
@@ -17,13 +20,15 @@ from pathlib import Path
 from threading import Event
 from typing import Any
 
+from evaluation.companies import Case, read_cases
 from evaluation.keys import KEYS, pages_of
 from tender_agents.budget import Budget, LimitReachedError, RoundLimitError
+from tender_agents.company import advice, compare
 from tender_agents.model import Model, ModelError
 from tender_agents.recordings import Recordings
 from tender_agents.report import Documents, Report, ReportError
 from tender_agents.settings import Settings, read_settings
-from tender_agents.single import WAYS
+from tender_agents.single import WAYS, read_tender
 from tender_agents.trace import Trace
 
 REPOSITORY = Path(__file__).resolve().parents[1]
@@ -57,15 +62,20 @@ def new_model(settings: Settings, job: Job, work: Path, limit: float) -> Model:
     return Model(settings, budget, answers, repetition=job.time)
 
 
-def run(job: Job, documents: Documents, model: Model, folder: Path) -> str:
+def run(
+    job: Job, documents: Documents, model: Model, folder: Path, case: Case | None = None
+) -> str:
     """One run, with its two files. A report that fails is an empty one, and says why."""
     trace, problem = Trace(model), ""
+    companies: dict[str, Any] = {}
     try:
-        report = WAYS[job.way](trace, documents)
+        report = read_tender(job.way, trace, documents)
     except RoundLimitError:
         raise
     except (ReportError, LimitReachedError) as error:
         report, problem = Report(), f"{type(error).__name__}: {error}"
+    if case and not problem:
+        companies, problem = _advise(trace, report, case)
     lost = [step["lost"] for step in trace.steps if "lost" in step]
     if lost and not problem:  # the report is good, and it is told that it did not use them
         problem = f"some pages were lost: {lost}"
@@ -82,10 +92,26 @@ def run(job: Job, documents: Documents, model: Model, folder: Path) -> str:
         "cost": model.budget.spent(),
         "seconds": round(model.budget.seconds(), 3),
         "problem": problem,
+        **({"companies": companies} if case else {}),
     }
     _write(folder / "traces" / f"{job.name}.json", steps)
     _write(folder / f"{job.name}.json", done)  # the last one: with it, the run is done
     return problem
+
+
+def _advise(trace: Trace, report: Report, case: Case) -> tuple[dict[str, Any], str]:
+    """What each company that won should do, and what went wrong. The report is still good."""
+    companies: dict[str, Any] = {}
+    for nif, contracts in case.companies.items():
+        try:
+            checks, similar = compare(trace, report, case.tender, contracts)
+        except RoundLimitError:
+            raise
+        except LimitReachedError as error:
+            return companies, f"a company was not compared: {error}"
+        advised = advice(report, checks, similar)
+        companies[nif] = {"advice": advised, "similar": similar, "checks": checks}
+    return companies, ""
 
 
 def _write(path: Path, content: dict[str, Any]) -> None:
@@ -102,7 +128,8 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--limit", type=float, required=True, help="dollars, for all the runs")
     parser.add_argument("--ways", nargs="+", choices=WAYS, default=list(WAYS))
-    parser.add_argument("--tenders", nargs="+", choices=known, default=known)
+    parser.add_argument("--tenders", nargs="+")
+    parser.add_argument("--companies", type=Path, help="reads the practice tenders, with a company")
     parser.add_argument("--times", type=int, default=3)
     parser.add_argument("--efforts", nargs="+", choices=EFFORTS, default=[""], help="to try them")
     parser.add_argument("--room", type=int, help="tokens of an answer, with what it thinks")
@@ -112,6 +139,10 @@ def main(arguments: list[str]) -> int:
     options = parser.parse_args(arguments)
     if options.work.resolve().is_relative_to(REPOSITORY):
         parser.error("--work has to be out of the repository: it will have texts of the tenders")
+    cases = read_cases(options.companies) if options.companies else {}
+    known = sorted(cases or known)
+    if strange := set(options.tenders or ()) - set(known):
+        parser.error(f"invalid choice: {sorted(strange)}")
     settings = read_settings()
     if options.address:
         settings = replace(settings, address=options.address)
@@ -120,7 +151,7 @@ def main(arguments: list[str]) -> int:
     jobs = [
         Job(way, tender, time, effort)
         for time in range(1, options.times + 1)
-        for tender in options.tenders
+        for tender in options.tenders or known
         for way in options.ways
         for effort in options.efforts
     ]
@@ -139,7 +170,8 @@ def main(arguments: list[str]) -> int:
         own = replace(settings, reasoning=job.effort or settings.reasoning)
         model = new_model(own, job, options.work, options.limit)
         try:
-            problem = run(job, documents[job.tender], model, runs / job.system)
+            case = cases.get(job.tender)
+            problem = run(job, documents[job.tender], model, runs / job.system, case)
         except (RoundLimitError, ModelError) as error:
             stop.set()
             problem = f"stopped: {error}"

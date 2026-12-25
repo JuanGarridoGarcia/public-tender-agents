@@ -104,6 +104,20 @@
    ]
   },
   {
+   "kind": "team",
+   "what": "One person with experience in following the media, or something similar",
+   "data": {
+    "years": "dos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "se requerirá que, al menos, una de las personas cuente con una experiencia mínima de dos años en la prestación de servicios de seguimiento de medios, análisis de medios de comunicación o servicios de naturaleza análoga"
+    }
+   ]
+  },
+  {
    "kind": "guarantee",
    "what": "Final guarantee, of the price",
    "data": {

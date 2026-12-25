@@ -44,7 +44,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 
 ## 4. What a pull request must pass
 
-Three jobs run in parallel, and each one stops after 10 minutes (D-042). The rules of main ask for the three, for a branch that is up to date with main, and for a pull request. Nobody can skip them.
+Three jobs run in parallel, and each one stops after 10 minutes (D-042). The tests are shared among the cores of the machine (D-066). The rules of main ask for the three, for a branch that is up to date with main, and for a pull request. Nobody can skip them.
 
 | Job | What it checks | The same on your machine |
 |---|---|---|
@@ -149,7 +149,7 @@ with open_past(Path("data/store/state")) as db:
 - **Allowed fields.** Only the fields of a list are shown. A new field of the reader stays hidden until somebody adds it to the list.
 - **No other way in.** A test fails if another program of `src/` reads the store or uses DuckDB (T2.11). Loading and checking the months are the only exceptions.
 - **The history.** To use `awards` for a tender, compare its `known_from` with the one of the tender. An award that arrived later was not known.
-- **A company.** `contracts_at(db, "B99344319", moment)` gives the public contracts that a company had won at a moment: date, title, lots, codes, buyer and price. What counts and what cannot be seen is in D-029. The national platform and the regions are two stores, so it is asked twice. It takes about 10 seconds and 600 MB with all the months.
+- **A company.** `contracts_at(db, "B99344319", moment)` gives the public contracts that a company had won at a moment: date, title, lots, codes, buyer, price and length in days. What counts and what cannot be seen is in D-029. The national platform and the regions are two stores, so it is asked twice. It takes about 10 seconds and 600 MB with all the months.
 
 With the 107 months of the national platform, `published` has 599,309 tenders since July 2020, 24,943 of them with copied lots. None has its own award in sight.
 
@@ -254,7 +254,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 |---|---|
 | `evaluation/grade.py` | Compares one list of a report with the key, line by line, and says what is right, wrong, missing or in doubt |
 | `evaluation/score.py` | The marks of a system in all the tenders, with their intervals, and the rule that says which system stays |
-| `evaluation/verdicts.json` | The doubts that are already settled, with their reasons. It does not exist until the first one |
+| `evaluation/verdicts.json` | The doubts of the development tenders that a person has settled, with their reasons |
 
 `make eval RUNS=folder PDF=folder` marks every system. RUNS has a folder for each system, and in it a file for each tender and repetition, such as `single/20846195.1.json`:
 
@@ -264,8 +264,9 @@ What the model is for, how much it misses in each kind of tender and where it sh
 
 The four lists have the same format as the keys, and `absent` has the kinds of requirement that are not asked for (D-061). It spends nothing.
 
-- **What it writes in RUNS.** For each system, `<system>.score.json` with the marks and `<system>.mistakes.json` with the annex of mistakes. For all of them, `doubts.json`.
+- **What it writes in RUNS.** For each system, `<system>.score.json` with the marks and `<system>.mistakes.json` with the annex of mistakes. For all of them, `doubts.json` and `look_again.json`.
 - **To settle a doubt,** its `answer` and `why` are filled in and it is copied to `evaluation/verdicts.json`. An answer without a reason is refused. If the line is the same as another one of the key, its `what` goes in `line`. `--verdicts` takes several files, and the first one wins: what a person says goes before the file of the judge. The doubt does not say which system wrote the line. If two systems say the same, it is asked once.
+- **When a line is added to a key,** the old answers do not know it. `look_again.json` has the ones that left out a sentence that the key has now (E-041). Each one is read again. If it is the line of the key, the answer is now `same`. If not, it stays as it is, and it will be in the file the next time too.
 - **When the program is sure.** It accepts another way of writing a value ("un (1) perfil" is 1), and never another figure. When it is not clear, it is a doubt and not a mistake.
 - **Formulas** are compared by what they calculate for three bids. The text is never run as a program: only the four operations are allowed.
 - **Who stays.** `python -m evaluation.score RUNS PDF --winner NEW OLD` applies the rule of section 9 of the [protocol](evaluation.md). It refuses if there are doubts, or if the two systems did not read the same tenders the same times.
@@ -276,11 +277,14 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 
 | File | What it does |
 |---|---|
-| `src/tender_agents/single.py` | The three ways of reading a tender: `whole`, `searching` and `groups` (D-062) |
-| `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for the three |
+| `src/tender_agents/single.py` | The ways of reading a tender: `whole`, `searching` and `groups` (D-062), and `twice`, which is `whole` and then a second look for contradictions (D-068) |
+| `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for all of them, and `contradictions.md` is only for the second look |
 | `src/tender_agents/report.py` | Reads the report from the answer of the model. It corrects nothing |
+| `src/tender_agents/citations.py` | Puts each sentence on the page where it really is, and says what it moved (D-067) |
+| `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-081) |
 | `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
-| `evaluation/run.py` | Runs the agent over the development tenders. **It spends money** |
+| `evaluation/companies.py` | Writes the contracts of the companies that won the practice tenders. It is free |
+| `evaluation/run.py` | Runs the agent over the development tenders, or over the practice ones with `--companies`. **It spends money** |
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The reports are left in `FOLDER/runs`, ready for `make eval`.
 
@@ -288,7 +292,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 - **It stops** when the limit of all the runs is reached, when the provider does not answer, or when more than three runs fail.
 - **A useless answer has one more chance.** Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
 - **What the agent did** is in `FOLDER/runs/<way>/traces/`: the pages, the tokens and the cost of each step, without the text of the tender. The answers of the model are in `FOLDER/answers`, out of the repository.
-- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used.
+- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` with `--companies` (D-078).
 
 ## 13. Private data
 

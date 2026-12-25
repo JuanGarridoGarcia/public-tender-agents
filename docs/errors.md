@@ -41,7 +41,19 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-035](#e-035-a-level-of-thinking-that-the-model-does-not-have-was-paid-for) | 2026-12-24 | A level of thinking that the model does not have was paid for | Solved. It cost 0.006 $ |
 | [E-036](#e-036-a-judge-refused-every-question-because-of-a-setting) | 2026-12-24 | A judge refused every question because of a setting | Solved. It cost nothing |
 | [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
+| [E-038](#e-038-a-good-answer-was-taken-as-an-empty-one) | 2026-12-24 | A good answer was taken as an empty one | Solved |
+| [E-039](#e-039-the-highest-mark-that-was-told-was-too-low) | 2026-12-24 | The highest mark that was told was too low | Solved |
 | [E-040](#e-040-two-letters-drawn-as-one-came-as-a-strange-letter) | 2026-12-24 | Two letters drawn as one came as a strange letter | Solved |
+| [E-041](#e-041-an-old-answer-hid-a-new-line-of-the-key) | 2026-12-24 | An old answer hid a new line of the key | Solved |
+| [E-042](#e-042-the-tests-did-not-fit-in-ten-minutes) | 2026-12-24 | The tests did not fit in ten minutes | Solved |
+| [E-043](#e-043-the-agent-gave-the-printed-number-of-the-page) | 2026-12-24 | The agent gave the printed number of the page | Solved |
+| [E-044](#e-044-the-agent-was-not-asked-for-everything-that-is-marked) | 2026-12-24 | The agent was not asked for everything that is marked | Solved |
+| [E-045](#e-045-the-draft-took-the-place-of-the-answer) | 2026-12-25 | The draft took the place of the answer | Solved |
+| [E-046](#e-046-contradictions-that-another-page-explained) | 2026-12-25 | Contradictions that another page explained | Solved |
+| [E-047](#e-047-the-same-mistake-in-the-keys-of-the-test-tenders) | 2026-12-25 | The same mistake in the keys of the test tenders | Solved |
+| [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
+| [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
+| [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 
 ## E-001. Old document links are refused
 
@@ -333,6 +345,24 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What does not change.** The sentences of the agents and of the keys still have to be whole. It was looked at in eight reports: of 28 sentences that were refused, one was because of a table.
 - **What changed.** Before saying that a model fails, its mistakes are read one by one.
 
+## E-038. A good answer was taken as an empty one
+
+- **What happened.** In the round of 180 runs, one report (20897195, the whole tender, second time) came out empty and counted as a failure. The model had written a complete report.
+- **Why.** The model gives two texts: what it thinks and what it answers. This time the whole answer was inside the first one, and the second one was empty. The program only looked at the second one.
+- **How it was seen.** The program tells every report that fails and its reason. The two answers of that report were read one by one.
+- **What it cost.** Nothing more: the answers were saved, and the report was made again from them. In 1,272 paid answers it had happened twice. The other one was in the first trial, and the notes of twelve pages were lost.
+- **What was done.** If the answer is empty, the program looks at what the model thinks, and takes it only if it is JSON from the beginning to the end. Lists that are half written among the thoughts are never taken, because they are drafts.
+- **What changed.** Before counting a failure against a model, its saved answer is read.
+
+## E-039. The highest mark that was told was too low
+
+- **What happened.** Before the judge, the program said that reading the whole tender would find between 81 % and 86 % of the requirements. The final figure is 88 %. Claude had told Juan the first one.
+- **Why.** The program thought that a line in doubt could only be the same as the line of the key that looks most like it. The judge can say that it is the same as any other one (D-064), and the range did not change when that was added.
+- **How it was seen.** The marks after the judge were compared with the range told before. T4.15 did not see it, because its random answers never named another line.
+- **What it cost.** Nothing. No way of reading was chosen with the range: the program refuses to say who wins while there are doubts.
+- **What was done.** The highest mark now sends each line in doubt to the best place that is left, and the lowest one supposes that it spoils something that was right. That range was from 81 % to 94 %. It is wider, and it is true.
+- **What changed.** When a new kind of answer is added, the random answers of T4.15 get it too.
+
 ## E-040. Two letters drawn as one came as a strange letter
 
 - **What happened.** In two documents, "contratista" came as "contraƟsta": 92 times in one and 3 in the other. The words had no mark, and a quote written with "ti" would not have been found on its page.
@@ -340,3 +370,96 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** Looking for letters that Spanish does not use, in the documents of 24 December.
 - **What was done.** That letter is read as "ti". It is the only one of its kind in the 257 documents looked at, without the ones of the exam.
 - **What changed.** T2.23 has a page with it.
+
+## E-041. An old answer hid a new line of the key
+
+- **What happened.** The judge had said that some lines of the agents were missing from the keys. Juan accepted some of them, and they were added. When the marks were calculated again, the agents that had said those lines got nothing for them.
+- **Why.** An answer of the judge is kept and used again, so that it is not paid twice. "It is missing" and "it does not count" were true with the key of that day, and nobody asked again after the key changed. The program only stopped when a line had been taken out of the key.
+- **How it was seen.** The marks were calculated with the new keys, and lines that the agent does say were counted as missing.
+- **What it cost.** Nothing. No figure had been published with the new keys.
+- **What was done.** The program now looks for the old answers that left out a sentence that the key has, and writes them in `look_again.json`. There were 23, and a person has settled them. It does not change them by itself, because two lines can have the same sentence and not be the same: in seven other answers they are not.
+- **What changed.** T4.28 tries it with every line of the 20 keys, as if a judge had said before that it was missing.
+
+## E-042. The tests did not fit in ten minutes
+
+- **What happened.** The `tests` job of pull request 36 was cancelled after 10 minutes. No test had failed: the 796 without Docker had passed, and the 11 of the image were starting.
+- **Why.** That machine of GitHub was slower: the same work took 9:38, and 7:25 on another one three hours before. It is the same cause as E-027, and the higher limit of D-042 only gave some time. Each pull request adds tests, and they ran one after another in one core of the four that the machine has.
+- **How it was seen.** Juan asked what had happened to the checks. The times of each file in the two logs show that everything was about 30 % slower, and not one test.
+- **What was done.** The tests are shared among the four cores (D-066). The limit is still 10 minutes, and no test was taken out.
+- **What changed.** Claude had seen a job of 8:30 and had left it for later. When a job passes 8 minutes of its 10, it is fixed in that pull request.
+
+## E-043. The agent gave the printed number of the page
+
+- **What happened.** In the second version the right citations fell from 95.9 % to 94.1 %, below the minimum.
+- **Why.** Sheet 32 of the administrative document of 20780311 has "Página 31" printed on it. The agent copied the sentence well and sometimes gave the printed number, although each page has its real number in the mark before it.
+- **How it was seen.** Each wrong citation was looked for in the rest of its document. Of 121, 75 were on only one other page, almost always the next one. The first version had 35.
+- **What was done.** A program checks each page and corrects it (D-067). The citations are now 97.8 %.
+
+## E-044. The agent was not asked for everything that is marked
+
+- **What happened.** The first version missed 54 of the 193 documents of the keys in each round. About 28 of them are only sent by some companies: joint bids, companies that lend their solvency, groups, foreign companies, or those with confidential parts.
+- **Why.** The guide says that they count. The instructions of the agent were a summary of the guide, and that part was left out. So were a dynamic purchasing system, an insurance that is shown before signing, and the means that a company must already have.
+- **How it was seen.** The lines that were missed were put into groups, and each group was looked for in the instructions.
+- **What it cost.** The marks of the first version were lower than they had to be, also for the other two ways of reading, which have the same instructions.
+- **What was done.** The instructions were completed with the guide. The documents went from 72.0 % to 87.8 %, and the requirements from 86.2 % to 92.3 %.
+- **What changed.** T4.21 checks that every kind that is marked is in the instructions, but not every rule. When the guide changes, the instructions are read again next to it.
+
+## E-045. The draft took the place of the answer
+
+- **What happened.** In 8 of the 60 second looks for contradictions, the answer had the list of facts and not the one of contradictions. Asking again solved six. The other two were lost, and those reports only have what the first look found.
+- **Why.** The instructions asked for two lists: first the facts that are in several places, as a draft, and then the contradictions. The model already makes that draft when it thinks. In at least four of the eight, its thoughts had a contradiction ready to be written, but it wrote the draft and closed the answer.
+- **How it was seen.** The program tells when a second look is lost. The saved answers were read, and the same fault was in the ones that had been solved by asking again.
+- **What it cost.** Eight calls that were not needed, less than 0.01 $.
+- **What was done.** The draft was taken out of the instructions. The answer has only the list of contradictions, and each one has a sentence that says why both things cannot be true at once. With the same 20 tenders, 60 of the 60 second looks could be read at the first attempt.
+
+## E-046. Contradictions that another page explained
+
+- **What happened.** Four of the 25 contradictions of the development keys were not contradictions: another part of the document explained them. In 20934470 the key said that the bid was sent through one platform or through another. Page 6 says that the tool is in the profile of the buyer, and pages 44 and 73 say that the bid goes only through the other platform, which is opened from that profile.
+- **Why.** Each contradiction was checked by reading the pages of its two sentences, and not the rest. The program that checks the keys looks for each sentence on its page. It cannot know that a third page explains them.
+- **How it was seen.** Juan asked how the tenders could have so many contradictions, and whether we were missing the context. He was right in one that had just been proposed, so the 25 old ones were read again, looking for their topic in the two whole documents.
+- **What it changed.** The agent lost marks for not seeing three serious contradictions that did not exist, and in one tender for not naming two optional documents.
+- **What was done.** The four are out of the keys, each one accepted by Juan (D-069). The other 21 have nothing that explains them. The guide now asks to search the whole document before writing one.
+
+## E-047. The same mistake in the keys of the test tenders
+
+- **What happened.** 26 of the 55 contradictions of the keys of the test tenders were not contradictions, because the tender explained them (E-046). Three real ones were missing, two serious and one minor. In another one, the two sentences were right but the fact that did not agree was a different one.
+- **Why.** They were written in the same way as the ones of the development keys: by reading the two pages of each one, and not the rest.
+- **How it was seen.** Juan asked if the old contradictions had the same problem, and then if the whole tenders had been read. They had not: the first review only looked for the words of each topic. So the 15 tenders that still had a contradiction were read from start to end, about 1,500 pages.
+- **Another mistake on the way.** That reading only had the text of the pages. A drawing in one of them settled a doubt that the text left open. The nine pages with large pictures of the 15 tenders were then looked at, and no other one changed anything.
+- **What it could have caused.** In the final exam, the agents would have lost marks for not warning of 26 contradictions that do not exist. None of them has taken that exam yet, so no mark has to be corrected.
+- **What was done.** Juan decided them with the sentences and the pages: first 21 together, and then the doubtful ones and the new ones. The keys had then 32 contradictions, 27 serious and 5 minor. The rest of their lines did not change. A copy of the old keys is kept with them, outside the repository.
+- **The last five tenders.** They had no contradiction left in their keys, so they were not read again at first, and one had been checked only by looking for its topic. Juan asked why. They were then read from start to end too, with their drawings, 248 pages. The one that was taken out stays out, and one minor contradiction was missing. Juan added it, so the keys have 33 contradictions, 27 serious and 6 minor. The 20 tenders have now been read whole.
+
+## E-048. The judge cost double what was told
+
+- **What happened.** Before the last measure of reading in groups, Juan was told that the judge would cost about 0.40 $, and the whole measure 1.05 $. The judge cost 0.79 $, and the measure 1.46 $. The limit that he had allowed, 1.50 $, was not passed.
+- **Why.** The estimate used the number of doubts of the whole tender, about 600. Reading in groups writes many more lines, and it left 1,101 doubts. The first round already had reports in groups, so their doubts could have been counted for free before giving a figure.
+- **How it was seen.** The doubts are counted before asking the judge, and Juan was told then, before most of that money was spent.
+- **What it caused.** The limit stopped the judge with 39 doubts without an answer. Claude settled them, and the 19 that the judge did not know, by reading the tenders.
+- **On the way.** With 12 questions at once the provider refused some of them, and the judge stopped early. Nothing was paid twice, because each answer is saved when it arrives. With 5 at once it finished.
+- **What was done.** From now on, the estimate of a judge comes from counting the doubts of the most similar reports that are already paid, and the questions go 5 at once.
+
+## E-049. An example that left out a contract
+
+- **What happened.** D-029 gave 20697894, selling theatre tickets, as an example of a company that won without enough public contracts: about 41,000 € were asked for, and its best year had 37,500 €. The company also had a contract of 74,615 € for two years, awarded in May 2024, for selling the tickets of a concert hall.
+- **Why.** The count of that table only looked at the first code of each contract. The one of the concert hall has five codes, and the first one is of another kind. The program that gives the contracts of a company (`contracts_at`) was right and gave it.
+- **How it was seen.** The contracts of the winners of the 40 tenders of D-078 were taken out, this one is among them, and its figure did not match.
+- **What it caused.** Juan was told this example three times while he decided the business figures (D-077). None of the decisions depends on it: seven of the 40 winners have no public contract with the same first three digits of the code in the years that count.
+- **The first correction was wrong too.** Juan was told that with this contract the company did reach the 41,000 €. That counted its whole price in one year. Shared between its two years, and added to the other contract for selling tickets, the best year is 2025, with about 37,600 €. He was told the same morning.
+- **What was done.** D-029 has its correction. The count for the agent has to look at all the codes of a contract, and share its price among its years.
+
+## E-050. Seven wrong advices in the practice with companies
+
+- **What happened.** The agent read the 40 practice tenders (D-078) and said what each company that won should do: 42 advices. They were checked by hand, with the tender in front, and seven were wrong.
+- **Three said "review this first" and had to say "bid":**
+  - 17275189 asks for three contracts that add up to 141,606.63 €. The program asked for that amount in each one.
+  - 17283095 asks for an amount "equal to the estimated value". The model gave the right figure, and the program refused it because it is not in that sentence.
+  - 17595538 asks for a list of the work of the last three years. It was taken for three years of experience.
+- **Four said "bid" and had to say "review this first", which is worse:**
+  - 17999276 and 19746294 had requirements with a condition, such as "the proof is not handed in, but it has to be met". The program took every condition for something that is only for other companies, and left them out.
+  - 17223009 asks for five projects with generative artificial intelligence, and 27 contracts of digital tourism were counted. 17147677 asks for a program installed in three water services, and remote control works were counted.
+- **Other mistakes without effect on the advice.** The amount that the tender writes was not used when the model also said how it was worked out, in seven tenders. "27674.16€" was read as 2.7 million. That one was seen in the draft of the correction, before it was used.
+- **What was done.** The program and the instructions of the model were corrected (D-080, D-081), and the step was repeated with the readings that were already paid. The first six are right now, and T4.35 has them. 17147677 is still wrong: the titles do not say that those works are something else.
+- **A new one.** The first repetition made 16615944 wrong, which was right before. It is the reason for D-082, and with it that advice is right again: 41 of 42.
+- **A wrong figure told to Juan.** He was told that 34 of the 42 advices were right, and they were 35. In 17761140 a similar supply is asked for in each of the last three years, only one can be seen, and "review this first" was right. He was told an hour later.
+- **The limit of this check.** The corrections were made looking at these same tenders, so with others it will be worse. None of these figures is a result (D-078).

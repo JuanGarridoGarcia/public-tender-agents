@@ -15,11 +15,14 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import run, score
+from evaluation.companies import practice
 from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
+from tender_agents.company import BID, NOT_ENOUGH
 from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
-from tender_agents.single import MOST_TURNS, WAYS, groups, prompt, search
+from tender_agents.single import MOST_TURNS, WAYS, groups, prompt, read_tender, search
+from tender_agents.trace import Trace
 from tests.client.imitation import Imitation, running
 from tests.documents.pages import ANNOUNCEMENT
 
@@ -27,6 +30,7 @@ from tests.documents.pages import ANNOUNCEMENT
 TENDER, OTHER = "20845616", "20876891"
 TEXT, FINISH = "choices.0.message.content", "choices.0.finish_reason"
 CALLS = "choices.0.message.tool_calls"
+THOUGHT = "choices.0.message.reasoning"
 LONG = 24  # pages of the administrative document: the announcement, eight times
 Launch = Callable[..., int]
 
@@ -42,6 +46,12 @@ SENT = _line("registration", "Day it was sent", {"day": "11 de diciembre"}, 21,
 PRICE = _line("price", "Price", {"points": "60"}, 2, "Económico (Ponderación: 60%)")
 KEY: dict[str, Any] = {"requirements": [VALUE, SENT], "risks": [], "price": [PRICE]}
 KEY["documents"] = []
+# The announcement has no contradiction. These two sentences are in it, about different things.
+TWO_VALUES: dict[str, Any] = {
+    "what": "A made up contradiction",
+    "data": {"first": "847.583", "second": "60%"},
+    "where": [VALUE["where"][0], PRICE["where"][0]],
+}
 ABSENT = sorted(KINDS["requirements"] - {"economic solvency", "registration"})
 GOOD = {TEXT: json.dumps(KEY | {"absent": ABSENT}, ensure_ascii=False)}
 USELESS = {TEXT: "I cannot help with that"}
@@ -144,18 +154,36 @@ def _notes(question: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def _answer_notes(openrouter: Imitation) -> None:
+def _answer_notes(openrouter: Imitation, report: str = GOOD[TEXT]) -> None:
     """Each group gets its own notes, and the last call gets the whole report."""
     real = openrouter.answer
 
     def answer(question: dict[str, Any]) -> dict[str, Any]:
         found = real(question)
         alone = _marks(question["messages"][1]["content"])
-        content = json.dumps(_notes(question), ensure_ascii=False) if alone else GOOD[TEXT]
+        content = json.dumps(_notes(question), ensure_ascii=False) if alone else report
         found["choices"][0]["message"]["content"] = content
         return found
 
     openrouter.answer = answer  # type: ignore[method-assign]
+
+
+def _answer_twice(openrouter: Imitation, found: list[Any], report: str = GOOD[TEXT]) -> None:
+    """The first look gets the report, and the second one the contradictions."""
+    real = openrouter.answer
+
+    def answer(question: dict[str, Any]) -> dict[str, Any]:
+        whole = real(question)
+        second = json.dumps({"facts": [], "contradictions": found}, ensure_ascii=False)
+        content = second if _is_second(question) else report
+        whole["choices"][0]["message"]["content"] = content
+        return whole
+
+    openrouter.answer = answer  # type: ignore[method-assign]
+
+
+def _is_second(question: dict[str, Any]) -> bool:
+    return bool(question["messages"][0]["content"] == prompt("contradictions"))
 
 
 EVERY_PAGE = [("administrative", n) for n in range(1, LONG + 1)] + [
@@ -175,6 +203,8 @@ def test_the_whole_way_from_the_documents_to_the_mark(
     monkeypatch.setattr(run, "pages_of", pages_of)  # the real files
     if way == "groups":
         _answer_notes(openrouter)
+    elif way == "twice":
+        _answer_twice(openrouter, [])
     else:
         openrouter.always = {"primeintellect/flex": GOOD}
     if way == "searching":
@@ -328,8 +358,8 @@ def test_the_limit_of_all_the_runs_stops_everything_and_is_not_a_failure_of_the_
     openrouter: Imitation, launch: Launch, desk: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     openrouter.always = {"primeintellect/flex": GOOD}
-    assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3, limit=0.009) == 1
-    assert 0 < openrouter.bill <= 0.009
+    assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3, limit=0.013) == 1
+    assert 0 < openrouter.bill <= 0.013
     done = list((desk / "work/runs/whole").glob("*.json"))
     assert len(done) == len(openrouter.questions) < 6
     # With more money it goes on, and it does not repeat the first ones.
@@ -407,6 +437,58 @@ def test_a_useless_answer_has_one_more_chance_and_then_counts_as_zero(
 
 
 # T4.20
+@pytest.mark.parametrize("empty", [None, "", " \n"])
+@pytest.mark.parametrize("shape", ["{}", "```json\n{}\n```", "\n```\n{}```\n"])
+def test_an_answer_that_arrives_where_the_model_thinks_is_not_lost(
+    empty: str | None, shape: str, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    whole = json.dumps(json.loads(GOOD[TEXT]), indent=1)  # in several lines, as the real ones
+    openrouter.plan = [{TEXT: empty, THOUGHT: shape.replace("{}", whole)}]
+    launch("whole", "--spend")
+    done = _done(desk, "whole")
+    assert (done["problem"], done["report"]["requirements"]) == ("", KEY["requirements"])
+    assert len(openrouter.questions) == 1  # there is no second chance to pay
+
+
+# T4.20
+@pytest.mark.parametrize(
+    "answer",
+    [
+        {THOUGHT: "Let me write it: " + GOOD[TEXT]},
+        {THOUGHT: GOOD[TEXT] + "\nWait, page 3 is wrong"},
+        {THOUGHT: GOOD[TEXT] * 2},
+        {THOUGHT: f"```json\n{GOOD[TEXT]}\n```\nNo.\n```json\n{GOOD[TEXT]}\n```"},
+        {THOUGHT: GOOD[TEXT][:-1]},
+        {THOUGHT: "[1]"},
+        {THOUGHT: None},
+        {THOUGHT: GOOD[TEXT], FINISH: "length"},
+        {THOUGHT: GOOD[TEXT], TEXT: "I cannot help with that"},
+    ],
+)
+def test_a_draft_among_the_thoughts_is_never_an_answer(
+    answer: dict[str, Any], openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    openrouter.plan = [{TEXT: None} | answer, USELESS]
+    launch("whole", "--spend")
+    assert "not JSON" in _done(desk, "whole")["problem"]
+    assert len(openrouter.questions) == 2
+
+
+# T4.20
+def test_what_is_answered_goes_before_what_is_thought(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    other = {THOUGHT: json.dumps({**KEY, "requirements": [], "absent": []})}
+    openrouter.plan = [GOOD | other]
+    launch("whole", "--spend")
+    assert _done(desk, "whole")["report"]["requirements"] == KEY["requirements"]
+    # Asking for a page is an answer too, although it has no text.
+    openrouter.plan = [_asks(_open("administrative", 1, 24)) | other, GOOD]
+    launch("searching", "--spend")
+    assert _done(desk, "searching")["report"]["requirements"] == KEY["requirements"]
+
+
+# T4.20
 def test_a_group_that_fails_does_not_lose_the_others_and_is_told(
     openrouter: Imitation, launch: Launch, desk: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
@@ -450,7 +532,7 @@ def test_the_agent_does_not_see_the_key(openrouter: Imitation, launch: Launch) -
 
 # T4.21
 def test_the_instructions_do_not_give_away_any_answer() -> None:
-    told = prompt("report", "search", "notes", "join")
+    told = prompt("report", "search", "notes", "join", "contradictions")
     assert not re.search(r"\b\d{8}\b", told)  # no tender is named
     words = " ".join(pieces(told))
     for path in KEYS.glob("*.json"):
@@ -496,6 +578,34 @@ def test_the_tenders_of_the_exam_are_refused(
     assert openrouter.questions == []
 
 
+# T4.29
+@pytest.mark.parametrize("way", WAYS)
+def test_the_page_of_each_sentence_is_checked_in_every_way(
+    way: str, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    # The sentence is only on the first page of the technical document, which has three.
+    place = VALUE["where"][0] | {"document": "technical"}
+    lost = PRICE["where"][0] | {"quote": "una frase que nadie ha escrito"}
+    said = KEY | {
+        "requirements": [VALUE | {"where": [place | {"page": 3}]}, SENT],
+        "price": [PRICE | {"where": [lost]}],
+        "absent": ABSENT,
+    }
+    answer = {TEXT: json.dumps(said, ensure_ascii=False)}
+    if way == "groups":
+        _answer_notes(openrouter, answer[TEXT])
+    elif way == "twice":
+        _answer_twice(openrouter, [], answer[TEXT])
+    else:
+        opens = [_asks(_open("technical", 1, 3))] if way == "searching" else []
+        openrouter.plan = [*opens, answer]
+    launch(way, "--spend")
+    good = VALUE | {"where": [place]}
+    assert _done(desk, way)["report"] == said | {"requirements": [good, SENT]}
+    [step] = [one for one in _steps(desk, way)["steps"] if one["step"] == "check the pages"]
+    assert step["moved"] == [{"document": "technical", "from": 3, "to": 1}]
+
+
 # T4.22
 @pytest.mark.parametrize("way", WAYS)
 def test_the_steps_add_up_and_do_not_have_the_text_of_the_tender(
@@ -506,6 +616,9 @@ def test_the_steps_add_up_and_do_not_have_the_text_of_the_tender(
         openrouter.plan = [_asks(_open("administrative", 1, 12)), USELESS, GOOD]
     if way == "whole":
         openrouter.plan = [USELESS, GOOD]
+    if way == "twice":
+        openrouter.plan = [USELESS]
+        _answer_twice(openrouter, [TWO_VALUES])
     launch(way, "--spend")
     steps = _steps(desk, way)
     calls = [step for step in steps["steps"] if "cost" in step]
@@ -528,3 +641,311 @@ def test_the_answers_stay_out_of_the_repository(
     with pytest.raises(SystemExit):
         run.main([str(desk / "pdf"), "--work", str(run.REPOSITORY / "data"), "--limit", "1"])
     assert "out of the repository" in capsys.readouterr().err
+
+
+# T4.30
+def test_the_second_look_gets_every_page_and_nothing_of_the_first_report(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    """They are two independent readers (D-068)."""
+    said = json.dumps(KEY | {"requirements": [VALUE | {"what": "zzz"}]}, ensure_ascii=False)
+    _answer_twice(openrouter, [TWO_VALUES], said)
+    launch("twice", "--spend")
+    first, second = openrouter.questions
+    assert (_is_second(first), _is_second(second)) == (False, True)
+    assert [one["role"] for one in second["messages"]] == ["system", "user"]
+    assert _marks(second["messages"][1]["content"]) == EVERY_PAGE
+    assert second["messages"][1] == first["messages"][1]
+    assert "zzz" not in json.dumps(second)
+    report = _done(desk, "twice")["report"]
+    assert report["risks"] == [TWO_VALUES | {"kind": "contradiction"}]
+    assert report["requirements"] == [VALUE | {"what": "zzz"}]
+
+
+# T4.30
+def test_each_real_contradiction_is_once_and_no_other_line_changes(
+    openrouter: Imitation, tmp_path: Path
+) -> None:
+    """The first look sees one of every two, and the second one sees all, half of them backwards."""
+    seen = 0
+    settings = replace(read_settings(), address=openrouter.address)
+    real = openrouter.answer
+    for path in sorted(KEYS.glob("*.json")):
+        key = {part: [_plain(line) for line in read_key(path)[part]] for part in KINDS}
+        risks = key["risks"]
+        double = [line for line in risks if line["kind"] == "contradiction"]
+        first = [line for line in risks if line not in double[::2]]
+        second = [
+            line | {"data": dict(zip(line["data"], reversed(line["data"].values()), strict=True))}
+            if number % 4 < 2
+            else line
+            for number, line in enumerate(double)
+        ]
+        _answer_twice(openrouter, second, json.dumps(key | {"risks": first, "absent": ["team"]}))
+        trace = Trace(run.new_model(settings, run.Job("twice", path.stem, 1), tmp_path, 1))
+        report = read_tender("twice", trace, _pages())
+        openrouter.answer = real  # type: ignore[method-assign]
+        new = [line for line in second if _values(line) not in map(_values, first)]
+        assert len(new) == len(double[::2])
+        assert report.content() == key | {"risks": first + new, "absent": ["team"]}, path.stem
+        seen += len(double)
+    assert seen > 20
+
+
+SHAPE = ("kind", "what", "data", "where")
+
+
+def _plain(line: dict[str, Any]) -> dict[str, Any]:
+    """A line of the key as an agent would write it."""
+    return {name: value for name, value in line.items() if name in {*SHAPE, "lot", "condition"}}
+
+
+def _values(line: dict[str, Any]) -> tuple[str, list[str]]:
+    return line["what"], sorted(line["data"].values())
+
+
+OTHER_VALUES = TWO_VALUES | {"data": {"first": "5 días", "second": "10 días"}}
+BACKWARDS = {"data": {"first": "60 %", "second": "847.583,00"}}
+WITH_MORE = {"data": {"why": "text", "first": "5 días", "second": "10 días"}}
+OTHER_DOCUMENT = {
+    "where": [place | {"document": "technical"} for place in TWO_VALUES["where"]],
+}
+FAR = {"where": [SENT["where"][0]]}
+
+
+# T4.30
+@pytest.mark.parametrize(
+    ("found", "new", "refused"),
+    [
+        pytest.param([], 0, 0, id="none"),
+        pytest.param([TWO_VALUES], 0, 0, id="the same"),
+        pytest.param(
+            [TWO_VALUES | BACKWARDS], 0, 0, id="the same, backwards and written another way"
+        ),
+        pytest.param(
+            [TWO_VALUES | {"where": TWO_VALUES["where"][1:]}], 0, 0, id="the same, with one page"
+        ),
+        pytest.param([TWO_VALUES | FAR], 1, 0, id="the same values in another page"),
+        pytest.param([TWO_VALUES | OTHER_DOCUMENT], 1, 0, id="the same values in another document"),
+        pytest.param([OTHER_VALUES], 1, 0, id="other values in the same pages"),
+        pytest.param([OTHER_VALUES | WITH_MORE], 1, 0, id="a datum that nobody asked for"),
+        pytest.param([OTHER_VALUES, OTHER_VALUES], 1, 0, id="a new one, twice"),
+        pytest.param([OTHER_VALUES | {"kind": "penalty"}], 1, 0, id="another kind"),
+        pytest.param([TWO_VALUES | {"data": {"first": "5 días"}}], 0, 1, id="only one value"),
+        pytest.param(
+            [TWO_VALUES | {"data": {"first": "5", "second": ""}}], 0, 1, id="an empty value"
+        ),
+        pytest.param(
+            [TWO_VALUES | {"data": {"first": "5 días", "second": "5 DÍAS."}}],
+            0,
+            1,
+            id="equal values",
+        ),
+        pytest.param([OTHER_VALUES | {"where": []}], 0, 1, id="without a place"),
+        pytest.param([{"what": "It", "data": OTHER_VALUES["data"]}], 0, 1, id="no places at all"),
+        pytest.param(["text", None, 3, OTHER_VALUES], 1, 3, id="no shape, and a good one"),
+    ],
+)
+def test_the_second_look_only_adds_what_is_new_and_has_two_values_and_a_place(
+    found: list[Any], new: int, refused: int, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    known = TWO_VALUES | {"kind": "contradiction"}
+    penalty = PRICE | {"kind": "penalty", "data": {"first": "5 días", "second": "10 días"}}
+    first = KEY | {"risks": [penalty, known], "absent": ABSENT}
+    _answer_twice(openrouter, found, json.dumps(first))
+    launch("twice", "--spend")
+    report = _done(desk, "twice")["report"]
+    assert report["risks"][:2] == [penalty, known]
+    assert {line["kind"] for line in report["risks"][2:]} <= {"contradiction"}
+    assert all(set(line["data"]) == {"first", "second"} for line in report["risks"][2:])
+    assert len(report["risks"]) == 2 + new
+    assert report | {"risks": first["risks"]} == first
+    steps = _steps(desk, "twice")
+    assert len(steps["refused"]) == refused
+    [step] = [one for one in steps["steps"] if one["step"] == "join"]
+    assert (step["found"], step["new"]) == (len(found) - refused, new)
+
+
+# T4.30
+@pytest.mark.parametrize(
+    "bad",
+    [
+        pytest.param(USELESS, id="no JSON"),
+        pytest.param(GOOD, id="a whole report"),
+        pytest.param({TEXT: '{"contradictions": {}}'}, id="not a list"),
+        pytest.param({TEXT: '{"contradictions": []}', FINISH: "length"}, id="cut"),
+    ],
+)
+def test_if_the_second_look_fails_twice_the_first_report_stays(
+    bad: dict[str, Any], openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    openrouter.plan = [GOOD, bad, bad]
+    assert launch("twice", "--spend") == 0
+    assert len(openrouter.questions) == 3  # it is not asked for ever
+    if bad is GOOD:  # it is told what was missing
+        assert "contradictions" in openrouter.questions[-1]["messages"][-1]["content"]
+    done = _done(desk, "twice")
+    assert done["report"] == json.loads(GOOD[TEXT])
+    assert "contradictions" in done["problem"]
+    assert done["cost"] == pytest.approx(openrouter.bill)
+    openrouter.plan = [GOOD, bad, {TEXT: json.dumps({"contradictions": [TWO_VALUES]})}]
+    launch("twice", "--spend", tenders=(OTHER,))
+    done = _done(desk, "twice", OTHER)
+    assert (len(done["report"]["risks"]), done["problem"]) == (1, "")
+
+
+# T4.30
+def test_a_first_look_that_was_paid_is_not_paid_again(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    """Also when it was paid by the way of only one call: the question is the same one."""
+    openrouter.plan = [GOOD, GOOD]
+    launch("whole", "--spend", times=2)
+    shutil.copytree(desk / "work/answers/whole", desk / "work/answers/twice")
+    openrouter.plan = [{TEXT: json.dumps({"contradictions": [TWO_VALUES]})}, 402]
+    assert launch("twice", "--spend", times=2) == 1  # the money is over in the second one
+    openrouter.plan = [{TEXT: json.dumps({"contradictions": [TWO_VALUES]})}]
+    assert launch("twice", "--spend", times=2) == 0
+    assert [_is_second(question) for question in openrouter.questions] == [False] * 2 + [True] * 3
+    for time in (1, 2):
+        assert len(_done(desk, "twice", time=time)["report"]["risks"]) == 1
+
+
+CASE = json.loads((KEYS.parents[1] / "tests/fixtures/contracts.json").read_text())
+PRACTICE_ONE, COMPANY, ANOTHER = CASE["tender"], "B00000001", "B00000002"
+COMPARED = {
+    TEXT: json.dumps(
+        {"requirements": [{"requirement": 1, "asks": "other"}], "similar": list(range(1, 9))}
+    )
+}
+
+
+@pytest.fixture
+def cases(desk: Path) -> Callable[..., str]:
+    """The file of the companies, with the real contracts of one and a made-up number."""
+    shutil.copytree(desk / "pdf" / TENDER, desk / "pdf" / PRACTICE_ONE)
+
+    def write(*tenders: str, companies: tuple[str, ...] = (COMPANY,)) -> str:
+        about = {name: value for name, value in CASE.items() if name != "contracts"}
+        # Each company has one contract less than the one before, so the questions are different.
+        won = {nif: CASE["contracts"][: -n or None] for n, nif in enumerate(companies)}
+        content = [about | {"tender": tender, "companies": won} for tender in tenders]
+        (desk / "cases.json").write_text(json.dumps(content))
+        return str(desk / "cases.json")
+
+    return write
+
+
+# T4.34
+def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
+    openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
+) -> None:
+    more = ("--companies", cases(PRACTICE_ONE, companies=(COMPANY, ANOTHER)), "--spend")
+    openrouter.plan = [GOOD, *[COMPARED] * 4]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
+    done = _done(desk, "whole", PRACTICE_ONE)
+    assert done["report"] == KEY | {"absent": ABSENT}
+    assert set(done["companies"]) == {COMPANY, ANOTHER}
+    for one in done["companies"].values():
+        assert one["advice"] == {"": BID}
+        assert one["similar"]
+        assert [check["requirement"] for check in one["checks"]] == [0, 1]
+    assert (done["problem"], done["cost"]) == ("", pytest.approx(openrouter.bill))
+    # The model cannot know which company it is, nor which buyers paid it.
+    asked = [json.dumps(q, ensure_ascii=False) for q in openrouter.questions]
+    buyers = {contract["buyer_name"] for contract in CASE["contracts"]}
+    for question in asked:
+        assert not [name for name in (COMPANY, ANOTHER, *buyers) if name in question]
+    assert len(set(asked)) == 5  # the report, and each company twice
+    assert "Palau de la Música" in asked[1]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
+    assert len(openrouter.questions) == 5
+
+
+# T4.34
+@pytest.mark.parametrize("failure", ["useless", "limit"])
+def test_if_the_company_fails_the_report_that_was_paid_stays(
+    failure: str,
+    openrouter: Imitation,
+    launch: Launch,
+    desk: Path,
+    cases: Callable[..., str],
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    if failure == "limit":
+        settings = replace(read_settings(), report_calls=1)
+        monkeypatch.setattr(run, "read_settings", lambda: settings)
+    openrouter.plan = [GOOD, USELESS, USELESS]
+    launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
+    done = _done(desk, "whole", PRACTICE_ONE)
+    assert done["report"] == KEY | {"absent": ABSENT}
+    assert "company" in done["problem"]
+    advised = [one["advice"] for one in done["companies"].values()]
+    assert advised == ([] if failure == "limit" else [{"": NOT_ENOUGH}])
+    assert len(openrouter.questions) == (1 if failure == "limit" else 3)
+
+
+# T4.34
+def test_when_all_the_money_is_spent_the_company_waits_for_another_day(
+    openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
+) -> None:
+    """The run is not done, so it goes on later with the report that was already paid."""
+    more = ("--companies", cases(PRACTICE_ONE), "--spend")
+    openrouter.plan = [GOOD, 402]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 1
+    assert not (desk / f"work/runs/whole/{PRACTICE_ONE}.1.json").exists()
+    # The same with the limit of all the runs: there is only enough for the report.
+    openrouter.questions.clear()
+    enough = openrouter.bill + 0.001
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,), limit=enough) == 1
+    assert openrouter.questions == []
+    assert not (desk / f"work/runs/whole/{PRACTICE_ONE}.1.json").exists()
+    openrouter.plan = [COMPARED, COMPARED]
+    assert launch("whole", *more, tenders=(PRACTICE_ONE,)) == 0
+    assert len(openrouter.questions) == 2
+
+
+# T4.34
+def test_a_tender_that_could_not_be_read_has_no_advice(
+    openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
+) -> None:
+    """An empty report asks for nothing, and "bid" would come out of it."""
+    openrouter.plan = [USELESS, USELESS]
+    launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
+    done = _done(desk, "whole", PRACTICE_ONE)
+    assert done["problem"].startswith("ReportError")
+    assert done["companies"] == {}
+    assert len(openrouter.questions) == 2
+
+
+# T4.34
+def test_only_the_practice_tenders_can_be_read_with_a_company(
+    openrouter: Imitation,
+    launch: Launch,
+    cases: Callable[..., str],
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """The others are closed until the end (D-078), and the exam is never read here."""
+    allowed = set(practice())
+    with (KEYS.parent / "tenders.csv").open() as file:
+        groups = {row["tender"]: row["group"] for row in csv.DictReader(file)}
+    assert len(allowed) == 43
+    assert {groups[tender] for tender in allowed} == {"automatic"}
+    for tender in sorted(set(groups) - allowed):
+        with pytest.raises(ValueError, match="not one of the practice tenders"):
+            launch("whole", "--companies", cases(PRACTICE_ONE, tender), "--spend")
+    # Without the companies a practice tender has no key, and with them a key is not used.
+    with pytest.raises(SystemExit):
+        launch("whole", "--spend", tenders=(PRACTICE_ONE,))
+    with pytest.raises(SystemExit):
+        launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(TENDER,))
+    assert "invalid choice" in capsys.readouterr().err
+    assert openrouter.questions == []
+
+
+# T4.34
+def test_the_practice_tenders_are_the_ones_of_the_decision() -> None:
+    text = (KEYS.parents[1] / "docs/decisions.md").read_text(encoding="utf-8")
+    decision = text[text.index("## D-078") : text.index("## D-079")]
+    drawn = set(re.findall(r"\b\d{8}\b", decision))
+    assert set(practice()) == drawn

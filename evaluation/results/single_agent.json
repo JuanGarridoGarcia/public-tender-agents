@@ -1,0 +1,269 @@
+{
+ "day": "2026-12-24",
+ "tenders": 20,
+ "requirements in the keys": 109,
+ "repetitions": 3,
+ "thinking": "low",
+ "judge": "mistralai/mistral-5-flash",
+ "dollars": {
+  "agent": 1.0645,
+  "judge": 0.5997
+ },
+ "ways": {
+  "whole": {
+   "runs": 60,
+   "tenders": 20,
+   "doubts": 0,
+   "settled by": {
+    "mistralai/mistral-5-flash": 715,
+    "a person": 93
+   },
+   "marks": {
+    "recall": {
+     "mark": 0.8624,
+     "interval": [
+      0.7937,
+      0.9255
+     ]
+    },
+    "recall of what leaves out": {
+     "mark": 0.8528,
+     "interval": [
+      0.7817,
+      0.9174
+     ]
+    },
+    "precision": {
+     "mark": 0.9792,
+     "interval": [
+      0.9538,
+      1.0
+     ]
+    },
+    "citations": {
+     "mark": 0.9585,
+     "interval": [
+      0.9442,
+      0.9712
+     ]
+    },
+    "serious risks": {
+     "mark": 0.61,
+     "interval": [
+      0.5266,
+      0.7083
+     ]
+    },
+    "minor risks": {
+     "mark": 0.6389,
+     "interval": [
+      0.4583,
+      1.0
+     ]
+    },
+    "true risks": {
+     "mark": 0.7944,
+     "interval": [
+      0.7219,
+      0.86
+     ]
+    },
+    "price": {
+     "mark": 0.798,
+     "interval": [
+      0.7149,
+      0.8871
+     ]
+    },
+    "documents": {
+     "mark": 0.7202,
+     "interval": [
+      0.6568,
+      0.7743
+     ]
+    },
+    "abstention": {
+     "mark": 0.8708,
+     "interval": [
+      0.801,
+      0.9336
+     ]
+    }
+   },
+   "mean recall of the tenders": 0.8484,
+   "stability": 0.8899,
+   "cost per tender": 0.003,
+   "seconds per tender": 50.8258
+  },
+  "searching": {
+   "runs": 60,
+   "tenders": 20,
+   "doubts": 481,
+   "settled by": {
+    "mistralai/mistral-5-flash": 257,
+    "a person": 35
+   },
+   "marks": {
+    "recall": {
+     "mark": 0.8698,
+     "interval": [
+      0.789,
+      0.9378
+     ]
+    },
+    "recall of what leaves out": {
+     "mark": 0.8614,
+     "interval": [
+      0.7778,
+      0.9339
+     ]
+    },
+    "precision": {
+     "mark": 0.9759,
+     "interval": [
+      0.945,
+      1.0
+     ]
+    },
+    "citations": {
+     "mark": 0.9481,
+     "interval": [
+      0.934,
+      0.9611
+     ]
+    },
+    "serious risks": {
+     "from": 0.5288,
+     "to": 0.9017
+    },
+    "minor risks": {
+     "from": 0.3056,
+     "to": 0.8889
+    },
+    "true risks": {
+     "from": 0.0591,
+     "to": 0.9875
+    },
+    "price": {
+     "from": 0.4899,
+     "to": 0.9545
+    },
+    "documents": {
+     "from": 0.5095,
+     "to": 0.7003
+    },
+    "abstention": {
+     "mark": 0.8826,
+     "interval": [
+      0.8259,
+      0.933
+     ]
+    }
+   },
+   "mean recall of the tenders": 0.8496,
+   "stability": 0.9174,
+   "cost per tender": 0.0039,
+   "seconds per tender": 43.6662
+  },
+  "groups": {
+   "runs": 60,
+   "tenders": 20,
+   "doubts": 1035,
+   "settled by": {
+    "mistralai/mistral-5-flash": 298,
+    "a person": 72
+   },
+   "marks": {
+    "recall": {
+     "mark": 0.9039,
+     "interval": [
+      0.8432,
+      0.9517
+     ]
+    },
+    "recall of what leaves out": {
+     "mark": 0.8975,
+     "interval": [
+      0.8381,
+      0.9481
+     ]
+    },
+    "precision": {
+     "mark": 0.9274,
+     "interval": [
+      0.8845,
+      0.9654
+     ]
+    },
+    "citations": {
+     "mark": 0.9441,
+     "interval": [
+      0.9089,
+      0.9681
+     ]
+    },
+    "serious risks": {
+     "from": 0.5363,
+     "to": 0.9915
+    },
+    "minor risks": {
+     "from": 0.3056,
+     "to": 1.0
+    },
+    "true risks": {
+     "from": 0.0,
+     "to": 0.9913
+    },
+    "price": {
+     "from": 0.4646,
+     "to": 0.9596
+    },
+    "documents": {
+     "from": 0.6494,
+     "to": 0.9326
+    },
+    "abstention": {
+     "mark": 0.7101,
+     "interval": [
+      0.6262,
+      0.7937
+     ]
+    }
+   },
+   "mean recall of the tenders": 0.8897,
+   "stability": 0.9083,
+   "cost per tender": 0.0109,
+   "seconds per tender": 185.4783
+  }
+ },
+ "differences": {
+  "groups against whole": {
+   "recall": 0.0415,
+   "interval": [
+    0.0028,
+    0.0854
+   ]
+  },
+  "groups against searching": {
+   "recall": 0.0341,
+   "interval": [
+    -0.0082,
+    0.0948
+   ]
+  },
+  "searching against whole": {
+   "recall": 0.0074,
+   "interval": [
+    -0.0229,
+    0.0307
+   ]
+  },
+  "groups against whole, without the five new requirements": {
+   "recall": 0.0307,
+   "interval": [
+    -0.0019,
+    0.0731
+   ]
+  }
+ }
+}

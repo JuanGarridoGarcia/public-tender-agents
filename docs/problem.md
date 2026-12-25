@@ -62,7 +62,7 @@ The report has fixed fields, so that each one can be checked on its own. Four ru
 | E. Competition | Probability of receiving a single bid | Against the published number of bids, once awarded | Yes, with delay |
 | F. Price | Range for the winning discount, with its probability | Coverage and width of the range against the awarded price, once awarded | Yes, with delay |
 | G. Risks | Penalties, unusual clauses, tight deadlines, disagreements between record and documents | Hand-labelled cases. What counts as a risk needs a written labelling guide | In part |
-| H. Recommendation | Bid, do not bid, or review first, with reasons that point to blocks A to G | Only its consistency with the other blocks can be checked. Nobody publishes what would have happened with a bid that was not made | Not directly |
+| H. Recommendation | Bid, do not bid, or not enough public information (D-083), with reasons that point to blocks A to G | Only its consistency with the other blocks can be checked. Nobody publishes what would have happened with a bid that was not made | Not directly |
 | I. To prepare | List of documents and evidence the bidder has to provide | Hand-labelled cases | Yes |
 
 Each block is scored separately. There is no single overall mark, so a good summary cannot hide a missed requirement. The metrics and thresholds are set in step 0.3.

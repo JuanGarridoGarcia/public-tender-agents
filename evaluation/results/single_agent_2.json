@@ -1,0 +1,135 @@
+{
+ "day": "2026-12-24",
+ "tenders": 20,
+ "repetitions": 3,
+ "requirements in the keys": 109,
+ "thinking": "low",
+ "judge": "mistralai/mistral-5-flash",
+ "dollars": {
+  "agent": 0.1494,
+  "judge": 0.3815
+ },
+ "way": "whole",
+ "what changed": [
+  "the instructions ask for what the guide counts (E-044)",
+  "the page of each sentence is checked (D-067)"
+ ],
+ "before": "the way `whole` of single_agent.json",
+ "now": {
+  "runs": 60,
+  "marks": {
+   "recall": {
+    "mark": 0.9233,
+    "interval": [
+     0.8857,
+     0.9607
+    ]
+   },
+   "recall of what leaves out": {
+    "mark": 0.9199,
+    "interval": [
+     0.8714,
+     0.9654
+    ]
+   },
+   "precision": {
+    "mark": 0.9838,
+    "interval": [
+     0.9651,
+     1.0
+    ]
+   },
+   "citations": {
+    "mark": 0.9777,
+    "interval": [
+     0.9665,
+     0.9876
+    ]
+   },
+   "serious risks": {
+    "mark": 0.5929,
+    "interval": [
+     0.5191,
+     0.6776
+    ]
+   },
+   "minor risks": {
+    "mark": 0.3333,
+    "interval": [
+     0.0,
+     1.0
+    ]
+   },
+   "true risks": {
+    "mark": 0.8774,
+    "interval": [
+     0.8108,
+     0.9453
+    ]
+   },
+   "price": {
+    "mark": 0.8131,
+    "interval": [
+     0.7333,
+     0.8856
+    ]
+   },
+   "documents": {
+    "mark": 0.8782,
+    "interval": [
+     0.8157,
+     0.9251
+    ]
+   },
+   "abstention": {
+    "mark": 0.8911,
+    "interval": [
+     0.8208,
+     0.9491
+    ]
+   }
+  },
+  "stability": 0.9358,
+  "cost per tender": 0.0025,
+  "seconds per tender": 25.5
+ },
+ "differences with before": {
+  "recall": [
+   0.018,
+   0.118
+  ],
+  "precision": [
+   -0.006,
+   0.016
+  ],
+  "citations": [
+   0.006,
+   0.035
+  ],
+  "serious risks": [
+   -0.068,
+   0.028
+  ],
+  "minor risks": [
+   -0.458,
+   0.0
+  ],
+  "true risks": [
+   0.03,
+   0.143
+  ],
+  "price": [
+   -0.059,
+   0.089
+  ],
+  "documents": [
+   0.108,
+   0.209
+  ],
+  "abstention": [
+   -0.039,
+   0.08
+  ]
+ },
+ "citations without the check of the pages": 0.9414
+}

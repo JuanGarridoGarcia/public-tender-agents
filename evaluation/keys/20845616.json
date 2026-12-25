@@ -180,6 +180,21 @@
      "quote": "éste prestará una complementaria de un 3% del precio final ofertado"
     }
    ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "More than three years giving equivalent services, in the declaration of the bid",
+   "data": {
+    "years": "más de tres años"
+   },
+   "note": "A company of less than five years follows article 90.4 instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "hace más de tres años que presta servicios equivalentes a los del objeto del contrato"
+    }
+   ]
   }
  ],
  "risks": [
@@ -281,28 +296,6 @@
      "document": "administrative",
      "page": 54,
      "quote": "En el plazo de un mes a contar desde el día siguiente del día en que haya estado formalizado, si a criterio de la Mesa de Les Corts Valencianes el trabajo ejecutado"
-    }
-   ]
-  },
-  {
-   "kind": "contradiction",
-   "what": "The amount of the similar services does not match its explanation: 70 % of the yearly service is 7,700 €",
-   "level": "serious",
-   "data": {
-    "first": "10.220 euros",
-    "second": "11.000 €"
-   },
-   "lot": "1",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 31,
-     "quote": "10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)"
-    },
-    {
-     "document": "administrative",
-     "page": 13,
-     "quote": "2ª anualidad del servicio 11.000 €"
     }
    ]
   },

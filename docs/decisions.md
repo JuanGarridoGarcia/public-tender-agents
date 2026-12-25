@@ -72,6 +72,25 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-062](#d-062-three-ways-of-giving-the-tender-to-the-agent-are-measured) | 2026-12-24 | 4.3 | Three ways of giving the tender to the agent are measured | Active |
 | [D-063](#d-063-the-agent-thinks-little-with-room-to-finish) | 2026-12-24 | 4.3 | The agent thinks little, with room to finish | Active |
 | [D-064](#d-064-another-ai-settles-the-doubts-after-being-measured) | 2026-12-24 | 4.3 | Another AI settles the doubts, after being measured | Active |
+| [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
+| [D-066](#d-066-the-tests-are-shared-among-the-cores) | 2026-12-24 | 4.3 | The tests are shared among the cores | Active |
+| [D-067](#d-067-a-program-checks-the-page-of-each-sentence) | 2026-12-24 | 4.3 | A program checks the page of each sentence | Active |
+| [D-068](#d-068-the-second-look-does-not-see-the-first-report) | 2026-12-24 | 4.3 | The second look does not see the first report | Active |
+| [D-069](#d-069-a-contradiction-that-the-document-explains-is-not-one) | 2026-12-25 | 4.3 | A contradiction that the document explains is not one | Active |
+| [D-070](#d-070-a-declaration-that-a-model-already-has-is-not-one-more-document) | 2026-12-25 | 4.3 | A declaration that a model already has is not one more document | Active |
+| [D-071](#d-071-a-loose-se-valorara-is-not-a-contradiction) | 2026-12-25 | 4.3 | A loose "se valorara" is not a contradiction | Active |
+| [D-072](#d-072-a-version-can-also-win-with-the-serious-risks) | 2026-12-25 | 4.3 | A version can also win with the serious risks | Active |
+| [D-073](#d-073-the-agent-thinks-a-lot) | 2026-12-25 | 4.3 | The agent thinks a lot | Active |
+| [D-074](#d-074-two-figures-say-in-how-many-tenders-a-company-can-trust-the-report) | 2026-12-25 | 4.3 | Two figures say in how many tenders a company can trust the report | Active |
+| [D-075](#d-075-the-time-of-the-agent-is-compared-with-juan-and-with-the-words) | 2026-12-25 | 4.3 | The time of the agent is compared with Juan and with the words | Active |
+| [D-076](#d-076-a-rehearsal-with-five-new-tenders-comes-just-before-the-exam) | 2026-12-25 | 4.3 | A rehearsal with five new tenders comes just before the exam | Active |
+| [D-077](#d-077-three-figures-say-what-a-company-would-have-won-and-lost) | 2026-12-25 | 4.3 | Three figures say what a company would have won and lost | Active |
+| [D-078](#d-078-the-business-figures-come-from-the-test-and-from-a-trial-close-to-real-use) | 2026-12-25 | 4.3 | The business figures come from the test, and from a trial close to real use | Active |
+| [D-079](#d-079-do-not-bid-only-when-it-is-certain) | 2026-12-25 | 4.3 | "Do not bid" only when it is certain | Active |
+| [D-080](#d-080-the-model-chooses-the-similar-contracts-and-the-program-adds-them-up) | 2026-12-25 | 4.3 | The model chooses the similar contracts, and the program adds them up | Active |
+| [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
+| [D-082](#d-082-a-contract-counts-as-similar-only-if-it-is-chosen-twice) | 2026-12-25 | 4.3 | A contract counts as similar only if it is chosen twice | Active |
+| [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -206,6 +225,7 @@ Conditions:
 - A tie is won by the simpler and cheaper system. The single agent stays unless the team clearly beats it.
 - The minimums were chosen without data. They are not lowered after seeing results without a new decision.
 - The maximum cost per tender is fixed in step 1.5. The details of the price metric are decided in phase F3.
+- **Changed** (2026-12-25). The serious risks can also make a version win, and the two marks use a 97.5 % interval (D-072).
 
 ## D-012. The credit project is reused piece by piece
 
@@ -494,6 +514,8 @@ What is not seen is "information is missing", never "it does not meet it". Two r
 | 19429129, a new intranet | Similar work for about 28,900 € in the best of the last three years | About 997,000 € in 2025 |
 | 20697894, selling theatre tickets | The same, for about 41,000 € | 37,500 € in its best year, and it won |
 
+**Corrected** (2026-12-25). The second row is wrong (E-049). That company also had a contract of 74,615 € for two years, awarded in May 2024, for the same work. If the price is shared between its two years, and only the contracts for selling tickets are added up, its best year is 2025, with about 37,600 €. So it still falls short, for another reason. The rule does not change: of the 40 tenders drawn in D-078, seven were won by a company without any public contract with the same first three digits of the code in the years that count.
+
 Of the 194 winners with a company number in the tenders of the evaluation, 174 had a public computing contract in the three years before, and 145 had one of the same type, that is, with the same first three digits of the code. This is only a count over all of them: no rule was adjusted with the tenders of the exam.
 
 How the contracts are counted (`contracts_at`, in `past.py`):
@@ -717,6 +739,7 @@ In the discount, CatBoost ties with LightGBM (11.40 and 11.41), so nothing chang
 - **Alternatives.** Sharing the tests among the four cores of the machine. Moving the tests of the image to another job.
 - **Why.** The limit is only there so that a job that hangs does not run for hours, and 10 minutes still do that. With 5, a slow machine of GitHub stopped a pull request without any failure (E-027). It costs nothing, because these machines are free for a public repository.
 - **What is left for later.** Sharing the tests takes them from 4:45 to 2:00 on our machine, with one core for each model that is trained (`OMP_NUM_THREADS=1`). It needs one more library, `pytest-xdist`. It can be done if waiting becomes a problem.
+- **Changed.** It is done, because the tests did not fit in 10 minutes on a slow machine (D-066). The limit is the same.
 
 ## D-043. The exam of the price model is opened before the agents are built
 
@@ -849,6 +872,7 @@ When it ends was fixed on 24 December 2026, before any answer was known:
 - **What is lost.** A risk of another kind is not marked. It stays in the report for the person, and it does not add or take away. The list can grow until the keys of the test tenders are closed.
 - **Limits that are ours.** The law does not say when a penalty is heavy or a deadline is short. The limits, 10 % and 15 days, come from reading the development tenders.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+- **Made clearer** (2026-12-24, step 4.3). Working out of hours is a risk when it is compulsory and is not paid apart (21009201). If it only may be needed, in an installation that is done once (21025398), it is the usual way of working with computers. Juan decided it with the two sentences in front of him.
 
 ## D-052. A free program reads the pages that come out empty, and they carry a mark
 
@@ -950,6 +974,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** It was an idea of Juan while he reviewed the keys. A tender that names two platforms for sending the bid (20934470, pages 6 and 44) can leave a company out. One day of difference in the start of the support (21025398) cannot. If all are worth the same, an agent that sees two minor ones and misses a serious one gets 80 % in 21025398, and one that sees the three serious ones and no minor one gets 60 %. With half the worth, both get 75 %. Now the first one gets 67 % and the second one 100 %. "Half" would also be an invented figure.
 - **How the level is decided.** By looking for what happens if the company follows the wrong version, which is often written on another page. In 20897195, asking for a change in the team too late looked minor, and it costs from 5.01 % to 10 % of the invoice of a quarter (page 57). Juan accepts the level of each one.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+- **Corrected** (2026-12-25, step 4.3). The example of the two platforms is no longer in the keys: pages 44 and 73 of 20934470 explain it (D-069). The rule of this decision does not change.
 
 ## D-059. Every requirement is worth the same in the final mark
 
@@ -970,6 +995,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** What is needed is to know where an agent failed and what it cost, and one file per run has it. The documents are not published (D-008), so a tool that copies their text in each run is a risk.
 - **What was tried.** MLflow 3.19 works with LangGraph 1.3.6 and needs no server. But it does not see the calls that this project makes to Qwen, it copies the text of the documents, it sends data about its use unless `MLFLOW_DISABLE_TELEMETRY=true`, and it takes more than 600 MB. Langfuse needs six services running.
 - **It can change.** MLflow can load runs that were recorded by another program, so these files could be shown in it later.
+- **Made clearer** (2026-12-25). The page exists and Juan has seen it. It stays out of the repository: it shows development tenders with sentences of their documents (D-008), and it is a tool to find mistakes, not a result.
 
 ## D-061. The agent says expressly what is not asked for
 
@@ -991,6 +1017,10 @@ What came out, after checking every doubt in the documents:
 - **What is the same in the three.** The model, the instructions about what goes in the report, the limit of money and the second chance when an answer cannot be used.
 - **Cost.** About 1.20 $ for the 180 runs. It is an estimate, and no money is spent until Juan accepts it.
 - **Corrected.** That estimate is not valid. The trial cost more than double what was expected (E-034), and it has to be calculated again with the level of D-063.
+- **Result.** The whole tender in one call stays. Reading in groups finds 3.1 points more, but the interval of the difference includes zero, it costs four times as much and it does not reach the minimum of citations. The round cost 1.06 $, and the judge 0.59 $. The figures are in section 9 of the [protocol](evaluation.md).
+- **Corrected.** It is not a tie. With the five requirements that were missing from the keys, reading in groups finds 4.2 points more, and the interval goes from 0.3 to 8.5. It still does not reach the minimum of citations, 94.4 % of 95 %, so the rule of section 9 keeps the whole tender.
+- **Changed.** Juan decided to go on with the whole tender and to measure reading in groups once more at the end. The instructions are the same for both, so what is improved helps the two. A round of the 20 tenders costs 0.18 $ with the whole tender and 0.65 $ in groups.
+- **Result of the last measure** (2026-12-25). With the same improvements for both, reading in groups finds 94.8 % of the requirements and the whole tender 92.3 %. The interval goes from -2.7 to 7.2 points, so it is a tie, and it costs four times as much. The whole tender in one call stays, now for good in this step.
 
 ## D-063. The agent thinks little, with room to finish
 
@@ -1002,6 +1032,8 @@ What came out, after checking every doubt in the documents:
 - **What was measured.** Three tenders (20846195, 20876933, 20897195), the whole tender in one call, once with each level. `none` finds from 28 % to 30 % of the requirements, and one of its three reports came without its lists. `low` finds from 81 % to 89 %, with 0.005 $ and 82 seconds for each tender. `high` finds from 85 % to 88 %, with 0.008 $ and 228 seconds. The ranges are there because the doubts are not settled.
 - **What it does not show.** Three tenders and one reading of each can only show a large difference. They do not prove that `low` and `high` are equal.
 - **Changed.** The answers have at most 32,000 tokens, and not 48,000. The program puts aside the most that a call can cost, and with 48,000 the longest tender stopped at turn 9 of 10 on the worst day, because of the limit of 0.10 $ per report (D-019). Raising that limit was the other way. The longest answer with `low` had 23,365 tokens. When `high` is tried, its round has its own room.
+- **Result of `high`** (2026-12-25). With 20 tenders and three readings, the requirements are a tie: 94.0 % and 92.3 %, with an interval from -0.4 to 3.8 points. The serious risks go from 65.3 % to 75.9 %, with an interval from 4.3 to 15.6. Each tender costs 0.010 $ and not 0.0043 $, and takes 122 seconds and not 41.
+- **Changed** (2026-12-25). The agent thinks with `high`, with at most 48,000 tokens in each answer (D-073).
 
 ## D-064. Another AI settles the doubts, after being measured
 
@@ -1023,3 +1055,231 @@ What came out, after checking every doubt in the documents:
 - **What it does not show.** The sample is small: 27 of 29 can be anything from 78 % to 98 %, and the difference between the two judges can be luck. Agreeing with two AIs is not the same as being approved by an expert. Both could be wrong in the same way.
 - **Its weak point.** It says that most of the untrue lines are only lines that do not count. This does not change the recall, which is the main metric (D-011). It makes the precision look better than it is, by about 3 points. If a system passes the minimum of 85 % by little, its lines are read by hand.
 - **What it costs.** 0.001 $ for each doubt. The sample cost 0.48 $ with the three models. All the answers are in [`evaluation/results/judge.json`](../evaluation/results/judge.json).
+
+## D-065. A contradiction about the product is not marked
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** When two places of the documents do not agree about what the product is like, it is not one of the risks that are marked. It is the rule of D-050, which was written only for the requirements.
+- **Alternatives.** Marking it as any other contradiction, and looking for more of the same kind in the 20 development tenders.
+- **Why.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. Claude proposed it as a serious contradiction. Juan saw that it is about the product and not about the company. If the marks do not say whether an agent sees the memory that a server needs, they do not have to say whether it sees that two pages do not agree on where the program runs. The same technician looks at both. None of the 25 contradictions that the development keys had was about the product, so no line had to be taken out.
+- **What is lost.** A contradiction of this kind can also leave a company out, and nobody knows if the agents see it. If an agent warns of one, it stays in the report and does not change the mark.
+- **How many is not what it is like.** Two different numbers of units do count, because they change the price.
+- **The test tenders.** Their keys were checked with this rule the same day, in the thread that keeps them. No line changed, and the fingerprints are the same.
+
+## D-066. The tests are shared among the cores
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** `make test` shares the tests among all the cores of the machine, with `pytest-xdist`. Each model that is trained in a test uses one core.
+- **Alternatives.** A higher limit of time, which only waits for the next slow machine. Several jobs, each one with a part of the tests: the rules of main ask for the job by its name, and the coverage would have to be joined between machines.
+- **Why.** The tests took 9:38 of the 10 minutes on a slow machine, and the job was stopped (E-042). They ran in one core of four. On our machine the same 796 tests take 3:14, and the coverage is the same, 97.6 % of the branches.
+- **Cost.** One more library, only for the tests. It is not in the image.
+- **What to look at.** The tests no longer run in order, and two can run at the same time. A test cannot count on what another one left.
+
+## D-067. A program checks the page of each sentence
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** When the agent finishes its report, a program looks for each sentence in the document. If it is not on the page that the agent says, and it is on only one other page, the number is corrected. Each change is written in the steps of the run.
+- **Alternatives.** Explaining it better to the agent, which costs another round and can still fail. Leaving it as it was: the citations stayed at 94.1 %, below the minimum of 95 %.
+- **Why.** 75 of the 121 wrong citations of the second version had the right sentence with the number of another page (E-043). Finding a sentence is exact and free for a program. Whoever reads the report finds the sentence where it says.
+- **What it never does.** It does not touch a sentence that is on no page, on several ones or in the other document. The first one was made up, and it has to be seen. In the others, choosing would be a guess.
+- **What was measured.** 747 sentences of the 20 development keys were given a wrong page on purpose, with the real documents. 643 went back to theirs, 104 stayed as they were because they are on several pages, and none went to a wrong one.
+
+## D-068. The second look does not see the first report
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** To find more contradictions, the agent reads the whole tender again with only that task. This second call gets the documents and its own instructions, and nothing of what the first one said. A program joins the two lists and takes out what is repeated.
+- **Alternatives.** Going on with the same conversation. It would not repeat what it already found, and it could be a bit cheaper. But a reader that sees its own notes tends to accept them, and it would still have the instructions of the other four lists. This was reasoned, not measured.
+- **Why.** The first look saw a third of the 22 serious contradictions, and they were almost half of what it lost in the risks. It looks for them while it fills in four other lists.
+- **What it cannot do.** It only adds contradictions, so the requirements, the documents and the price stay as they were. If it fails, the first report is still good.
+- **Why it could be measured cheaply.** The question of the first look did not change, so its 60 answers were used again without paying (T4.30).
+- **Result** (2026-12-25, step 4.3). The agent sees 53.6 % of the serious contradictions, and not 31.5 %. The mark of the serious risks goes from 58.1 % to 64.6 %, and the true warnings go down from 85.4 % to 75.1 %. The rule to accept a version asks for a better recall of requirements, which this cannot change. Juan decided to keep it, knowing that it warns more and is wrong more often. The figures he saw were those of the old keys: 59.3 % to 65.3 %, and 87.7 % to 79.7 %.
+
+## D-069. A contradiction that the document explains is not one
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** If another part of the document explains why two sentences do not agree, it is not a contradiction and it is not in the key. Minor is only for those that nothing explains and that do not change anything important.
+- **Alternatives.** Leaving them as minor when one of the two figures is a mistake, such as "6 receivers" next to a list of seven. Each case would have to be discussed: is it a mistake, or a confusing sentence?
+- **Why.** The report has to warn of what the document leaves without an answer. If a page gives the answer, the company does not have to ask. One rule is also easier to apply in the same way in the two sets of keys.
+- **What does not count as an explanation.** A general clause such as "the administrative document wins". It does not speak about that fact, and whoever follows the other document is still wrong.
+- **Where it comes from.** Juan asked if we were missing the context of those sentences, and we were (E-046).
+- **What changed.** Four of the 25 contradictions of the development keys are out, and so is one that was going to be added. The declarations of solvency of 20957024 are also out of its list of documents, because they are optional. The keys of the test tenders were reviewed with the same rule: 26 of their 55 contradictions are out and three new ones are in (E-047).
+- **It also counts for the agent.** If it warns of a contradiction that the document explains, the warning is false. Ten answers of the judge said that they were true and missing from the key. They were read again, and Juan accepted the change.
+- **Result** (2026-12-25, step 4.3). The instructions of the second look now have this rule. The true warnings go from 75.1 % to 78.8 %, with a difference between -0.9 and 8.8 points, so it is not shown that it helps. The rest is the same. Juan decided to keep it. The agent still warns of some contradictions that the tender explains.
+- **Made clearer** (2026-12-25). The guide now says that what the document leaves as optional does not go in the list of documents of the bid, as was decided with 20957024.
+- **Corrected** (2026-12-25). One warning more was false, about the guarantee of 20958240: the true warnings go from 74.7 % to 78.4 %, with a difference between -0.8 and 8.8 points. The conclusion does not change.
+
+## D-070. A declaration that a model already has is not one more document
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Many tenders ask foreign companies to declare that they accept the Spanish courts. It goes in the list of documents only if no model of the bid already has it inside.
+- **Alternatives.** Always, when the document asks for it: the list would have papers that the company has already signed inside another one. Never: a foreign company would not be warned when it does have to write it.
+- **Why.** The list says what has to be prepared. The guide already left out the sections of a document for the same reason (section 9).
+- **An example.** 20876933 asks for it "además" of the rest (page 10), and no model has it, so it goes in. 20934470 asks for it "conforme al modelo ANEXO VIII" (page 16), and that annex has it in its point 11 (page 68), so it does not.
+- **What changed.** The 20 development tenders were searched. Three lines are out, because a model has them: 20846195 (page 22), 20958240 (page 62) and 21008660 (page 29). Four stay: 20876891, 20876933, 20897195 and 20982940. The documents of the keys go from 192 to 189, and the mark of the documents from 87.9 % to 87.7 %.
+- **If the agent writes it anyway,** it is ignored: the document does ask for it.
+
+## D-071. A loose "se valorara" is not a contradiction
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** If a tender says that something "se valorará" and the criteria do not have it, it is not a contradiction. It is one only if the sentence says that it is in the points, such as when it names the award criteria, and it is not there.
+- **Alternatives.** Counting every "se valorará" that is not in the criteria, as was done until now. A company could work for points that do not exist.
+- **Why.** Juan reads it as something desirable, as in a job offer, and not as a promise of points. So the two sentences can be true at once.
+- **What changed.** One serious contradiction is out of the development keys: the way of giving a service in 20846195 (page 15 of the technical document). Another one stays: 21025398 (page 13 of the technical document) values a shorter time "conforme a los criterios de adjudicación", and the criteria do not have it. The other keys have no more cases. The mark of the serious risks goes from 64.5 % to 65.3 %, because the agent did not see that line.
+- **Where it comes from.** Juan decided it while he reviewed the keys of the test tenders, in their own thread. The same rule is used in both sets.
+- **The instructions of the agent do not have it.** They were not changed, so that they do not end up made for these 20 tenders.
+
+## D-072. A version can also win with the serious risks
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** A new version is accepted if the recall of requirements or the mark of the serious risks is clearly better, and neither of the two is clearly worse. "Clearly" means that the whole 97.5 % interval of the difference is on one side of zero, for both. The minimums of precision, citations and cost do not change.
+- **Alternatives.** Leaving the rule as it was and writing down an exception each time. A 95 % interval for both, which is simpler, but almost doubles the lucky wins. A 97.5 % interval only for the risks: Juan refused it, because nobody could justify a different treatment.
+- **Why.** The rule of D-011 was approved on 22 December. The kinds of risk are of the 24th (D-051), and so is the difference between serious and minor (D-058). It was never reviewed, so it could not see an improvement in the risks. Missing a serious risk costs money to a company, as missing a requirement does, and for Juan the business comes first.
+- **Why 97.5 %.** Two marks give two chances of a lucky win. Sharing the 5 % between them is the correction of Bonferroni.
+- **The weak point.** The rule was changed after seeing a result that it would have refused: thinking more (D-073). It was changed before the test set was opened and before there was a team of agents, and both will be judged with it.
+- **What it would have decided before.** The same as was decided. The complete instructions win with the requirements, from 1.4 to 12.9 points. The second look wins with the risks, from 2.7 to 11.3, and Juan had kept it against the old rule (D-068). Reading in groups does not win.
+- **What it costs.** A small improvement is harder to see, also one of the team.
+
+## D-073. The agent thinks a lot
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The single agent uses the level `high` of thinking in its two readings, with at most 48,000 tokens in each answer.
+- **Alternatives.** Staying with `low` (D-063), which costs less than half and takes a third of the time.
+- **Why.** The serious risks go from 65.3 % to 75.9 %, and the rule of D-072 accepts it. The requirements are a tie, 92.3 % and 94.0 %.
+- **What it costs.** 0.010 $ for each tender and not 0.0043 $, and 122 seconds and not 41. The maximum is 0.03 $ (D-020).
+- **The limit of a report does not change.** It is still 0.10 $ (D-019). With longer answers, the longest tender fits 9 calls on the worst day, and before it fitted 10. The agent makes two, or four if both are asked again. When the team makes more calls, this has to be looked at again.
+- **What it does to the final question.** The team of agents will have a stronger rival.
+
+## D-074. Two figures say in how many tenders a company can trust the report
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Two figures are given together: in how many tenders no requirement that leaves a company out is missed, and in how many all of them also have their data right. They do not decide which version wins (D-072).
+- **Alternatives.** Only the first one, which is easier to tell but hides that a datum can be missing. Only the second one, where a detail weighs the same as a requirement that nobody saw.
+- **Why.** For Juan, a technical result has to come with what it means for a business. A recall of 94 % counts requirements one by one, and a company does not live that: one that is missed can leave it out.
+- **Only the test set counts.** Juan decided that every figure used to present the project comes from the test tenders, and never from the development ones, which were used to improve the agent.
+- **Made clearer** (2026-12-25). The README will only carry the final figures of the test tenders, which are the ones that judge this work. Until that exam is opened it has no figure of the agents.
+- **What it says in development.** 85 % and 70 %, to check that the measure works. With 20 tenders the intervals are wide: from 70 % to 100 %, and from 50 % to 90 %.
+- **What it does not say.** How much time or money it saves. There is nothing measured to compare it with yet.
+
+## D-075. The time of the agent is compared with Juan and with the words
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The time that the agent saves is given with two comparisons, and both come from the test tenders. One is the real time that Juan takes with 3 of them, against the time of the agent with those same 3. The other is the least that a person needs to read each of the 20, calculated from its words.
+- **The same task.** Juan reads the whole tender and writes down the requirements, the risks, the price and the documents, without seeing the key before. The time that he spends afterwards comparing his notes with the key is not counted, and neither are the pauses.
+- **Alternatives.** Only the real time, which is only 3 tenders. Only the words, which count reading and not looking for anything. Asking companies, and there is nobody to ask.
+- **Why.** "It saves time" cannot be said without something to compare it with. The words give a minimum for every tender, and the real time says how far from it a person is.
+- **The words.** 238 words a minute, the average for non-fiction of a review of 190 studies in English ([Brysbaert, 2019](https://doi.org/10.1016/j.jml.2019.104047)). No figure for Spanish tenders was found.
+- **What it does not say.** Juan is one person and does not work in public procurement, so an expert can be faster. With 3 tenders there is no useful interval: the three times are given as they are.
+
+## D-076. A rehearsal with five new tenders comes just before the exam
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** At the end of F5, just before the exam, the single agent and the team read five tenders that nobody has used. They are drawn from the automatic set and leave it. Their keys are written before anything reads them.
+- **Alternatives.** Doing it now with the single agent, for about 0.35 $: the team would need another five later. Not doing it: any surprise would come up in the exam, which is opened once.
+- **Why.** It looks for technical surprises. In development, one tender of 20 was scanned and could not be read until a program read its picture (D-052). The same five serve for both systems, so the keys are written once.
+- **It does not give a mark.** Five tenders have about 25 requirements, and one that is missed moves the recall by 4 points. It would only show a very large fall.
+- **What can change after it.** What fails is corrected, and then these five are development tenders. No result of the project comes from them.
+- **The cost** is given, with its limit, before asking for permission.
+
+## D-077. Three figures say what a company would have won and lost
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose them from the side of the company that uses the system:
+
+| Figure | What it means for the company |
+|---|---|
+| Of the tenders that it won, in how many the system said "bid" | Money that it would have won |
+| Of the tenders that it won, in how many the system said "do not bid" | Money that it would have lost |
+| In how many the system said "bid" to a company that did not meet the requirements | Time that its team would have lost |
+
+- **"Information is missing" is counted apart.** It is the right answer when the public contracts of the company do not reach what is asked for (D-029).
+- **Alternatives.** Only the first one: a system that always says "bid" would get 100 %. None of them, and leaving only the whole tenders, the time and the cost.
+- **Why.** The first two are what the company wins or loses, and the third one keeps the first one honest.
+- **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
+- **Who.** The single agent also has to look at the company, in step 4.3, and practise with the same tenders. If only the team did it, the comparison would not be fair. D-078 says with which tenders.
+- **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
+
+## D-078. The business figures come from the test, and from a trial close to real use
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan set the order:
+  1. The single agent and the team read the 20 test tenders. They get their marks, and it is decided which one wins. The three figures of D-077 are calculated on those same 20.
+  2. Only the winner reads 119 automatic tenders, once. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
+- **The two results are given apart.** The first one has 20 tenders, and one mistake is worth 5 points. With 119, a figure of 95 % would have an interval of about 90 % to 98 %.
+- **40 automatic tenders are for practice.** Looking at the company is a new task, and it has to be corrected while it is built. The 20 development tenders cannot be used, because none of them has a winner yet. The figures of these 40 are never shown as a result.
+- **Alternatives.** Putting the test and the automatic tenders together in one figure: it would mix what has a key with what has not. No tenders for practice: the first mistakes with companies would come up in the test.
+- **How they were drawn.** 164 of the 200 automatic tenders have a winner, and two of them do not give its tax number, so 162 can be used. The documents of 82 of them were already downloaded, with dates similar to the others, and Juan preferred to draw among those and start the same day. A first draw among the 162 was discarded for it, before anybody opened a document. Eight tenders go to practice because their exclusions are going to be read (D-077): five are in the 40 and three wait for their documents, 17565444, 18876911, 19357524. The other 35 are the ones with the lowest SHA-256 of `D-078` and the number of the tender.
+- **The 40.** 16567378, 16615944, 16701761, 16831096, 16944362, 17147677, 17223009, 17231926, 17275189, 17283095, 17382174, 17382292, 17394875, 17534069, 17595538, 17672149, 17761140, 17776989, 17788179, 17916561, 17999276, 18006675, 18516821, 18561275, 18934408, 18972434, 19026322, 19067236, 19217275, 19534341, 19746294, 19786759, 19845948, 19924985, 20050414, 20098311, 20098363, 20276273, 20328826, 20697894.
+- **The cost** of the second step would be between 1.20 $ and 3.70 $, and it needs permission.
+
+## D-079. "Do not bid" only when it is certain
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. The advice has three values, as block H of the [problem](problem.md) says: "bid", "review this first" and "do not bid". "Do not bid" is only for what is certain, for example when the company itself says that it does not have a certificate that is asked for. If the proof is missing, the advice is "review this first", and it says what is missing: "41,000 € of similar work are asked for, and only 20,000 € can be seen".
+- **Alternatives.** "Do not bid" also when the public contracts do not reach what is asked for. It is more direct, but it would have cost a contract to companies that won.
+- **Why.** The public contracts of the winners of the 40 practice tenders were added up, as they were on the day of publication. It is an approximate count: contracts with the same first three digits of the code, each price shared along the length of the contract, against 70 % of the budget in the best year. 28 reach it, 5 have similar contracts and do not reach it, and 7 have none. All of them won. Certificates, insurance and staff are never in the public data.
+- **What it means for the figures of D-077.** With public data the advice will almost never be "do not bid", so the money lost will be near zero without any merit. What measures the system is in how many it says "bid" with proof, and in how many it sends the company to review.
+- **Changed** (2026-12-25, D-083). "Review this first" is now called "not enough public information".
+
+## D-080. The model chooses the similar contracts, and the program adds them up
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. A tender usually asks for an amount of similar work in the best of the last three years. The model reads what is asked for and marks which contracts of the company are similar, by their titles. The program shares each price along the length of its contract and adds them up. If the tender says that the code decides, as 7 of the 40 practice tenders do, the program does it alone.
+- **Alternatives.** Everything by the program, with the code of each contract: it is free and always gives the same, but the code does not say what was done. Everything by the model: it understands the titles, but it adds up badly, and some companies won more than 900 contracts in three years.
+- **Why.** In 20697894, selling theatre tickets, about 41,000 € are asked for. By the code, the winner has about 46,900 € in its best year, because running the computers of a town hall has the same code as selling tickets. Only with the tickets it has about 37,500 €.
+- **What it can get wrong.** The model can mark a wrong contract. The report shows which ones were counted, so that the company can see it.
+- **What is taken as true.** A contract starts on the day it was awarded, because the record does not give the real start. If it says neither its length nor its last day, it counts as one year. The model gets the 200 largest contracts of the last ten years. For the 43 practice tenders, with the code, the result is the same as with all of them.
+- **The turnover** is compared with all the public contracts. If they reach it, it is shown. If not, the company is asked, because private clients are not public.
+- **Made clearer** (2026-12-25, after the practice, E-050). If one requirement asks for a more specific kind of work than the others, the model gives that requirement its own list of contracts. The amount that the tender writes goes before the one that the program works out. "Three contracts that add up to an amount" is one more thing that can be asked for: the three largest ones are added up. Juan decided that two contracts that reach the amount are not enough, because the tender asks for three. The advice is then "review this first", and it says how many there are, how much they add up to and how many are missing.
+
+## D-081. "Bid" comes with what the company has to confirm
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan asked how "bid" could be defended if not enough is known to say "do not bid", and chose this form. "Bid if you confirm this" means that what can be checked is shown, and that the rest is a short list of questions, each with its page. "Review this first" means that something that should be seen was looked for, such as similar work, and it does not reach what is asked for.
+- **Alternatives.** "Bid" only when everything is shown. With public data it would almost never come out: 19 of the 20 development tenders ask for a certificate, a team, an authorisation or a register, which are not in the public contracts.
+- **Why.** It says nothing that is not known, and it tells the company what to check.
+- **In real use** the company fills in once its certificates, its turnover and its team (D-029), and then both "bid" and "do not bid" can be defended.
+- **The limit of the evaluation.** It only has the public contracts of the companies. It can say if the agent finds what is asked for, if it adds up the similar work well and if it asks the right questions. It cannot say if it is right about a certificate that nobody publishes. It is not taken for granted that the winner had it, because that would be giving the answer.
+- **Made clearer** (2026-12-25, after the practice, E-050). A requirement with a condition can also stop the advice. The model says if this company has to meet it. It can only say no if the tender puts a condition on it, for example that it is only for new companies.
+- **Changed** (2026-12-25, D-083). "Bid" also needs some similar work that can be seen, and "review this first" is now called "not enough public information".
+
+## D-082. A contract counts as similar only if it is chosen twice
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. The model is asked twice which contracts of the company are similar, and only the ones that are in both answers count. The second time the contracts go the other way round, and it does not know what it said before. If one of the two answers is lost, nothing is taken as shown, and the advice is "review this first".
+- **Why.** In 16615944, handling documents for a control office, the model chose 1 contract the first time and 185 the second time, with software development among them. The second answer turned "review this first" into "bid", which is the serious mistake: it sends a company to prepare a bid without any ground. In the other tenders the two answers were much alike.
+- **Alternatives.** Asking once: it is simpler, and a slip like that one passes without anybody noticing. Asking three times and keeping what is in two: it loses fewer good contracts, and it costs one more question. It can be looked at again if good contracts are lost.
+- **What it can get wrong.** A good contract that is forgotten once does not count, so sometimes the advice will be "review this first" without need.
+- **What it costs.** About 0.0012 $ more for each report on average, and 0.003 $ in the most expensive one. The whole report with its company cost 0.0099 $ on average in the practice, and 0.022 $ at most. The limit is still 0.10 $.
+- **Result.** The second question was asked for the 40 practice tenders. The advice of 16615944 is "review this first" again, with one similar contract, and no other advice changed. 41 of the 42 advices are right. It is practice, and it was corrected with these same tenders, so it is not a result (D-078).
+
+## D-083. "Bid" only if some similar work can be seen
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan saw that the advice had a bias: "do not bid" is almost never said, so in one way or another the company was always told to bid. He chose two changes:
+  1. "Review this first" is now "there is not enough public information to decide", with the list of what is missing. It does not push anybody to bid.
+  2. "Bid" always needs some recent work of the company that is similar to the tender, even if the tender does not ask for any. If none can be seen, the advice is "not enough public information".
+- **Why.** The 40 practice tenders were tried with a company without any contract. In 9 of them the advice was "bid": in seven the agent found nothing about earlier work or turnover, and in the other two nothing that the contracts can deny, such as only a turnover. 18516821, licences of Microsoft 365 Copilot, only asks for an authorisation, so a cleaning company would have been told to bid.
+- **Alternatives.** Changing only the name: the bias would still be there.
+- **What counts as recent.** Work done in the last three years, which is the usual limit in the law for the earlier work that a service contract asks for ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), article 90). The contracts are the ones that the model chooses twice (D-082), or the ones with the code if the tender says that the code decides.
+- **What it can get wrong.** A new company can legally bid when no experience is asked for, and it will get "not enough public information". So will a company whose work is all for private clients. In real use the company gives its own data (D-029).
+- **What it costs.** The model is also asked when the tender does not ask for earlier work: about 0.002 $ more in those tenders. If the company has no contracts, nothing is asked.
+- **Result.** Without contracts, "bid" does not come out in any of the 40 practice tenders. With the companies that won, it comes out in 27 of 42 cases, "not enough public information" in 14, and one depends on the lot. Two of those that had "bid" lost it: 18972434 was right to lose it, because the company has no public contract at all. In 20050414, software licences, the model did not choose any contract the first time, although the company had sold licences, so a good "bid" was lost. That is the price of asking twice. 40 of the 42 advices are right when they are checked by hand. It is practice, so it is not a result (D-078).

@@ -166,6 +166,27 @@
      "quote": "103.400,00 € (ciento tres mil cuatrocientos euros con cero céntimos)"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The highest price of the tender: the total of the technical document leaves out the 4,000 € of the hours of development",
+   "level": "serious",
+   "data": {
+    "first": "94.720,00 €",
+    "second": "90.720,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "asciende a la cantidad total de 94.720,00 €"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "TOTAL PRESUPUESTO BASE DE LICITACIÓN (4 AÑOS) 90.720,00 €"
+    }
+   ]
   }
  ],
  "price": [
@@ -379,6 +400,26 @@
      "document": "administrative",
      "page": 10,
      "quote": "debiendo figurar en cada uno de ellos una hoja independiente en la que se relacione su contenido"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "además de un escrito de compromiso solidario en el que se indicarán"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: ARCHIVO ELECTRÓNICO Nº 1"
     }
    ]
   }
