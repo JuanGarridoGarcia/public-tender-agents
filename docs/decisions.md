@@ -86,6 +86,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-076](#d-076-a-rehearsal-with-five-new-tenders-comes-just-before-the-exam) | 2026-12-25 | 4.3 | A rehearsal with five new tenders comes just before the exam | Active |
 | [D-077](#d-077-three-figures-say-what-a-company-would-have-won-and-lost) | 2026-12-25 | 4.3 | Three figures say what a company would have won and lost | Active |
 | [D-078](#d-078-the-business-figures-come-from-the-test-and-from-a-trial-close-to-real-use) | 2026-12-25 | 4.3 | The business figures come from the test, and from a trial close to real use | Active |
+| [D-079](#d-079-do-not-bid-only-when-it-is-certain) | 2026-12-25 | "Do not bid" only when it is certain | Active |
 
 ## D-001. Topic: Spanish public tenders
 
