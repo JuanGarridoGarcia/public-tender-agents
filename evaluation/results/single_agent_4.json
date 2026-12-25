@@ -3,7 +3,7 @@
  "tenders": 20,
  "repetitions": 3,
  "requirements in the keys": 109,
- "serious contradictions in the keys": 23,
+ "serious contradictions in the keys": 22,
  "thinking": "low",
  "judge": "mistralai/mistral-5-flash",
  "dollars": {
@@ -12,9 +12,10 @@
  },
  "way": "twice",
  "what changed": [
-  "the instructions of the second look: leave out what another part of the documents explains (D-069)"
+  "the instructions of the second look: leave out what another part of the documents explains (D-069)",
+  "the keys: three declarations of foreign companies are out, because a model of the bid already has them (D-070), and one loose \"se valorará\" is not a contradiction (D-071)"
  ],
- "before": "single_agent_3.json, the same answers and the same keys",
+ "before": "single_agent_3.json, the same answers, marked again with the keys of this version",
  "before, marked again": {
   "runs": 60,
   "marks": {
@@ -47,10 +48,10 @@
     ]
    },
    "serious risks": {
-    "mark": 0.6456,
+    "mark": 0.6538,
     "interval": [
-     0.5799,
-     0.725
+     0.5961,
+     0.7276
     ]
    },
    "minor risks": {
@@ -75,10 +76,10 @@
     ]
    },
    "documents": {
-    "mark": 0.8793,
+    "mark": 0.8774,
     "interval": [
-     0.8162,
-     0.9275
+     0.8133,
+     0.9263
     ]
    },
    "abstention": {
@@ -89,7 +90,7 @@
     ]
    }
   },
-  "serious contradictions seen": 0.5362,
+  "serious contradictions seen": 0.5606,
   "warnings that are true": [
    145,
    193
@@ -130,10 +131,10 @@
     ]
    },
    "serious risks": {
-    "mark": 0.6445,
+    "mark": 0.6528,
     "interval": [
-     0.5833,
-     0.7222
+     0.597,
+     0.7268
     ]
    },
    "minor risks": {
@@ -158,10 +159,10 @@
     ]
    },
    "documents": {
-    "mark": 0.8793,
+    "mark": 0.8774,
     "interval": [
-     0.8162,
-     0.9275
+     0.8133,
+     0.9263
     ]
    },
    "abstention": {
@@ -172,7 +173,7 @@
     ]
    }
   },
-  "serious contradictions seen": 0.5326,
+  "serious contradictions seen": 0.5568,
   "warnings that are true": [
    149,
    189
@@ -243,7 +244,7 @@
   ],
   "serious risks": [
    0.031,
-   0.104
+   0.105
   ],
   "minor risks": [
    0.0,

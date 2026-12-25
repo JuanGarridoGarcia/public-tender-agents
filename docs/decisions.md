@@ -77,6 +77,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-067](#d-067-a-program-checks-the-page-of-each-sentence) | 2026-12-24 | 4.3 | A program checks the page of each sentence | Active |
 | [D-068](#d-068-the-second-look-does-not-see-the-first-report) | 2026-12-24 | 4.3 | The second look does not see the first report | Active |
 | [D-069](#d-069-a-contradiction-that-the-document-explains-is-not-one) | 2026-12-25 | 4.3 | A contradiction that the document explains is not one | Active |
+| [D-070](#d-070-a-declaration-that-a-model-already-has-is-not-one-more-document) | 2026-12-25 | 4.3 | A declaration that a model already has is not one more document | Active |
+| [D-071](#d-071-a-loose-se-valorara-is-not-a-contradiction) | 2026-12-25 | 4.3 | A loose "se valorara" is not a contradiction | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1090,3 +1092,25 @@ What came out, after checking every doubt in the documents:
 - **It also counts for the agent.** If it warns of a contradiction that the document explains, the warning is false. Ten answers of the judge said that they were true and missing from the key. They were read again, and Juan accepted the change.
 - **Result** (2026-12-25, step 4.3). The instructions of the second look now have this rule. The true warnings go from 75.1 % to 78.8 %, with a difference between -0.9 and 8.8 points, so it is not shown that it helps. The rest is the same. Juan decided to keep it. The agent still warns of some contradictions that the tender explains.
 - **Made clearer** (2026-12-25). The guide now says that what the document leaves as optional does not go in the list of documents of the bid, as was decided with 20957024.
+
+## D-070. A declaration that a model already has is not one more document
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Many tenders ask foreign companies to declare that they accept the Spanish courts. It goes in the list of documents only if no model of the bid already has it inside.
+- **Alternatives.** Always, when the document asks for it: the list would have papers that the company has already signed inside another one. Never: a foreign company would not be warned when it does have to write it.
+- **Why.** The list says what has to be prepared. The guide already left out the sections of a document for the same reason (section 9).
+- **An example.** 20876933 asks for it "además" of the rest (page 10), and no model has it, so it goes in. 20934470 asks for it "conforme al modelo ANEXO VIII" (page 16), and that annex has it in its point 11 (page 68), so it does not.
+- **What changed.** The 20 development tenders were searched. Three lines are out, because a model has them: 20846195 (page 22), 20958240 (page 62) and 21008660 (page 29). Four stay: 20876891, 20876933, 20897195 and 20982940. The documents of the keys go from 192 to 189, and the mark of the documents from 87.9 % to 87.7 %.
+- **If the agent writes it anyway,** it is ignored: the document does ask for it.
+
+## D-071. A loose "se valorara" is not a contradiction
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** If a tender says that something "se valorará" and the criteria do not have it, it is not a contradiction. It is one only if the sentence says that it is in the points, such as when it names the award criteria, and it is not there.
+- **Alternatives.** Counting every "se valorará" that is not in the criteria, as was done until now. A company could work for points that do not exist.
+- **Why.** Juan reads it as something desirable, as in a job offer, and not as a promise of points. So the two sentences can be true at once.
+- **What changed.** One serious contradiction is out of the development keys: the way of giving a service in 20846195 (page 15 of the technical document). Another one stays: 21025398 (page 13 of the technical document) values a shorter time "conforme a los criterios de adjudicación", and the criteria do not have it. The other keys have no more cases. The mark of the serious risks goes from 64.5 % to 65.3 %, because the agent did not see that line.
+- **Where it comes from.** Juan decided it while he reviewed the keys of the test tenders, in their own thread. The same rule is used in both sets.
+- **The instructions of the agent do not have it.** They were not changed, so that they do not end up made for these 20 tenders.
