@@ -984,6 +984,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** What is needed is to know where an agent failed and what it cost, and one file per run has it. The documents are not published (D-008), so a tool that copies their text in each run is a risk.
 - **What was tried.** MLflow 3.19 works with LangGraph 1.3.6 and needs no server. But it does not see the calls that this project makes to Qwen, it copies the text of the documents, it sends data about its use unless `MLFLOW_DISABLE_TELEMETRY=true`, and it takes more than 600 MB. Langfuse needs six services running.
 - **It can change.** MLflow can load runs that were recorded by another program, so these files could be shown in it later.
+- **Made clearer** (2026-12-25). The page exists and Juan has seen it. It stays out of the repository: it shows development tenders with sentences of their documents (D-008), and it is a tool to find mistakes, not a result.
 
 ## D-061. The agent says expressly what is not asked for
 
@@ -1154,5 +1155,6 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Only the first one, which is easier to tell but hides that a datum can be missing. Only the second one, where a detail weighs the same as a requirement that nobody saw.
 - **Why.** For Juan, a technical result has to come with what it means for a business. A recall of 94 % counts requirements one by one, and a company does not live that: one that is missed can leave it out.
 - **Only the test set counts.** Juan decided that every figure used to present the project comes from the test tenders, and never from the development ones, which were used to improve the agent.
+- **Made clearer** (2026-12-25). The README will only carry the final figures of the test tenders, which are the ones that judge this work. Until that exam is opened it has no figure of the agents.
 - **What it says in development.** 85 % and 70 %, to check that the measure works. With 20 tenders the intervals are wide: from 70 % to 100 %, and from 50 % to 90 %.
 - **What it does not say.** How much time or money it saves. There is nothing measured to compare it with yet.
