@@ -194,6 +194,12 @@ def mark_run(
         marks = [(mark.value, 1.0) for mark in lists[part].marks if wanted(mark.line)]
         return _most(marks, len(lists[part].doubts) if best else 0)
 
+    def whole(wrong: Callable[[Mark], bool]) -> tuple[float, float]:
+        """One tender, if none of what leaves a company out is wrong (D-074)."""
+        marks = [m for m in lists["requirements"].marks if m.line["kind"] != "guarantee"]
+        open_lines = len(lists["requirements"].doubts) if best else 0
+        return float(sum(map(wrong, marks)) <= open_lines), 1.0
+
     prices = [
         (sum(state == RIGHT for state in mark.data.values()), len(mark.line["data"]))
         for mark in lists["price"].marks
@@ -207,6 +213,8 @@ def mark_run(
         "recall of what leaves out": lines_of(
             "requirements", lambda line: line["kind"] != "guarantee"
         ),
+        "tenders with nothing missed": whole(lambda mark: not mark.seen),
+        "tenders with all of it right": whole(lambda mark: mark.value < 1),
         "precision": _precision(lists["requirements"], best),
         "citations": (sum(on_its_page(place, pages) for place in places), len(places) + nowhere),
         "serious risks": lines_of("risks", lambda line: line.get("level") != "minor"),
@@ -354,6 +362,8 @@ def _pages(folder: Path) -> Pages:
 NAMES = (
     "recall",
     "recall of what leaves out",
+    "tenders with nothing missed",
+    "tenders with all of it right",
     "precision",
     "citations",
     "serious risks",
@@ -443,7 +453,7 @@ def main(arguments: list[str]) -> int:
         for who, many in summary["settled by"].items():
             print(f"  {many} settled by {who}")
         for name, mark in summary["marks"].items():
-            print(f"  {name:26} {_as_text(mark)}")
+            print(f"  {name:28} {_as_text(mark)}")
         print(f"  cost {summary['cost per tender']:.4f} $, {summary['seconds per tender']:.0f} s")
     questions = dict(sorted(left.items(), key=lambda one: (one[1]["tender"], one[1]["list"])))
     text = json.dumps(questions, indent=1, ensure_ascii=False)

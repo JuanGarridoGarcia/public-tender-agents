@@ -31,6 +31,20 @@
      0.9654
     ]
    },
+   "tenders with nothing missed": {
+    "mark": 0.8167,
+    "interval": [
+     0.65,
+     0.95
+    ]
+   },
+   "tenders with all of it right": {
+    "mark": 0.6167,
+    "interval": [
+     0.4167,
+     0.8
+    ]
+   },
    "precision": {
     "mark": 0.9838,
     "interval": [
@@ -114,6 +128,20 @@
      0.9811
     ]
    },
+   "tenders with nothing missed": {
+    "mark": 0.85,
+    "interval": [
+     0.7,
+     1.0
+    ]
+   },
+   "tenders with all of it right": {
+    "mark": 0.7,
+    "interval": [
+     0.5,
+     0.9
+    ]
+   },
    "precision": {
     "mark": 0.9873,
     "interval": [
@@ -189,6 +217,14 @@
   "recall of what leaves out": [
    -0.007,
    0.042
+  ],
+  "tenders with nothing missed": [
+   0.0,
+   0.083
+  ],
+  "tenders with all of it right": [
+   0.017,
+   0.167
   ],
   "precision": [
    -0.008,

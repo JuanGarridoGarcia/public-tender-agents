@@ -97,6 +97,26 @@ def test_a_guarantee_does_not_leave_anybody_out() -> None:
 
 
 # T4.14
+def test_a_tender_counts_only_if_nothing_that_leaves_out_is_missed() -> None:
+    """What a company lives is the whole tender, and not each requirement (D-074)."""
+    needs = REAL["20846195"]["requirements"]
+    assert needs[13]["kind"] == "guarantee"
+    wrong = copy.deepcopy(needs)
+    wrong[0]["data"] = dict.fromkeys(wrong[0]["data"], "999.999")
+    cases: list[tuple[list[Report], int, int]] = [
+        (needs, 1, 1),
+        (needs[:13], 1, 1),  # without the guarantee
+        (needs[1:], 0, 0),  # one of thirteen is enough
+        (wrong, 1, 0),  # it is seen, and its figures are wrong
+        ([], 0, 0),
+    ]
+    for said, missed, right in cases:
+        run = _mark("20846195", REAL["20846195"] | {"requirements": said}, lambda _: "wrong")
+        got = [run.got[f"tenders with {name}"] for name in ("nothing missed", "all of it right")]
+        assert got == [(missed, 1), (right, 1)]
+
+
+# T4.14
 def test_a_minor_risk_does_not_change_the_mark_of_the_serious_ones() -> None:
     """The example of D-058, with 21025398: four serious risks and a minor one."""
     key = REAL["21025398"]
