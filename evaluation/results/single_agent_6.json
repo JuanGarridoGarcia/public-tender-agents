@@ -1,0 +1,232 @@
+{
+ "day": "2026-12-25",
+ "tenders": 20,
+ "repetitions": 3,
+ "requirements in the keys": 109,
+ "serious contradictions in the keys": 22,
+ "judge": "mistralai/mistral-5-flash",
+ "dollars": {
+  "agent": 0.601,
+  "judge": 0.332
+ },
+ "way": "twice",
+ "what changed": [
+  "the level of thinking is high in the two readings, with at most 48,000 tokens in each answer (D-063)"
+ ],
+ "before": "single_agent_4.json, the same answers",
+ "low": {
+  "runs": 60,
+  "marks": {
+   "recall": {
+    "mark": 0.9233,
+    "interval": [
+     0.8857,
+     0.9607
+    ]
+   },
+   "recall of what leaves out": {
+    "mark": 0.9199,
+    "interval": [
+     0.8714,
+     0.9654
+    ]
+   },
+   "precision": {
+    "mark": 0.9838,
+    "interval": [
+     0.9651,
+     1.0
+    ]
+   },
+   "citations": {
+    "mark": 0.9769,
+    "interval": [
+     0.9666,
+     0.9863
+    ]
+   },
+   "serious risks": {
+    "mark": 0.6528,
+    "interval": [
+     0.597,
+     0.7268
+    ]
+   },
+   "minor risks": {
+    "mark": 0.5,
+    "interval": [
+     0.0,
+     1.0
+    ]
+   },
+   "true risks": {
+    "mark": 0.7842,
+    "interval": [
+     0.708,
+     0.8636
+    ]
+   },
+   "price": {
+    "mark": 0.8131,
+    "interval": [
+     0.7333,
+     0.8856
+    ]
+   },
+   "documents": {
+    "mark": 0.8774,
+    "interval": [
+     0.8133,
+     0.9263
+    ]
+   },
+   "abstention": {
+    "mark": 0.8911,
+    "interval": [
+     0.8208,
+     0.9491
+    ]
+   }
+  },
+  "serious contradictions seen": 0.5568,
+  "warnings that are true": [
+   149,
+   190
+  ],
+  "stability": 0.9358,
+  "cost per tender": 0.0043,
+  "seconds per tender": 41.2
+ },
+ "high": {
+  "runs": 60,
+  "marks": {
+   "recall": {
+    "mark": 0.9404,
+    "interval": [
+     0.897,
+     0.978
+    ]
+   },
+   "recall of what leaves out": {
+    "mark": 0.9362,
+    "interval": [
+     0.8848,
+     0.9811
+    ]
+   },
+   "precision": {
+    "mark": 0.9873,
+    "interval": [
+     0.9673,
+     1.0
+    ]
+   },
+   "citations": {
+    "mark": 0.9811,
+    "interval": [
+     0.973,
+     0.988
+    ]
+   },
+   "serious risks": {
+    "mark": 0.7585,
+    "interval": [
+     0.682,
+     0.8378
+    ]
+   },
+   "minor risks": {
+    "mark": 0.5,
+    "interval": [
+     0.0,
+     1.0
+    ]
+   },
+   "true risks": {
+    "mark": 0.8056,
+    "interval": [
+     0.7382,
+     0.8757
+    ]
+   },
+   "price": {
+    "mark": 0.8535,
+    "interval": [
+     0.7879,
+     0.914
+    ]
+   },
+   "documents": {
+    "mark": 0.9127,
+    "interval": [
+     0.8719,
+     0.9479
+    ]
+   },
+   "abstention": {
+    "mark": 0.9005,
+    "interval": [
+     0.8226,
+     0.9596
+    ]
+   }
+  },
+  "serious contradictions seen": 0.6288,
+  "warnings that are true": [
+   174,
+   216
+  ],
+  "stability": 0.9541,
+  "cost per tender": 0.01,
+  "seconds per tender": 122.4,
+  "answers cut and asked again": 3
+ },
+ "differences, high less low": {
+  "recall": [
+   -0.004,
+   0.038
+  ],
+  "recall of what leaves out": [
+   -0.007,
+   0.042
+  ],
+  "precision": [
+   -0.008,
+   0.02
+  ],
+  "citations": [
+   -0.003,
+   0.011
+  ],
+  "serious risks": [
+   0.043,
+   0.156
+  ],
+  "minor risks": [
+   0.0,
+   0.0
+  ],
+  "true risks": [
+   -0.052,
+   0.088
+  ],
+  "price": [
+   -0.005,
+   0.094
+  ],
+  "documents": [
+   0.008,
+   0.069
+  ],
+  "abstention": [
+   -0.033,
+   0.05
+  ]
+ },
+ "the rule of section 9": {
+  "recall": false,
+  "precision": true,
+  "citations": true,
+  "cost": true
+ }
+}

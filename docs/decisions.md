@@ -1016,6 +1016,7 @@ What came out, after checking every doubt in the documents:
 - **What was measured.** Three tenders (20846195, 20876933, 20897195), the whole tender in one call, once with each level. `none` finds from 28 % to 30 % of the requirements, and one of its three reports came without its lists. `low` finds from 81 % to 89 %, with 0.005 $ and 82 seconds for each tender. `high` finds from 85 % to 88 %, with 0.008 $ and 228 seconds. The ranges are there because the doubts are not settled.
 - **What it does not show.** Three tenders and one reading of each can only show a large difference. They do not prove that `low` and `high` are equal.
 - **Changed.** The answers have at most 32,000 tokens, and not 48,000. The program puts aside the most that a call can cost, and with 48,000 the longest tender stopped at turn 9 of 10 on the worst day, because of the limit of 0.10 $ per report (D-019). Raising that limit was the other way. The longest answer with `low` had 23,365 tokens. When `high` is tried, its round has its own room.
+- **Result of `high`** (2026-12-25). With 20 tenders and three readings, the requirements are a tie: 94.0 % and 92.3 %, with an interval from -0.4 to 3.8 points. The serious risks go from 65.3 % to 75.9 %, with an interval from 4.3 to 15.6. Each tender costs 0.010 $ and not 0.0043 $, and takes 122 seconds and not 41.
 
 ## D-064. Another AI settles the doubts, after being measured
 

@@ -320,6 +320,33 @@ The figures are in [`evaluation/results/single_agent_4.json`](../evaluation/resu
 
 The figures are in [`evaluation/results/single_agent_5.json`](../evaluation/results/single_agent_5.json). The 60 readings cost 0.67 $, and the judge 0.79 $ (E-048).
 
+### Thinking more
+
+25 December 2026, step 4.3: the level `high` of thinking, in the way that won (D-063). It is used in the two readings, with at most 48,000 tokens in each answer. The instructions, the tenders and the keys are those of the fourth version, which is the column `low`.
+
+| | `low` | `high` | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 92.3 % | 94.0 % | -0.4 to 3.8 |
+| Precision | 98.4 % | 98.7 % | -0.8 to 2.0 |
+| Citations | 97.7 % | 98.1 % | -0.3 to 1.1 |
+| Serious risks | 65.3 % | 75.9 % | 4.3 to 15.6 |
+| Serious contradictions seen | 55.7 % | 62.9 % | -2.2 to 16.4 |
+| True risks | 78.4 % (149 of 190) | 80.6 % (174 of 216) | -5.2 to 8.8 |
+| Price | 81.3 % | 85.4 % | -0.5 to 9.4 |
+| Documents | 87.7 % | 91.3 % | 0.8 to 6.9 |
+| Abstention | 89.1 % | 90.0 % | -3.3 to 5.0 |
+| Cost per tender | 0.0043 $ | 0.0100 $ | |
+| Seconds per tender | 41 | 122 | |
+
+- **By the rule, it is a tie.** The interval of the requirements has the zero inside, so the rule keeps `low`.
+- **What the rule does not look at gets better.** The serious risks and the documents improve, and their intervals leave the zero out. No mark is clearly worse.
+- **It is not what was expected.** Before the measure, the contradictions were the reason to try it, and their improvement can be luck. What improves most is the serious penalties, from 76.4 % to 90.3 %, with an interval from 3.0 to 25.2 points.
+- **Several marks were compared at once.** With ten intervals, one can leave the zero out by luck. That of the serious risks is far from it, and that of the documents is close.
+- **Some answers did not fit.** Three of the 120 first answers reached the 48,000 tokens. They were asked again, and no report was lost.
+- **Who settled the doubts.** The judge settled 465 and did not know 10. Claude settled those with the pages, and changed 11 answers of the judge about contradictions that the tender explains or that had been answered before (D-069). The 11 went against `high`: before that, its true risks were 85.8 %.
+
+The figures are in [`evaluation/results/single_agent_6.json`](../evaluation/results/single_agent_6.json). The 60 readings cost 0.60 $ and the judge 0.33 $.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |
