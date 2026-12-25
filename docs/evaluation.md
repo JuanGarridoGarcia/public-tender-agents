@@ -247,6 +247,30 @@ All the figures are in [`evaluation/results/single_agent.json`](../evaluation/re
 
 The figures are in [`evaluation/results/single_agent_2.json`](../evaluation/results/single_agent_2.json). The 60 readings cost 0.15 $, and the judge 0.38 $.
 
+### The third version: a second look for contradictions
+
+25 December 2026, step 4.3: the same 20 tenders, three times. After the report, the agent reads the whole tender again with only one task, finding where it contradicts itself (D-068). The keys also changed: the contradictions that the document explains are out (D-069, E-046). So the second version was marked again with these keys, and its figures are not the ones of the table above.
+
+| | Second version | With the second look | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Serious contradictions seen | 31.5 % | 53.6 % | |
+| Serious risks | 58.1 % | 64.6 % | 2.5 to 11.1 |
+| True risks | 85.4 % | 75.1 % | -16.0 to -5.3 |
+| Citations | 97.8 % | 97.7 % | -0.2 to 0.0 |
+| Cost per tender | 0.0025 $ | 0.0043 $ | |
+| Seconds per tender | 25.5 | 43.3 | |
+
+The recall of requirements (92.3 %), the precision, the documents, the price and the abstention are the same, because the second look only adds contradictions.
+
+**The rule of this section does not accept it, and Juan decided to keep it.** The rule asks for a better recall of requirements, and the second look cannot change it. It was kept because it finds more of what costs money after winning, and a person reads the warnings before deciding.
+
+- **One warning in four is false.** The 60 reports have 193 warnings that count, and 145 are true. Before, they were 135 of 158. For each true warning that it adds, it adds two or three false ones.
+- **It was measured twice.** In the first try, two of the 60 second looks were lost (E-045). With the instructions corrected none is lost, and the serious risks are the same: 64.8 % and 64.6 %.
+- **The instructions do not have the new rule yet.** They do not ask the agent to look for a page that explains the contradiction (D-069). It is the next thing to try, in the last round.
+- **Changing the instructions more was left there.** They would end up made for these 20 tenders.
+
+The figures are in [`evaluation/results/single_agent_3.json`](../evaluation/results/single_agent_3.json). The two measures cost 0.23 $, and the judge 0.06 $.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |

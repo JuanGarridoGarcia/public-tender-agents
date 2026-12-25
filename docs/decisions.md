@@ -75,6 +75,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-065](#d-065-a-contradiction-about-the-product-is-not-marked) | 2026-12-24 | 4.3 | A contradiction about the product is not marked | Active |
 | [D-066](#d-066-the-tests-are-shared-among-the-cores) | 2026-12-24 | 4.3 | The tests are shared among the cores | Active |
 | [D-067](#d-067-a-program-checks-the-page-of-each-sentence) | 2026-12-24 | 4.3 | A program checks the page of each sentence | Active |
+| [D-068](#d-068-the-second-look-does-not-see-the-first-report) | 2026-12-24 | 4.3 | The second look does not see the first report | Active |
+| [D-069](#d-069-a-contradiction-that-the-document-explains-is-not-one) | 2026-12-25 | 4.3 | A contradiction that the document explains is not one | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -955,6 +957,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** It was an idea of Juan while he reviewed the keys. A tender that names two platforms for sending the bid (20934470, pages 6 and 44) can leave a company out. One day of difference in the start of the support (21025398) cannot. If all are worth the same, an agent that sees two minor ones and misses a serious one gets 80 % in 21025398, and one that sees the three serious ones and no minor one gets 60 %. With half the worth, both get 75 %. Now the first one gets 67 % and the second one 100 %. "Half" would also be an invented figure.
 - **How the level is decided.** By looking for what happens if the company follows the wrong version, which is often written on another page. In 20897195, asking for a change in the team too late looked minor, and it costs from 5.01 % to 10 % of the invoice of a quarter (page 57). Juan accepts the level of each one.
 - **The main metric does not change.** It is still the recall of requirements (D-011).
+- **Corrected** (2026-12-25, step 4.3). The example of the two platforms is no longer in the keys: pages 44 and 73 of 20934470 explain it (D-069). The rule of this decision does not change.
 
 ## D-059. Every requirement is worth the same in the final mark
 
@@ -1062,3 +1065,26 @@ What came out, after checking every doubt in the documents:
 - **Why.** 75 of the 121 wrong citations of the second version had the right sentence with the number of another page (E-043). Finding a sentence is exact and free for a program. Whoever reads the report finds the sentence where it says.
 - **What it never does.** It does not touch a sentence that is on no page, on several ones or in the other document. The first one was made up, and it has to be seen. In the others, choosing would be a guess.
 - **What was measured.** 747 sentences of the 20 development keys were given a wrong page on purpose, with the real documents. 643 went back to theirs, 104 stayed as they were because they are on several pages, and none went to a wrong one.
+
+## D-068. The second look does not see the first report
+
+2026-12-24 · Step 4.3 · Active
+
+- **Decision.** To find more contradictions, the agent reads the whole tender again with only that task. This second call gets the documents and its own instructions, and nothing of what the first one said. A program joins the two lists and takes out what is repeated.
+- **Alternatives.** Going on with the same conversation. It would not repeat what it already found, and it could be a bit cheaper. But a reader that sees its own notes tends to accept them, and it would still have the instructions of the other four lists. This was reasoned, not measured.
+- **Why.** The first look saw a third of the 22 serious contradictions, and they were almost half of what it lost in the risks. It looks for them while it fills in four other lists.
+- **What it cannot do.** It only adds contradictions, so the requirements, the documents and the price stay as they were. If it fails, the first report is still good.
+- **Why it could be measured cheaply.** The question of the first look did not change, so its 60 answers were used again without paying (T4.30).
+- **Result** (2026-12-25, step 4.3). The agent sees 53.6 % of the serious contradictions, and not 31.5 %. The mark of the serious risks goes from 58.1 % to 64.6 %, and the true warnings go down from 85.4 % to 75.1 %. The rule to accept a version asks for a better recall of requirements, which this cannot change. Juan decided to keep it, knowing that it warns more and is wrong more often. The figures he saw were those of the old keys: 59.3 % to 65.3 %, and 87.7 % to 79.7 %.
+
+## D-069. A contradiction that the document explains is not one
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** If another part of the document explains why two sentences do not agree, it is not a contradiction and it is not in the key. Minor is only for those that nothing explains and that do not change anything important.
+- **Alternatives.** Leaving them as minor when one of the two figures is a mistake, such as "6 receivers" next to a list of seven. Each case would have to be discussed: is it a mistake, or a confusing sentence?
+- **Why.** The report has to warn of what the document leaves without an answer. If a page gives the answer, the company does not have to ask. One rule is also easier to apply in the same way in the two sets of keys.
+- **What does not count as an explanation.** A general clause such as "the administrative document wins". It does not speak about that fact, and whoever follows the other document is still wrong.
+- **Where it comes from.** Juan asked if we were missing the context of those sentences, and we were (E-046).
+- **What changed.** Four of the 25 contradictions of the development keys are out, and so is one that was going to be added. The declarations of solvency of 20957024 are also out of its list of documents, because they are optional. The keys of the test tenders are reviewed with the same rule in their own thread.
+- **It also counts for the agent.** If it warns of a contradiction that the document explains, the warning is false. Ten answers of the judge said that they were true and missing from the key. They were read again, and Juan accepted the change.

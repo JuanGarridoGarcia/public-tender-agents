@@ -5,8 +5,11 @@ page or a wrong figure stays as the model wrote it, so that the evaluation can s
 """
 
 import json
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 from typing import Any
+
+from tender_agents.quotes import pieces
 
 LISTS = ("requirements", "risks", "price", "documents")
 OPTIONAL = ("lot", "condition")
@@ -41,7 +44,7 @@ def all_pages(documents: Documents) -> dict[str, list[int]]:
     return {name: list(range(1, len(pages) + 1)) for name, pages in documents.items()}
 
 
-def read_object(text: str) -> dict[str, Any]:
+def read_object(text: str, lists: Sequence[str] = LISTS) -> dict[str, Any]:
     """The JSON object that has the lists of a report, even with some words around it."""
     start, end = text.find("{"), text.rfind("}")
     try:
@@ -49,9 +52,9 @@ def read_object(text: str) -> dict[str, Any]:
     except ValueError as error:
         raise ReportError(f"the answer is not JSON: {error}") from None
     if not isinstance(content, dict) or not all(
-        isinstance(content.get(one), list) for one in LISTS
+        isinstance(content.get(one), list) for one in lists
     ):
-        raise ReportError(f"the answer does not have its lists: {', '.join(LISTS)}")
+        raise ReportError(f"the answer does not have its lists: {', '.join(lists)}")
     return content
 
 
@@ -66,6 +69,21 @@ def read_report(text: str) -> Report:
                 report.refused.append(f"{name}: {error!r} in {json.dumps(line)[:200]}")
     absent = content.get("absent")
     report.absent = [str(kind) for kind in absent] if isinstance(absent, list) else []
+    return report
+
+
+def read_contradictions(text: str) -> Report:
+    """The answer of the second look. A contradiction needs a place and two different values."""
+    report = Report({"risks": []})
+    for said in read_object(text, ["contradictions"])["contradictions"]:
+        try:
+            line = _line(said | {"kind": "contradiction"})
+            line["data"] = {name: line["data"][name] for name in ("first", "second")}
+            if not line["where"] or pieces(line["data"]["first"]) == pieces(line["data"]["second"]):
+                raise ValueError("no place, or the same value twice")
+            report.lists["risks"].append(line)
+        except (AttributeError, KeyError, TypeError, ValueError) as error:
+            report.refused.append(f"contradictions: {error!r} in {json.dumps(said)[:200]}")
     return report
 
 

@@ -301,28 +301,6 @@
   },
   {
    "kind": "contradiction",
-   "what": "The amount of the similar services does not match its explanation: 70 % of the yearly service is 7,700 €",
-   "level": "serious",
-   "data": {
-    "first": "10.220 euros",
-    "second": "11.000 €"
-   },
-   "lot": "1",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 31,
-     "quote": "10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)"
-    },
-    {
-     "document": "administrative",
-     "page": 13,
-     "quote": "2ª anualidad del servicio 11.000 €"
-    }
-   ]
-  },
-  {
-   "kind": "contradiction",
    "what": "When the security certificate has to be shown",
    "level": "serious",
    "data": {

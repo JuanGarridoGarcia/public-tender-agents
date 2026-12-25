@@ -97,38 +97,6 @@
   },
   {
    "kind": "contradiction",
-   "what": "Whether the declarations of solvency go with the bid",
-   "level": "serious",
-   "data": {
-    "first": "Relación de documentos que deben obrar en este sobre",
-    "second": "optativos"
-   },
-   "note": "The same happens with annexes II.2, II.5 and II.11",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 29,
-     "quote": "Relación de documentos que deben obrar en este sobre"
-    },
-    {
-     "document": "administrative",
-     "page": 30,
-     "quote": "Declaración responsable en materia de solvencia económica y financiera, según el modelo que figura en el ANEXO II.10"
-    },
-    {
-     "document": "administrative",
-     "page": 65,
-     "quote": "no marcados ☐ que se incluyen, son optativos por las particularidades y necesidades concretas"
-    },
-    {
-     "document": "administrative",
-     "page": 65,
-     "quote": "☐ ANEXO II.10. DECLARACIÓN RESPONSABLE EN MATERIA DE SOLVENCIA ECONÓMICA Y FINANCIERA"
-    }
-   ]
-  },
-  {
-   "kind": "contradiction",
    "what": "Whether the contract can be changed: no, or up to 20 % of its price",
    "level": "serious",
    "data": {
@@ -145,6 +113,27 @@
      "document": "administrative",
      "page": 11,
      "quote": "Posibilidad de modificación del contrato: No"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there are more penalties than the general ones: the table says no, and it goes on with a list of them",
+   "level": "serious",
+   "data": {
+    "first": "No",
+    "second": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se establecen penalidades adicionales a las previstas en la cláusula 31.1 de condiciones generales: No"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "aplicar una deducción del 5% de la facturación del mes"
     }
    ]
   }
@@ -385,31 +374,6 @@
      "document": "administrative",
      "page": 17,
      "quote": "Certificado Platinum Partner del fabricante Tenable"
-    },
-    {
-     "document": "administrative",
-     "page": 65,
-     "quote": "EN EL SOBRE 1:"
-    }
-   ]
-  },
-  {
-   "kind": "document",
-   "what": "Declarations of solvency, annexes II.10 and II.11",
-   "data": {
-    "envelope": "1"
-   },
-   "note": "The table of page 65 leaves them as optional. See the risks",
-   "where": [
-    {
-     "document": "administrative",
-     "page": 30,
-     "quote": "Declaración responsable en materia de solvencia económica y financiera, según el modelo que figura en el ANEXO II.10"
-    },
-    {
-     "document": "administrative",
-     "page": 30,
-     "quote": "Declaración responsable en materia de solvencia técnica o profesional, según el modelo que figura en el ANEXO II.11"
     },
     {
      "document": "administrative",

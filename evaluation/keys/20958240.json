@@ -215,6 +215,27 @@
      "quote": "Dicha actualización deberá ser realizará en el plazo máximo de 2 semanas desde la reunión inicial"
     }
    ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bid can have variants: no, or a section of the bid for them",
+   "level": "serious",
+   "data": {
+    "first": "No",
+    "second": "apartado de variantes de la oferta"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "condiciones y elementos sobre los que puede recaer. No"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "pudiendo señalarse en el apartado de variantes de la oferta cualquier otro medio que se estime conveniente"
+    }
+   ]
   }
  ],
  "price": [

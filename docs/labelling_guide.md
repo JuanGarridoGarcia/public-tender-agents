@@ -127,7 +127,7 @@ The report warns of the clauses that can cost the company money after winning. T
 | 2. An unusual way to lose the contract | The document names a cause of termination that the law does not have, and it depends on a figure or on keeping something. Or the buyer can end the contract without a cause, or because the company changes hands | The causes of the law (articles 193, 211 and 313), copied or cited. Breaking the social, labour or data protection duties. General sentences without a figure, such as making the inspection difficult (20957024, page 63) |
 | 3. An expensive duty after signing | One of these four: an insurance with a minimum amount, taking on the staff of the previous company, attending or working at night or on holidays, or having people at the offices of the buyer every working day | The support of the manufacturer that comes with a licence. Visits and meetings. Working out of hours only if it is needed: it is a risk when it is compulsory and is not paid apart |
 | 4. A very short deadline | Something has to be delivered, working or in place 15 calendar days or less, or 10 working days or less, after signing or starting. Or the tender is declared urgent, which shortens the time to bid (article 119) | The deadlines of paperwork, such as sending a form or signing |
-| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The fact can be an amount, a deadline, the points of a criterion, the platform where the bid is sent or which document wins. The structured record counts as a place | Spelling mistakes, wrong references to other clauses, and differences under 1 €, which come from rounding. What the product is like, such as where the program runs (D-065) |
+| 5. A contradiction | Two places give different values for the same fact, or a figure does not match its own calculation. The fact can be an amount, a deadline, the points of a criterion, the platform where the bid is sent or which document wins. The structured record counts as a place | Spelling mistakes, wrong references to other clauses, and differences under 1 €, which come from rounding. What the product is like, such as where the program runs (D-065). A clash that another part of the document explains (D-069) |
 
 The limits of 10 % and of 15 days are ours, not of the law. They were set by reading the development tenders, so that the usual clauses stay out.
 
@@ -146,6 +146,9 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 
 - **A clause that is not for this tender.** 20957024 buys a cybersecurity licence, and its page 39 asks for an insurance of 600,000 €. The clause is only for contracts of health services. It is not a risk, and warning of it is false.
 - **Two pages that do not agree about the product.** In 20780311, page 9 of the technical document wants the program in the cloud, and page 23 also lets it be installed at the offices of the buyer. It is true, but it is not marked (D-065). How many units have to be delivered is not "what the product is like": it changes the price, so two different amounts do count.
+- **Two sentences that clash until another page explains them.** Before writing a contradiction, the whole document is searched for its explanation (D-069, E-046). In 20957024, pages 29 and 30 list the declarations of solvency among the documents of the first envelope. A note on page 65 says that the boxes without a mark are optional, and theirs has none. It is explained, so it is not a contradiction.
+- **Two deadlines of different people.** In 21025398 (page 24), the company has 5 working days to correct an invoice, and the buyer has 5 calendar days to complain about it. They are two facts.
+- **A clause that says which document wins.** "If they do not agree, the administrative document wins" does not explain a contradiction. It does not speak about that fact, and whoever follows the other document is still wrong.
 - **Work out of hours that may be needed.** In 21025398 (pages 12 and 13 of the technical document), what stops the service "can" be done out of hours when it is needed, in an installation that is done once. It is the usual way of working with computers, and it is not a risk. In 21009201 it is compulsory for every change that stops the service, and without extra cost: it is one.
 - **A box that says no.** Many documents have a section about taking on staff that says "not applicable" (20897374, page 9). It is not a risk.
 - **Something that was already asked for before signing** is a requirement, not a risk. The insurance of 30,000 € of 20845616 is one: it is shown before the award (page 41). Losing it later can be one: in 20780311 (page 32) losing the security certificate ends the contract.
@@ -154,11 +157,11 @@ The limits of 10 % and of 15 days are ours, not of the law. They were set by rea
 
 ### The level of a contradiction
 
-A contradiction is `serious` or `minor` (D-058). It is serious if following the wrong version can leave the company out, take points away, or change the money or the work of the contract. If not, it is minor. The other four kinds are always serious.
+A contradiction is `serious` or `minor` (D-058). It is serious if following the wrong version can leave the company out, take points away, or change the money or the work of the contract. If not, it is minor. One that another page explains is not minor: it is out of the list (D-069). The other four kinds are always serious.
 
 | Level | The document says |
 |---|---|
-| Serious | The bid is sent through one platform, or through another (20934470, pages 6 and 44) |
+| Serious | The winner has ten working days to send its documents, or seven days (21009201, pages 14 and 16) |
 | Serious, and it looks minor | A change in the team is asked for 2 months before, or 15 days before. Asking too late costs from 5.01 % to 10 % of the invoice of a quarter (20897195, pages 24 and 57, and page 25 of the technical document) |
 | Minor | The support starts the same day, or the next one, and lasts 48 months in both cases (21025398, page 22, and page 13 of the technical document) |
 

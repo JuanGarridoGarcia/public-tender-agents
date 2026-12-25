@@ -354,22 +354,22 @@
   },
   {
    "kind": "contradiction",
-   "what": "The platform where the bid is sent",
+   "what": "The days to correct the documents of the first envelope: working days, or calendar days",
    "level": "serious",
    "data": {
-    "first": "Plataforma de Contratación del Sector Público",
-    "second": "Plataforma VORTAL"
+    "first": "tres días hábiles",
+    "second": "3 DÍAS NATURALES"
    },
    "where": [
     {
      "document": "administrative",
-     "page": 6,
-     "quote": "pondrá a disposición de los licitadores en su perfil del contratante alojado en la Plataforma de Contratación del Sector Público"
+     "page": 17,
+     "quote": "otorgará al empresario un plazo de tres días hábiles para que los corrija"
     },
     {
      "document": "administrative",
-     "page": 44,
-     "quote": "a través de la Plataforma VORTAL"
+     "page": 78,
+     "quote": "concediendo un plazo de 3 DÍAS NATURALES para su subsanación"
     }
    ]
   }
