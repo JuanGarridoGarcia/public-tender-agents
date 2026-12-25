@@ -50,6 +50,8 @@ SAMPLES = 10_000
 SAME_QUESTION = ("tender", "list", "question", "datum", "key")
 SAID = ("kind", "lot", "what", "data", "where")
 LEAST_PRECISION, LEAST_CITATIONS, MOST_COST = 0.85, 0.95, 0.03  # D-011 and D-020
+DECIDE = ("recall", "serious risks")  # either of them can win, so each one has half of the 5 %
+SURE = 97.5  # D-072
 
 
 @dataclass
@@ -254,17 +256,19 @@ def share(runs: Sequence[Run], name: str) -> float:
 
 
 def interval(
-    runs: Sequence[Run], name: str, other: Sequence[Run] | None = None
+    runs: Sequence[Run], name: str, other: Sequence[Run] | None = None, sure: float = 95
 ) -> tuple[float, float]:
-    """95 %, choosing tenders at random. With another system, the interval of the difference."""
+    """Choosing tenders at random. With another system, the interval of the difference."""
     got, total = _by_tender(runs, name)
+    if not total.sum():
+        return math.nan, math.nan  # nothing to measure is neither better nor worse
     pick = np.random.default_rng(20261224).integers(0, len(got), (SAMPLES, len(got)))
     with np.errstate(invalid="ignore", divide="ignore"):
         values = got[pick].sum(1) / total[pick].sum(1)
         if other is not None:
             theirs, out_of = _by_tender(other, name)
             values = values - theirs[pick].sum(1) / out_of[pick].sum(1)
-    low, high = np.nanpercentile(values, [2.5, 97.5])
+    low, high = np.nanpercentile(values, [(100 - sure) / 2, (100 + sure) / 2])
     return float(low), float(high)
 
 
@@ -283,8 +287,10 @@ def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
         raise ValueError("the two systems have to read the same tenders, the same times")
     if left := sum(run.doubts for run in [*new, *old]):
         raise ValueError(f"nobody has won yet: {left} doubts have to be settled first")
+    changes = [interval(new, name, old, SURE) for name in DECIDE]
     return {
-        "recall": interval(new, "recall", old)[0] > 0,
+        "clearly better": any(low > 0 for low, _ in changes),
+        "nothing clearly worse": not any(high < 0 for _, high in changes),
         "precision": share(new, "precision") >= LEAST_PRECISION,
         "citations": share(new, "citations") >= LEAST_CITATIONS,
         "cost": sum(run.cost for run in new) / len(new) <= MOST_COST,
@@ -450,10 +456,12 @@ def main(arguments: list[str]) -> int:
     if args.winner:
         new, old = args.winner
         rule = is_better(marked[new], marked[old])
-        low, high = interval(marked[new], "recall", marked[old])
-        print(f"{new} against {old}: recall from {low:+.1%} to {high:+.1%}")
+        print(f"{new} against {old}, {SURE} % of the times")
+        for name in DECIDE:
+            low, high = interval(marked[new], name, marked[old], SURE)
+            print(f"  {name:21} from {low:+.1%} to {high:+.1%}")
         for name, good in rule.items():
-            print(f"  {name:10} {'yes' if good else 'no'}")
+            print(f"  {name:21} {'yes' if good else 'no'}")
         print(f"{new if all(rule.values()) else old} stays")
     return 0
 

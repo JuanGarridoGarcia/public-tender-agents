@@ -8654,5 +8654,1009 @@
    "quote": "Sí. Importe: 5%, IVA excluido, del importe del presupuesto base de licitación al determinarse los precios por precios unitarios."
   },
   "by": "Claude"
+ },
+ "3e69f125a7efa158": {
+  "tender": "20876891",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Copy of the inscription of the equality plan in the labour register",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "same",
+  "line": "Declaration about workers with a disability and the equality plan, annex Aj, with the registration of the plan",
+  "why": "It goes with annex Aj, as the key says.",
+  "where": {
+   "document": "administrative",
+   "page": 38,
+   "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "same",
+  "by": "Claude"
+ },
+ "8815e627b31939fa": {
+  "tender": "20876891",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Copy of the registration of the equality plan in the labour registry",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "junto con copia de la inscripción de este último en el registro laboral correspondiente."
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "same",
+  "line": "Declaration about workers with a disability and the equality plan, annex Aj, with the registration of the plan",
+  "why": "It goes with annex Aj, as the key says.",
+  "where": {
+   "document": "administrative",
+   "page": 38,
+   "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "same",
+  "by": "Claude"
+ },
+ "07663d5f5e164c58": {
+  "tender": "20876891",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Copy of the equality plan registered in the labour registry",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "same",
+  "line": "Declaration about workers with a disability and the equality plan, annex Aj, with the registration of the plan",
+  "why": "It goes with annex Aj, as the key says.",
+  "where": {
+   "document": "administrative",
+   "page": 38,
+   "quote": "Si la empresa tiene más de 50 trabajadores se deberá adjuntar copia de la inscripción del plan de igualdad en el registro laboral correspondiente."
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "same",
+  "by": "Claude"
+ },
+ "2399c5b7ffc7acb3": {
+  "tender": "20876933",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "All-day immediate alert system versus the hours covered by the radio/TV/digital tracking feed",
+   "data": {
+    "first": "durante todo el día",
+    "second": "entre las 7:30 y las 20:00 horas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Se deberá disponer de un sistema de alertas en tiempo real, durante todo el día, con las noticias que se vayan generando tanto en prensa escrita, medios digitales, radio y televisión"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "La actualización del servicio deberá producirse de manera continua entre las 7:30 y las 20:00 horas."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "They are two services: the alerts, all day, and the update of the radio, television and digital news (table of page 4).",
+  "where": {
+   "document": "technical",
+   "page": 4,
+   "quote": "Radio, televisión y medios digitales De manera continua y automática. La actualización del servicio deberá producirse de manera continua entre las 7:30 y las 20:00 horas."
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "false",
+  "by": "Claude"
+ },
+ "e226017265d90dd5": {
+  "tender": "20906039",
+  "list": "requirements",
+  "question": "datum",
+  "datum": "times",
+  "said": {
+   "kind": "economic solvency",
+   "what": "Annual business volume of at least one and a half times the value of the contract",
+   "data": {
+    "amount": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberá ser al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "key": {
+   "what": "Turnover: in the best of the last three years, 1.5 times the yearly average of the contract",
+   "data": {
+    "times": "una vez y media",
+    "base": "valor anual medio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocios de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It gives the one and a half times.",
+  "where": {
+   "document": "administrative",
+   "page": 5,
+   "quote": "deberá ser al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "right",
+  "by": "Claude"
+ },
+ "86d8ecdbb801609b": {
+  "tender": "20906039",
+  "list": "requirements",
+  "question": "datum",
+  "datum": "base",
+  "said": {
+   "kind": "economic solvency",
+   "what": "Annual business volume of at least one and a half times the value of the contract",
+   "data": {
+    "amount": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberá ser al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "key": {
+   "what": "Turnover: in the best of the last three years, 1.5 times the yearly average of the contract",
+   "data": {
+    "times": "una vez y media",
+    "base": "valor anual medio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocios de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It gives the yearly average.",
+  "where": {
+   "document": "administrative",
+   "page": 5,
+   "quote": "deberá ser al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "right",
+  "by": "Claude"
+ },
+ "e6c79fcdfcffb4cf": {
+  "tender": "20934470",
+  "list": "price",
+  "question": "datum",
+  "datum": "points",
+  "said": {
+   "kind": "price",
+   "what": "Price of the bid scored out of 100 points, 80 for the economic offer and up to 20 for quality",
+   "data": {
+    "points": "100 puntos: Proposición Económica hasta 80 y Criterios de Calidad hasta 20",
+    "formula": "80 * lowest / bid",
+    "abnormal": "{'one bidder': 'oferta inferior al presupuesto base de licitación en más de 20 unidades porcentuales', 'two bidders': 'inferior en más de 15 unidades porcentuales a la otra oferta', 'three or more bidders': 'inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas'}"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Se aplicará la siguiente fórmula para la obtención de la puntuación (X) de cada oferta económica (Of) admitida: Vi = (Omin/Oi) * 80"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "1.1. Si concurre un solo licitador, y la oferta es inferior al presupuesto base de licitación en más de 20 unidades porcentuales."
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "1.2. Si concurren dos licitadores, la que sea inferior en más de 15 unidades porcentuales a la otra oferta."
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "1.3. Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas."
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Se valorarán con un máximo de 100 puntos las ofertas que se presenten por los licitadores con arreglo a los siguientes criterios"
+    }
+   ]
+  },
+  "key": {
+   "what": "Total price",
+   "data": {
+    "points": "80",
+    "formula": "lowest / bid * 80",
+    "abnormal": "one bidder, more than 20 points below the budget; two, more than 15 below the other bid; three or more, more than 10 below the average, leaving out the highest bids for the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Vi = (Omin/Oi) * 80"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Proposición Económica: Hasta 80 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "inferior al presupuesto base de licitación en más de 20 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "la que sea inferior en más de 15 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It gives the 80 points of the price.",
+  "where": {
+   "document": "administrative",
+   "page": 45,
+   "quote": "Se valorarán con un máximo de 100 puntos las ofertas que se presenten por los licitadores con arreglo a los siguientes criterios"
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "right",
+  "by": "Claude"
+ },
+ "5b6480ebd42319a9": {
+  "tender": "21025398",
+  "list": "price",
+  "question": "datum",
+  "datum": "abnormal",
+  "said": {
+   "kind": "price",
+   "what": "Economic offer, maximum 70 points, scored by formula on the discount; 0 points if the bid equals the tender price",
+   "data": {
+    "points": "70",
+    "formula": "P=PM* (1-(PBJ-PBO)/50)",
+    "abnormal": "20 % sobre el valor medio de las ofertas presentadas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "A1: OFERTA ECONÓMICA: (hasta 70 puntos) La oferta económica no podrá superar el presupuesto de licitación."
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Para el resto de licitadores se aplicará la siguiente fórmula P=PM* (1-(PBJ-PBO)/50)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se consideran incursas en BAJA ANORMAL, aquellas ofertas que se aparten a la baja en un porcentaje superior al indicado a continuación"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "20 % Sobre el valor medio de las ofertas presentadas."
+    }
+   ]
+  },
+  "key": {
+   "what": "Price",
+   "data": {
+    "points": "70",
+    "formula": "70 * (1 - (highest discount - discount) / 50), with the discounts in points; 0 if the bid is the budget",
+    "abnormal": "more than 20 % below the average of the bids"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "OFERTA ECONÓMICA: (hasta 70 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "P=PM* (1-(PBJ-PBO)/50)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se otorgarán 0 puntos al licitador cuya oferta coincida con el precio de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "20 % Sobre el valor medio de las ofertas presentadas"
+    }
+   ]
+  },
+  "answers": [
+   "missing",
+   "right",
+   "wrong"
+  ],
+  "answer": "right",
+  "line": "",
+  "why": "It gives the 20 % below the average (page 15).",
+  "where": {
+   "document": "administrative",
+   "page": 15,
+   "quote": "se consideran incursas en BAJA ANORMAL, aquellas ofertas que se aparten a la baja en un porcentaje superior al indicado a continuación"
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "right",
+  "by": "Claude"
+ },
+ "a5408f695850ccbe": {
+  "tender": "20958240",
+  "list": "documents",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "document",
+   "what": "Report of the Spanish Trade and Economic Office on reciprocity",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "deberán justificar mediante informe de la correspondiente Oficina Económica y Comercial de España en el exterior, que se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "It is only for companies of states outside the European Union.",
+  "where": {
+   "document": "administrative",
+   "page": 29,
+   "quote": "Las personas físicas o jurídicas de Estados no pertenecientes a la Unión Europea deberán justificar mediante informe de la correspondiente Oficina Económica y Comercial de España en el exterior, que se acompañará a la documentación que se presente"
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "missed",
+  "by": "Claude"
+ },
+ "13dc6e6b35320df6": {
+  "tender": "21008660",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "duty",
+   "what": "The University can demand the civil liability policy be completed or increased, with no upper limit stated",
+   "data": {
+    "coverage": "locativa, explotación, patronal y defensa y fianza"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se aceptará la que tenga constituida la empresa para cubrir los riesgos derivados de su actividad, siempre que tenga incluidas las siguientes coberturas mínimas: locativa, explotación, patronal y defensa y fianza"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "pero la Universidad podrá exigir completarla o aumentarla si considera que no cubre los riesgos que estima deben quedar necesariamente cubiertos para la realización del servicio con las máximas garantías de seguridad."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "ignored",
+  "line": "",
+  "why": "An insurance without a minimum amount is not one of the five kinds.",
+  "where": {
+   "document": "administrative",
+   "page": 25,
+   "quote": "pero la Universidad podrá exigir completarla o aumentarla si considera que no cubre los riesgos que estima deben quedar necesariamente cubiertos"
+  },
+  "problem": "its sentence is not on its page",
+  "refused": "ignored",
+  "by": "Claude"
+ },
+ "91eb89825ee7d029": {
+  "tender": "20845616",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Minimum annual amount of similar services required for Lote 1",
+   "data": {
+    "first": "10.220 euros",
+    "second": "7.700 euros (70% de 11.000 € sin IVA, servicio anual parte 1); ni siquiera 9.317 € (70% de 13.310 € con IVA)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "-Lote 1: 10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)."
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Parte 1: servicio anual, a prestar durante toda la duración del contrato, tanto en el primer año como en los siguientes, siempre y cuando se prorrogue anualmente, cuyo presupuesto se cifra en un importe de 13.310 euros (IVA incluido)."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Page 31 explains where the 10,220 € come from (D-069, decided by Juan).",
+  "where": {
+   "document": "administrative",
+   "page": 31,
+   "quote": "-Lote 1: 10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)."
+  },
+  "by": "Claude"
+ },
+ "6ac08886b30bfc44": {
+  "tender": "20845616",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Minimum annual volume of similar services required for solvency in Lote 1",
+   "data": {
+    "first": "Lote 1: 10.220 euros",
+    "second": "7.700 € (70% de 11.000 €)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "-Lote 1: 10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)."
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "trabajos de configuración, parametrización, migración, implantación y puesta en funcionamiento previstos en el pliego de prescripciones técnicas"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Page 31 explains where the 10,220 € come from (D-069, decided by Juan).",
+  "where": {
+   "document": "administrative",
+   "page": 31,
+   "quote": "-Lote 1: 10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)."
+  },
+  "by": "Claude"
+ },
+ "690bad3079c87997": {
+  "tender": "21009201",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Number of Puertos del Estado AIS receivers does not match the list",
+   "data": {
+    "first": "13 estaciones base y 6 receptores propiedad de Puertos del Estado",
+    "second": "siete receptores enumerados de la a. a la g."
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "a. Puerto de Alicante. b. Faro de Cabo la Nao (Alicante). c. Faro de Sacratif (Granada). d. Faro de Cabo de Gata (Almería). e. Puerto de Castellón."
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "f. Faro de Cabo Torres (Gijón). g. Puerto de Vigo."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The text sends to the list of seven stations, which explains it (D-069, decided by Juan).",
+  "where": {
+   "document": "technical",
+   "page": 47,
+   "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+  },
+  "by": "Claude"
+ },
+ "a432d46fc21990d2": {
+  "tender": "21009201",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Number of AIS receiving stations owned by Puertos del Estado whose maintenance is included",
+   "data": {
+    "first": "6 receptores",
+    "second": "7 estaciones receptoras propiedad de Puertos del Estado (lista a) a g)"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "f. Faro de Cabo Torres (Gijón). g. Puerto de Vigo."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The text sends to the list of seven stations, which explains it (D-069, decided by Juan).",
+  "where": {
+   "document": "technical",
+   "page": 47,
+   "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+  },
+  "by": "Claude"
+ },
+ "59e54b10b223f088": {
+  "tender": "21009201",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Number of Puertos del Estado receiver stations whose maintenance is included",
+   "data": {
+    "first": "las 13 estaciones base y 6 receptores propiedad de Puertos del Estado",
+    "second": "siete receptores enumerados de la a a la g"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "f. Faro de Cabo Torres (Gijón). g. Puerto de Vigo. Al ser estaciones receptoras de Puertos del Estado, el mantenimiento y las comunicaciones de estos equipos serán asumidas por el contratista"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The text sends to the list of seven stations, which explains it (D-069, decided by Juan).",
+  "where": {
+   "document": "technical",
+   "page": 47,
+   "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+  },
+  "by": "Claude"
+ },
+ "28e1614745e14b36": {
+  "tender": "21009201",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Receiver stations of Puertos del Estado: seven listed, six stated",
+   "data": {
+    "first": "receptoras a) a g): siete",
+    "second": "6 receptores propiedad de Puertos del Estado"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "2. Estaciones Receptoras AIS, propiedad de Puertos del Estado, de las que se incluye su mantenimiento a todos los niveles en este contrato"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "f. Faro de Cabo Torres (Gijón). g. Puerto de Vigo."
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The text sends to the list of seven stations, which explains it (D-069, decided by Juan).",
+  "where": {
+   "document": "technical",
+   "page": 47,
+   "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones que integran sus datos en la Red AIS"
+  },
+  "by": "Claude"
+ },
+ "f1ae9ea89c79ea31": {
+  "tender": "20934470",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Number of electronic files: three envelopes versus two files, with automatic exclusion if criteria go in the wrong one",
+   "data": {
+    "first": "tres sobres electrónicos, señalados con los números 1, 2 y 3",
+    "second": "se presentarán dos (2) archivos electrónicos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Las personas licitadoras deberán confeccionar y presentar tres sobres electrónicos, señalados con los números 1, 2 y 3."
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Forma: se presentarán dos (2) archivos electrónicos:"
+    }
+   ]
+  },
+  "key": {
+   "what": "The days to correct the documents of the first envelope: working days, or calendar days",
+   "data": {
+    "first": "tres días hábiles",
+    "second": "3 DÍAS NATURALES"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "otorgará al empresario un plazo de tres días hábiles para que los corrija"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "concediendo un plazo de 3 DÍAS NATURALES para su subsanación"
+    }
+   ]
+  },
+  "answers": [
+   "false",
+   "ignored",
+   "missed",
+   "same"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Page 13 explains it: there are three envelopes, and only two if all the criteria are automatic, as here (D-069).",
+  "where": {
+   "document": "administrative",
+   "page": 13,
+   "quote": "Las personas licitadoras deberán confeccionar y presentar tres sobres electrónicos, señalados con los números 1, 2 y 3."
+  },
+  "by": "Claude"
+ },
+ "8f02d9799e591eaa": {
+  "tender": "20958240",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Base of the 5% final guarantee differs between the summary table and the clause",
+   "data": {
+    "first": "5%, IVA excluido, del importe del presupuesto base de licitación",
+    "second": "un 5 % del precio final ofertado o, en su caso, del lote o lotes adjudicados, excluido el IVA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Importe: 5%, IVA excluido, del importe del presupuesto base de licitación al determinarse los precios por precios unitarios."
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "un 5 % del precio final ofertado o, en su caso, del lote o lotes adjudicados, excluido el IVA"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The clause of page 41 sends to section 14.2 of the table, which says that it is of the budget because the prices are per unit (D-069).",
+  "where": {
+   "document": "administrative",
+   "page": 13,
+   "quote": "Importe: 5%, IVA excluido, del importe del presupuesto base de licitación al determinarse los precios por precios unitarios."
+  },
+  "by": "Claude"
+ },
+ "bf74dbb540e53e14": {
+  "tender": "20906039",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Execution years differ between the two documents",
+   "data": {
+    "first": "ejecución durante los ejercicios 2026- 2029",
+    "second": "entre el 5 de enero de 2027 y el 4 de enero de 2030"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "El presente gasto se configura con carácter plurianual atendiendo a su plazo de duración, por estar prevista su ejecución durante los ejercicios 2026- 2029."
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "El periodo de cobertura será de 3 años, comprendido entre el 5 de enero de 2027 y el 4 de enero de 2030, ambos inclusive."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "One is the years of the budget that pay it, and the other the time of the service.",
+  "where": {
+   "document": "administrative",
+   "page": 2,
+   "quote": "por estar prevista su ejecución durante los ejercicios 2026- 2029."
+  },
+  "by": "Claude"
+ },
+ "402cc79fdef758e4": {
+  "tender": "20906039",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Different contract periods in the two documents",
+   "data": {
+    "first": "ejecución durante los ejercicios 2026-2029, duración 3 años desde la formalización",
+    "second": "3 años comprendidos entre el 5 de enero de 2027 y el 4 de enero de 2030"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "El presente gasto se configura con carácter plurianual atendiendo a su plazo de duración, por estar prevista su ejecución durante los ejercicios 2026- 2029."
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "El periodo de cobertura será de 3 años, comprendido entre el 5 de enero de 2027 y el 4 de enero de 2030, ambos inclusive."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "One is the years of the budget that pay it, and the other the time of the service.",
+  "where": {
+   "document": "administrative",
+   "page": 2,
+   "quote": "El presente gasto se configura con carácter plurianual atendiendo a su plazo de duración, por estar prevista su ejecución durante los ejercicios 2026- 2029."
+  },
+  "by": "Claude"
+ },
+ "5605fd01b64d5037": {
+  "tender": "20876891",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Time limit to report a security incident to INFORMA",
+   "data": {
+    "first": "plazo máximo de 24h",
+    "second": "48 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Los incidentes de seguridad serán reportados a INFORMA sin retrasos indebidos y en un plazo máximo de 24h."
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Comunicar a Informa, de forma inmediata y a más tardar en el plazo de 48 horas, cualquier violación de la seguridad que afecte a los datos personales objeto de tratamiento de la que tuviese conocimiento."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "24 hours is for any security incident, and 48 for a breach of personal data. The same answer as before.",
+  "where": {
+   "document": "administrative",
+   "page": 33,
+   "quote": "Los incidentes de seguridad serán reportados a INFORMA sin retrasos indebidos y en un plazo máximo de 24h."
+  },
+  "by": "Claude"
  }
 }

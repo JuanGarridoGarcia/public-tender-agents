@@ -95,7 +95,8 @@ def test_the_longest_tender_fits_on_the_worst_day(
 ) -> None:
     normal_rate = read_settings().routes[1:]
     model = new_model(routes=normal_rate)
-    assert work(model, longest_tender(), turns=10) == 10
+    # Two readings, and each one can be asked again. This is double.
+    assert work(model, longest_tender(), turns=8) == 8
     assert openrouter.bill > REPORT_LIMIT / 2, "this day was not bad enough to prove anything"
 
 

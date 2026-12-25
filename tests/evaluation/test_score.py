@@ -218,7 +218,13 @@ def _run(
     tender: int, recall: float, repetition: int = 1, cost: float = 0.01, got: Any = None
 ) -> Run:
     """7 requirements, as the tenders of the exam have on average."""
-    marks = {"recall": (recall, 7), "precision": (90, 100), "citations": (98, 100)} | (got or {})
+    marks: dict[str, tuple[float, float]] = {
+        "recall": (recall, 7),
+        "serious risks": (3, 5),
+        "precision": (90, 100),
+        "citations": (98, 100),
+    }
+    marks |= got or {}
     return Run(str(tender), str(repetition), marks, cost=cost)
 
 
@@ -278,11 +284,17 @@ OLD = [_run(tender, 4) for tender in range(20)]
         ({"got": {"citations": (94, 100)}}, {"citations"}),
         ({"cost": 0.031}, {"cost"}),
         ({"got": {"precision": (85, 100), "citations": (95, 100)}, "cost": 0.03}, set()),
-        ({"got": {"recall": (4, 7)}}, {"recall"}),  # a tie is for the one that was there
-        ({"got": {"recall": (3, 7)}}, {"recall"}),
+        # A tie is for the one that was there.
+        ({"got": {"recall": (4, 7)}}, {"clearly better"}),
+        ({"got": {"recall": (3, 7)}}, {"clearly better", "nothing clearly worse"}),
+        # Either of the two can win (D-072), but not at the cost of the other one.
+        ({"got": {"recall": (4, 7), "serious risks": (4, 5)}}, set()),
+        ({"got": {"serious risks": (4, 5)}}, set()),
+        ({"got": {"serious risks": (2, 5)}}, {"nothing clearly worse"}),
+        ({"got": {"recall": (3, 7), "serious risks": (4, 5)}}, {"nothing clearly worse"}),
     ],
 )
-def test_a_new_version_needs_the_four_conditions(change: dict[str, Any], fails: set[str]) -> None:
+def test_a_new_version_needs_all_the_conditions(change: dict[str, Any], fails: set[str]) -> None:
     new = [_run(tender, 5, **copy.deepcopy(change)) for tender in range(20)]
     assert {name for name, good in is_better(new, OLD).items() if not good} == fails
 
@@ -292,7 +304,21 @@ def test_what_can_be_luck_does_not_win() -> None:
     """Better on average, but worse in four tenders out of ten."""
     new = [_run(tender, 5 if tender % 10 < 6 else 3) for tender in range(20)]
     assert share(new, "recall") > share(OLD, "recall")
-    assert not is_better(new, OLD)["recall"]
+    assert not is_better(new, OLD)["clearly better"]
+
+
+# T4.16
+@pytest.mark.parametrize("name", ["recall", "serious risks"])
+def test_the_two_marks_that_decide_have_to_be_just_as_sure(name: str) -> None:
+    """Better in 14 tenders and much worse in 2: enough for 95 % of the times, not for 97.5 %."""
+    ups = [1] * 14 + [-2] * 2 + [0] * 4
+    marks = {"recall": 4, "serious risks": 3}
+    of = {"recall": 7, "serious risks": 5}
+    new = [_run(t, 4, got={name: (marks[name] + up, of[name])}) for t, up in enumerate(ups)]
+    assert interval(new, name, OLD)[0] > 0
+    assert not is_better(new, OLD)["clearly better"]
+    # The other way round, what can be luck does not stop a version either.
+    assert is_better(OLD, new)["nothing clearly worse"]
 
 
 # T4.16

@@ -65,11 +65,12 @@ The keys of the test tenders are not in the repository until the final exam, so 
 
 ## 5. Metrics
 
-Chosen in D-011.
+Chosen in D-011, and changed in D-072.
 
 | Metric | Question | Role |
 |---|---|---|
 | **Recall of requirements** | Of the requirements in the key, how many were found, and with the right data? (D-049) | **Decides** |
+| **Serious risks** | Of the serious risks in the key, how many were found, and with the right data? (D-058) | **Decides** (D-072) |
 | Precision | Of the requirements given, how many are true? | Minimum 85 % |
 | Correct citations | Does the cited page say it? | Minimum 95 % |
 | Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |
@@ -190,10 +191,17 @@ A third and simpler system, one call with the whole document, is also measured.
 
 A new version replaces the current one only if all of this is true:
 
-1. Its recall is higher, and the whole 95 % interval of the difference is above zero.
-2. Its precision is at least 85 %.
-3. Its citations are correct at least 95 % of the time.
-4. It stays within the maximum cost per tender.
+1. The recall of requirements or the mark of the serious risks is clearly better.
+2. Neither of the two is clearly worse.
+3. Its precision is at least 85 %.
+4. Its citations are correct at least 95 % of the time.
+5. It stays within the maximum cost per tender.
+
+"Clearly" means that the whole 97.5 % interval of the difference is on one side of zero. Two marks can win, so there are two chances of a lucky win. The 5 % of a 95 % interval is shared between the two, which is the correction of Bonferroni.
+
+These two marks are the mistakes that cost money to a company. A requirement that is missed can leave it out, and a serious risk that is missed can cost it penalties after winning.
+
+**Until 25 December 2026 only the recall counted,** with its 95 % interval (D-011). That rule was older than the mark of the risks. D-072 says why it changed and what it would have decided before. The comparisons below that are older than that day were judged with the first rule.
 
 **A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
 
@@ -319,6 +327,33 @@ The figures are in [`evaluation/results/single_agent_4.json`](../evaluation/resu
 - **Who settled the doubts.** The judge settled 1,107. Claude settled the 58 that were left, with the pages of each tender, and changed five answers of the judge that did not follow D-069, one of them of the whole tender. None of them can change the winner: before them the requirements were 94.5 %, with an interval from -3.1 to 7.0.
 
 The figures are in [`evaluation/results/single_agent_5.json`](../evaluation/results/single_agent_5.json). The 60 readings cost 0.67 $, and the judge 0.79 $ (E-048).
+
+### Thinking more
+
+25 December 2026, step 4.3: the level `high` of thinking, in the way that won (D-063). It is used in the two readings, with at most 48,000 tokens in each answer. The instructions, the tenders and the keys are those of the fourth version, which is the column `low`.
+
+| | `low` | `high` | 95 % interval of the difference, in points |
+|---|---|---|---|
+| Recall of requirements | 92.3 % | 94.0 % | -0.4 to 3.8 |
+| Precision | 98.4 % | 98.7 % | -0.8 to 2.0 |
+| Citations | 97.7 % | 98.1 % | -0.3 to 1.1 |
+| Serious risks | 65.3 % | 75.9 % | 4.3 to 15.6 |
+| Serious contradictions seen | 55.7 % | 62.9 % | -2.2 to 16.4 |
+| True risks | 78.4 % (149 of 190) | 80.6 % (174 of 216) | -5.2 to 8.8 |
+| Price | 81.3 % | 85.4 % | -0.5 to 9.4 |
+| Documents | 87.7 % | 91.3 % | 0.8 to 6.9 |
+| Abstention | 89.1 % | 90.0 % | -3.3 to 5.0 |
+| Cost per tender | 0.0043 $ | 0.0100 $ | |
+| Seconds per tender | 41 | 122 | |
+
+- **`high` stays (D-073).** The requirements are a tie, and the serious risks are clearly better: with the 97.5 % interval of the rule, from 3.4 to 16.2 points. No mark is clearly worse.
+- **The rule was changed after seeing this.** With the one of before, which only looked at the requirements, `low` would have stayed (D-072).
+- **It is not what was expected.** Before the measure, the contradictions were the reason to try it, and their improvement can be luck. What improves most is the serious penalties, from 76.4 % to 90.3 %, with an interval from 3.0 to 25.2 points.
+- **Several marks were compared at once.** With ten intervals, one can leave the zero out by luck. That of the serious risks is far from it, and that of the documents is close.
+- **Some answers did not fit.** Three of the 120 first answers reached the 48,000 tokens. They were asked again, and no report was lost.
+- **Who settled the doubts.** The judge settled 465 and did not know 10. Claude settled those with the pages, and changed 11 answers of the judge about contradictions that the tender explains or that had been answered before (D-069). The 11 went against `high`: before that, its true risks were 85.8 %.
+
+The figures are in [`evaluation/results/single_agent_6.json`](../evaluation/results/single_agent_6.json). The 60 readings cost 0.60 $ and the judge 0.33 $.
 
 ## 10. Expected cost
 

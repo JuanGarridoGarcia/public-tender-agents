@@ -79,6 +79,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-069](#d-069-a-contradiction-that-the-document-explains-is-not-one) | 2026-12-25 | 4.3 | A contradiction that the document explains is not one | Active |
 | [D-070](#d-070-a-declaration-that-a-model-already-has-is-not-one-more-document) | 2026-12-25 | 4.3 | A declaration that a model already has is not one more document | Active |
 | [D-071](#d-071-a-loose-se-valorara-is-not-a-contradiction) | 2026-12-25 | 4.3 | A loose "se valorara" is not a contradiction | Active |
+| [D-072](#d-072-a-version-can-also-win-with-the-serious-risks) | 2026-12-25 | 4.3 | A version can also win with the serious risks | Active |
+| [D-073](#d-073-the-agent-thinks-a-lot) | 2026-12-25 | 4.3 | The agent thinks a lot | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -213,6 +215,7 @@ Conditions:
 - A tie is won by the simpler and cheaper system. The single agent stays unless the team clearly beats it.
 - The minimums were chosen without data. They are not lowered after seeing results without a new decision.
 - The maximum cost per tender is fixed in step 1.5. The details of the price metric are decided in phase F3.
+- **Changed** (2026-12-25). The serious risks can also make a version win, and the two marks use a 97.5 % interval (D-072).
 
 ## D-012. The credit project is reused piece by piece
 
@@ -1016,6 +1019,8 @@ What came out, after checking every doubt in the documents:
 - **What was measured.** Three tenders (20846195, 20876933, 20897195), the whole tender in one call, once with each level. `none` finds from 28 % to 30 % of the requirements, and one of its three reports came without its lists. `low` finds from 81 % to 89 %, with 0.005 $ and 82 seconds for each tender. `high` finds from 85 % to 88 %, with 0.008 $ and 228 seconds. The ranges are there because the doubts are not settled.
 - **What it does not show.** Three tenders and one reading of each can only show a large difference. They do not prove that `low` and `high` are equal.
 - **Changed.** The answers have at most 32,000 tokens, and not 48,000. The program puts aside the most that a call can cost, and with 48,000 the longest tender stopped at turn 9 of 10 on the worst day, because of the limit of 0.10 $ per report (D-019). Raising that limit was the other way. The longest answer with `low` had 23,365 tokens. When `high` is tried, its round has its own room.
+- **Result of `high`** (2026-12-25). With 20 tenders and three readings, the requirements are a tie: 94.0 % and 92.3 %, with an interval from -0.4 to 3.8 points. The serious risks go from 65.3 % to 75.9 %, with an interval from 4.3 to 15.6. Each tender costs 0.010 $ and not 0.0043 $, and takes 122 seconds and not 41.
+- **Changed** (2026-12-25). The agent thinks with `high`, with at most 48,000 tokens in each answer (D-073).
 
 ## D-064. Another AI settles the doubts, after being measured
 
@@ -1116,3 +1121,26 @@ What came out, after checking every doubt in the documents:
 - **What changed.** One serious contradiction is out of the development keys: the way of giving a service in 20846195 (page 15 of the technical document). Another one stays: 21025398 (page 13 of the technical document) values a shorter time "conforme a los criterios de adjudicación", and the criteria do not have it. The other keys have no more cases. The mark of the serious risks goes from 64.5 % to 65.3 %, because the agent did not see that line.
 - **Where it comes from.** Juan decided it while he reviewed the keys of the test tenders, in their own thread. The same rule is used in both sets.
 - **The instructions of the agent do not have it.** They were not changed, so that they do not end up made for these 20 tenders.
+
+## D-072. A version can also win with the serious risks
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** A new version is accepted if the recall of requirements or the mark of the serious risks is clearly better, and neither of the two is clearly worse. "Clearly" means that the whole 97.5 % interval of the difference is on one side of zero, for both. The minimums of precision, citations and cost do not change.
+- **Alternatives.** Leaving the rule as it was and writing down an exception each time. A 95 % interval for both, which is simpler, but almost doubles the lucky wins. A 97.5 % interval only for the risks: Juan refused it, because nobody could justify a different treatment.
+- **Why.** The rule of D-011 was approved on 22 December. The kinds of risk are of the 24th (D-051), and so is the difference between serious and minor (D-058). It was never reviewed, so it could not see an improvement in the risks. Missing a serious risk costs money to a company, as missing a requirement does, and for Juan the business comes first.
+- **Why 97.5 %.** Two marks give two chances of a lucky win. Sharing the 5 % between them is the correction of Bonferroni.
+- **The weak point.** The rule was changed after seeing a result that it would have refused: thinking more (D-073). It was changed before the test set was opened and before there was a team of agents, and both will be judged with it.
+- **What it would have decided before.** The same as was decided. The complete instructions win with the requirements, from 1.4 to 12.9 points. The second look wins with the risks, from 2.7 to 11.3, and Juan had kept it against the old rule (D-068). Reading in groups does not win.
+- **What it costs.** A small improvement is harder to see, also one of the team.
+
+## D-073. The agent thinks a lot
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The single agent uses the level `high` of thinking in its two readings, with at most 48,000 tokens in each answer.
+- **Alternatives.** Staying with `low` (D-063), which costs less than half and takes a third of the time.
+- **Why.** The serious risks go from 65.3 % to 75.9 %, and the rule of D-072 accepts it. The requirements are a tie, 92.3 % and 94.0 %.
+- **What it costs.** 0.010 $ for each tender and not 0.0043 $, and 122 seconds and not 41. The maximum is 0.03 $ (D-020).
+- **The limit of a report does not change.** It is still 0.10 $ (D-019). With longer answers, the longest tender fits 9 calls on the worst day, and before it fitted 10. The agent makes two, or four if both are asked again. When the team makes more calls, this has to be looked at again.
+- **What it does to the final question.** The team of agents will have a stronger rival.
