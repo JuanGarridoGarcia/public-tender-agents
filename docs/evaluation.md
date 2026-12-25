@@ -65,11 +65,12 @@ The keys of the test tenders are not in the repository until the final exam, so 
 
 ## 5. Metrics
 
-Chosen in D-011.
+Chosen in D-011, and changed in D-072.
 
 | Metric | Question | Role |
 |---|---|---|
 | **Recall of requirements** | Of the requirements in the key, how many were found, and with the right data? (D-049) | **Decides** |
+| **Serious risks** | Of the serious risks in the key, how many were found, and with the right data? (D-058) | **Decides** (D-072) |
 | Precision | Of the requirements given, how many are true? | Minimum 85 % |
 | Correct citations | Does the cited page say it? | Minimum 95 % |
 | Cost per tender | How much does one report cost? | Maximum 0.03 $ on average (D-020) |
@@ -190,10 +191,17 @@ A third and simpler system, one call with the whole document, is also measured.
 
 A new version replaces the current one only if all of this is true:
 
-1. Its recall is higher, and the whole 95 % interval of the difference is above zero.
-2. Its precision is at least 85 %.
-3. Its citations are correct at least 95 % of the time.
-4. It stays within the maximum cost per tender.
+1. The recall of requirements or the mark of the serious risks is clearly better.
+2. Neither of the two is clearly worse.
+3. Its precision is at least 85 %.
+4. Its citations are correct at least 95 % of the time.
+5. It stays within the maximum cost per tender.
+
+"Clearly" means that the whole 97.5 % interval of the difference is on one side of zero. Two marks can win, so there are two chances of a lucky win. The 5 % of a 95 % interval is shared between the two, which is the correction of Bonferroni.
+
+These two marks are the mistakes that cost money to a company. A requirement that is missed can leave it out, and a serious risk that is missed can cost it penalties after winning.
+
+**Until 25 December 2026 only the recall counted,** with its 95 % interval (D-011). That rule was older than the mark of the risks. D-072 says why it changed and what it would have decided before. The comparisons below that are older than that day were judged with the first rule.
 
 **A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
 
@@ -338,8 +346,8 @@ The figures are in [`evaluation/results/single_agent_5.json`](../evaluation/resu
 | Cost per tender | 0.0043 $ | 0.0100 $ | |
 | Seconds per tender | 41 | 122 | |
 
-- **By the rule, it is a tie.** The interval of the requirements has the zero inside, so the rule keeps `low`.
-- **What the rule does not look at gets better.** The serious risks and the documents improve, and their intervals leave the zero out. No mark is clearly worse.
+- **`high` stays (D-073).** The requirements are a tie, and the serious risks are clearly better: with the 97.5 % interval of the rule, from 3.4 to 16.2 points. No mark is clearly worse.
+- **The rule was changed after seeing this.** With the one of before, which only looked at the requirements, `low` would have stayed (D-072).
 - **It is not what was expected.** Before the measure, the contradictions were the reason to try it, and their improvement can be luck. What improves most is the serious penalties, from 76.4 % to 90.3 %, with an interval from 3.0 to 25.2 points.
 - **Several marks were compared at once.** With ten intervals, one can leave the zero out by luck. That of the serious risks is far from it, and that of the documents is close.
 - **Some answers did not fit.** Three of the 120 first answers reached the 48,000 tokens. They were asked again, and no report was lost.

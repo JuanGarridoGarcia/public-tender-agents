@@ -356,8 +356,8 @@ def test_the_limit_of_all_the_runs_stops_everything_and_is_not_a_failure_of_the_
     openrouter: Imitation, launch: Launch, desk: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     openrouter.always = {"primeintellect/flex": GOOD}
-    assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3, limit=0.009) == 1
-    assert 0 < openrouter.bill <= 0.009
+    assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=3, limit=0.013) == 1
+    assert 0 < openrouter.bill <= 0.013
     done = list((desk / "work/runs/whole").glob("*.json"))
     assert len(done) == len(openrouter.questions) < 6
     # With more money it goes on, and it does not repeat the first ones.

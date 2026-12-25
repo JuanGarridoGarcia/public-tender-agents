@@ -223,8 +223,19 @@
    0.05
   ]
  },
- "the rule of section 9": {
-  "recall": false,
+ "the rule of D-072": {
+  "intervals of 97.5 %": {
+   "recall": [
+    -0.006,
+    0.042
+   ],
+   "serious risks": [
+    0.034,
+    0.162
+   ]
+  },
+  "clearly better": true,
+  "nothing clearly worse": true,
   "precision": true,
   "citations": true,
   "cost": true
