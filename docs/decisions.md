@@ -92,6 +92,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-082](#d-082-a-contract-counts-as-similar-only-if-it-is-chosen-twice) | 2026-12-25 | 4.3 | A contract counts as similar only if it is chosen twice | Active |
 | [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
 | [D-084](#d-084-the-companies-that-did-not-meet-a-requirement-are-the-ones-that-were-really-excluded) | 2026-12-25 | 4.3 | The companies that did not meet a requirement are the ones that were really excluded | Active |
+| [D-085](#d-085-every-company-is-told-to-check-its-corporate-purpose) | 2026-12-25 | 4.3 | Every company is told to check its corporate purpose | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1317,3 +1318,14 @@ What came out, after checking every doubt in the documents:
   - A company without public contracts never gets "bid" (D-083), so with it the first figure is right without any merit. In the practice there is one, in 16459313.
   - About 11 of the 40 are of information technology. The rest are other services and supplies.
   - The 40 were chosen because their reason was clear. The real mix of reasons can be another one.
+
+## D-085. Every company is told to check its corporate purpose
+
+2026-12-25 · Step 4.3 · Active
+
+- **What it is.** The articles of association of a company say what it does. By law, a company can only win a contract whose work is within them ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), article 66.1).
+- **Why it came up.** 7 of the 25 practice companies that lacked something not public (D-084) were excluded for this. One of them, in 20014759, was the first one of the list and the contract went to the second one. 34 of the 40 practice tenders say it in their documents, and the agent does not have it among the requirements of any of them. It was told to leave out what every tender asks for.
+- **Decision.** Juan chose that the program adds a fixed line to every report: the work has to be within the corporate purpose of the company. It gives the page and the sentence if the tender has them, and the law always.
+- **Alternatives.** Asking the model to look for it: all the readings would have to be paid again, and the lists of the agent would change. Leaving it out: the company would not be warned of something that really excludes companies.
+- **It is not a merit of the agent.** The line is always there, so it is always right. The figure of D-084 is given with it and without it. It is not in the lists of the report either, so the marks do not change.
+- **What was measured.** In 35 of the 40 practice tenders the program finds the page, and the 35 sentences were read one by one: all of them speak of this. In the other five only the law is cited. It costs nothing.

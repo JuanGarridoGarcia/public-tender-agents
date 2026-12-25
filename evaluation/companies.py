@@ -1,16 +1,20 @@
 """Writes the public contracts of the company that won each practice tender (D-078). It is free.
 
-Usage: python -m evaluation.companies STORES OUTPUT.json, with the two stores in STORES/state and
-STORES/regions. The contracts are the ones known on the day the tender was published (D-029).
-Only companies: a person who works alone is left out.
+Usage: python -m evaluation.companies STORES OUTPUT.json [--excluded], with the two stores in
+STORES/state and STORES/regions. The contracts are the ones known on the day the tender was
+published (D-029). Only companies: a person who works alone is left out. With `--excluded` it
+writes the companies of `excluded.json` instead, which did not meet a requirement (D-084).
 """
 
+import argparse
 import json
 import re
 import sys
+from collections.abc import Sequence
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass
 from datetime import date
+from itertools import repeat
 from pathlib import Path
 from typing import Any
 
@@ -18,8 +22,11 @@ from tender_agents.company import Contract, Tender
 from tender_agents.past import Database, contracts_at, open_past
 
 PRACTICE = Path(__file__).parent / "practice.txt"
+EXCLUDED = Path(__file__).parent / "excluded.json"
+MISSING = ("experience", "not public")
 # B88888888 is what a buyer writes when there is no number yet (E-020).
 _COMPANY = re.compile(r"[A-HJNP-SUVW](?!(\d)\1{6})\d{7}[0-9A-J]")
+_PERSON = re.compile(r"[XYZ\d]\d{7}[A-Z]")
 _WINNERS = """
     SELECT DISTINCT w.nif FROM (SELECT unnest(winners) AS w FROM awards
         WHERE tender = ? AND code IN ('8', '9') AND known_until = 'infinity') ORDER BY 1"""
@@ -29,6 +36,31 @@ _WINNERS = """
 class Case:
     tender: Tender
     companies: dict[str, list[Contract]]
+
+
+@dataclass(frozen=True)
+class Excluded:
+    """A company that was left out because it lacked something, as an official document says."""
+
+    tender: str
+    company: str  # its number, or its name if it has never won a public contract
+    missing: str  # "experience" can be seen in the public contracts, and the rest cannot
+    why: str
+    source: str
+    page: str = ""  # the official register has no pages
+    lot: str = ""
+    warnings: tuple[str, ...] = ()  # what the report has to name, if it is not public
+
+    def __post_init__(self) -> None:
+        if self.missing not in MISSING or (self.missing == "not public") != bool(self.warnings):
+            raise ValueError(f"{self.tender}: what it lacked is not well said")
+        if not self.company or _PERSON.fullmatch(self.company):
+            raise ValueError(f"{self.tender}: {self.company} is not a company")
+
+
+def read_excluded() -> list[Excluded]:
+    cases = json.loads(EXCLUDED.read_text(encoding="utf-8"))
+    return [Excluded(**one | {"warnings": tuple(one.get("warnings", ()))}) for one in cases]
 
 
 def is_company(nif: str) -> bool:
@@ -45,7 +77,8 @@ def winners(db: Database, tender: int) -> list[str]:
     return [nif for (nif,) in found if nif and is_company(nif)]
 
 
-def case_of(stores: Path, tender: str) -> dict[str, Any]:
+def case_of(stores: Path, tender: str, companies: Sequence[str] = ()) -> dict[str, Any]:
+    """With the companies that won it, or with the ones that are given."""
     with open_past(stores / "state") as state, open_past(stores / "regions") as regions:
         for db in (state, regions):
             db.execute("SET threads = 1")
@@ -68,17 +101,18 @@ def case_of(stores: Path, tender: str) -> dict[str, Any]:
             "days": round(days) or None,
             "companies": {
                 nif: contracts_at(state, nif, moment) + contracts_at(regions, nif, moment)
-                for nif in winners(state, int(tender))
+                for nif in companies or winners(state, int(tender))
             },
         }
 
 
 def read_cases(path: Path) -> dict[str, Case]:
     """The cases of the file. A tender that is not for practice is refused."""
+    known = {*practice(), *(one.tender for one in read_excluded())}
     cases = {}
     for one in json.loads(path.read_text(encoding="utf-8")):
         number, companies = str(one.pop("tender")), one.pop("companies")
-        if number not in practice():
+        if number not in known:
             raise ValueError(f"{number} is not one of the practice tenders")
         for contracts in companies.values():
             for contract in contracts:
@@ -87,15 +121,25 @@ def read_cases(path: Path) -> dict[str, Case]:
     return cases
 
 
-def main(stores: Path, output: Path) -> None:
-    tenders = practice()
+def main(arguments: list[str]) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stores", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--excluded", action="store_true")
+    options = parser.parse_args(arguments)
+    wanted: dict[str, list[str]] = {tender: [] for tender in practice()}
+    if options.excluded:
+        wanted = {}
+        for one in read_excluded():
+            wanted.setdefault(one.tender, []).append(one.company)
     with ProcessPoolExecutor(4) as pool:
-        cases = list(pool.map(case_of, [stores] * len(tenders), tenders))
+        cases = list(pool.map(case_of, repeat(options.stores), wanted, wanted.values()))
     text = json.dumps(cases, ensure_ascii=False, indent=1, default=str)
-    output.write_text(text + "\n", encoding="utf-8")
+    options.output.write_text(text + "\n", encoding="utf-8")
     without = [case["tender"] for case in cases if not case["companies"]]
     print(f"{len(cases)} tenders, without a company: {without}")
+    return 0
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    sys.exit(main(sys.argv[1:]))

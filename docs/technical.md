@@ -281,9 +281,11 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 | `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for all of them, and `contradictions.md` is only for the second look |
 | `src/tender_agents/report.py` | Reads the report from the answer of the model. It corrects nothing |
 | `src/tender_agents/citations.py` | Puts each sentence on the page where it really is, and says what it moved (D-067) |
-| `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-081) |
+| `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-083). It also adds the fixed warning of D-085 |
 | `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
-| `evaluation/companies.py` | Writes the contracts of the companies that won the practice tenders. It is free |
+| `evaluation/companies.py` | Writes the contracts of the companies that won the practice tenders, or with `--excluded` the ones of the companies that were excluded. It is free |
+| `evaluation/excluded.json` | The 40 companies that did not meet a requirement, with what they lacked and the document that says it (D-084) |
+| `evaluation/business.py` | Turns the advices into the business figures (D-077). It is free |
 | `evaluation/run.py` | Runs the agent over the development tenders, or over the practice ones with `--companies`. **It spends money** |
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The reports are left in `FOLDER/runs`, ready for `make eval`.
@@ -292,7 +294,8 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 - **It stops** when the limit of all the runs is reached, when the provider does not answer, or when more than three runs fail.
 - **A useless answer has one more chance.** Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
 - **What the agent did** is in `FOLDER/runs/<way>/traces/`: the pages, the tokens and the cost of each step, without the text of the tender. The answers of the model are in `FOLDER/answers`, out of the repository.
-- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` with `--companies` (D-078).
+- **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` and `evaluation/excluded.json` with `--companies` (D-078, D-084).
+- **The business figures** come out with `python -m evaluation.business FOLDER/runs/<way> --checked FILE`. FILE says, for each company, if a person found the advice right. With `--excluded` and the folder of the excluded companies, it also says one by one which ones were helped.
 
 ## 13. Private data
 

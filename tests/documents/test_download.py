@@ -110,18 +110,18 @@ def test_the_limits_of_time_hold_when_the_program_starts_again(
 
 
 # T2.16
-def test_there_are_never_documents_of_more_than_300_tenders(
+def test_there_are_never_documents_of_more_than_340_tenders(
     platform: Platform, run: Run, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     monkeypatch.setattr(documents, "A_DAY", 10_000)
     kinds = ("administrative", "technical")
-    wanted = [platform.document(tender, kind=kind) for tender in range(301) for kind in kinds]
+    wanted = [platform.document(tender, kind=kind) for tender in range(341) for kind in kinds]
     for _ in range(2):
-        with pytest.raises(StopError, match="300 tenders"):
+        with pytest.raises(StopError, match="340 tenders"):
             run(wanted, most=10_000)
     register = read_register(tmp_path)
-    assert len(register) == len(platform.asked) == 600
-    assert len({line.tender for line in register}) == 300
+    assert len(register) == len(platform.asked) == 680
+    assert len({line.tender for line in register}) == 340
 
 
 # T2.16

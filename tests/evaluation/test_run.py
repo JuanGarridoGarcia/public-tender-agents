@@ -15,9 +15,9 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import run, score
-from evaluation.companies import practice
+from evaluation.companies import practice, read_cases, read_excluded
 from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
-from tender_agents.company import BID, NOT_ENOUGH
+from tender_agents.company import BID, NOT_ENOUGH, PURPOSE
 from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
@@ -851,6 +851,7 @@ def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
         assert one["similar"]
         assert [check["requirement"] for check in one["checks"]] == [0, 1]
     assert (done["problem"], done["cost"]) == ("", pytest.approx(openrouter.bill))
+    assert [line["what"] for line in done["always"]] == [PURPOSE]  # D-085
     # The model cannot know which company it is, nor which buyers paid it.
     asked = [json.dumps(q, ensure_ascii=False) for q in openrouter.questions]
     buyers = {contract["buyer_name"] for contract in CASE["contracts"]}
@@ -881,7 +882,8 @@ def test_if_the_company_fails_the_report_that_was_paid_stays(
     assert done["report"] == KEY | {"absent": ABSENT}
     assert "company" in done["problem"]
     advised = [one["advice"] for one in done["companies"].values()]
-    assert advised == ([] if failure == "limit" else [{"": NOT_ENOUGH}])
+    # The company that waits for its advice is told, so it does not leave the figures (D-077).
+    assert advised == [{} if failure == "limit" else {"": NOT_ENOUGH}]
     assert len(openrouter.questions) == (1 if failure == "limit" else 3)
 
 
@@ -914,7 +916,7 @@ def test_a_tender_that_could_not_be_read_has_no_advice(
     launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
     done = _done(desk, "whole", PRACTICE_ONE)
     assert done["problem"].startswith("ReportError")
-    assert done["companies"] == {}
+    assert [one["advice"] for one in done["companies"].values()] == [{}]
     assert len(openrouter.questions) == 2
 
 
@@ -941,6 +943,13 @@ def test_only_the_practice_tenders_can_be_read_with_a_company(
         launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(TENDER,))
     assert "invalid choice" in capsys.readouterr().err
     assert openrouter.questions == []
+
+
+# T4.34
+def test_the_tenders_of_the_excluded_companies_can_be_read(cases: Callable[..., str]) -> None:
+    """They are for practice too (D-084)."""
+    tenders = {one.tender for one in read_excluded()}
+    assert set(read_cases(Path(cases(*tenders)))) == tenders
 
 
 # T4.34
