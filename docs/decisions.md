@@ -85,6 +85,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-075](#d-075-the-time-of-the-agent-is-compared-with-juan-and-with-the-words) | 2026-12-25 | 4.3 | The time of the agent is compared with Juan and with the words | Active |
 | [D-076](#d-076-a-rehearsal-with-five-new-tenders-comes-just-before-the-exam) | 2026-12-25 | 4.3 | A rehearsal with five new tenders comes just before the exam | Active |
 | [D-077](#d-077-three-figures-say-what-a-company-would-have-won-and-lost) | 2026-12-25 | 4.3 | Three figures say what a company would have won and lost | Active |
+| [D-078](#d-078-the-business-figures-come-from-the-test-and-from-a-trial-close-to-real-use) | 2026-12-25 | 4.3 | The business figures come from the test, and from a trial close to real use | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1200,5 +1201,19 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Only the first one: a system that always says "bid" would get 100 %. None of them, and leaving only the whole tenders, the time and the cost.
 - **Why.** The first two are what the company wins or loses, and the third one keeps the first one honest.
 - **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
-- **When.** At the end of F5, because the single agent of F4 reads the tender and does not look at the company yet. Only tenders that were not used to build the system count.
+- **When.** At the end of F5, because the single agent of F4 reads the tender and does not look at the company yet. D-078 says with which tenders.
 - **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
+
+## D-078. The business figures come from the test, and from a trial close to real use
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan set the order:
+  1. The single agent and the team read the 20 test tenders. They get their marks, and it is decided which one wins. The three figures of D-077 are calculated on those same 20.
+  2. Only the winner reads 122 automatic tenders, once. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
+- **The two results are given apart.** The first one has 20 tenders, and one mistake is worth 5 points. With 122, a figure of 95 % would have an interval of about 90 % to 98 %.
+- **40 automatic tenders are for practice.** Looking at the company is a new task, and it has to be corrected while it is built. The 20 development tenders cannot be used, because none of them has a winner yet. The figures of these 40 are never shown as a result.
+- **Alternatives.** Putting the test and the automatic tenders together in one figure: it would mix what has a key with what has not. No tenders for practice: the first mistakes with companies would come up in the test.
+- **How they were drawn.** 164 of the 200 automatic tenders have a winner, and two of them do not give its tax number, so 162 can be used. Eight go to practice because their exclusions are going to be read (D-077). The other 32 are the ones with the lowest SHA-256 of `D-078` and the number of the tender. No document was opened.
+- **The 40.** 15875871, 16440076, 16505514, 16567378, 16615944, 16658087, 16701761, 16722768, 16831096, 16944362, 17382174, 17382292, 17518058, 17534069, 17565444, 17595538, 17761140, 17907831, 17916474, 17942287, 17942398, 18006675, 18330055, 18516821, 18876911, 18972434, 19026322, 19067236, 19217411, 19257750, 19357524, 19534341, 19579787, 19821292, 19845948, 19924985, 20050414, 20098311, 20328826, 20359050.
+- **The cost** of the second step would be between 1.20 $ and 3.70 $, and it needs permission.
