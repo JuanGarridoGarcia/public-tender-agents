@@ -57,7 +57,7 @@ The [labelling guide](labelling_guide.md) says what counts as one requirement, w
 | Documents | 179 | 20 | 38 | 15 |
 | Price | 1 | 18 | 1 | 0 |
 
-Most differences in the price are the same formula written in another way. Juan decided the 35 lines that only Gemini had, with the sentence and the page (E-033). He accepted 15: 8 requirements, 4 risks and 3 documents. Four of those requirements were already in the key, as risks. The keys ended with 142 requirements, 127 risks, 235 documents and 20 prices.
+Most differences in the price are the same formula written in another way. Juan decided the 35 lines that only Gemini had, with the sentence and the page (E-033). He accepted 15: 8 requirements, 4 risks and 3 documents. Four of those requirements were already in the key, as risks. The keys ended with 142 requirements, 127 risks, 235 documents and 20 prices. Two rules that Juan set later changed some lines (D-069 and D-070, with the story in E-047), and they now have 142 requirements, 105 risks, 233 documents and 20 prices.
 
 So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not known yet.
 
