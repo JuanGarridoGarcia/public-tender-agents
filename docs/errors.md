@@ -53,6 +53,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
+| [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Not solved |
 
 ## E-001. Old document links are refused
 
@@ -454,3 +455,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **A new one.** The first repetition made 16615944 wrong, which was right before. It is the reason for D-082, and with it that advice is right again: 41 of 42.
 - **A wrong figure told to Juan.** He was told that 34 of the 42 advices were right, and they were 35. In 17761140 a similar supply is asked for in each of the last three years, only one can be seen, and "review this first" was right. He was told an hour later.
 - **The limit of this check.** The corrections were made looking at these same tenders, so with others it will be worse. None of these figures is a result (D-078).
+
+## E-051. The minutes of the exclusions cannot be downloaded
+
+- **What happened.** The third figure of D-077 needs companies that did not meet a requirement. The plan was to read the documents about exclusions of eight tenders, 13 PDF files. The first three were refused: the platform answered with a page that says "Request Rejected" and not with the file. The program stopped, as D-008 says. One more request was made only to read that page.
+- **Why.** The minutes have another kind of address than the tender documents, which the program can download. The platform does not say why it refuses them.
+- **What was wrong in the plan.** Juan was offered this way after counting the links, without trying a single one. One request would have been enough to know it.
+- **What was done.** Nothing to get around the refusal: the program does not pretend to be a person (D-008). The other way to find those companies is a decision of Juan.
