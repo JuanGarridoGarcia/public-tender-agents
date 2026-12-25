@@ -1075,6 +1075,7 @@ What came out, after checking every doubt in the documents:
 - **Why.** The first look saw a third of the 22 serious contradictions, and they were almost half of what it lost in the risks. It looks for them while it fills in four other lists.
 - **What it cannot do.** It only adds contradictions, so the requirements, the documents and the price stay as they were. If it fails, the first report is still good.
 - **Why it could be measured cheaply.** The question of the first look did not change, so its 60 answers were used again without paying (T4.30).
+- **Result** (2026-12-25, step 4.3). The agent sees 53.6 % of the serious contradictions, and not 31.5 %. The mark of the serious risks goes from 58.1 % to 64.6 %, and the true warnings go down from 85.4 % to 75.1 %. The rule to accept a version asks for a better recall of requirements, which this cannot change. Juan decided to keep it, knowing that it warns more and is wrong more often. The figures he saw were those of the old keys: 59.3 % to 65.3 %, and 87.7 % to 79.7 %.
 
 ## D-069. A contradiction that the document explains is not one
 
@@ -1086,3 +1087,4 @@ What came out, after checking every doubt in the documents:
 - **What does not count as an explanation.** A general clause such as "the administrative document wins". It does not speak about that fact, and whoever follows the other document is still wrong.
 - **Where it comes from.** Juan asked if we were missing the context of those sentences, and we were (E-046).
 - **What changed.** Four of the 25 contradictions of the development keys are out, and so is one that was going to be added. The declarations of solvency of 20957024 are also out of its list of documents, because they are optional. The keys of the test tenders are reviewed with the same rule in their own thread.
+- **It also counts for the agent.** If it warns of a contradiction that the document explains, the warning is false. Ten answers of the judge said that they were true and missing from the key. They were read again, and Juan accepted the change.
