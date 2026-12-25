@@ -266,10 +266,28 @@ The recall of requirements (92.3 %), the precision, the documents, the price and
 
 - **One warning in four is false.** The 60 reports have 193 warnings that count, and 145 are true. Before, they were 135 of 158. For each true warning that it adds, it adds two or three false ones.
 - **It was measured twice.** In the first try, two of the 60 second looks were lost (E-045). With the instructions corrected none is lost, and the serious risks are the same: 64.8 % and 64.6 %.
-- **The instructions do not have the new rule yet.** They do not ask the agent to look for a page that explains the contradiction (D-069). It is the next thing to try, in the last round.
+- **Its instructions did not have the rule of D-069.** They did not ask the agent to look for a page that explains the contradiction. The fourth version has it.
 - **Changing the instructions more was left there.** They would end up made for these 20 tenders.
 
 The figures are in [`evaluation/results/single_agent_3.json`](../evaluation/results/single_agent_3.json). The two measures cost 0.23 $, and the judge 0.06 $.
+
+### The fourth version: leaving out what the document explains
+
+25 December 2026, step 4.3: the same 20 tenders, three times, with the same keys. Only the instructions of the second look changed. They now ask it to look in the rest of the tender for something that explains the contradiction, and to leave it out if there is (D-069).
+
+| | Third version | With the rule | 95 % interval of the difference, in points |
+|---|---|---|---|
+| True risks | 75.1 % (145 of 193) | 78.8 % (149 of 189) | -0.9 to 8.8 |
+| Serious contradictions seen | 53.6 % | 53.3 % | |
+| Serious risks | 64.6 % | 64.5 % | -3.9 to 4.2 |
+| Citations | 97.7 % | 97.7 % | -0.3 to 0.2 |
+| Cost per tender | 0.0043 $ | 0.0043 $ | |
+
+- **It is not shown that it helps.** The true warnings go up a little, but the interval has the zero inside, so it can be chance. Juan decided to keep the rule because nothing gets worse, it costs the same, and the agent is told the rule that it is marked with.
+- **Telling it is not enough.** In some of its readings it still warns of things that the tender explains, such as the 10,220 € of 20845616 or the stations of 21009201. Finding the explanation means going back over the whole document for each contradiction, and one reading does not do it well. A separate check of each contradiction is an idea for the team of agents, and it has not been measured.
+- **The last change to these instructions.** More changes would end up made for these 20 tenders.
+
+The figures are in [`evaluation/results/single_agent_4.json`](../evaluation/results/single_agent_4.json). The measure cost 0.11 $, and the judge 0.01 $.
 
 ## 10. Expected cost
 

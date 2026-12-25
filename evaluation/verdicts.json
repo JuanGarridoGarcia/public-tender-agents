@@ -8078,5 +8078,190 @@
    "quote": "f. Faro de Cabo Torres (Gijón). g. Puerto de Vigo. Al ser estaciones receptoras de Puertos del Estado, el mantenimiento y las comunicaciones de estos equipos serán asumidas por el contratista"
   },
   "by": "a person"
+ },
+ "bdbb4e602e310254": {
+  "tender": "20845616",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Minimum volume of similar services required for lot 1",
+   "data": {
+    "first": "10.220 euros",
+    "second": "7.700 euros (70% de 11.000 €)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% de la anualidad media del lote o lotes a los que concurra el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "-Lote 1: 10.220 euros (se ha establecido atendiendo solo al valor del servicio anual, lote 1, parte 1)."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Another part of the document explains it, so it is not a contradiction (D-069, decided by Juan). The amount is exactly 70 % of the mean of the five years, as the same page asks.",
+  "by": "a person"
+ },
+ "1204347aab163b64": {
+  "tender": "20876891",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Whether international transfers of the processed data are allowed",
+   "data": {
+    "first": "podrá realizar transferencias internacionales de los datos personales",
+    "second": "no admitiéndose, en ningún caso, la realización de transferencias internacionales de datos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "el adjudicatario podrá realizar transferencias internacionales de los datos personales y, en ese caso, seguirá las instrucciones debidamente documentadas y facilitadas por Informa"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Los datos responsabilidad de INFORMA han de permanecer, en todo momento, dentro del Espacio Económico Europeo, no admitiéndose, en ningún caso, la realización de transferencias internacionales de datos."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Page 10 only allows them if the buyer says so, and page 17, which describes the data of this tender, says no (D-069).",
+  "by": "a person"
+ },
+ "869d07d3c2509044": {
+  "tender": "21009201",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Number of AIS receiving stations owned by Puertos del States included in the contract",
+   "data": {
+    "first": "6 receptores",
+    "second": "7 receptores (enumerados a la g)"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Incluyendo las 13 estaciones base y 6 receptores propiedad de Puertos del Estado, actualmente hay 81 estaciones"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "Estaciones Receptoras AIS, propiedad de Puertos del Estado, de las que se incluye su mantenimiento a todos los niveles en este contrato: a. Puerto de Alicante. b. Faro de Cabo la Nao (Alicante)."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Pages 12 and 13 say that the ones of the list count (D-069, decided by Juan).",
+  "by": "a person"
+ },
+ "91d6ddc02a76d59e": {
+  "tender": "21025398",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "Period for invoicing discrepancies",
+   "data": {
+    "first": "CINCO días hábiles",
+    "second": "CINCO días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se concederá a la adjudicataria un plazo mínimo de CINCO días hábiles, a contar desde la notificación formal de la discrepancia o disconformidad"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Si el OAR no comunicase formalmente discrepancia alguna a la adjudicataria en el mismo plazo de CINCO días naturales a contar desde la presentación de la factura"
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "The 5 working days are for the company to correct the invoice, and the 5 calendar days are for the buyer to complain. They are two facts (D-069, decided by Juan).",
+  "by": "a person"
+ },
+ "e3ef0205b4cba483": {
+  "tender": "20958240",
+  "list": "risks",
+  "question": "line",
+  "datum": "",
+  "said": {
+   "kind": "contradiction",
+   "what": "What counts as a billable completed sample unit",
+   "data": {
+    "first": "cuestionarios válidos más defectos de marco-cierres",
+    "second": "unidad muestral encuestada, validada y aceptada por el INE"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se establece un precio unitario máximo de licitación por unidad muestral finalizada (cuestionarios válidos más defectos de marco-cierres incluyendo fusiones, absorciones y escisiones totales, unidades fuera de ámbito y duplicidades muestrales)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Precio unitario por unidad muestral finalizada (unidad muestral encuestada, validada y aceptada por el INE."
+    }
+   ]
+  },
+  "key": null,
+  "answers": [
+   "false",
+   "ignored",
+   "missed"
+  ],
+  "answer": "false",
+  "line": "",
+  "why": "Pages 27 and 28 of the technical document define a finished unit: a valid questionnaire, or a valid incidence that is justified. Page 11 says the same, and page 17 is a short way of saying it (D-069).",
+  "where": {
+   "document": "administrative",
+   "page": 17,
+   "quote": "Precio unitario por unidad muestral finalizada (unidad muestral encuestada, validada y aceptada por el INE."
+  },
+  "by": "a person"
  }
 }
