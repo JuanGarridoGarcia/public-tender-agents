@@ -833,7 +833,7 @@
  {
   "tender": 17999276,
   "why": "a requirement with a condition that the company has to meet",
-  "advice": "review first",
+  "advice": "not enough public information",
   "title": "Suministro, implantación y mantenimiento de un software de gestión integral de PRL que englobe las especialidades técnicas: Seguridad en el trabajo, higiene industrial y ergonomía y psicosociología aplicadas y la medicina del trabajo",
   "cpv": [
    "72212000",
@@ -1049,7 +1049,7 @@
  {
   "tender": 19746294,
   "why": "a requirement with a condition that the company has to meet",
-  "advice": "review first",
+  "advice": "not enough public information",
   "title": "Servicios de gestión administrativa y facturación de servicios cloud en la plataforma Microsoft Azure para MARE",
   "cpv": [
    "72416000",
@@ -1163,7 +1163,7 @@
  {
   "tender": 17223009,
   "why": "a requirement for a more specific kind of work",
-  "advice": "review first",
+  "advice": "not enough public information",
   "title": "A.9 PSTD. Servicio de Digitalización del Patrimonio de Buñol.",
   "cpv": [
    "72210000"
@@ -1799,7 +1799,7 @@
  {
   "tender": 16615944,
   "why": "185 similar contracts the second time and one the first",
-  "advice": "review first",
+  "advice": "not enough public information",
   "title": "Prestación de servicios para tramitación documentación OCA",
   "cpv": [
    "72000000",
@@ -2423,5 +2423,549 @@
     "days": 1096
    }
   ]
+ },
+ {
+  "tender": 18516821,
+  "why": "it asks for no earlier work, and the company has some",
+  "advice": "bid if confirmed",
+  "title": "Licenciamiento de Microsoft 365 Copilot",
+  "cpv": [
+   "48000000"
+  ],
+  "day": "2025-12-03",
+  "value": 11250.0,
+  "budget": 11250.0,
+  "days": 365,
+  "requirements": [],
+  "answers": [
+   {
+    "requirements": [],
+    "similar": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "requirements": [],
+    "similar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ]
+   }
+  ],
+  "contracts": [
+   {
+    "awarded": "2022-06-02",
+    "tender": 7773470,
+    "title": "Servicio de Soporte y Técnica de Sistemas",
+    "lots": [],
+    "cpv": [
+     "72600000"
+    ],
+    "price": 1038896.0,
+    "framework": false,
+    "days": 731
+   },
+   {
+    "awarded": "2025-09-04",
+    "tender": 17931837,
+    "title": "contrato basado nº 3 del acuerdo marco cf050-16-065_soporte y técnica de sistemas.",
+    "lots": [],
+    "cpv": [
+     "72611000"
+    ],
+    "price": 519440.0,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2020-11-01",
+    "tender": 6526939,
+    "title": "Servicio soporte y técnica de sistemas",
+    "lots": [],
+    "cpv": [
+     "50312000"
+    ],
+    "price": 480000.0,
+    "framework": null,
+    "days": 365
+   },
+   {
+    "awarded": "2024-12-19",
+    "tender": 16070519,
+    "title": "Contratación de un servicio de pago por uso de Office 365, en Paradores de Turismo de España, S.M.E., S.A.",
+    "lots": [],
+    "cpv": [
+     "72500000"
+    ],
+    "price": 306283.2,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2023-11-04",
+    "tender": 13177762,
+    "title": "Renovación de la suscripción de las licencias de Microsoft Office 365 en la Diputación Foral de Álava",
+    "lots": [],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 280260.0,
+    "framework": null,
+    "days": 365
+   },
+   {
+    "awarded": "2024-01-22",
+    "tender": 13719479,
+    "title": "Contratación del servicio de pago por uso de Office 365, en Paradores de Turismo de España, S.M.E., S.A.",
+    "lots": [],
+    "cpv": [
+     "72500000"
+    ],
+    "price": 269654.4,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2024-03-26",
+    "tender": 14438370,
+    "title": "Suministro de suscripciones de licencias de software en la nube de Microsoft de colaboración y relación con clientes para los usuarios informáticos del Instituto de Fomento Región de Murcia",
+    "lots": [],
+    "cpv": [
+     "48920000",
+     "48624000",
+     "48223000",
+     "48333000",
+     "48445000"
+    ],
+    "price": 142995.0,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2025-07-15",
+    "tender": 17371827,
+    "title": "Suministro de licencias para suite ofimática",
+    "lots": [],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 106160.4,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2024-10-31",
+    "tender": 15530756,
+    "title": "suministro de suscripciones de licencias saas de productos microsoft office",
+    "lots": [],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 91900.8,
+    "framework": false,
+    "days": 396
+   },
+   {
+    "awarded": "2025-10-31",
+    "tender": 17980958,
+    "title": "Suministro de licencias Office 365",
+    "lots": [],
+    "cpv": [
+     "48218000"
+    ],
+    "price": 59490.0,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2023-12-18",
+    "tender": 13559473,
+    "title": "Suministro de licencias para Suite Ofimática",
+    "lots": [],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 45191.04,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2022-05-27",
+    "tender": 9505015,
+    "title": "Suministro de 150 licencias Office 365 E3 y 150 licencias Microsoft Defender for Office 365 Plan 2 para el Consejo General del Poder Judicial.",
+    "lots": [],
+    "cpv": [
+     "48218000"
+    ],
+    "price": 38592.0,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2025-10-31",
+    "tender": 18161580,
+    "title": "Licenciamiento de Office 365",
+    "lots": [],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 36931.38,
+    "framework": false,
+    "days": 30
+   },
+   {
+    "awarded": "2020-06-15",
+    "tender": 7771773,
+    "title": "Suministro licencias Office 365 de Microsoft en su modalidad Bussines Basic o E1",
+    "lots": [],
+    "cpv": [
+     "48218000"
+    ],
+    "price": 30496.5,
+    "framework": false,
+    "days": 7
+   },
+   {
+    "awarded": "2022-03-09",
+    "tender": 9303306,
+    "title": "Servicio de licenciamiento de las herramientas ofimáticas Microsoft Office 365 Bussiness Standard, para cien unidades de licencias y por un periodo de tres años.",
+    "lots": [],
+    "cpv": [
+     "72212218"
+    ],
+    "price": 30342.86,
+    "framework": false,
+    "days": 1096
+   },
+   {
+    "awarded": "2025-10-09",
+    "tender": 17776694,
+    "title": "Licenciamiento de M365 (periodo 2025-2028) por parte de Serviport Andalucia SME MP S.A. para la prestación del servicio a la Autoridad Portuaria de Sevilla",
+    "lots": [],
+    "cpv": [
+     "48000000",
+     "48920000"
+    ],
+    "price": 26087.47,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2025-11-21",
+    "tender": 18048255,
+    "title": "Contratación de suscripciones a GitHub Enterprise+Copilot para FRATERNIDAD-MUPRESPA.",
+    "lots": [],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 25010.52,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2025-04-09",
+    "tender": 17112013,
+    "title": "Renovación de licenciamiento y soporte técnico para correo office 365",
+    "lots": [],
+    "cpv": [
+     "72500000"
+    ],
+    "price": 24806.58,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2025-02-21",
+    "tender": 16546923,
+    "title": "Suministro por arrendamiento de licencias ofimáticas de uso habitual en la sociedad para su renovación",
+    "lots": [],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 24713.92,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2022-12-19",
+    "tender": 11611044,
+    "title": "Suministro de licencias de software de ofimática",
+    "lots": [
+     "Ofimática Generalista"
+    ],
+    "cpv": [
+     "48310000",
+     "48300000",
+     "48328000",
+     "48324000",
+     "48316000"
+    ],
+    "price": 23932.8,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2023-11-01",
+    "tender": 10530953,
+    "title": "suministro anual para la renovación de licencias software office 365",
+    "lots": [],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 20736.0,
+    "framework": null,
+    "days": 365
+   },
+   {
+    "awarded": "2024-08-12",
+    "tender": 15026103,
+    "title": "suministro de licencias y certificados para Servicio Extremeño de Salud",
+    "lots": [
+     "Suministro de Suscripciones de Microsoft Intune Device"
+    ],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 19154.86,
+    "framework": false,
+    "days": 91
+   },
+   {
+    "awarded": "2023-12-19",
+    "tender": 13768658,
+    "title": "Derecho de uso de Microsoft Azure para la Universidad de León.",
+    "lots": [],
+    "cpv": [
+     "48780000"
+    ],
+    "price": 15831.0,
+    "framework": false,
+    "days": 1096
+   },
+   {
+    "awarded": "2024-06-05",
+    "tender": 14826947,
+    "title": "Suministro de licencias software.",
+    "lots": [
+     "lote 1 licencias software"
+    ],
+    "cpv": [
+     "48920000"
+    ],
+    "price": 15826.56,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2023-09-27",
+    "tender": 13263073,
+    "title": "Suministro de 659 suscripciones anuales de Microsoft Intune Device en modalidad CPS para el S.E.S para la gestión unificada de dispositivos móviles",
+    "lots": [],
+    "cpv": [
+     "48700000"
+    ],
+    "price": 15743.51,
+    "framework": false,
+    "days": 30
+   },
+   {
+    "awarded": "2024-08-12",
+    "tender": 15026103,
+    "title": "suministro de licencias y certificados para Servicio Extremeño de Salud",
+    "lots": [
+     "Suministro de Licencias Microsoft Power Bi Pro"
+    ],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 15450.54,
+    "framework": false,
+    "days": 91
+   },
+   {
+    "awarded": "2022-09-19",
+    "tender": 11015194,
+    "title": "Suministro para la renovación de 659 suscripciones anuales de microsoft intune device en modalidad csp para el Servicio Extremeño de Salud para la gestión unificada de dispositivos móviles",
+    "lots": [],
+    "cpv": [
+     "48700000"
+    ],
+    "price": 14550.72,
+    "framework": false,
+    "days": 30
+   },
+   {
+    "awarded": "2024-09-11",
+    "tender": 15469631,
+    "title": "Suministro de Licencias de software de ofimática para Radiotelevisión del Principado de Asturias S.A Unipersonal (RTPA)",
+    "lots": [],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 13773.84,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2025-04-09",
+    "tender": 16823265,
+    "title": "Suministro de varias licencias de la plataforma Microsoft 365",
+    "lots": [],
+    "cpv": [
+     "48000000",
+     "48920000"
+    ],
+    "price": 12549.3,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2023-03-29",
+    "tender": 12048999,
+    "title": "suministro de varias licencias de la plataforma Microsoft 365",
+    "lots": [],
+    "cpv": [
+     "48000000",
+     "48920000"
+    ],
+    "price": 10780.8,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2024-12-20",
+    "tender": 15956438,
+    "title": "suministro de licencias y electrónica de red",
+    "lots": [
+     "1.- licencias Microsoft 365 Empresa Estándar y licencias Copilot para Microsoft 365"
+    ],
+    "cpv": [
+     "48920000",
+     "32540000",
+     "31154000",
+     "48300000",
+     "30213300",
+     "30231310"
+    ],
+    "price": 10575.48,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2022-02-03",
+    "tender": 8825467,
+    "title": "Suministro de licencias de la plataforma de Microsoft Office 365, actualización, mantenimiento de los productos Microsoft y servicios asociados, para Desarrollo Urbanístico de El Ejido, S.L.",
+    "lots": [],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 7560.0,
+    "framework": false,
+    "days": 365
+   },
+   {
+    "awarded": "2023-03-21",
+    "tender": 12276762,
+    "title": "El objeto de la contratación es un servicio de licenciamiento de las herramientas ofimáticas básicas que se utilizan en la sociedad PRODETUR MP SAU: Microsoft Office 365 Business Standard, para veinticinco unidades (25) de licencias y por un periodo de dos años (24 meses).",
+    "lots": [],
+    "cpv": [
+     "72212218"
+    ],
+    "price": 5492.78,
+    "framework": false,
+    "days": 731
+   },
+   {
+    "awarded": "2024-08-12",
+    "tender": 15026103,
+    "title": "suministro de licencias y certificados para Servicio Extremeño de Salud",
+    "lots": [
+     "Suministro de Suscripciones de Microsoft Project"
+    ],
+    "cpv": [
+     "48000000"
+    ],
+    "price": 1168.78,
+    "framework": false,
+    "days": 91
+   }
+  ]
+ },
+ {
+  "tender": 18972434,
+  "why": "it asks for no earlier work, and none of the company can be seen",
+  "advice": "not enough public information",
+  "title": "Servicios para el mantenimiento de la aplicación informática “Tablón de pisos en alquiler” de la Universidad de Almería",
+  "cpv": [
+   "72267100",
+   "72611000",
+   "72610000"
+  ],
+  "day": "2026-02-05",
+  "value": 8000.0,
+  "budget": 1600.0,
+  "days": 365,
+  "requirements": [],
+  "answers": [],
+  "contracts": []
  }
 ]

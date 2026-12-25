@@ -90,6 +90,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-080](#d-080-the-model-chooses-the-similar-contracts-and-the-program-adds-them-up) | 2026-12-25 | 4.3 | The model chooses the similar contracts, and the program adds them up | Active |
 | [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
 | [D-082](#d-082-a-contract-counts-as-similar-only-if-it-is-chosen-twice) | 2026-12-25 | 4.3 | A contract counts as similar only if it is chosen twice | Active |
+| [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1232,6 +1233,7 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** "Do not bid" also when the public contracts do not reach what is asked for. It is more direct, but it would have cost a contract to companies that won.
 - **Why.** The public contracts of the winners of the 40 practice tenders were added up, as they were on the day of publication. It is an approximate count: contracts with the same first three digits of the code, each price shared along the length of the contract, against 70 % of the budget in the best year. 28 reach it, 5 have similar contracts and do not reach it, and 7 have none. All of them won. Certificates, insurance and staff are never in the public data.
 - **What it means for the figures of D-077.** With public data the advice will almost never be "do not bid", so the money lost will be near zero without any merit. What measures the system is in how many it says "bid" with proof, and in how many it sends the company to review.
+- **Changed** (2026-12-25, D-083). "Review this first" is now called "not enough public information".
 
 ## D-080. The model chooses the similar contracts, and the program adds them up
 
@@ -1255,6 +1257,7 @@ What came out, after checking every doubt in the documents:
 - **In real use** the company fills in once its certificates, its turnover and its team (D-029), and then both "bid" and "do not bid" can be defended.
 - **The limit of the evaluation.** It only has the public contracts of the companies. It can say if the agent finds what is asked for, if it adds up the similar work well and if it asks the right questions. It cannot say if it is right about a certificate that nobody publishes. It is not taken for granted that the winner had it, because that would be giving the answer.
 - **Made clearer** (2026-12-25, after the practice, E-050). A requirement with a condition can also stop the advice. The model says if this company has to meet it. It can only say no if the tender puts a condition on it, for example that it is only for new companies.
+- **Changed** (2026-12-25, D-083). "Bid" also needs some similar work that can be seen, and "review this first" is now called "not enough public information".
 
 ## D-082. A contract counts as similar only if it is chosen twice
 
@@ -1266,3 +1269,17 @@ What came out, after checking every doubt in the documents:
 - **What it can get wrong.** A good contract that is forgotten once does not count, so sometimes the advice will be "review this first" without need.
 - **What it costs.** About 0.0012 $ more for each report on average, and 0.003 $ in the most expensive one. The whole report with its company cost 0.0099 $ on average in the practice, and 0.022 $ at most. The limit is still 0.10 $.
 - **Result.** The second question was asked for the 40 practice tenders. The advice of 16615944 is "review this first" again, with one similar contract, and no other advice changed. 41 of the 42 advices are right. It is practice, and it was corrected with these same tenders, so it is not a result (D-078).
+
+## D-083. "Bid" only if some similar work can be seen
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan saw that the advice had a bias: "do not bid" is almost never said, so in one way or another the company was always told to bid. He chose two changes:
+  1. "Review this first" is now "there is not enough public information to decide", with the list of what is missing. It does not push anybody to bid.
+  2. "Bid" always needs some recent work of the company that is similar to the tender, even if the tender does not ask for any. If none can be seen, the advice is "not enough public information".
+- **Why.** The 40 practice tenders were tried with a company without any contract. In 9 of them the advice was "bid": in seven the agent found nothing about earlier work or turnover, and in the other two nothing that the contracts can deny, such as only a turnover. 18516821, licences of Microsoft 365 Copilot, only asks for an authorisation, so a cleaning company would have been told to bid.
+- **Alternatives.** Changing only the name: the bias would still be there.
+- **What counts as recent.** Work done in the last three years, which is the usual limit in the law for the earlier work that a service contract asks for ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), article 90). The contracts are the ones that the model chooses twice (D-082), or the ones with the code if the tender says that the code decides.
+- **What it can get wrong.** A new company can legally bid when no experience is asked for, and it will get "not enough public information". So will a company whose work is all for private clients. In real use the company gives its own data (D-029).
+- **What it costs.** The model is also asked when the tender does not ask for earlier work: about 0.002 $ more in those tenders. If the company has no contracts, nothing is asked.
+- **Result.** Without contracts, "bid" does not come out in any of the 40 practice tenders. With the companies that won, it comes out in 27 of 42 cases, "not enough public information" in 14, and one depends on the lot. Two of those that had "bid" lost it: 18972434 was right to lose it, because the company has no public contract at all. In 20050414, software licences, the model did not choose any contract the first time, although the company had sold licences, so a good "bid" was lost. That is the price of asking twice. 40 of the 42 advices are right when they are checked by hand. It is practice, so it is not a result (D-078).

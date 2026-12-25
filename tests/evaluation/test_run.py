@@ -17,6 +17,7 @@ import pytest
 from evaluation import run, score
 from evaluation.companies import practice
 from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
+from tender_agents.company import BID, NOT_ENOUGH
 from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
@@ -813,7 +814,9 @@ def test_a_first_look_that_was_paid_is_not_paid_again(
 CASE = json.loads((KEYS.parents[1] / "tests/fixtures/contracts.json").read_text())
 PRACTICE_ONE, COMPANY, ANOTHER = CASE["tender"], "B00000001", "B00000002"
 COMPARED = {
-    TEXT: json.dumps({"requirements": [{"requirement": 1, "asks": "other"}], "similar": []})
+    TEXT: json.dumps(
+        {"requirements": [{"requirement": 1, "asks": "other"}], "similar": list(range(1, 9))}
+    )
 }
 
 
@@ -844,7 +847,8 @@ def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
     assert done["report"] == KEY | {"absent": ABSENT}
     assert set(done["companies"]) == {COMPANY, ANOTHER}
     for one in done["companies"].values():
-        assert one["advice"] == {"": "bid if confirmed"}
+        assert one["advice"] == {"": BID}
+        assert one["similar"]
         assert [check["requirement"] for check in one["checks"]] == [0, 1]
     assert (done["problem"], done["cost"]) == ("", pytest.approx(openrouter.bill))
     # The model cannot know which company it is, nor which buyers paid it.
@@ -877,7 +881,7 @@ def test_if_the_company_fails_the_report_that_was_paid_stays(
     assert done["report"] == KEY | {"absent": ABSENT}
     assert "company" in done["problem"]
     advised = [one["advice"] for one in done["companies"].values()]
-    assert advised == ([] if failure == "limit" else [{"": "review first"}])
+    assert advised == ([] if failure == "limit" else [{"": NOT_ENOUGH}])
     assert len(openrouter.questions) == (1 if failure == "limit" else 3)
 
 
