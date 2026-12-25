@@ -49,6 +49,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-044](#e-044-the-agent-was-not-asked-for-everything-that-is-marked) | 2026-12-24 | The agent was not asked for everything that is marked | Solved |
 | [E-045](#e-045-the-draft-took-the-place-of-the-answer) | 2026-12-25 | The draft took the place of the answer | Solved |
 | [E-046](#e-046-contradictions-that-another-page-explained) | 2026-12-25 | Contradictions that another page explained | Solved |
+| [E-047](#e-047-the-same-mistake-in-the-keys-of-the-test-tenders) | 2026-12-25 | The same mistake in the keys of the test tenders | Solved |
 
 ## E-001. Old document links are refused
 
@@ -406,3 +407,13 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** Juan asked how the tenders could have so many contradictions, and whether we were missing the context. He was right in one that had just been proposed, so the 25 old ones were read again, looking for their topic in the two whole documents.
 - **What it changed.** The agent lost marks for not seeing three serious contradictions that did not exist, and in one tender for not naming two optional documents.
 - **What was done.** The four are out of the keys, each one accepted by Juan (D-069). The other 21 have nothing that explains them. The guide now asks to search the whole document before writing one.
+
+## E-047. The same mistake in the keys of the test tenders
+
+- **What happened.** 26 of the 55 contradictions of the keys of the test tenders were not contradictions, because the tender explained them (E-046). Three real ones were missing, two serious and one minor. In another one, the two sentences were right but the fact that did not agree was a different one.
+- **Why.** They were written in the same way as the ones of the development keys: by reading the two pages of each one, and not the rest.
+- **How it was seen.** Juan asked if the old contradictions had the same problem, and then if the whole tenders had been read. They had not: the first review only looked for the words of each topic. So the 15 tenders that still had a contradiction were read from start to end, about 1,500 pages.
+- **Another mistake on the way.** That reading only had the text of the pages. A drawing in one of them settled a doubt that the text left open. The nine pages with large pictures of the 15 tenders were then looked at, and no other one changed anything.
+- **What it could have caused.** In the final exam, the agents would have lost marks for not warning of 26 contradictions that do not exist. None of them has taken that exam yet, so no mark has to be corrected.
+- **What was done.** Juan decided them with the sentences and the pages: first 21 together, and then the doubtful ones and the new ones. The keys now have 32 contradictions, 27 serious and 5 minor. The rest of their lines did not change. A copy of the old keys is kept with them, outside the repository.
+- **What is still open.** The other five tenders were not read again from start to end. One of them had a contradiction that is now out, and it was checked only by looking for its topic.
