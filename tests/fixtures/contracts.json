@@ -1,0 +1,180 @@
+{
+ "tender": "20697894",
+ "title": "Servicio de venta de entradas de teatro y cine en el Teatro Municipal Miguel Fleta.",
+ "cpv": [
+  "72212481"
+ ],
+ "value": 58534.84,
+ "budget": 29267.42,
+ "day": "2026-10-15",
+ "days": 730,
+ "contracts": [
+  {
+   "awarded": "2025-12-23",
+   "exact_date": true,
+   "tender": 18126940,
+   "title": "Prestación del servicio de venta anticipada de entradas para espectáculos que se realicen en el Teatro Castelar",
+   "lots": [],
+   "cpv": [
+    "72212110"
+   ],
+   "buyer_name": "Junta de Gobierno del Ayuntamiento de Elda",
+   "price": 23400.0,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2024-06-27",
+   "exact_date": true,
+   "tender": 14957424,
+   "title": "Sistema Informático de Gestión para las distintas dependencias del Excmo. Ayuntamiento de Almoradí.",
+   "lots": [],
+   "cpv": [
+    "72260000",
+    "72262000",
+    "72267000"
+   ],
+   "buyer_name": "Junta de Gobierno del Ayuntamiento de Almoradí",
+   "price": 37500.0,
+   "framework": false,
+   "days": 1461
+  },
+  {
+   "awarded": "2024-05-16",
+   "exact_date": true,
+   "tender": 13836468,
+   "title": "Servicios de gestión integral para la reserva, emisión y venta multicanal de entradas de las actividades culturales en los espacios que gestiona el OAM Palau de la Música, Congresos y Orquesta de Valencia, así como la gestión de clientes (CRM), Gestión de \"Amigos del Palau\" y control de accesos",
+   "lots": [],
+   "cpv": [
+    "72320000",
+    "48480000",
+    "72253000",
+    "42961100",
+    "71356200"
+   ],
+   "buyer_name": "Presidencia Delegada del O.A.M. Palau de la Música, Congresos y Orquesta de Valencia",
+   "price": 74614.71,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2022-09-29",
+   "exact_date": true,
+   "tender": 10722978,
+   "title": "Suministro de software para la emisión y venta de entradas online así como de herramientas de fidelización, análisis e interpretación de los datos de uso y consumo de los espectadores en las actividades culturales programadas por la Casa de Cultura y el Ayuntamiento de Puçol",
+   "lots": [],
+   "cpv": [
+    "72212110",
+    "48900000"
+   ],
+   "buyer_name": "Alcaldía del Ayuntamiento de Puçol",
+   "price": 3108.0,
+   "framework": false,
+   "days": 365
+  },
+  {
+   "awarded": "2022-09-15",
+   "exact_date": true,
+   "tender": 10892851,
+   "title": "Servicio de Gestión para la reserva, emisión y venta multicanal de ENTRADAS PRESENCIAL Y TELEMATICA de los eventos a desarrollar en el TEATRO CERVANTES y en el ARNEDO ARENA",
+   "lots": [],
+   "cpv": [
+    "72500000"
+   ],
+   "buyer_name": "Alcaldia del Ayuntamiento de Arnedo",
+   "price": 9479.0,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2022-05-24",
+   "exact_date": true,
+   "tender": 9868629,
+   "title": "Servicio de venta de entradas para los espectáculos que organice el Ayuntamiento de San Pedro del Pinatar, mediante la puesta a disposición, mantenimiento y actualización de las herramientas lógicas que posibiliten la venta telemática de entradas para los espectáculos programados para la temporada 2022 y siguientes dependiendo de la duración del contrato, incluyendo las herramientas necesarias para la gestión de la comercialización de las localidades y la plataforma de pago",
+   "lots": [],
+   "cpv": [
+    "72212110"
+   ],
+   "buyer_name": "Junta de Gobierno del Ayuntamiento de San Pedro del Pinatar",
+   "price": 2.98,
+   "framework": false,
+   "days": 365
+  },
+  {
+   "awarded": "2022-05-02",
+   "exact_date": true,
+   "tender": 9332192,
+   "title": "Servicio de gestión, mantenimiento y venta de localidades en espectáculos, eventos y actividades de los recintos culturales del Ayuntamiento de Paterna",
+   "lots": [],
+   "cpv": [
+    "72212110"
+   ],
+   "buyer_name": "Junta de Gobierno del Ayuntamiento de Paterna",
+   "price": 4000.0,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2022-03-07",
+   "exact_date": true,
+   "tender": 9209935,
+   "title": "Servicio electrónico de gestión de venta de entradas por internet y en taquilla (en el Teatro Municipal “Las Cigüeñas y en el Centro de Cultura) de los espectáculos programados para el Teatro Municipal “Las Cigüeñas” de Hoyo de Manzanares, así como de los espectáculos programados en otros espacios alternativos por la Concejalía de Cultura; y la contratación del soporte y mantenimiento de una impresora especial de tickets para el Centro de Cultura de Hoyo de Manzanares.",
+   "lots": [],
+   "cpv": [
+    "72212110",
+    "48110000"
+   ],
+   "buyer_name": "Junta de Gobierno Local del Ayuntamiento de Hoyo de Manzanares",
+   "price": 2578.51,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2021-11-22",
+   "exact_date": true,
+   "tender": 7884790,
+   "title": "Servicio de venta anticipada de entradas para espectáculos que se realicen en el Teatro Castelar",
+   "lots": [],
+   "cpv": [
+    "72212110"
+   ],
+   "buyer_name": "Junta de Gobierno del Ayuntamiento de Elda",
+   "price": 9000.0,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2019-12-26",
+   "exact_date": true,
+   "tender": 3602646,
+   "title": "Servicios de gestión integral para la reserva, emisión y venta multicanal de entradas de las actividades culturales en los espacios del organismo, así como la gestión de clientes y control de accesos",
+   "lots": [],
+   "cpv": [
+    "48480000",
+    "30200000",
+    "42961100",
+    "71356200",
+    "72253000",
+    "72320000"
+   ],
+   "buyer_name": "Presidencia Delegada del O.A.M. Palau de la Música, Congresos y Orquesta de Valencia",
+   "price": 94818.68,
+   "framework": null,
+   "days": 731
+  },
+  {
+   "awarded": "2019-03-01",
+   "exact_date": true,
+   "tender": 2599174,
+   "title": "Sistema de venta telemática y presencial de localidades para espectáculos del Ayuntamiento de Almoradi",
+   "lots": [],
+   "cpv": [
+    "79000000"
+   ],
+   "buyer_name": "Junta de Gobierno del Ayuntamiento de Almoradí",
+   "price": 1735.54,
+   "framework": null,
+   "days": 731
+  }
+ ]
+}

@@ -83,6 +83,13 @@ def _whole[T](
         return _read(trace.ask(f"{name}, again", messages), read)
 
 
+def asked_twice[T](
+    trace: Trace, name: str, task: str, question: str, read: Callable[[str], T]
+) -> T:
+    messages = _asked(task, question)
+    return _whole(trace, name, messages, trace.ask(name, messages), read)
+
+
 def _read[T](answer: Answer, read: Callable[[str], T]) -> T:
     if answer.cut_short:
         raise ReportError("it reached the maximum length, so it is not whole")

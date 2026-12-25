@@ -84,7 +84,7 @@ Chosen in D-011, and changed in D-072.
 
 The time is compared with that of a person in two ways: Juan doing the same task with 3 test tenders, and the least that is needed to read the words of each one (D-075).
 
-When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
+When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
 
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 

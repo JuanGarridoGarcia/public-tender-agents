@@ -87,6 +87,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-077](#d-077-three-figures-say-what-a-company-would-have-won-and-lost) | 2026-12-25 | 4.3 | Three figures say what a company would have won and lost | Active |
 | [D-078](#d-078-the-business-figures-come-from-the-test-and-from-a-trial-close-to-real-use) | 2026-12-25 | 4.3 | The business figures come from the test, and from a trial close to real use | Active |
 | [D-079](#d-079-do-not-bid-only-when-it-is-certain) | 2026-12-25 | 4.3 | "Do not bid" only when it is certain | Active |
+| [D-080](#d-080-the-model-chooses-the-similar-contracts-and-the-program-adds-them-up) | 2026-12-25 | 4.3 | The model chooses the similar contracts, and the program adds them up | Active |
+| [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1229,3 +1231,24 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** "Do not bid" also when the public contracts do not reach what is asked for. It is more direct, but it would have cost a contract to companies that won.
 - **Why.** The public contracts of the winners of the 40 practice tenders were added up, as they were on the day of publication. It is an approximate count: contracts with the same first three digits of the code, each price shared along the length of the contract, against 70 % of the budget in the best year. 28 reach it, 5 have similar contracts and do not reach it, and 7 have none. All of them won. Certificates, insurance and staff are never in the public data.
 - **What it means for the figures of D-077.** With public data the advice will almost never be "do not bid", so the money lost will be near zero without any merit. What measures the system is in how many it says "bid" with proof, and in how many it sends the company to review.
+
+## D-080. The model chooses the similar contracts, and the program adds them up
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan chose it. A tender usually asks for an amount of similar work in the best of the last three years. The model reads what is asked for and marks which contracts of the company are similar, by their titles. The program shares each price along the length of its contract and adds them up. If the tender says that the code decides, as 7 of the 40 practice tenders do, the program does it alone.
+- **Alternatives.** Everything by the program, with the code of each contract: it is free and always gives the same, but the code does not say what was done. Everything by the model: it understands the titles, but it adds up badly, and some companies won more than 900 contracts in three years.
+- **Why.** In 20697894, selling theatre tickets, about 41,000 € are asked for. By the code, the winner has about 46,900 € in its best year, because running the computers of a town hall has the same code as selling tickets. Only with the tickets it has about 37,500 €.
+- **What it can get wrong.** The model can mark a wrong contract. The report shows which ones were counted, so that the company can see it.
+- **What is taken as true.** A contract starts on the day it was awarded, because the record does not give the real start. If it says neither its length nor its last day, it counts as one year. The model gets the 200 largest contracts of the last ten years. For the 43 practice tenders, with the code, the result is the same as with all of them.
+- **The turnover** is compared with all the public contracts. If they reach it, it is shown. If not, the company is asked, because private clients are not public.
+
+## D-081. "Bid" comes with what the company has to confirm
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** Juan asked how "bid" could be defended if not enough is known to say "do not bid", and chose this form. "Bid if you confirm this" means that what can be checked is shown, and that the rest is a short list of questions, each with its page. "Review this first" means that something that should be seen was looked for, such as similar work, and it does not reach what is asked for.
+- **Alternatives.** "Bid" only when everything is shown. With public data it would almost never come out: 19 of the 20 development tenders ask for a certificate, a team, an authorisation or a register, which are not in the public contracts.
+- **Why.** It says nothing that is not known, and it tells the company what to check.
+- **In real use** the company fills in once its certificates, its turnover and its team (D-029), and then both "bid" and "do not bid" can be defended.
+- **The limit of the evaluation.** It only has the public contracts of the companies. It can say if the agent finds what is asked for, if it adds up the similar work well and if it asks the right questions. It cannot say if it is right about a certificate that nobody publishes. It is not taken for granted that the winner had it, because that would be giving the answer.

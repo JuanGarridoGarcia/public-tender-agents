@@ -33,7 +33,10 @@ LOT = "lot title cpv budget region criteria"
 DOCUMENT = "kind name address hash"
 AWARD = "position lots code award_date bids lowest_bid highest_bid price winners"
 # What the history needs to know about the tender of each award.
-ABOUT = "title cpv budget region buyer_name buyer_dir3 buyer_nif procedure system"
+ABOUT = (
+    "title cpv budget region duration duration_unit start_date end_date"
+    " buyer_name buyer_dir3 buyer_nif procedure system"
+)
 # Before this day the first version did not say that a tender had lots (D-026).
 LOTS_SINCE = "2022-08-01"
 
@@ -134,7 +137,11 @@ _CONTRACTS = """
     ), own AS (
         SELECT won.*, coalesce(written BETWEEN DATE '2000-01-01' AND first_day + 1, false)
                 AS exact_date,
-            list_filter(l.lots, lambda x: list_contains(won.lots, x.lot)) AS parts
+            list_filter(l.lots, lambda x: list_contains(won.lots, x.lot)) AS parts,
+            -- Some records give the length, and others the first and the last day.
+            coalesce(round(duration * CASE duration_unit
+                    WHEN 'ANN' THEN 365.25 WHEN 'MON' THEN 30.4375 WHEN 'DAY' THEN 1 END),
+                try_cast(end_date AS DATE) - try_cast(start_date AS DATE) + 1) AS length
         FROM won LEFT JOIN (
             SELECT tender, known_from, lots FROM (FROM timeline WHERE tender IN ({tenders}))
             JOIN (FROM own_lots WHERE tender IN ({tenders})) USING ({one})
@@ -143,7 +150,8 @@ _CONTRACTS = """
     SELECT DISTINCT if(exact_date, written, first_day) AS awarded, exact_date, tender, title,
         list_transform(coalesce(parts, []), lambda x: x.title) AS lots,
         coalesce(nullif(flatten(list_transform(parts, lambda x: x.cpv)), []), cpv) AS cpv,
-        buyer_name, price, system IN ('1', '2') AS framework
+        buyer_name, price, system IN ('1', '2') AS framework,
+        if(length > 0, length, NULL)::INTEGER AS days
     FROM own ORDER BY ALL DESC"""
 
 
@@ -151,7 +159,7 @@ def contracts_at(db: duckdb.DuckDBPyConnection, nif: str, moment: datetime) -> l
     """The public contracts that a company had won, as they were known at a moment.
 
     It is only what can be seen: a company can have private contracts, and others won in a joint
-    venture, whose members are not published.
+    venture, whose members are not published. `days` is how long the contract lasts, if it says so.
     """
     if _FILLER.match(nif):
         return []
