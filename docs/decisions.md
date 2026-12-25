@@ -83,6 +83,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-073](#d-073-the-agent-thinks-a-lot) | 2026-12-25 | 4.3 | The agent thinks a lot | Active |
 | [D-074](#d-074-two-figures-say-in-how-many-tenders-a-company-can-trust-the-report) | 2026-12-25 | 4.3 | Two figures say in how many tenders a company can trust the report | Active |
 | [D-075](#d-075-the-time-of-the-agent-is-compared-with-juan-and-with-the-words) | 2026-12-25 | 4.3 | The time of the agent is compared with Juan and with the words | Active |
+| [D-076](#d-076-a-rehearsal-with-five-new-tenders-comes-just-before-the-exam) | 2026-12-25 | 4.3 | A rehearsal with five new tenders comes just before the exam | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1170,3 +1171,14 @@ What came out, after checking every doubt in the documents:
 - **Why.** "It saves time" cannot be said without something to compare it with. The words give a minimum for every tender, and the real time says how far from it a person is.
 - **The words.** 238 words a minute, the average for non-fiction of a review of 190 studies in English ([Brysbaert, 2019](https://doi.org/10.1016/j.jml.2019.104047)). No figure for Spanish tenders was found.
 - **What it does not say.** Juan is one person and does not work in public procurement, so an expert can be faster. With 3 tenders there is no useful interval: the three times are given as they are.
+
+## D-076. A rehearsal with five new tenders comes just before the exam
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** At the end of F5, just before the exam, the single agent and the team read five tenders that nobody has used. They are drawn from the automatic set and leave it. Their keys are written before anything reads them.
+- **Alternatives.** Doing it now with the single agent, for about 0.35 $: the team would need another five later. Not doing it: any surprise would come up in the exam, which is opened once.
+- **Why.** It looks for technical surprises. In development, one tender of 20 was scanned and could not be read until a program read its picture (D-052). The same five serve for both systems, so the keys are written once.
+- **It does not give a mark.** Five tenders have about 25 requirements, and one that is missed moves the recall by 4 points. It would only show a very large fall.
+- **What can change after it.** What fails is corrected, and then these five are development tenders. No result of the project comes from them.
+- **The cost** is given, with its limit, before asking for permission.

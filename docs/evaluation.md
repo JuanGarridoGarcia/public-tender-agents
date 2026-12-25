@@ -26,6 +26,7 @@ The record can be wrong. In the [data audit](data_audit.md), budget and weights 
 | Development | 20 tenders, the ones of the data audit | Find mistakes and adjust the agents, as often as needed |
 | Test | 20 new tenders | The final comparison. Never used to adjust anything |
 | Automatic | About 200 tenders | Level 1 only |
+| Rehearsal | 5 tenders, taken from the automatic set | Once, just before the final comparison, to find technical surprises (D-076) |
 
 Rules:
 
