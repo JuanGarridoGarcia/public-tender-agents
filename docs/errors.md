@@ -54,6 +54,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 | [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
+| [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
 
 ## E-001. Old document links are refused
 
@@ -463,3 +464,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was wrong in the plan.** Juan was offered this way after counting the links, without trying a single one. One request would have been enough to know it.
 - **What was done.** Nothing to get around the refusal: the program does not pretend to be a person (D-008). The other way to find those companies is a decision of Juan.
 - **Result** (2026-12-25). Juan downloaded the minutes by hand, more than 50 files. The rulings of the court were also downloaded by hand, because its search page asks to prove that one is a person. To find one of them, the number of the ruling is not enough: the number of the appeal is needed too. Some reasons did not need any file, because the buyer writes them in the result of the official register, which is open data (D-084).
+
+## E-056. Two excluded companies counted before looking at their tenders
+
+- **What happened.** Juan was told that there were 23 excluded companies of the 40 of D-084, and there were 21 that can be used.
+- **Why.** The minutes were read first, and nobody checked if the agent could read the tender. In 16634577 the platform publishes the fingerprint of an empty file for both documents, so what arrives cannot be checked, and the documents were not asked for. 18592613 is in the register only since its result, in December 2025, and its bids closed in August. What was known on the day of its announcement cannot be known, and D-029 needs it.
+- **What it cost.** Two files that Juan downloaded by hand and a wrong figure told to him. No money.
+- **What was done.** Both are out of `evaluation/excluded.json`. The 22 tenders that were still to look at were checked by program for these two things, before Juan downloaded anything else, and all of them can be used.

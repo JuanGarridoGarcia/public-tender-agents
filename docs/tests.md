@@ -159,7 +159,7 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | T4.36 | The business figures (D-077). The three questions are apart. A company that got no advice is counted, so the figure does not go up when a reading fails. An advice that no person has checked has no share, also if it changed after it was checked. The interval is the one of Wilson for any number of cases up to 59. The same tender read twice is not two tenders, and one that was not read is told | `tests/evaluation/test_business.py` |
 | T4.37 | The companies that did not meet a requirement (D-084). The one that lacked experience is helped if it is not told to bid for its lot. The one that lacked something not public is helped only if that same thing is among what it has to check: another certificate, the one of another lot, one that was given as shown or one that does not apply do not count. What is right only because of the fixed warning is counted apart (D-085) | `tests/evaluation/test_business.py` |
 | T4.38 | Every company is told about its corporate purpose (D-085). The page and the sentence are the real ones, however the buyer writes it. If the tender does not say it, only the law is cited and no page is made up | `tests/evaluation/test_business.py` |
-| T4.39 | The list of the excluded companies (D-084). The 7 of the decision for now, each one with its source, none of a tender of ours except one that was already for practice, and none that is a person | `tests/evaluation/test_business.py` |
+| T4.39 | The list of the excluded companies (D-084). The 21 of the decision for now, each one with its source, none of a tender of ours except one that was already for practice, and none that is a person | `tests/evaluation/test_business.py` |
 
 No test can see that a requirement is missing from a key, or that a document is in the wrong envelope. The readers and the review of Juan are for that (D-010).
 
@@ -235,3 +235,4 @@ No test can see that a requirement is missing from a key, or that a document is 
 | 2026-12-25 | T4.34 | More cases | The tenders of the excluded companies can be read too (D-084). A company without an advice is now written down instead of left out |
 | 2026-12-25 | T2.16 | Another limit | 340 tenders instead of 300 (D-008) |
 | 2026-12-25 | T4.39 | Another count | 7 companies instead of 40: the ones of other sectors are out (D-006, D-084). It changes again when the 40 of information technology are found |
+| 2026-12-25 | T4.39 | Another count | 21 companies: 14 more of information technology, from the minutes that Juan downloaded (D-084) |
