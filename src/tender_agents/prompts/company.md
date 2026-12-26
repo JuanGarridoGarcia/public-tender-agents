@@ -16,21 +16,28 @@ Write one object for each requirement of the list, with:
 - "number": how many contracts, or how many years of experience in "time".
 - "years": the period, in years. 3 if it does not say it.
 - "digits": only if the tender says that similar work is decided by the code (CPV), how many first digits have to be the same.
+- "similar": in "best year", "total", "contracts" and "time", the numbers of the contracts that show what this requirement asks for, and no others. It is explained below.
 - "applies": only if the requirement has a condition. false if it is only for other companies (new ones, or the ones that use the means of another company) or only one of several ways to prove the same. true if this company has to meet it, even if the proof is not handed in with the offer.
 
 Leave out what the requirement does not say.
 
 # Which contracts are similar
 
-"similar" is the list of the numbers of the contracts that are the same kind of work as this tender. Look at what the company did, and not at who paid it:
+Look at what the company did in each contract, and not at who paid it. There are lists for different things, and they can be different:
+
+- The "similar" of each requirement. Read what that requirement asks the company to have done, and take only the contracts that show it. A contract that is like the tender does not show everything that the tender asks for: selling a platform for courses does not show that the company has taught any.
+- "lots", only if the tender has lots. For each lot, the contracts that are the same kind of work as that lot. A contract that is like one lot is not similar for another lot that is about something else. A requirement that is only of one lot is compared with the work of that lot.
+- The "similar" of the whole answer: the contracts that are the same kind of work as this tender.
+
+What is the same kind of work:
 
 - Selling tickets for a theatre and selling tickets for a museum are similar. Selling tickets and running the computers of a town hall are not, even if both have a computing code.
-- If the tender asks for a specific kind of work, the contract has to be of that kind.
-- If one requirement asks for a more specific kind of work than the others, give that requirement its own "similar" list, with only the contracts whose title shows that kind of work.
+- If a specific kind of work is asked for, the contract has to be of that kind.
+- If the requirement only asks for work similar to the one of the tender, or of the lot, the contract does not have to be equal: the same kind of work is enough.
 - If the title does not let you know it, leave it out. The company will be asked about it.
 
 # How to answer
 
-Answer only with a JSON object:
+Answer only with a JSON object. Without lots, leave "lots" out:
 
-{"requirements": [{"requirement": 1, "asks": "best year", "amount": 40974.39, "years": 3}, {"requirement": 2, "asks": "turnover", "times": 1.5, "of": "yearly value", "years": 3}, {"requirement": 3, "asks": "other"}], "similar": [2, 5]}
+{"requirements": [{"requirement": 1, "asks": "best year", "amount": 40974.39, "years": 3, "similar": [2, 5]}, {"requirement": 2, "asks": "turnover", "times": 1.5, "of": "yearly value", "years": 3}, {"requirement": 3, "asks": "other"}], "lots": {"1": [2, 5], "2": []}, "similar": [2, 5]}

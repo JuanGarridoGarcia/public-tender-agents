@@ -56,9 +56,15 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 | [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
 | [E-052](#e-052-the-fingerprint-of-an-empty-file) | 2026-12-25 | The fingerprint of an empty file | Solved. One tender was left out |
+| [E-053](#e-053-the-excluded-companies-were-looked-for-in-every-sector) | 2026-12-25 | The excluded companies were looked for in every sector | Solved |
 | [E-054](#e-054-the-signature-in-the-margin-made-clear-pages-look-badly-read) | 2026-12-25 | The signature in the margin made clear pages look badly read | Solved |
 | [E-055](#e-055-two-letters-drawn-as-one-came-as-a-code) | 2026-12-25 | Two letters drawn as one came as a code | Solved |
 | [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
+| [E-057](#e-057-a-requirement-said-to-be-checked-and-a-warning-that-the-program-did-not-see) | 2026-12-26 | A requirement said to be checked, and a warning that the program did not see | Solved |
+| [E-058](#e-058-the-practice-was-measured-with-an-old-list-of-contracts) | 2026-12-26 | The practice was measured with an old list of contracts | Solved |
+| [E-059](#e-059-a-forgotten-amount-made-a-requirement-easier) | 2026-12-26 | A forgotten amount made a requirement easier | Solved |
+| [E-060](#e-060-a-warning-in-english-that-the-program-did-not-see) | 2026-12-26 | A warning in English that the program did not see | Solved |
+| [E-061](#e-061-a-cost-told-too-early-013--instead-of-015-) | 2026-12-26 | A cost told too early: 0.13 $ instead of 0.15 $ | Solved |
 
 ## E-001. Old document links are refused
 
@@ -485,6 +491,14 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was decided.** Juan chose to go on without that tender. The list of `evaluation/tenders.csv` has no document with that fingerprint.
 - **What changed.** Nothing in the program, which did what it should. The next lists leave out the documents with that fingerprint before the download starts.
 
+## E-053. The excluded companies were looked for in every sector
+
+- **What happened.** The agents only read tenders of information technology (D-006), but the companies of D-084 that did not meet a requirement were looked for in tenders of every sector. It was so in the practice and in the test. Juan saw it, in a list of files that he was downloading by hand.
+- **Why.** D-084 said which reasons count and where they come from, and it did not say the sector. Whoever wrote the programs that made the lists did not go back to D-006.
+- **What it cost.** 33 of the 40 practice companies could not be used, and neither could 8 of the first 12 of the test. Juan had downloaded those files for nothing. About 0.12 $ of readings, inside the 0.15 $ that he had approved.
+- **What was done.** Both lists were made again from the start, and the programs refuse a tender whose first code is not 72 or 48. The files, cases and readings of other sectors that were for practice are deleted, because Juan asked for it.
+- **The code is not enough.** Some tenders have a code of information technology and are about something else. One of them was counted among the companies of the test until the title was read. Now the title of every tender is read before its company counts.
+
 ## E-054. The signature in the margin made clear pages look badly read
 
 - **What happened.** 17061210 has 41 scanned pages in its two documents, and 14 of them stayed `unread`, although a person reads them without effort. Pages of other tenders had the same problem.
@@ -508,3 +522,42 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The minutes were read first, and nobody checked if the agent could read the tender. In 16634577 the platform publishes the fingerprint of an empty file for both documents, so what arrives cannot be checked, and the documents were not asked for. 18592613 is in the register only since its result, in December 2025, and its bids closed in August. What was known on the day of its announcement cannot be known, and D-029 needs it.
 - **What it cost.** Two files that Juan downloaded by hand and a wrong figure told to him. No money.
 - **What was done.** Both are out of `evaluation/excluded.json`. The 22 tenders that were still to look at were checked by program for these two things, before Juan downloaded anything else, and all of them can be used.
+
+## E-057. A requirement said to be checked, and a warning that the program did not see
+
+- **What happened.** Two mistakes with the excluded companies of D-084. Juan was told that the requirement of the 24 companies had been found in their tenders, and in 19273302 it is not written. And the first figure of the ones that lacked something not public was 14 of 17, when it is 15.
+- **Why.** Only the documents had been checked (E-056), not the words, except in the last three companies. In the figure, the program looked for the names of the people of 18904742 in Spanish. The agent had listed all of them, but the names are in English in its own words, and the sentences that it copied say the years and the degree, not the name.
+- **How it was seen.** Every "no" and every "yes" was read by hand, before giving the figure.
+- **What it cost.** A wrong statement to Juan, told to him the same day. No money.
+- **What was done.** The requirement of each company was looked for in every page of its tender, with the scanned ones: it is in 16 of the 17 that lacked something not public. In 19273302 the equality plan is only asked by law. The words of 18904742 are now the ones of the sentence in the tender. The list was changed after seeing the answers, so the two figures are given.
+
+## E-058. The practice was measured with an old list of contracts
+
+- **What happened.** The 40 practice tenders with their winners (D-078) were measured with a file of contracts in which 1,506 of about 13,700 had no length. The program counts one year when the record does not say it, so it shared their prices along the wrong time.
+- **Why.** The file was written 20 minutes before the last change of the program that writes it. That change takes the length also from the first and the last day of the contract. Nobody wrote the file again, and nothing looked at it.
+- **How it was seen.** The file was made again to add the lots (D-087), and it was compared with the old one.
+- **What it cost.** No money: the answers that were paid were used again, because the model never sees the length. One advice of 42 changes. In 17788179 the two similar contracts are from 2022 and lasted 77 and 35 days, so almost all of their work is out of the three years. The practice figures are now 27 of 42, 26 of 27 and 14 of 15, instead of 28 of 42, 27 of 28 and 13 of 14. The ones of the excluded companies do not change, because their file was made later.
+- **What was done.** The file says which version of the programs made it, and a measurement refuses it if they have changed.
+
+## E-059. A forgotten amount made a requirement easier
+
+- **What happened.** 16701761 asks for five similar contracts, each one larger than its value of 18,449.44 €. The model said "five contracts" and forgot the amount. The program counted 56 contracts, most of them of a few thousand euros, and the company was told to bid.
+- **Why.** An amount that the model leaves out was an error in the requirements that add up money, but not in the ones that count contracts. There, no amount meant that any contract would do.
+- **How it was seen.** Every advice that changed with D-087 was read by hand. In the earlier reading the model had said the amount in the first look, so it was luck.
+- **What it cost.** No money: the paid answers were used again. It is the only case in the 58 tenders.
+- **What was done.** If the report has an amount for the requirement and the model does not say it, the requirement is "unclear" and nobody is told to bid. Two tests look at it. One of them took for good that a requirement was met without its amount, and it has been corrected.
+
+## E-060. A warning in English that the program did not see
+
+- **What happened.** In 17794530 the agent told the company to check its turnover, and the program counted it as a miss.
+- **Why.** The program looked for "volumen anual de negocios". The agent writes in English, "Turnover of the best year of the last three", and the sentence that it copied has the amount and not those words. It is the same fault as E-057, in another company.
+- **How it was seen.** The three new tenders were read by hand before giving the figure.
+- **What it cost.** Nothing: it was corrected before anybody saw the figure.
+- **What was done.** The three companies that lacked economic solvency are now also recognised by "turnover" and "business volume". The list was changed after seeing the answer, so it is said here. The 20 were looked at by hand, and the two that the agent missed really are not in its lists.
+
+## E-061. A cost told too early: 0.13 $ instead of 0.15 $
+
+- **What happened.** Juan was told that asking the company question again (D-087) had cost 0.13 $. It cost 0.1497 $.
+- **Why.** The figure came from the balance of the key, one minute after the last call, and OpenRouter had not charged everything yet. The ledger of the program was right from the start, and nobody added its two folders.
+- **What it cost.** Nothing more: the limit was 0.25 $. But a cost that is told has to be the real one.
+- **What was done.** The cost of a step is taken from the ledger, and the balance is only a check, some minutes later. D-087 has the right figure.

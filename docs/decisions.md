@@ -93,6 +93,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
 | [D-084](#d-084-the-companies-that-did-not-meet-a-requirement-are-the-ones-that-were-really-excluded) | 2026-12-25 | 4.3 | The companies that did not meet a requirement are the ones that were really excluded | Active |
 | [D-085](#d-085-every-company-is-told-to-check-its-corporate-purpose) | 2026-12-25 | 4.3 | Every company is told to check its corporate purpose | Active |
+| [D-086](#d-086-every-company-is-told-to-check-its-equality-plan) | 2026-12-26 | 4.3 | Every company is told to check its equality plan | Active |
+| [D-087](#d-087-the-similar-contracts-of-each-requirement-and-of-each-lot) | 2026-12-26 | 4.3 | The similar contracts of each requirement and of each lot | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1318,6 +1320,11 @@ What came out, after checking every doubt in the documents:
 - **Why the second one is different.** The system cannot know that a certificate is missing if nobody publishes it. What it can do is to name it, so that the company sees it in time. A general warning is not enough.
 - **Which companies.** 40 for practice, in 37 tenders: 15 lacked experience and 25 something that is not public. They are in `evaluation/excluded.json`, each with its source. None of them is a person who works alone, and none is from a tender of the test or from the closed ones. Juan downloaded the minutes by hand, because the platform refuses them to programs (E-051).
 - **50 more for the test.** Juan decided that the 40 are all for practice, and that 50 others are found for the test, because the figures that are shown come from there (D-078). They are found and read in another place by whoever keeps the answers of the test, and not by whoever builds the agents. When it was decided, 2,904 more tenders had a document that seems to decide an exclusion.
+  - **Changed** (2026-12-25, Juan). The test does not get to 50. In information technology only (E-053), Juan downloaded 162 files, and most exclusions in them are for the price, the product, the minimum score or papers. The last 57 files gave a single company, which did not pass the check below. Juan preferred to stop there, with 29.
+  - **Checked** (2026-12-26). The test has 25 companies in 19 tenders: 9 without experience and 16 without something not public. The other four were left out one by one: one is also in the practice, one tender is not really about information technology, and in two the requirement is not in the two documents that the agent reads. The page of every other requirement is written down. This was done before the agent read any of these tenders, and so were the words that count as a warning (E-057).
+  - The list is kept out of the repository until the exam, like the keys (D-054). Its fingerprint is in `evaluation/exam_excluded.txt`.
+  - With 9 companies, the figure about experience is only a hint. If the system were right with 8 of them, its real rate could be anywhere from 56 % to 98 %. That interval is always shown next to it. One of the 9 has no public contracts, so with it the system is right without any merit.
+  - Three companies appear twice, in different tenders. In one tender the documents of the buyer only have the technical report, and not the final agreement to exclude the company.
 - **Limits.**
   - In 13 of the 40 only the sentence of the official register was read, not the minutes.
   - A company without public contracts never gets "bid" (D-083), so with it the first figure is right without any merit. In the practice there is one, in 16459313.
@@ -1328,7 +1335,17 @@ What came out, after checking every doubt in the documents:
   - 17 of the 37 tenders had already been read by the agent, for 0.15 $. 14 of them were of other sectors, about 0.12 $. Those readings are deleted, and no figure comes out of them.
   - The list grows (2026-12-25, night). Juan downloaded 74 more documents of tenders of information technology, and 16 companies in them lacked something that counts. Two of them cannot be used, because of the documents or the dates of their tenders (E-056), so the list has 21 in 15 tenders: 6 without experience and 15 without something not public. The others were left out for the price, the product, the minimum score, or papers that were late or never sent, and one tender was not of information technology in spite of its code. Six of the new ones come from one tender, 18989024, so they are not six separate proofs, and it has to be said next to the figure. Three of those six were only missing from the official register of bidders.
   - The search ends (2026-12-25, night). Juan downloaded the last two groups, 61 documents, and chose to stop there instead of reaching 40. The first group gave one company and the second gave five. A company is only added when its tender is downloaded and it is checked that the requirement is written there, as E-056 teaches. That is done for three of the six, so the list has 24 in 18 tenders: 7 without experience and 17 without something not public. The other three wait for their tenders. The second group had 32 files, but one document came four times, so three of the ones asked for did not arrive.
+  - The list is whole (2026-12-26). The last three tenders were downloaded, and the requirement of each company was found in their pages: 17628117, 17794530 and 18536189. There are 27 companies in 21 tenders: 7 without experience and 20 without something not public.
   - A tender can have a code of information technology and be about something else, such as a night of cultural events. Those are left out by hand.
+- **Result (2026-12-26, practice).** The agent read the 21 tenders once, for 0.33 $ with the ones of other sectors that were taken out, and the company question of 18 of them was asked again with D-087.
+
+| What the company lacked | Helped | Interval |
+|---|---|---|
+| Experience | 6 of 7 (86 %) | 49 % to 97 % |
+| Something not public, without the fixed warnings | 18 of 20 (90 %) | 70 % to 97 % |
+| Something not public, with them (D-085, D-086) | 20 of 20 | 84 % to 100 % |
+
+- **How to read it.** They are practice figures, and the ones of the project come from the test. The first figure was 4 of 7 before D-087, which was made after seeing two of those cases. The two that the agent missed in the second one are the equality plan. 6 of the 20 come from one tender, 18989024, and three of those were only missing from the official register of bidders. A company without public contracts never gets "bid", so the one of 19291006 is right without any merit.
 
 ## D-085. Every company is told to check its corporate purpose
 
@@ -1341,3 +1358,27 @@ What came out, after checking every doubt in the documents:
 - **It is not a merit of the agent.** The line is always there, so it is always right. The figure of D-084 is given with it and without it. It is not in the lists of the report either, so the marks do not change.
 - **What was measured.** In 35 of the 40 practice tenders the program finds the page, and the 35 sentences were read one by one: all of them speak of this. In the other five only the law is cited. It costs nothing.
 - **Made clearer** (2026-12-25). The 7 companies that were excluded for this were of other sectors, and they are not in the practice any more (D-084). The line stays: the law asks the same of every company, and 34 of the 40 practice tenders of D-078, which are all of information technology, say it.
+
+## D-086. Every company is told to check its equality plan
+
+2026-12-26 · Step 4.3 · Active
+
+- **What it is.** An equality plan says what a company does so that men and women have the same conditions at work. A company with 50 workers or more that has none in the official register cannot win a public contract ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), article 71.1.d).
+- **Why it came up.** 2 of the 24 practice companies that were excluded (D-084) were left out for this, and the agent did not warn them. They are the only two of the 17 that lacked something not public that were not warned. 25 of the 40 practice tenders name the plan, and the agent has it in its lists in 3. In one of the two excluded cases, 19273302, the tender does not name it at all: only the law asks for it.
+- **Decision.** Juan chose a second fixed line of the program, as the one of the corporate purpose (D-085). It gives the page and the sentence if the tender has them, and the law always.
+- **Alternatives.** Asking the model to look for it when the tender says it: all the readings would have to be paid again, and it does not help when only the law asks for it. Leaving it out.
+- **What is lost.** The line is also given to small companies that do not need a plan. The line says the 50 workers, so they can see that it is not for them. How many workers a company has is not in the public contracts.
+- **What was measured.** In 23 of the 40 practice tenders the program finds the page, and the 23 sentences were read one by one: all of them speak of this duty. In 2 others the plan only breaks a tie or gives points, and no page is given. It costs nothing.
+- **It is not a merit of the agent.** With the 17 companies that lacked something not public, it helped 15 without the fixed lines and 17 with them. The first figure is the one that says how good the agent is. The line was added after seeing these two cases, so the 17 does not prove anything.
+
+## D-087. The similar contracts of each requirement and of each lot
+
+2026-12-26 · Step 4.3 · Active
+
+- **Why it came up.** The agent said "bid" to 3 of the 7 practice companies that were left out for lack of experience (D-084). In two of them the model had marked contracts that are like the tender, and not like what the requirement asks for. In 19357524 one lot is to watch over the security of a network, and the other one is technical assistance. The company had only done the first kind of work, and it was told to bid for both. In 17402789 the websites about employment counted for a requirement of writing reports about employment.
+- **Decision.** Juan chose to ask the model for one list of similar contracts for each requirement, and another one for each lot. The question says what each lot is about, as the public record has it.
+- **Alternatives.** Only the lists of the lots, which does not help in 17402789. Leaving it as it was.
+- **How it works.** A requirement of a lot is compared with the work of that lot, if the model gives no list for the requirement itself. A lot gets "bid" only with work like that lot: a requirement of all the lots can be shown with the work of another one. If the answer leaves a lot out, it is asked once more, and if it still does, nothing is shown.
+- **What each lot is about** is taken from the first announcement that says it. The first one of 19357524 came without its lots, and another one brought them three days later, long before the offers were due.
+- **Result (2026-12-26, practice).** The question about the company was asked again in the 58 tenders, for 0.15 $ (E-061). Of the 7 companies that lacked experience, 6 are helped now instead of 4. The ones that lacked something not public do not change: 15 of 17 without the fixed warnings. Of the winners, there is enough information in 29 of 42 instead of 27, and the advice is right in 28 of those 29 instead of 26 of 27. These figures have the corrections of E-058 and E-059.
+- **What the result does not prove.** The change was made after seeing two of these cases, and it was measured once. The one that is still wrong, 17580421, cannot be told by the titles: the company had sold software for teaching, but it had never set up a platform. In 16567378 the winner loses its "bid": the tender asks for platforms that are integrated with four services, and no title says it.

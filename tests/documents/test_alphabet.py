@@ -95,7 +95,12 @@ def test_a_page_that_cannot_be_put_right_has_a_mark(tmp_path: Path) -> None:
 )
 def test_two_letters_joined_in_one_drawing_are_two(kind: str, letter: str, tmp_path: Path) -> None:
     file = make(kind, tmp_path)
-    assert f"contra{letter}sta" in pdfium.PdfDocument(file)[0].get_textpage().get_text_range()
+    wrong = pdfium.PdfDocument(file)[0].get_textpage().get_text_range()
+    for word in (f"contra{letter}sta", "Arơculo", "soŌware", "Desaİo"):
+        assert word in wrong
     [page] = read_document(file)
-    assert page.text == "El contratista, tiempo, septiembre y anti"
+    assert page.text == (
+        "El contratista, tiempo, septiembre y anti."
+        " Artículo, título, software, Microsoft, Desafío y İzmir"
+    )
     assert (page.unread, page.recognised) == (False, False)

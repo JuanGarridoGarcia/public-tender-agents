@@ -177,10 +177,13 @@ def _another_alphabet() -> bytes:
     return _by_hand(f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET", font)
 
 
-def _joined_letters(meaning: str) -> bytes:
-    """Word draws "ti" as one letter, and the file says that it is another thing."""
-    text = "El contra\\001sta, \\001empo, sep\\001embre y an\\001"
-    meaning = f"1 beginbfchar <01> <{meaning}> endbfchar"
+def _joined_letters(ti: str) -> bytes:
+    """Word draws two letters as one, and the file says that it is another thing."""
+    text = (
+        "El contra\\001sta, \\001empo, sep\\001embre y an\\001."
+        " Ar\\002culo, \\002tulo, so\\003ware, Microso\\003, Desa\\004o y \\004zmir"
+    )
+    meaning = f"4 beginbfchar <01> <{ti}> <02> <01A1> <03> <014C> <04> <0130> endbfchar"
     return _by_hand(
         f"BT /F1 12 Tf 50 700 Td ({text}) Tj ET",
         "/Subtype /Type1 /BaseFont /Helvetica /ToUnicode 6 0 R",
