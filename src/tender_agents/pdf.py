@@ -37,7 +37,10 @@ POINTS_PER_INCH = 72
 
 _BINARY = bytes(1 if value < DARK else 0 for value in range(256))
 _WORD = re.compile(r"\w+")
-_TI = re.compile(r"Ɵ|(?<=[^\W\d_])\x1c|\x1c(?=[^\W\d_])")
+# Word can print two letters as a single drawing, which the file says is a letter that Spanish does
+# not have, or a code that is not a letter.
+_JOINED = {"Ɵ": "ti", "\x1c": "ti", "ơ": "tí", "Ō": "ft", "İ": "fí"}
+_DRAWN_AS_ONE = re.compile(r"[Ɵơ]|(?<=[^\W\d_])[\x1cŌİ]|\x1c(?=[^\W\d_])")
 Box = tuple[float, float, float, float]
 
 
@@ -55,10 +58,8 @@ class Page:
 
 
 def _clean(text: str) -> str:
-    # The reader marks a hyphen at the end of a line with a character that is not one. And Word can
-    # print "ti" as a single drawing, which the file says is a letter that Spanish does not have, or
-    # a code that is not a letter.
-    return _TI.sub("ti", text.replace("\ufffe", "-"))
+    # The reader marks a hyphen at the end of a line with a character that is not one.
+    return _DRAWN_AS_ONE.sub(lambda found: _JOINED[found[0]], text.replace("\ufffe", "-"))
 
 
 def _render(page: pypdfium2.PdfPage, scale: float = 1.0) -> pypdfium2.PdfBitmap:
