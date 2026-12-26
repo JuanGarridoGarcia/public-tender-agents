@@ -21,7 +21,7 @@ from typing import Any
 
 from evaluation.companies import Excluded, read_excluded
 from evaluation.score import read_runs
-from tender_agents.company import BID, NOT_ENOUGH
+from tender_agents.company import BID, NOT_ENOUGH, lot_number
 from tender_agents.quotes import pieces
 
 Z = 1.959964  # 95 % of the times
@@ -83,12 +83,6 @@ def figures(runs: dict[str, dict[str, Any]], checked: dict[str, dict[str, Any]])
     return {ENOUGH: enough, RIGHT: of(groups[BID]), TRUE: of(groups[NOT_ENOUGH])}
 
 
-def _own(name: str) -> str:
-    """'Lote 2', 'lot 02' and '2' are the same lot."""
-    found = re.search(r"\d+", name)
-    return found[0].lstrip("0") if found else name
-
-
 def _text(line: dict[str, Any]) -> str:
     quotes = [place["quote"] for place in line["where"]]
     return " ".join(pieces(" ".join([line["what"], *line.get("data", {}).values(), *quotes])))
@@ -100,7 +94,7 @@ def _warned(run: dict[str, Any], one: dict[str, Any], case: Excluded) -> Helped:
     own, always = [], run.get("always", [])
     for check in one["checks"]:
         line = lines[check["requirement"]]
-        other = case.lot and "lot" in line and _own(line["lot"]) != _own(case.lot)
+        other = case.lot and "lot" in line and lot_number(line["lot"]) != lot_number(case.lot)
         if check["state"] != "shown" and check.get("applies", True) and not other:
             own.append(line)
     said = []
@@ -118,8 +112,8 @@ def judged(run: dict[str, Any], case: Excluded) -> Helped:
     one = run["companies"][case.company]
     if not one["advice"]:
         return Helped(False, "it said nothing")
-    lots = {_own(name): advice for name, advice in one["advice"].items()}
-    advice = lots.get(_own(case.lot)) or lots.get("")
+    lots = {lot_number(name): advice for name, advice in one["advice"].items()}
+    advice = lots.get(lot_number(case.lot)) or lots.get("")
     if case.missing == "experience":
         return Helped(advice == NOT_ENOUGH, advice or "it said nothing of that lot")
     return _warned(run, one, case)

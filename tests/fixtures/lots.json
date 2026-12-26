@@ -1,0 +1,154 @@
+{
+ "tender": 19357524,
+ "why": "left out of the second lot, for lack of similar work",
+ "title": "Servicios de Centro de Operaciones de Seguridad (eSOC) y de Centro de Operaciones de Red (eNOC); de Asistencia Técnica de Sistemas; y de los Servicios Gestionados 24x7 sobre las Infraestructuras y los Sistemas de Tecnologías de la Información de la Empresa Municipal de Aguas de Málaga, S.A.",
+ "cpv": [
+  "72610000",
+  "72253200",
+  "72315000",
+  "72253000"
+ ],
+ "day": "2026-03-30",
+ "value": 857717.89,
+ "budget": 389871.77,
+ "days": 730,
+ "lots": {
+  "1": "Lote n.º 1: Servicios de Centro de Operaciones de Seguridad (eSOC) y de Centro de Operaciones de Red (eNOC).",
+  "2": "Lote n.º 2: Servicios de Asistencia Técnica de Sistemas y Servicios Gestionados 24x7"
+ },
+ "requirements": [
+  {
+   "lot": "1",
+   "kind": "technical solvency",
+   "what": "Similar services executed in the best year of the last three, lot 1",
+   "data": {
+    "amount": "76.987,76 €",
+    "period": "como máximo los tres últimos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "sea igual o superior a 76.987,76 €, para el lote 1; a 59.467,36 €, para el lote 2; y, si el licitador o candidato se presenta a ambos lotes, deberá ser igual o superior a 136.455,12 €."
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Haber realizado servicios o trabajos de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años."
+    }
+   ]
+  },
+  {
+   "lot": "2",
+   "kind": "technical solvency",
+   "what": "Similar services executed in the best year of the last three, lot 2",
+   "data": {
+    "amount": "59.467,36 €",
+    "period": "como máximo los tres últimos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "sea igual o superior a 76.987,76 €, para el lote 1; a 59.467,36 €, para el lote 2; y, si el licitador o candidato se presenta a ambos lotes, deberá ser igual o superior a 136.455,12 €."
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Haber realizado servicios o trabajos de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años."
+    }
+   ]
+  }
+ ],
+ "contracts": [
+  {
+   "awarded": "2024-03-05",
+   "exact_date": true,
+   "tender": 13549323,
+   "title": "Servicio para la realización de un estudio sobre la ciberseguridad y confianza del ciudadano en la red",
+   "lots": [],
+   "cpv": [
+    "79310000",
+    "79320000",
+    "79315000",
+    "79330000"
+   ],
+   "buyer_name": "Dirección General de la Entidad Pública Empresarial RED.ES",
+   "price": 474257.59,
+   "framework": false,
+   "days": 852
+  },
+  {
+   "awarded": "2023-10-20",
+   "exact_date": true,
+   "tender": 13577147,
+   "title": "Seguridad gestionada 24x7x365” por medio de un Centro Virtual de Operaciones de Seguridad provincial (vSOC), y la implementación de un Sistema\r\nde Gestión de la Seguridad de la Información (SGSI)",
+   "lots": [],
+   "cpv": [
+    "72230000",
+    "72600000",
+    "72800000",
+    "72250000",
+    "72000000"
+   ],
+   "buyer_name": "Presidencia de la Diputación Provincial de Málaga",
+   "price": 2268000.0,
+   "framework": false,
+   "days": 731
+  },
+  {
+   "awarded": "2023-08-29",
+   "exact_date": true,
+   "tender": 12481089,
+   "title": "Documento Regulador de Compra Pública Precomercial. Servicios de I+D+i en materia de ciberseguridad (actuaciones 1,2,3, 4, 5 y 7) MRR C15.I7.",
+   "lots": [
+    "RETO 05: Sistema de detección de estafas y fraudes en dispositivos móviles"
+   ],
+   "cpv": [
+    "72000000",
+    "32000000",
+    "48000000",
+    "64000000",
+    "64200000",
+    "73000000"
+   ],
+   "buyer_name": "Dirección General del Instituto Nacional de Ciberseguridad de España, S.A. (INCIBE)",
+   "price": 929263.25,
+   "framework": false,
+   "days": 1035
+  },
+  {
+   "awarded": "2022-04-27",
+   "exact_date": true,
+   "tender": 10971537,
+   "title": "Contrato de Servicios SOC con Servicios de cibervigilancia para la Diputación Provincial de Málaga, Patronato de Recaudación Provincial y Ayuntamientos de menos de 20.000 habitantes de la provincia.",
+   "lots": [],
+   "cpv": [
+    "72250000",
+    "72810000"
+   ],
+   "buyer_name": "Presidencia de la Diputación Provincial de Málaga",
+   "price": 497880.0,
+   "framework": false,
+   "days": 548
+  },
+  {
+   "awarded": "2024-02-10",
+   "exact_date": false,
+   "tender": 13043863,
+   "title": "suministro, instalación y mantenimiento de sondas para un sistema de alerta temprana para sistemas de control industrial sat-ics en el servicio andaluz de salud.",
+   "lots": [],
+   "cpv": [
+    "32424000",
+    "72700000",
+    "71700000",
+    "72000000",
+    "32573000"
+   ],
+   "buyer_name": "Fundación Pública Andaluza Progreso y Salud",
+   "price": 92510.0,
+   "framework": false,
+   "days": 183
+  }
+ ]
+}
