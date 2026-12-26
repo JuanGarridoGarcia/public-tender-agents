@@ -1,5 +1,6 @@
 """What a company had won at each moment, as the public records say it."""
 
+import json
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -147,7 +148,8 @@ def test_the_file_of_the_companies_has_what_was_known_when_the_tender_was_publis
     load_pages(PAGES, tmp_path / "regions")
     (tmp_path / "practice.txt").write_text(factory)
     monkeypatch.setattr(cases, "PRACTICE", tmp_path / "practice.txt")
-    cases.main(tmp_path, tmp_path / "cases.json")
+    order = [str(tmp_path), str(tmp_path / "cases.json")]
+    cases.main(order)
     [(number, case)] = cases.read_cases(tmp_path / "cases.json").items()
     assert (number, case.tender.day, case.tender.days) == (factory, date(2022, 2, 14), 304)
     with open_past(tmp_path / "state") as db:
@@ -162,9 +164,30 @@ def test_the_file_of_the_companies_has_what_was_known_when_the_tender_was_publis
         return contracts_at(db, ITS_VENTURE, moment)
 
     monkeypatch.setattr(cases, "contracts_at", everis)
-    cases.main(tmp_path, tmp_path / "cases.json")
+    cases.main(order)
     found = cases.read_cases(tmp_path / "cases.json")[factory].companies
     assert [[c["awarded"] for c in rows] for rows in found.values()] == [[date(2019, 4, 5)]] * 2
+
+
+# T4.34
+def test_every_excluded_company_is_in_the_file_with_its_contracts(
+    tiny_months: None, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Two of the same tender, and one that has never won a contract, so its number is not known."""
+    factory = "9297953"
+    names = [ITS_VENTURE, "A company without a number"]
+    load_pages(sorted((MONTHS / "past").glob("*/*.atom")), tmp_path / "state")
+    load_pages(PAGES, tmp_path / "regions")
+    why = {"missing": "experience", "why": "why", "source": "source"}
+    excluded = [{"tender": factory, "company": name, **why} for name in names]
+    (tmp_path / "excluded.json").write_text(json.dumps(excluded))
+    monkeypatch.setattr(cases, "EXCLUDED", tmp_path / "excluded.json")
+    cases.main([str(tmp_path), str(tmp_path / "cases.json"), "--excluded"])
+    [(number, case)] = cases.read_cases(tmp_path / "cases.json").items()
+    assert (number, list(case.companies)) == (factory, names)
+    assert {name: bool(rows) for name, rows in case.companies.items()} == dict(
+        zip(names, (True, False), strict=True)
+    )
 
 
 # T4.34

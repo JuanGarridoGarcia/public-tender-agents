@@ -89,7 +89,7 @@ known-first-party = ["evaluation", "training"]  # tests/ has folders with the sa
 [tool.mypy]
 python_version = "3.12"
 # audit/ and evaluation/sample_size.py stay out: one-off analysis of phase F0, without types.
-files = ["src", "tests", "ci", "training", "evaluation/choose.py", "evaluation/frameworks.py", "evaluation/keys.py", "evaluation/compare.py", "evaluation/judge.py", "evaluation/readers.py", "evaluation/measure_cost.py"]
+files = ["src", "tests", "ci", "training", "evaluation/business.py", "evaluation/choose.py", "evaluation/frameworks.py", "evaluation/keys.py", "evaluation/compare.py", "evaluation/judge.py", "evaluation/readers.py", "evaluation/measure_cost.py"]
 strict = true
 warn_unreachable = true
 
@@ -112,6 +112,7 @@ source = [
     "tender_agents",
     "ci",
     "training",
+    "evaluation.business",
     "evaluation.keys",
     "evaluation.companies",
     "evaluation.compare",

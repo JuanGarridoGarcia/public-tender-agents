@@ -34,7 +34,7 @@ Rules:
 - Test tenders are published after the release of the model that is examined, when possible, so that the model cannot have seen them during training.
 - The test set is closed before the first agent runs. Each use of it is written down with its date and reason.
 - If a test tender is used to adjust something, it moves to development and is replaced.
-- All sets count towards the limit of 300 tenders (D-008).
+- All sets count towards the limit of 340 tenders (D-008).
 
 ## 4. The answer keys
 

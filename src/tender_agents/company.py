@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 from typing import Any
 
-from tender_agents.report import Report, ReportError, read_object
+from tender_agents.report import Documents, Report, ReportError, read_object
 from tender_agents.single import asked_twice, prompt
 from tender_agents.trace import Trace
 
@@ -23,6 +23,18 @@ WORK = {"best year", "total", "contracts", "time"}
 ASKS = WORK | {"turnover", "other"}
 RECENT = 3  # years. It is the usual limit in the law (D-083)
 BID, NOT_ENOUGH = "bid if confirmed", "not enough public information"
+PURPOSE = (
+    "The work has to be within the corporate purpose (objeto social) of the company, as its"
+    " articles of association say"
+)
+PURPOSE_LAW = "Ley 9/2017, article 66.1"
+# "…dentro de los fines, objeto o ámbito de actividad que, a tenor de sus estatutos…", as the law
+# says it, or with the words that a buyer uses. The first one is looked for in every page before.
+_PURPOSE = (
+    r"fines\W+objeto\W+\w\W+[aá]mbito",
+    r"objeto\s+social|(?:estatutos|escritura)\s+[oóyu]\s+(?:en\s+las\s+)?reglas\s+fundacionales",
+)
+_AROUND = 12  # words, before and after
 SEEN_BY_CONTRACTS = {"economic solvency", "technical solvency"}
 
 type Contract = dict[str, Any]  # as `contracts_at` gives it
@@ -43,6 +55,25 @@ class Tender:
         if name == "yearly value" and self.value:
             return self.value / max(1.0, (self.days or YEAR) / YEAR)
         return {"value": self.value, "budget": self.budget}.get(name)
+
+
+def always(documents: Documents) -> list[dict[str, Any]]:
+    """What every tender asks for and can leave a company out (D-085). It does not need a model.
+
+    The agent leaves it out of its lists, because finding it does not show that it has read well.
+    The page is given if the tender says it. If not, the law asks for it all the same.
+    """
+    line = {"what": PURPOSE, "law": PURPOSE_LAW, "where": []}
+    for words in _PURPOSE:
+        for document, pages in documents.items():
+            for number, page in enumerate(pages, 1):
+                text = " ".join(page.split())
+                if found := re.search(rf"\S*(?:{words})\S*", text, re.IGNORECASE):
+                    before, after = text[: found.start()].split(), text[found.end() :].split()
+                    quote = " ".join([*before[-_AROUND:], found[0], *after[:_AROUND]])
+                    place = {"document": document, "page": number, "quote": quote}
+                    return [line | {"where": [place]}]
+    return [line]
 
 
 def usable(contracts: Sequence[Contract], tender: Tender, years: int) -> list[Contract]:

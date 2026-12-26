@@ -25,7 +25,7 @@ import httpx
 SITE = "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?"
 PAUSE = 10  # seconds between two requests
 A_DAY = 100  # requests in any 24 hours
-TENDERS = 300  # in total. More than that needs a new decision
+TENDERS = 340  # in total. More than that needs a new decision (D-008)
 IN_A_ROW = 3  # failures that stop everything
 TIMES = 3  # that a document is asked for, at most
 LARGEST = 200_000_000  # bytes. The largest one of step 0.2 has 49 million

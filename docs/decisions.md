@@ -91,6 +91,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-081](#d-081-bid-comes-with-what-the-company-has-to-confirm) | 2026-12-25 | 4.3 | "Bid" comes with what the company has to confirm | Active |
 | [D-082](#d-082-a-contract-counts-as-similar-only-if-it-is-chosen-twice) | 2026-12-25 | 4.3 | A contract counts as similar only if it is chosen twice | Active |
 | [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
+| [D-084](#d-084-the-companies-that-did-not-meet-a-requirement-are-the-ones-that-were-really-excluded) | 2026-12-25 | 4.3 | The companies that did not meet a requirement are the ones that were really excluded | Active |
+| [D-085](#d-085-every-company-is-told-to-check-its-corporate-purpose) | 2026-12-25 | 4.3 | Every company is told to check its corporate purpose | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -174,7 +176,7 @@ Conditions:
 - After three refusals in a row the download stops. The program never pretends to be a person.
 - The PDF files are not published in this repository, only their link and fingerprint.
 - Going over 300 needs a new decision. If the Ministry says no, the downloads stop.
-
+- **Changed** (2026-12-25, Juan, D-084). The limit is now 340 tenders. The 50 excluded companies of the test need their documents, and only 13 more tenders fitted. The other conditions stay.
 - **200 a day for a few days** (2026-12-25, Juan). From that day, and only until the lists that exist are finished, at most 200 requests in 24 hours, counting the ones of all the programs. Then it goes back to 100, which is what the program has. The other conditions stay. Waiting one more day stopped the practice with the companies that were excluded.
 
 ## D-009. The regional dataset is used only for history
@@ -1213,6 +1215,14 @@ What came out, after checking every doubt in the documents:
 - **Where the answers come from.** The company is the real winner of each tender, with the contracts that it had that day (D-029). 164 of the 200 automatic tenders have a winner. For the third figure, the law makes the buyer publish who took part, the minutes and the reasons of each exclusion ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), articles 63 and 151). 115 of those 164 link their minutes. It is not known yet how many give a reason that can be used.
 - **Who.** The single agent also has to look at the company, in step 4.3, and practise with the same tenders. If only the team did it, the comparison would not be fair. D-078 says with which tenders.
 - **What it does not say.** The chance of winning of a company. A winner can also meet a requirement with the help of others.
+- **Changed (2026-12-25, Juan).** "Bid" to the winner in 64 % of the cases was not a good figure: it mixed how often the system can give an advice with how often the advice is right. Now they are three questions, always given together:
+  1. In how many cases does it see enough public information to advise?
+  2. Of those, in how many is the advice right?
+  3. When it says "not enough public information", in how many is it true?
+
+  The second one alone would give 100 % to a system that advises once and is right.
+- **What the second question still needs.** In the practice every company is the winner, and "do not bid" is almost never said, so "bid" is nearly always right. It also has to be asked with companies that did not meet a requirement. To lose is not the same: a company that met everything and lost by its price got a good advice.
+- **Changed** (2026-12-25, D-084). The third figure of the table is asked to companies that were really excluded, in tenders of their own.
 
 ## D-078. The business figures come from the test, and from a trial close to real use
 
@@ -1286,3 +1296,45 @@ What came out, after checking every doubt in the documents:
 - **What it can get wrong.** A new company can legally bid when no experience is asked for, and it will get "not enough public information". So will a company whose work is all for private clients. In real use the company gives its own data (D-029).
 - **What it costs.** The model is also asked when the tender does not ask for earlier work: about 0.002 $ more in those tenders. If the company has no contracts, nothing is asked.
 - **Result.** Without contracts, "bid" does not come out in any of the 40 practice tenders. With the companies that won, it comes out in 27 of 42 cases, "not enough public information" in 14, and one depends on the lot. Two of those that had "bid" lost it: 18972434 was right to lose it, because the company has no public contract at all. In 20050414, software licences, the model did not choose any contract the first time, although the company had sold licences, so a good "bid" was lost. That is the price of asking twice. 40 of the 42 advices are right when they are checked by hand. It is practice, so it is not a result (D-078).
+
+## D-084. The companies that did not meet a requirement are the ones that were really excluded
+
+2026-12-25 · Step 4.3 · Active
+
+- **Decision.** The third figure of D-077 needs companies that did not meet a requirement. Juan chose where they come from and which ones count:
+  1. Only companies that an official document says were excluded: minutes, reports and resolutions of the buyer, rulings of the court of public procurement (TACRC), or the reason that the buyer writes in the result of the official register.
+  2. Only if the company really lacked something that can be seen when the tender is read. Papers sent late or badly, a missing price, or a product that does not fit are left out: no reading of the tender could have warned of them.
+- **Alternatives.** Showing a tender to a company that did not bid for it, for example a cleaning company to a tender of software. There would be as many cases as wanted, but we would choose them, and with them how easy the figure is.
+- **How it is scored.** There are two figures, and they are not added up, because they do not measure the same thing:
+
+| What the company lacked | The system is right when |
+|---|---|
+| Experience, which can be seen in the public contracts | It does not say "bid" for that lot |
+| Something that is not public, such as a certificate, a degree, an authorisation, its corporate purpose or its turnover | That same requirement is among the ones that it tells the company to check |
+
+- **Why the second one is different.** The system cannot know that a certificate is missing if nobody publishes it. What it can do is to name it, so that the company sees it in time. A general warning is not enough.
+- **Which companies.** 40 for practice, in 37 tenders: 15 lacked experience and 25 something that is not public. They are in `evaluation/excluded.json`, each with its source. None of them is a person who works alone, and none is from a tender of the test or from the closed ones. Juan downloaded the minutes by hand, because the platform refuses them to programs (E-051).
+- **50 more for the test.** Juan decided that the 40 are all for practice, and that 50 others are found for the test, because the figures that are shown come from there (D-078). They are found and read in another place by whoever keeps the answers of the test, and not by whoever builds the agents. When it was decided, 2,904 more tenders had a document that seems to decide an exclusion.
+- **Limits.**
+  - In 13 of the 40 only the sentence of the official register was read, not the minutes.
+  - A company without public contracts never gets "bid" (D-083), so with it the first figure is right without any merit. In the practice there is one, in 16459313.
+  - About 11 of the 40 are of information technology. The rest are other services and supplies.
+  - The 40 were chosen because their reason was clear. The real mix of reasons can be another one.
+- **Corrected** (2026-12-25, Juan). The 40 companies had been looked for in every sector, and the agents only read tenders of information technology (D-006). By the first code of the tender, as D-006 says, only 7 companies in 6 tenders are: 17580421, 19357524, 18098043, 17510206, 17061210 and 19163108. It matters because each sector asks for other things. In a tender of glasses, warning that an accredited optician is needed says nothing about a tender of software.
+  - Juan decided that the practice has 40 companies of information technology, and that the ones of other sectors are taken out of the project. `evaluation/excluded.json` has the 7 of now, 4 without experience and 3 without something not public. It grows as the minutes are read.
+  - 17 of the 37 tenders had already been read by the agent, for 0.15 $. 14 of them were of other sectors, about 0.12 $. Those readings are deleted, and no figure comes out of them.
+  - The list grows (2026-12-25, night). Juan downloaded 74 more documents of tenders of information technology, and 16 companies in them lacked something that counts. Two of them cannot be used, because of the documents or the dates of their tenders (E-056), so the list has 21 in 15 tenders: 6 without experience and 15 without something not public. The others were left out for the price, the product, the minimum score, or papers that were late or never sent, and one tender was not of information technology in spite of its code. Six of the new ones come from one tender, 18989024, so they are not six separate proofs, and it has to be said next to the figure. Three of those six were only missing from the official register of bidders.
+  - The search ends (2026-12-25, night). Juan downloaded the last two groups, 61 documents, and chose to stop there instead of reaching 40. The first group gave one company and the second gave five. A company is only added when its tender is downloaded and it is checked that the requirement is written there, as E-056 teaches. That is done for three of the six, so the list has 24 in 18 tenders: 7 without experience and 17 without something not public. The other three wait for their tenders. The second group had 32 files, but one document came four times, so three of the ones asked for did not arrive.
+  - A tender can have a code of information technology and be about something else, such as a night of cultural events. Those are left out by hand.
+
+## D-085. Every company is told to check its corporate purpose
+
+2026-12-25 · Step 4.3 · Active
+
+- **What it is.** The articles of association of a company say what it does. By law, a company can only win a contract whose work is within them ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), article 66.1).
+- **Why it came up.** 7 of the 25 practice companies that lacked something not public (D-084) were excluded for this. One of them, in 20014759, was the first one of the list and the contract went to the second one. 34 of the 40 practice tenders say it in their documents, and the agent does not have it among the requirements of any of them. It was told to leave out what every tender asks for.
+- **Decision.** Juan chose that the program adds a fixed line to every report: the work has to be within the corporate purpose of the company. It gives the page and the sentence if the tender has them, and the law always.
+- **Alternatives.** Asking the model to look for it: all the readings would have to be paid again, and the lists of the agent would change. Leaving it out: the company would not be warned of something that really excludes companies.
+- **It is not a merit of the agent.** The line is always there, so it is always right. The figure of D-084 is given with it and without it. It is not in the lists of the report either, so the marks do not change.
+- **What was measured.** In 35 of the 40 practice tenders the program finds the page, and the 35 sentences were read one by one: all of them speak of this. In the other five only the law is cited. It costs nothing.
+- **Made clearer** (2026-12-25). The 7 companies that were excluded for this were of other sectors, and they are not in the practice any more (D-084). The line stays: the law asks the same of every company, and 34 of the 40 practice tenders of D-078, which are all of information technology, say it.

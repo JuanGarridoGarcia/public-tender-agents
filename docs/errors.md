@@ -54,9 +54,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-048](#e-048-the-judge-cost-double-what-was-told) | 2026-12-25 | The judge cost double what was told | Solved. Inside the limit |
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
+| [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
 | [E-052](#e-052-the-fingerprint-of-an-empty-file) | 2026-12-25 | The fingerprint of an empty file | Solved. One tender was left out |
 | [E-054](#e-054-the-signature-in-the-margin-made-clear-pages-look-badly-read) | 2026-12-25 | The signature in the margin made clear pages look badly read | Solved |
 | [E-055](#e-055-two-letters-drawn-as-one-came-as-a-code) | 2026-12-25 | Two letters drawn as one came as a code | Solved |
+| [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
 
 ## E-001. Old document links are refused
 
@@ -467,6 +469,14 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **A wrong figure told to Juan.** He was told that 34 of the 42 advices were right, and they were 35. In 17761140 a similar supply is asked for in each of the last three years, only one can be seen, and "review this first" was right. He was told an hour later.
 - **The limit of this check.** The corrections were made looking at these same tenders, so with others it will be worse. None of these figures is a result (D-078).
 
+## E-051. The minutes of the exclusions cannot be downloaded
+
+- **What happened.** The third figure of D-077 needs companies that did not meet a requirement. The plan was to read the documents about exclusions of eight tenders, 13 PDF files. The first three were refused: the platform answered with a page that says "Request Rejected" and not with the file. The program stopped, as D-008 says. One more request was made only to read that page.
+- **Why.** The minutes have another kind of address than the tender documents, which the program can download. The platform does not say why it refuses them.
+- **What was wrong in the plan.** Juan was offered this way after counting the links, without trying a single one. One request would have been enough to know it.
+- **What was done.** Nothing to get around the refusal: the program does not pretend to be a person (D-008). The other way to find those companies is a decision of Juan.
+- **Result** (2026-12-25). Juan downloaded the minutes by hand, more than 50 files. The rulings of the court were also downloaded by hand, because its search page asks to prove that one is a person. To find one of them, the number of the ruling is not enough: the number of the appeal is needed too. Some reasons did not need any file, because the buyer writes them in the result of the official register, which is open data (D-084).
+
 ## E-052. The fingerprint of an empty file
 
 - **What happened.** The download of 25 December stopped after two documents that did not have the fingerprint that the platform publishes. Both were of tender 16255010.
@@ -490,3 +500,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** Looking for codes inside words in the documents of 25 December. No other document has it among those that are read well.
 - **What was done.** That code is read as "ti" when it touches a letter. All 154 were looked at, and all of them are "ti".
 - **What changed.** T2.23 has a page with it.
+
+## E-056. Two excluded companies counted before looking at their tenders
+
+- **What happened.** Juan was told that there were 23 excluded companies of the 40 of D-084, and there were 21 that can be used.
+- **Why.** The minutes were read first, and nobody checked if the agent could read the tender. In 16634577 the platform publishes the fingerprint of an empty file for both documents, so what arrives cannot be checked, and the documents were not asked for. 18592613 is in the register only since its result, in December 2025, and its bids closed in August. What was known on the day of its announcement cannot be known, and D-029 needs it.
+- **What it cost.** Two files that Juan downloaded by hand and a wrong figure told to him. No money.
+- **What was done.** Both are out of `evaluation/excluded.json`. The 22 tenders that were still to look at were checked by program for these two things, before Juan downloaded anything else, and all of them can be used.
