@@ -1,0 +1,18 @@
+{
+ "downloaded": "2026-12-26",
+ "tenders": 208,
+ "all": {
+  "documents": 412,
+  "pages": 17602,
+  "words": 6851077,
+  "words_only_in_second": 142135
+ },
+ "unread_pages": 62,
+ "pages_read_from_their_picture": 685,
+ "documents_with_text_in_every_page": {
+  "documents": 366,
+  "pages": 14614,
+  "words": 5889164,
+  "words_only_in_second": 23868
+ }
+}

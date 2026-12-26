@@ -373,7 +373,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What happened.** In two documents, "contratista" came as "contraƟsta": 92 times in one and 3 in the other. The words had no mark, and a quote written with "ti" would not have been found on its page.
 - **Why.** Word draws "ti" as one letter with some fonts, and those files say that the drawing is "Ɵ".
 - **How it was seen.** Looking for letters that Spanish does not use, in the documents of 24 December.
-- **What was done.** That letter is read as "ti". It is the only one of its kind in the 257 documents looked at, without the ones of the exam.
+- **What was done.** That letter is read as "ti".
+- **There were more.** On 26 December, with almost all the documents, two new ones had it too, and other joined letters: "arơculo" for "artículo", "soŌware" for "software" and "Desaİo" for "Desafío". Claude had written that "Ɵ" was the only one of its kind, and the last one was already in a document of the first look. The four are put back now. No other letter that Spanish does not use is left inside the words of the 497 documents outside the exam.
 - **What changed.** T2.23 has a page with it.
 
 ## E-041. An old answer hid a new line of the key
