@@ -1,9 +1,10 @@
 """Reads every saved document with two programs and compares them, page by page (step 2.4).
 
 The second reader is `pdftotext`, of Poppler. The documents are not published, so this is not a
-test of CI: it is run after each download, and its totals are kept in `audit/results`.
+test of CI: it is run after each download, and its totals, without the tenders of the exam, are
+kept in `audit/results/documents.json`.
 
-Usage: python -m audit.documents FOLDER [--workers 4] > audit/results/documents.json
+Usage: python -m audit.documents FOLDER [--workers 4]
 """
 
 import argparse

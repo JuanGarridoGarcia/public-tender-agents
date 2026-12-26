@@ -27,7 +27,17 @@ def share_of_words(text: str, original: str) -> float:
 
 
 # T4.5
-@pytest.mark.parametrize("kind", ["photo", "photo with a stamp", "many photos", "giant photos"])
+@pytest.mark.parametrize(
+    "kind",
+    [
+        "photo",
+        "photo with a stamp",
+        "photo signed on the left",
+        "photo signed on the right",
+        "many photos",
+        "giant photos",
+    ],
+)
 def test_a_photographed_page_is_read_in_its_place_with_a_mark(
     kind: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
@@ -72,6 +82,7 @@ def test_the_codes_of_a_page_do_not_mix_with_what_is_seen(tmp_path: Path) -> Non
         "photo that is only noise",
         "photo with a clean heading",
         "drawn letters",
+        "signed drawing",
     ],
 )
 def test_a_page_that_is_not_sure_stays_unread_and_without_text(kind: str, tmp_path: Path) -> None:
