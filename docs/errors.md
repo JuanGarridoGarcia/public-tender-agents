@@ -59,6 +59,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-057](#e-057-a-requirement-said-to-be-checked-and-a-warning-that-the-program-did-not-see) | 2026-12-26 | A requirement said to be checked, and a warning that the program did not see | Solved |
 | [E-058](#e-058-the-practice-was-measured-with-an-old-list-of-contracts) | 2026-12-26 | The practice was measured with an old list of contracts | Solved |
 | [E-059](#e-059-a-forgotten-amount-made-a-requirement-easier) | 2026-12-26 | A forgotten amount made a requirement easier | Solved |
+| [E-060](#e-060-a-warning-in-english-that-the-program-did-not-see) | 2026-12-26 | A warning in English that the program did not see | Solved |
+| [E-061](#e-061-a-cost-told-too-early-013--instead-of-015-) | 2026-12-26 | A cost told too early: 0.13 $ instead of 0.15 $ | Solved |
 
 ## E-001. Old document links are refused
 
@@ -507,3 +509,18 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** Every advice that changed with D-087 was read by hand. In the earlier reading the model had said the amount in the first look, so it was luck.
 - **What it cost.** No money: the paid answers were used again. It is the only case in the 58 tenders.
 - **What was done.** If the report has an amount for the requirement and the model does not say it, the requirement is "unclear" and nobody is told to bid. Two tests look at it. One of them took for good that a requirement was met without its amount, and it has been corrected.
+
+## E-060. A warning in English that the program did not see
+
+- **What happened.** In 17794530 the agent told the company to check its turnover, and the program counted it as a miss.
+- **Why.** The program looked for "volumen anual de negocios". The agent writes in English, "Turnover of the best year of the last three", and the sentence that it copied has the amount and not those words. It is the same fault as E-057, in another company.
+- **How it was seen.** The three new tenders were read by hand before giving the figure.
+- **What it cost.** Nothing: it was corrected before anybody saw the figure.
+- **What was done.** The three companies that lacked economic solvency are now also recognised by "turnover" and "business volume". The list was changed after seeing the answer, so it is said here. The 20 were looked at by hand, and the two that the agent missed really are not in its lists.
+
+## E-061. A cost told too early: 0.13 $ instead of 0.15 $
+
+- **What happened.** Juan was told that asking the company question again (D-087) had cost 0.13 $. It cost 0.1497 $.
+- **Why.** The figure came from the balance of the key, one minute after the last call, and OpenRouter had not charged everything yet. The ledger of the program was right from the start, and nobody added its two folders.
+- **What it cost.** Nothing more: the limit was 0.25 $. But a cost that is told has to be the real one.
+- **What was done.** The cost of a step is taken from the ledger, and the balance is only a check, some minutes later. D-087 has the right figure.

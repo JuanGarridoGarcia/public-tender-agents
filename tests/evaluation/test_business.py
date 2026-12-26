@@ -274,7 +274,7 @@ def test_a_plan_that_no_company_has_to_have_is_not_quoted(text: str) -> None:
 # T4.39
 def test_the_excluded_companies_are_the_ones_of_the_decision() -> None:
     cases = read_excluded()
-    assert len(cases) == len({(case.tender, case.company) for case in cases}) == 24
+    assert len(cases) == len({(case.tender, case.company) for case in cases}) == 27
     assert sum(case.missing == "experience" for case in cases) == 7
     with (KEYS.parent / "tenders.csv").open() as file:
         ours = {row["tender"] for row in csv.DictReader(file)}
