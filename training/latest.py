@@ -14,14 +14,15 @@ import sys
 from datetime import UTC, date, datetime, time, timedelta
 from pathlib import Path
 
+from tender_agents import release
 from tender_agents.past import Database, open_past
 from tender_agents.prices import prepare
-from tender_agents.release import RECORD
 from training.model import Model
 from training.release import write
 from training.rivals import AFTER, LEARN, Table, newest, read
 
-LATEST = RECORD.with_name("price_model_latest.json")
+LATEST = release.LATEST
+
 HISTORY = 2018  # the first year of the store
 # The files of the store end some hours before the month does.
 LATE = timedelta(days=3)

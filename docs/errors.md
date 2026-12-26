@@ -65,6 +65,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-059](#e-059-a-forgotten-amount-made-a-requirement-easier) | 2026-12-26 | A forgotten amount made a requirement easier | Solved |
 | [E-060](#e-060-a-warning-in-english-that-the-program-did-not-see) | 2026-12-26 | A warning in English that the program did not see | Solved |
 | [E-061](#e-061-a-cost-told-too-early-013--instead-of-015-) | 2026-12-26 | A cost told too early: 0.13 $ instead of 0.15 $ | Solved |
+| [E-062](#e-062-two-faults-in-the-draft-of-the-tools) | 2026-12-27 | Two faults in the draft of the tools | Solved, nothing had used them |
 
 ## E-001. Old document links are refused
 
@@ -562,3 +563,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The figure came from the balance of the key, one minute after the last call, and OpenRouter had not charged everything yet. The ledger of the program was right from the start, and nobody added its two folders.
 - **What it cost.** Nothing more: the limit was 0.25 $. But a cost that is told has to be the real one.
 - **What was done.** The cost of a step is taken from the ledger, and the balance is only a check, some minutes later. D-087 has the right figure.
+
+## E-062. Two faults in the draft of the tools
+
+- **What happened.** The draft of the tools of phase F5 was attacked before proposing its tests, and two things failed. When two agents asked for contracts at the same time, the database refused and the tool broke. And when somebody wrote the number of a person in the place of the one of a company, the message of the error repeated it, and the server of MCP wrote it in its log.
+- **Why.** DuckDB serves one request at a time in each connection, and it does not make the second one wait. The message was written to help whoever asked, without thinking that it is also kept.
+- **What was done.** Each request has its own connection, and the price, which shares one, makes the others wait. The message says what is expected and does not repeat what was asked.
+- **What changed.** Both are cases of the tests of the tools.

@@ -21,10 +21,11 @@ from threading import Event
 from typing import Any
 
 from evaluation.companies import Case, read_cases
-from evaluation.keys import KEYS, pages_of
+from evaluation.keys import KEYS
 from tender_agents.budget import Budget, LimitReachedError, RoundLimitError
 from tender_agents.company import advice, always, compare
 from tender_agents.model import Model, ModelError
+from tender_agents.pdf import pages_of
 from tender_agents.recordings import Recordings
 from tender_agents.report import Documents, Report, ReportError
 from tender_agents.settings import Settings, read_settings

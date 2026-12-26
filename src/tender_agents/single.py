@@ -23,43 +23,11 @@ from tender_agents.report import (
     read_report,
     shown,
 )
+from tender_agents.tools import TOOLS, use
 from tender_agents.trace import Places, Trace
 
-PAGES_IN_A_TURN = 12  # the most that a tool gives at once
 MOST_TURNS = 20
-MOST_FOUND = 15  # pages in the answer of a search
 PAGES_IN_A_GROUP = 12
-
-TOOLS: list[Message] = [
-    {
-        "type": "function",
-        "function": {
-            "name": "search",
-            "description": "Says which pages have these words, the best ones first.",
-            "parameters": {
-                "type": "object",
-                "properties": {"words": {"type": "string"}},
-                "required": ["words"],
-            },
-        },
-    },
-    {
-        "type": "function",
-        "function": {
-            "name": "read_pages",
-            "description": f"Gives the text of consecutive pages, {PAGES_IN_A_TURN} at most.",
-            "parameters": {
-                "type": "object",
-                "properties": {
-                    "document": {"type": "string", "enum": ["administrative", "technical"]},
-                    "first": {"type": "integer"},
-                    "last": {"type": "integer"},
-                },
-                "required": ["document", "first", "last"],
-            },
-        },
-    },
-]
 
 
 def prompt(*names: str) -> str:
@@ -104,41 +72,6 @@ def read_whole(trace: Trace, documents: Documents) -> Report:
     return _whole(trace, "report", messages, trace.ask("report", messages), read_report)
 
 
-def search(documents: Documents, words: str) -> list[tuple[str, int, int]]:
-    """The pages with more of the words: document, page and how many different ones it has."""
-    wanted = {piece[:6] for piece in pieces(words) if len(piece) > 2 or piece[0].isdigit()}
-    found = []
-    for name, pages in documents.items():
-        for number, text in enumerate(pages, 1):
-            has = wanted & {piece[:6] for piece in pieces(text)}
-            if has:
-                found.append((name, number, len(has)))
-    return sorted(found, key=lambda one: (-one[2], one[0], one[1]))[:MOST_FOUND]
-
-
-def _use(trace: Trace, documents: Documents, call: dict[str, Any]) -> str:
-    """Runs the tool that the model asks for. A wrong request gets an explanation."""
-    name = call["function"]["name"]
-    try:
-        asked = json.loads(call["function"]["arguments"])
-        if name == "search":
-            words = str(asked["words"])
-            found = search(documents, words)
-            trace.note("search", words=words, found=len(found))
-            lines = [f"{document}, page {page}: {has} words" for document, page, has in found]
-            return "\n".join(lines) or "No page has those words."
-        if name == "read_pages":
-            document, first = str(asked["document"]), max(1, int(asked["first"]))
-            last = min(int(asked["last"]), first + PAGES_IN_A_TURN - 1, len(documents[document]))
-            places = {document: list(range(first, last + 1))}
-            trace.note("open pages", pages=places)
-            return shown(documents, places) or "Those pages do not exist."
-        return f"There is no tool called {name}."
-    except (ValueError, KeyError, TypeError) as error:
-        trace.note("wrong request", tool=name)
-        return f"Wrong request: {error!r}. The documents are {', '.join(documents)}."
-
-
 def read_searching(trace: Trace, documents: Documents) -> Report:
     """It decides which pages to open. It can look again, and it can miss a page."""
     index = "\n".join(f"- {name}: {len(pages)} pages" for name, pages in documents.items())
@@ -152,7 +85,7 @@ def read_searching(trace: Trace, documents: Documents) -> Report:
             again = "You have not opened any page. Read the documents with the tools first."
             messages.append({"role": "user", "content": again})
         for call in answer.tool_calls:
-            given = _use(trace, documents, call)
+            given = use(trace, documents, call)
             messages.append({"role": "tool", "tool_call_id": call["id"], "content": given})
     if not trace.pages():
         raise ReportError("it did not open any page")

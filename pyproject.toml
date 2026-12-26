@@ -34,10 +34,13 @@ training = [
     "scikit-learn>=1.8",
 ]
 
+# To offer the tools to other programs (D-088). The image does not carry it.
+mcp = ["mcp>=2.4"]
+
 [tool.uv]
 # One version of uv everywhere: any other refuses to run.
 required-version = "==0.13.13"
-default-groups = ["dev", "training"]
+default-groups = ["dev", "mcp", "training"]
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14"]

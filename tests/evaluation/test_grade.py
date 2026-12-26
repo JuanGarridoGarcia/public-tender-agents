@@ -25,7 +25,8 @@ from evaluation.grade import (
     same_thing,
     same_value,
 )
-from evaluation.keys import DOCUMENTS, KEYS, KINDS, Line, Pages, read_key
+from evaluation.keys import KEYS, KINDS, Line, Pages, read_key
+from tender_agents.pdf import DOCUMENTS
 from tender_agents.quotes import pieces
 from tender_agents.report import read_report
 

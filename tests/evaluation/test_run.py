@@ -16,12 +16,13 @@ import pytest
 
 from evaluation import run, score
 from evaluation.companies import made_by, practice, read_cases, read_excluded
-from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
+from evaluation.keys import KEYS, KINDS, line_problems, read_key
 from tender_agents.company import BID, NOT_ENOUGH, PLAN, PURPOSE
-from tender_agents.pdf import read_pages
+from tender_agents.pdf import pages_of, read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
-from tender_agents.single import MOST_TURNS, WAYS, groups, prompt, read_tender, search
+from tender_agents.single import MOST_TURNS, WAYS, groups, prompt, read_tender
+from tender_agents.tools import search
 from tender_agents.trace import Trace
 from tests.client.imitation import Imitation, running
 from tests.documents.pages import ANNOUNCEMENT

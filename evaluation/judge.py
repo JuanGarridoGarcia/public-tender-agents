@@ -18,11 +18,12 @@ from pathlib import Path
 from typing import Any
 
 from evaluation.grade import ANSWERS, FALSE, RIGHT, SAME, WRONG, on_its_page
-from evaluation.keys import KEYS, Pages, pages_of, read_key
+from evaluation.keys import KEYS, Pages, read_key
 from evaluation.readers import GUIDE, shown
 from evaluation.score import UNSURE
 from tender_agents.budget import Budget, LimitReachedError
 from tender_agents.model import Message, Model, ModelError
+from tender_agents.pdf import pages_of
 from tender_agents.quotes import is_across_columns
 from tender_agents.recordings import Recordings
 from tender_agents.report import ReportError

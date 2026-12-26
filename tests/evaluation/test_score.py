@@ -12,8 +12,9 @@ import pytest
 
 from evaluation import judge, score
 from evaluation.grade import ANSWERS, SAME_AS, Doubt
-from evaluation.keys import DOCUMENTS, KEYS, KINDS, Pages, pages_of, read_key
+from evaluation.keys import KEYS, KINDS, Pages, read_key
 from evaluation.score import Run, interval, is_better, mark_run, settled, share, stability
+from tender_agents.pdf import DOCUMENTS, pages_of
 from tests.documents.pages import ANNOUNCEMENT
 
 REAL = {path.stem: read_key(path) for path in sorted(KEYS.glob("*.json"))}

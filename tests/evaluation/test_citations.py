@@ -5,8 +5,9 @@ from typing import Any
 
 import pytest
 
-from evaluation.keys import DOCUMENTS, KEYS, KINDS, read_key
+from evaluation.keys import KEYS, KINDS, read_key
 from tender_agents.citations import on_their_pages
+from tender_agents.pdf import DOCUMENTS
 from tender_agents.quotes import is_on_page
 from tender_agents.report import Documents, Report
 

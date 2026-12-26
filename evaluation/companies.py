@@ -20,14 +20,12 @@ from pathlib import Path
 from typing import Any
 
 from tender_agents import past
-from tender_agents.company import Contract, Tender
+from tender_agents.company import Contract, Tender, is_company
 from tender_agents.past import Database, contracts_at, open_past
 
 PRACTICE = Path(__file__).parent / "practice.txt"
 EXCLUDED = Path(__file__).parent / "excluded.json"
 MISSING = ("experience", "not public")
-# B88888888 is what a buyer writes when there is no number yet (E-020).
-_COMPANY = re.compile(r"[A-HJNP-SUVW](?!(\d)\1{6})\d{7}[0-9A-J]")
 _PERSON = re.compile(r"[XYZ\d]\d{7}[A-Z]")
 _WINNERS = """
     SELECT DISTINCT w.nif FROM (SELECT unnest(winners) AS w FROM awards
@@ -69,10 +67,6 @@ def made_by() -> str:
 def read_excluded() -> list[Excluded]:
     cases = json.loads(EXCLUDED.read_text(encoding="utf-8"))
     return [Excluded(**one | {"warnings": tuple(one.get("warnings", ()))}) for one in cases]
-
-
-def is_company(nif: str) -> bool:
-    return bool(_COMPANY.fullmatch(nif))
 
 
 def practice() -> list[str]:

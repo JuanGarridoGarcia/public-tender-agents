@@ -58,7 +58,14 @@ _BY_LAW = (
 _AROUND = 12  # words, before and after
 SEEN_BY_CONTRACTS = {"economic solvency", "technical solvency"}
 
+# B88888888 is what a buyer writes when there is no number yet (E-020).
+_COMPANY = re.compile(r"[A-HJNP-SUVW](?!(\d)\1{6})\d{7}[0-9A-J]")
+
 type Contract = dict[str, Any]  # as `contracts_at` gives it
+
+
+def is_company(nif: str) -> bool:
+    return bool(_COMPANY.fullmatch(nif))
 
 
 @dataclass(frozen=True)
