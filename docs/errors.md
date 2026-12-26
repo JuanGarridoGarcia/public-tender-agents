@@ -55,6 +55,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 | [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
 | [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
+| [E-057](#e-057-a-requirement-said-to-be-checked-and-a-warning-that-the-program-did-not-see) | 2026-12-26 | A requirement said to be checked, and a warning that the program did not see | Solved |
 
 ## E-001. Old document links are refused
 
@@ -471,3 +472,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The minutes were read first, and nobody checked if the agent could read the tender. In 16634577 the platform publishes the fingerprint of an empty file for both documents, so what arrives cannot be checked, and the documents were not asked for. 18592613 is in the register only since its result, in December 2025, and its bids closed in August. What was known on the day of its announcement cannot be known, and D-029 needs it.
 - **What it cost.** Two files that Juan downloaded by hand and a wrong figure told to him. No money.
 - **What was done.** Both are out of `evaluation/excluded.json`. The 22 tenders that were still to look at were checked by program for these two things, before Juan downloaded anything else, and all of them can be used.
+
+## E-057. A requirement said to be checked, and a warning that the program did not see
+
+- **What happened.** Two mistakes with the excluded companies of D-084. Juan was told that the requirement of the 24 companies had been found in their tenders, and in 19273302 it is not written. And the first figure of the ones that lacked something not public was 14 of 17, when it is 15.
+- **Why.** Only the documents had been checked (E-056), not the words, except in the last three companies. In the figure, the program looked for the names of the people of 18904742 in Spanish. The agent had listed all of them, but the names are in English in its own words, and the sentences that it copied say the years and the degree, not the name.
+- **How it was seen.** Every "no" and every "yes" was read by hand, before giving the figure.
+- **What it cost.** A wrong statement to Juan, told to him the same day. No money.
+- **What was done.** The requirement of each company was looked for in every page of its tender, with the scanned ones: it is in 16 of the 17 that lacked something not public. In 19273302 the equality plan is only asked by law. The words of 18904742 are now the ones of the sentence in the tender. The list was changed after seeing the answers, so the two figures are given.
