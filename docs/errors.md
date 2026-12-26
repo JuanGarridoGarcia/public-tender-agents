@@ -15,7 +15,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-009](#e-009-the-first-update-proposals-of-dependabot-could-not-work) | 2026-12-22 | The first update proposals of Dependabot could not work | Solved |
 | [E-010](#e-010-the-limit-of-a-report-had-two-holes) | 2026-12-22 | The limit of a report had two holes | Solved, nothing was spent |
 | [E-011](#e-011-a-test-passed-here-and-failed-in-ci) | 2026-12-22 | A test passed here and failed in CI | Solved |
-| [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Open, for phase F4 |
+| [E-012](#e-012-an-agent-can-answer-without-reading-the-documents) | 2026-12-22 | An agent can answer without reading the documents | Solved for the single agent. Open for the team, in phase F5 |
 | [E-013](#e-013-the-time-of-a-record-can-hide-later-content) | 2026-12-22 | The time of a record can hide later content | Cause found. The rule of dates is decided in step 2.3 |
 | [E-014](#e-014-a-key-was-pasted-in-the-chat) | 2026-12-22 | A key was pasted in the chat | Solved. The key was used for one copy and deleted |
 | [E-015](#e-015-a-damaged-file-could-lose-tenders-in-silence) | 2026-12-22 | A damaged file could lose tenders in silence | Solved, no file was affected |
@@ -149,6 +149,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The model decides alone which pages to ask for, and nothing checks it.
 - **What was done.** Nothing yet: that step measured the cost, not the quality. The cost of these readings is not used as a saving, because they read less.
 - **What changed.** Phase F4 has to check with code which pages were read, because a requirement on a page that nobody read is lost without a trace.
+- **How it was solved in F4.** The single agent receives the whole tender in the call (D-062), so it does not choose which pages to open. In F5, if an agent of the team asks for pages with a tool, code has to check which ones were read.
 
 ## E-013. The time of a record can hide later content
 
