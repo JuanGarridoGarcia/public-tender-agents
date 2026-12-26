@@ -56,6 +56,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
 | [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
 | [E-057](#e-057-a-requirement-said-to-be-checked-and-a-warning-that-the-program-did-not-see) | 2026-12-26 | A requirement said to be checked, and a warning that the program did not see | Solved |
+| [E-058](#e-058-the-practice-was-measured-with-an-old-list-of-contracts) | 2026-12-26 | The practice was measured with an old list of contracts | Solved |
 
 ## E-001. Old document links are refused
 
@@ -480,3 +481,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** Every "no" and every "yes" was read by hand, before giving the figure.
 - **What it cost.** A wrong statement to Juan, told to him the same day. No money.
 - **What was done.** The requirement of each company was looked for in every page of its tender, with the scanned ones: it is in 16 of the 17 that lacked something not public. In 19273302 the equality plan is only asked by law. The words of 18904742 are now the ones of the sentence in the tender. The list was changed after seeing the answers, so the two figures are given.
+
+## E-058. The practice was measured with an old list of contracts
+
+- **What happened.** The 40 practice tenders with their winners (D-078) were measured with a file of contracts in which 1,506 of about 13,700 had no length. The program counts one year when the record does not say it, so it shared their prices along the wrong time.
+- **Why.** The file was written 20 minutes before the last change of the program that writes it. That change takes the length also from the first and the last day of the contract. Nobody wrote the file again, and nothing looked at it.
+- **How it was seen.** The file was made again to add the lots (D-087), and it was compared with the old one.
+- **What it cost.** No money: the answers that were paid were used again, because the model never sees the length. One advice of 42 changes. In 17788179 the two similar contracts are from 2022 and lasted 77 and 35 days, so almost all of their work is out of the three years. The practice figures are now 27 of 42, 26 of 27 and 14 of 15, instead of 28 of 42, 27 of 28 and 13 of 14. The ones of the excluded companies do not change, because their file was made later.
+- **What was done.** The file says which version of the programs made it, and a measurement refuses it if they have changed.

@@ -281,7 +281,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 | `src/tender_agents/prompts/` | What the agent is asked. `report.md` is the same for all of them, and `contradictions.md` is only for the second look |
 | `src/tender_agents/report.py` | Reads the report from the answer of the model. It corrects nothing |
 | `src/tender_agents/citations.py` | Puts each sentence on the page where it really is, and says what it moved (D-067) |
-| `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-083). It also adds the fixed warnings of D-085 and D-086 |
+| `src/tender_agents/company.py` | Compares the requirements with the public contracts of a company, and gives the advice (D-079 to D-083, D-087). It also adds the fixed warnings of D-085 and D-086 |
 | `src/tender_agents/trace.py` | Writes down each step of a run (D-060) |
 | `evaluation/companies.py` | Writes the contracts of the companies that won the practice tenders, or with `--excluded` the ones of the companies that were excluded. It is free |
 | `evaluation/excluded.json` | The practice companies that did not meet a requirement, with what they lacked and the document that says it (D-084) |

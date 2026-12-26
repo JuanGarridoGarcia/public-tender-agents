@@ -3,11 +3,13 @@
 import json
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
+from types import ModuleType
 from typing import Any
 
 import pytest
 
 from evaluation import companies as cases
+from tender_agents import past
 from tender_agents.past import contracts_at, open_past
 from tests.ingest.conftest import MONTHS, arrival, load_pages
 
@@ -167,6 +169,40 @@ def test_the_file_of_the_companies_has_what_was_known_when_the_tender_was_publis
     cases.main(order)
     found = cases.read_cases(tmp_path / "cases.json")[factory].companies
     assert [[c["awarded"] for c in rows] for rows in found.values()] == [[date(2019, 4, 5)]] * 2
+
+
+# T4.34
+def test_the_file_says_what_each_lot_is_about(
+    tiny_months: None, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The lots of 18849016 came in its second announcement, four weeks later. The ones of 9297953
+    came with its award, when nobody could bid any more."""
+    load_pages(sorted((MONTHS / "past").glob("*/*.atom")), tmp_path / "state")
+    load_pages(PAGES, tmp_path / "regions")
+    (tmp_path / "practice.txt").write_text("18849016 9297953")
+    monkeypatch.setattr(cases, "PRACTICE", tmp_path / "practice.txt")
+    cases.main([str(tmp_path), str(tmp_path / "cases.json")])
+    found = {n: case.tender for n, case in cases.read_cases(tmp_path / "cases.json").items()}
+    assert found["18849016"].day == date(2026, 1, 19)
+    assert found["18849016"].lots == {"1": "Lote nº1", "2": "Lote nº2"}
+    assert found["9297953"].lots == {}
+
+
+# T4.34
+@pytest.mark.parametrize("program", [cases, past], ids=lambda program: program.__name__)
+def test_a_file_of_another_version_of_the_programs_is_refused(
+    program: ModuleType, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The practice was measured once with an old file, without the length of 1,506 contracts."""
+    file, copy = tmp_path / "cases.json", tmp_path / "changed.py"
+    file.write_text(json.dumps({"made by": cases.made_by(), "cases": []}))
+    assert cases.read_cases(file) == {}
+    copy.write_bytes(Path(str(program.__file__)).read_bytes() + b"# another line")
+    monkeypatch.setattr(program, "__file__", str(copy))
+    for old in (file.read_text(), "[]"):  # a list is what the first files were
+        file.write_text(old)
+        with pytest.raises(ValueError, match="make it again"):
+            cases.read_cases(file)
 
 
 # T4.34

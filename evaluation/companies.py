@@ -14,10 +14,12 @@ from collections.abc import Sequence
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass
 from datetime import date
+from hashlib import sha256
 from itertools import repeat
 from pathlib import Path
 from typing import Any
 
+from tender_agents import past
 from tender_agents.company import Contract, Tender
 from tender_agents.past import Database, contracts_at, open_past
 
@@ -58,6 +60,12 @@ class Excluded:
             raise ValueError(f"{self.tender}: {self.company} is not a company")
 
 
+def made_by() -> str:
+    """The fingerprint of the programs that take the contracts from the public record (E-058)."""
+    programs = (Path(__file__), Path(past.__file__))
+    return sha256(b"".join(one.read_bytes() for one in programs)).hexdigest()
+
+
 def read_excluded() -> list[Excluded]:
     cases = json.loads(EXCLUDED.read_text(encoding="utf-8"))
     return [Excluded(**one | {"warnings": tuple(one.get("warnings", ()))}) for one in cases]
@@ -90,6 +98,12 @@ def case_of(stores: Path, tender: str, companies: Sequence[str] = ()) -> dict[st
         if not about:
             raise ValueError(f"{tender} was never published")
         title, cpv, value, budget, moment, duration, unit = about
+        # The first announcement can come without its lots, and another one brings them days later.
+        [lots] = state.execute(
+            "SELECT lots FROM tenders WHERE tender = ? AND state = 'PUB' AND len(lots) > 0"
+            " ORDER BY known_from LIMIT 1",
+            [int(tender)],
+        ).fetchone() or [[]]
         days = {"ANN": 365.25, "MON": 30.4375, "DAY": 1}.get(unit, 0) * (duration or 0)
         return {
             "tender": tender,
@@ -99,6 +113,7 @@ def case_of(stores: Path, tender: str, companies: Sequence[str] = ()) -> dict[st
             "budget": budget,
             "day": moment.date(),
             "days": round(days) or None,
+            "lots": {one["lot"]: one["title"] for one in lots if one["title"]},
             "companies": {
                 nif: contracts_at(state, nif, moment) + contracts_at(regions, nif, moment)
                 for nif in companies or winners(state, int(tender))
@@ -107,10 +122,13 @@ def case_of(stores: Path, tender: str, companies: Sequence[str] = ()) -> dict[st
 
 
 def read_cases(path: Path) -> dict[str, Case]:
-    """The cases of the file. A tender that is not for practice is refused."""
+    """The cases of the file. A tender that is not for practice is refused, and an old file too."""
     known = {*practice(), *(one.tender for one in read_excluded())}
     cases = {}
-    for one in json.loads(path.read_text(encoding="utf-8")):
+    content = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(content, dict) or content["made by"] != made_by():
+        raise ValueError(f"{path} was made with another version of the program: make it again")
+    for one in content["cases"]:
         number, companies = str(one.pop("tender")), one.pop("companies")
         if number not in known:
             raise ValueError(f"{number} is not one of the practice tenders")
@@ -134,7 +152,9 @@ def main(arguments: list[str]) -> int:
             wanted.setdefault(one.tender, []).append(one.company)
     with ProcessPoolExecutor(4) as pool:
         cases = list(pool.map(case_of, repeat(options.stores), wanted, wanted.values()))
-    text = json.dumps(cases, ensure_ascii=False, indent=1, default=str)
+    text = json.dumps(
+        {"made by": made_by(), "cases": cases}, ensure_ascii=False, indent=1, default=str
+    )
     options.output.write_text(text + "\n", encoding="utf-8")
     without = [case["tender"] for case in cases if not case["companies"]]
     print(f"{len(cases)} tenders, without a company: {without}")

@@ -15,7 +15,7 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import run, score
-from evaluation.companies import practice, read_cases, read_excluded
+from evaluation.companies import made_by, practice, read_cases, read_excluded
 from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
 from tender_agents.company import BID, NOT_ENOUGH, PLAN, PURPOSE
 from tender_agents.pdf import read_pages
@@ -830,7 +830,7 @@ def cases(desk: Path) -> Callable[..., str]:
         # Each company has one contract less than the one before, so the questions are different.
         won = {nif: CASE["contracts"][: -n or None] for n, nif in enumerate(companies)}
         content = [about | {"tender": tender, "companies": won} for tender in tenders]
-        (desk / "cases.json").write_text(json.dumps(content))
+        (desk / "cases.json").write_text(json.dumps({"made by": made_by(), "cases": content}))
         return str(desk / "cases.json")
 
     return write

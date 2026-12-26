@@ -94,6 +94,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-084](#d-084-the-companies-that-did-not-meet-a-requirement-are-the-ones-that-were-really-excluded) | 2026-12-25 | 4.3 | The companies that did not meet a requirement are the ones that were really excluded | Active |
 | [D-085](#d-085-every-company-is-told-to-check-its-corporate-purpose) | 2026-12-25 | 4.3 | Every company is told to check its corporate purpose | Active |
 | [D-086](#d-086-every-company-is-told-to-check-its-equality-plan) | 2026-12-26 | 4.3 | Every company is told to check its equality plan | Active |
+| [D-087](#d-087-the-similar-contracts-of-each-requirement-and-of-each-lot) | 2026-12-26 | 4.3 | The similar contracts of each requirement and of each lot | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1349,3 +1350,13 @@ What came out, after checking every doubt in the documents:
 - **What is lost.** The line is also given to small companies that do not need a plan. The line says the 50 workers, so they can see that it is not for them. How many workers a company has is not in the public contracts.
 - **What was measured.** In 23 of the 40 practice tenders the program finds the page, and the 23 sentences were read one by one: all of them speak of this duty. In 2 others the plan only breaks a tie or gives points, and no page is given. It costs nothing.
 - **It is not a merit of the agent.** With the 17 companies that lacked something not public, it helped 15 without the fixed lines and 17 with them. The first figure is the one that says how good the agent is. The line was added after seeing these two cases, so the 17 does not prove anything.
+
+## D-087. The similar contracts of each requirement and of each lot
+
+2026-12-26 · Step 4.3 · Active
+
+- **Why it came up.** The agent said "bid" to 3 of the 7 practice companies that were left out for lack of experience (D-084). In two of them the model had marked contracts that are like the tender, and not like what the requirement asks for. In 19357524 one lot is to watch over the security of a network, and the other one is technical assistance. The company had only done the first kind of work, and it was told to bid for both. In 17402789 the websites about employment counted for a requirement of writing reports about employment.
+- **Decision.** Juan chose to ask the model for one list of similar contracts for each requirement, and another one for each lot. The question says what each lot is about, as the public record has it.
+- **Alternatives.** Only the lists of the lots, which does not help in 17402789. Leaving it as it was.
+- **How it works.** A requirement of a lot is compared with the work of that lot, if the model gives no list for the requirement itself. A lot gets "bid" only with work like that lot: a requirement of all the lots can be shown with the work of another one. If the answer leaves a lot out, it is asked once more, and if it still does, nothing is shown.
+- **What each lot is about** is taken from the first announcement that says it. The first one of 19357524 came without its lots, and another one brought them three days later, long before the offers were due.

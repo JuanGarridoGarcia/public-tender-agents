@@ -7,8 +7,8 @@ is not enough public information to decide (D-079, D-083).
 
 import math
 import re
-from collections.abc import Sequence
-from dataclasses import dataclass
+from collections.abc import Collection, Sequence
+from dataclasses import dataclass, field
 from datetime import date, timedelta
 from typing import Any
 
@@ -71,6 +71,7 @@ class Tender:
     value: float | None = None
     budget: float | None = None
     days: int | None = None
+    lots: dict[str, str] = field(default_factory=dict)  # what each one is about
 
     def amount(self, name: str) -> float | None:
         if name == "yearly value" and self.value:
@@ -245,11 +246,19 @@ def _asked(said: dict[str, Any], line: dict[str, Any], tender: Tender) -> dict[s
     }
 
 
+def lot_number(name: str) -> str:
+    """'Lote 2', 'lot 02' and '2' are the same lot."""
+    found = re.search(r"\d+", name)
+    return str(int(found[0])) if found else name
+
+
 def _question(
     tender: Tender, lines: Sequence[dict[str, Any]], contracts: Sequence[Contract]
 ) -> str:
     asked = [  # if it asks for nothing, the similar contracts are still needed (D-083)
-        f"{n}. {line['what']}. {_written(line)}"
+        f"{n}. "
+        + (f"(lot {line['lot']}) " if "lot" in line else "")
+        + f"{line['what']}. {_written(line)}"
         + (f" Condition: {line['condition']}." if "condition" in line else "")
         for n, line in enumerate(lines, 1)
     ]
@@ -262,6 +271,7 @@ def _question(
         [
             f"The tender: {tender.title}",
             f"Its codes: {', '.join(tender.cpv)}",
+            *(f"Its lot {number}: {title}" for number, title in tender.lots.items()),
             "\nWhat it asks for:",
             *(asked or ["Nothing about earlier work or turnover."]),
             "\nThe public contracts of the company:",
@@ -270,13 +280,23 @@ def _question(
     )
 
 
-def _read(text: str) -> dict[str, Any]:
-    return read_object(text, ["requirements", "similar"])
+def _read(text: str, known: Collection[str]) -> dict[str, Any]:
+    """The answer, with a list of contracts for each known lot. Without one, it is asked again."""
+    said = read_object(text, ["requirements", "similar"])
+    lots = said.get("lots")
+    lots = lots if isinstance(lots, dict) else {}
+    said["lots"] = {lot_number(name): some for name, some in lots.items()}
+    if lost := [lot for lot in known if not isinstance(said["lots"].get(lot), list)]:
+        raise ReportError(f"the answer does not have the contracts of the lots {sorted(lost)}")
+    return said
 
 
-def _chosen(said: dict[str, Any], order: int) -> set[int]:
-    """The contracts that are similar for a requirement: its own list, or the one of all."""
-    similar = said["similar"]
+def _chosen(said: dict[str, Any], order: int, lot: str | None) -> set[int]:
+    """The contracts that are similar for a requirement: its own list, or the one of its lot.
+
+    `lot` is None if the tender has no lots, or if the requirement is of all of them.
+    """
+    similar = said["similar"] if lot is None else said["lots"][lot]
     for one in said["requirements"]:
         if isinstance(one, dict) and one.get("requirement") == order:
             similar = similar if one.get("similar") is None else one["similar"]
@@ -285,10 +305,11 @@ def _chosen(said: dict[str, Any], order: int) -> set[int]:
 
 def compare(
     trace: Trace, report: Report, tender: Tender, contracts: Sequence[Contract]
-) -> tuple[list[dict[str, Any]], list[int]]:
+) -> tuple[list[dict[str, Any]], dict[str, list[int]]]:
     """Each requirement, with what the public contracts of the company show of it.
 
-    And its recent contracts that are similar work, even if the tender does not ask for any (D-083).
+    And its recent contracts that are similar work, even if the tender does not ask for any
+    (D-083): the ones of the whole tender in "", and the ones of each lot (D-087).
     """
     lines = report.lists["requirements"]
     checks = [{"requirement": n, "state": "confirm"} for n in range(len(lines))]
@@ -296,11 +317,15 @@ def compare(
     given = sorted(usable(contracts, tender, MOST_YEARS), key=lambda one: -one["price"])
     given = given[:MOST_CONTRACTS]
     if not places and not given:
-        return checks, []
+        return checks, {"": []}
+
+    known = {lot_number(name) for name in tender.lots}
 
     def look(name: str, won: Sequence[Contract]) -> dict[str, Any]:
         question = _question(tender, [lines[n] for n in places], won)
-        return asked_twice(trace, name, prompt("company"), question, _read)
+        return asked_twice(
+            trace, name, prompt("company"), question, lambda text: _read(text, known)
+        )
 
     try:
         said = look("company", given)
@@ -308,11 +333,14 @@ def compare(
         other = look("company, again", given[::-1]) if len(given) > 1 else None
     except ReportError as error:  # the report is still good
         trace.note("lost look", lost="company", why=str(error))
-        said, other = {"requirements": [], "similar": []}, None
+        said = {"requirements": [], "similar": [], "lots": {lot: [] for lot in known}}
+        other = None
 
-    def chosen(order: int = 0) -> set[int]:
-        similar = _chosen(said, order)
-        return similar & {len(given) + 1 - n for n in _chosen(other, order)} if other else similar
+    def chosen(order: int = 0, lot: str | None = None) -> set[int]:
+        similar = _chosen(said, order, lot)
+        if not other:
+            return similar
+        return similar & {len(given) + 1 - n for n in _chosen(other, order, lot)}
 
     for order, place in enumerate(places, 1):
         applies = None
@@ -320,7 +348,8 @@ def compare(
             [answer] = [one for one in said["requirements"] if one["requirement"] == order]
             applies = answer.get("applies")
             asked = _asked(answer, lines[place], tender)
-            similar = chosen(order)
+            lot = lot_number(lines[place].get("lot", ""))
+            similar = chosen(order, lot if lot in known else None)
         except (AttributeError, KeyError, TypeError, ValueError) as error:
             checks[place] = {"requirement": place, "state": "unclear", "why": repr(error)}
         else:
@@ -329,8 +358,12 @@ def compare(
         if "condition" in lines[place] and type(applies) is bool:
             checks[place]["applies"] = applies
     trace.note("compare", given=len(given), left_out=len(contracts) - len(given))
-    done = [one for n, one in enumerate(given, 1) if n in chosen()]
-    return checks, [one["tender"] for one in usable(done, tender, RECENT)]
+
+    def recent(lot: str | None = None) -> list[int]:
+        done = [one for n, one in enumerate(given, 1) if n in chosen(lot=lot)]
+        return [one["tender"] for one in usable(done, tender, RECENT)]
+
+    return checks, {"": recent(), **{lot: recent(lot) for lot in sorted(known)}}
 
 
 def _check(
@@ -361,23 +394,29 @@ def _check(
 
 
 def advice(
-    report: Report, checks: Sequence[dict[str, Any]], similar: Sequence[int]
+    report: Report, checks: Sequence[dict[str, Any]], similar: dict[str, list[int]]
 ) -> dict[str, str]:
     """The advice for each lot, or for the whole tender if no requirement is of one lot.
 
     It is never "do not bid": public contracts cannot show that a company fails (D-079). And it is
-    "bid" only if some similar work can be seen, so nobody gets it for free (D-083).
+    "bid" only if some similar work can be seen, so nobody gets it for free (D-083). If it is known
+    what a lot is about, the work has to be like that lot: what is asked for all of them can be
+    shown with the work of another one (D-087).
     """
     lines = report.lists["requirements"]
     lots = sorted({line["lot"] for line in lines if "lot" in line}) or [""]
     found = {}
     for lot in lots:
         own = [
-            check
+            (check, line)
             for check, line in zip(checks, lines, strict=True)
             if line.get("lot", lot) == lot and check.get("applies", "condition" not in line)
         ]
-        lost = {check["state"] for check in own} & {"not shown", "unclear"}
-        seen = similar or any(c["state"] == "shown" and c["asks"] in WORK for c in own)
+        lost = {check["state"] for check, _ in own} & {"not shown", "unclear"}
+        known = lot != "" and lot_number(lot) in similar
+        seen = similar[lot_number(lot) if known else ""] or any(
+            check["state"] == "shown" and check["asks"] in WORK and ("lot" in line or not known)
+            for check, line in own
+        )
         found[lot] = BID if seen and not lost else NOT_ENOUGH
     return found
