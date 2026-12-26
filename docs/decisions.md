@@ -408,6 +408,8 @@ Conditions:
 - The bucket is private. Uploads that were cut are deleted after 7 days, an original is never written over, and a budget of 1 $ a month sends a warning.
 - The copy was made on 22 December 2026: 291 files, 11.54 GB. Names and sizes are the same as ours, and S3 checked the SHA-256 of each file when it arrived. Bringing a file back has not been tried, because the key cannot read.
 - The key that uploads can only do that. It was the one of E-014, kept on purpose for this copy, and Juan deleted it afterwards. New documents will need another one.
+- The second copy was made on 27 December 2026, with a new key of the same kind: 551 files more, 0.87 GB. They are 501 files of the documents of the tenders, 44 of the documents of the test, in a folder apart and without opening them, and the 6 files of the price model (D-044). Names and sizes are again the same as ours, S3 checked the SHA-256 of each file when it arrived, and the 291 files of the first copy did not change. In total there are 842 files and 12.41 GB, which cost about 0.28 $ a month. Bringing a file back is still not tried. Juan deleted the key the same day, and it was checked that Amazon no longer accepts it.
+- `register.csv` has a line for each request ever made, so it also names 60 documents, of 30 tenders, that are neither in our folder nor in the bucket. They were downloaded on 25 December, before the tenders of other sectors were taken out (E-053).
 
 ## D-024. A broken file does not enter, and a strange value enters with a mark
 
@@ -775,7 +777,7 @@ These rules were written before opening it:
 - **Why not in the image.** After learning until June 2025 the model takes 184 MB, and the image would go over its limit of 400 MB. The image is built from the repository, where a file of more than 100 MB does not fit, so the model would have to come from the bucket anyway.
 - **Why not MLflow.** It is useful when many models are changed by many people. Here there will be two or three in the whole project, and each change goes through a pull request. It would also need a place for the files. Whether it is used for the agents is decided in step 4.2.
 - **What it costs.** Less than one cent a month. Checking the fingerprints takes 0.3 seconds each time the system starts, and downloading the files some more, which is measured in phase F6.
-- **What is left for phase F6.** The download from the bucket. Until then the files are copied by hand to the bucket, and training again with the same data gives the same files, byte by byte.
+- **What is left for phase F6.** The download from the bucket. Until then the files are copied by hand to the bucket, and training again with the same data gives the same files, byte by byte. Versions 2 and 3 were copied on 27 December 2026, after checking that their fingerprints are the ones of `price_model.json` and `price_model_latest.json`.
 - **A new version** is a new record, written by `python -m training.release`. The old ones stay in the history of the repository.
 
 ## D-045. The settings are searched again with the title, and the exam is repeated
