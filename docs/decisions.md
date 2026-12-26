@@ -93,6 +93,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-083](#d-083-bid-only-if-some-similar-work-can-be-seen) | 2026-12-25 | 4.3 | "Bid" only if some similar work can be seen | Active |
 | [D-084](#d-084-the-companies-that-did-not-meet-a-requirement-are-the-ones-that-were-really-excluded) | 2026-12-25 | 4.3 | The companies that did not meet a requirement are the ones that were really excluded | Active |
 | [D-085](#d-085-every-company-is-told-to-check-its-corporate-purpose) | 2026-12-25 | 4.3 | Every company is told to check its corporate purpose | Active |
+| [D-086](#d-086-every-company-is-told-to-check-its-equality-plan) | 2026-12-26 | 4.3 | Every company is told to check its equality plan | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1336,3 +1337,15 @@ What came out, after checking every doubt in the documents:
 - **It is not a merit of the agent.** The line is always there, so it is always right. The figure of D-084 is given with it and without it. It is not in the lists of the report either, so the marks do not change.
 - **What was measured.** In 35 of the 40 practice tenders the program finds the page, and the 35 sentences were read one by one: all of them speak of this. In the other five only the law is cited. It costs nothing.
 - **Made clearer** (2026-12-25). The 7 companies that were excluded for this were of other sectors, and they are not in the practice any more (D-084). The line stays: the law asks the same of every company, and 34 of the 40 practice tenders of D-078, which are all of information technology, say it.
+
+## D-086. Every company is told to check its equality plan
+
+2026-12-26 · Step 4.3 · Active
+
+- **What it is.** An equality plan says what a company does so that men and women have the same conditions at work. A company with 50 workers or more that has none in the official register cannot win a public contract ([Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902), article 71.1.d).
+- **Why it came up.** 2 of the 24 practice companies that were excluded (D-084) were left out for this, and the agent did not warn them. They are the only two of the 17 that lacked something not public that were not warned. 25 of the 40 practice tenders name the plan, and the agent has it in its lists in 3. In one of the two excluded cases, 19273302, the tender does not name it at all: only the law asks for it.
+- **Decision.** Juan chose a second fixed line of the program, as the one of the corporate purpose (D-085). It gives the page and the sentence if the tender has them, and the law always.
+- **Alternatives.** Asking the model to look for it when the tender says it: all the readings would have to be paid again, and it does not help when only the law asks for it. Leaving it out.
+- **What is lost.** The line is also given to small companies that do not need a plan. The line says the 50 workers, so they can see that it is not for them. How many workers a company has is not in the public contracts.
+- **What was measured.** In 23 of the 40 practice tenders the program finds the page, and the 23 sentences were read one by one: all of them speak of this duty. In 2 others the plan only breaks a tie or gives points, and no page is given. It costs nothing.
+- **It is not a merit of the agent.** With the 17 companies that lacked something not public, it helped 15 without the fixed lines and 17 with them. The first figure is the one that says how good the agent is. The line was added after seeing these two cases, so the 17 does not prove anything.

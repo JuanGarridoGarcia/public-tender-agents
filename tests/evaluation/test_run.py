@@ -17,7 +17,7 @@ import pytest
 from evaluation import run, score
 from evaluation.companies import practice, read_cases, read_excluded
 from evaluation.keys import KEYS, KINDS, line_problems, pages_of, read_key
-from tender_agents.company import BID, NOT_ENOUGH, PURPOSE
+from tender_agents.company import BID, NOT_ENOUGH, PLAN, PURPOSE
 from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
@@ -851,7 +851,7 @@ def test_a_practice_tender_is_read_and_its_company_gets_an_advice(
         assert one["similar"]
         assert [check["requirement"] for check in one["checks"]] == [0, 1]
     assert (done["problem"], done["cost"]) == ("", pytest.approx(openrouter.bill))
-    assert [line["what"] for line in done["always"]] == [PURPOSE]  # D-085
+    assert [line["what"] for line in done["always"]] == [PURPOSE, PLAN]  # D-085, D-086
     # The model cannot know which company it is, nor which buyers paid it.
     asked = [json.dumps(q, ensure_ascii=False) for q in openrouter.questions]
     buyers = {contract["buyer_name"] for contract in CASE["contracts"]}

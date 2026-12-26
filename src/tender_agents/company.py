@@ -27,12 +27,33 @@ PURPOSE = (
     "The work has to be within the corporate purpose (objeto social) of the company, as its"
     " articles of association say"
 )
-PURPOSE_LAW = "Ley 9/2017, article 66.1"
-# "…dentro de los fines, objeto o ámbito de actividad que, a tenor de sus estatutos…", as the law
-# says it, or with the words that a buyer uses. The first one is looked for in every page before.
-_PURPOSE = (
-    r"fines\W+objeto\W+\w\W+[aá]mbito",
-    r"objeto\s+social|(?:estatutos|escritura)\s+[oóyu]\s+(?:en\s+las\s+)?reglas\s+fundacionales",
+PLAN = (
+    "A company with 50 workers or more has to have an equality plan (plan de igualdad), in the"
+    " official register"
+)
+# What the law asks of every company, and the words of the tenders that say it. The first words of
+# each one are looked for in every page before the next ones.
+_BY_LAW = (
+    (
+        PURPOSE,
+        "Ley 9/2017, article 66.1",
+        (
+            # "…dentro de los fines, objeto o ámbito de actividad que, a tenor de sus estatutos…"
+            r"fines\W+objeto\W+\w\W+[aá]mbito",
+            r"objeto\s+social|(?:estatutos|escritura)\s+[oóyu]\s+(?:en\s+las\s+)?reglas\s+fundacionales",
+        ),
+    ),
+    (
+        PLAN,
+        "Ley 9/2017, article 71.1.d",
+        (
+            # Not the plan that only gives points or breaks a tie, which no company has to have.
+            r"(?:deber[aá]|elabora|contar|disponer)[^.]{0,90}"
+            r"\bplan(?:es)?\s+de\s+igualdade?\b",
+            r"\b(?:cuenta\s+con|existencia\s+de)\s+un\s+plan\s+de\s+igualdad\b(?!\s+previamente)"
+            r"|\bplan\s+de\s+igualdad\s+conforme\b",
+        ),
+    ),
 )
 _AROUND = 12  # words, before and after
 SEEN_BY_CONTRACTS = {"economic solvency", "technical solvency"}
@@ -57,23 +78,29 @@ class Tender:
         return {"value": self.value, "budget": self.budget}.get(name)
 
 
-def always(documents: Documents) -> list[dict[str, Any]]:
-    """What every tender asks for and can leave a company out (D-085). It does not need a model.
-
-    The agent leaves it out of its lists, because finding it does not show that it has read well.
-    The page is given if the tender says it. If not, the law asks for it all the same.
-    """
-    line = {"what": PURPOSE, "law": PURPOSE_LAW, "where": []}
-    for words in _PURPOSE:
+def _said(documents: Documents, patterns: Sequence[str]) -> list[dict[str, Any]]:
+    """The first place of the tender that says it, if there is one."""
+    for words in patterns:
         for document, pages in documents.items():
             for number, page in enumerate(pages, 1):
                 text = " ".join(page.split())
                 if found := re.search(rf"\S*(?:{words})\S*", text, re.IGNORECASE):
                     before, after = text[: found.start()].split(), text[found.end() :].split()
                     quote = " ".join([*before[-_AROUND:], found[0], *after[:_AROUND]])
-                    place = {"document": document, "page": number, "quote": quote}
-                    return [line | {"where": [place]}]
-    return [line]
+                    return [{"document": document, "page": number, "quote": quote}]
+    return []
+
+
+def always(documents: Documents) -> list[dict[str, Any]]:
+    """What the law asks of every company and can leave it out (D-085, D-086). No model is needed.
+
+    The agent leaves it out of its lists, because finding it does not show that it has read well.
+    The page is given if the tender says it. If not, the law asks for it all the same.
+    """
+    return [
+        {"what": what, "law": law, "where": _said(documents, patterns)}
+        for what, law, patterns in _BY_LAW
+    ]
 
 
 def usable(contracts: Sequence[Contract], tender: Tender, years: int) -> list[Contract]:
