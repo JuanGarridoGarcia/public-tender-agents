@@ -54,6 +54,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 | [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
+| [E-053](#e-053-the-excluded-companies-were-looked-for-in-every-sector) | 2026-12-25 | The excluded companies were looked for in every sector | Solved |
 | [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
 
 ## E-001. Old document links are refused
@@ -464,6 +465,14 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was wrong in the plan.** Juan was offered this way after counting the links, without trying a single one. One request would have been enough to know it.
 - **What was done.** Nothing to get around the refusal: the program does not pretend to be a person (D-008). The other way to find those companies is a decision of Juan.
 - **Result** (2026-12-25). Juan downloaded the minutes by hand, more than 50 files. The rulings of the court were also downloaded by hand, because its search page asks to prove that one is a person. To find one of them, the number of the ruling is not enough: the number of the appeal is needed too. Some reasons did not need any file, because the buyer writes them in the result of the official register, which is open data (D-084).
+
+## E-053. The excluded companies were looked for in every sector
+
+- **What happened.** The agents only read tenders of information technology (D-006), but the companies of D-084 that did not meet a requirement were looked for in tenders of every sector. It was so in the practice and in the test. Juan saw it, in a list of files that he was downloading by hand.
+- **Why.** D-084 said which reasons count and where they come from, and it did not say the sector. Whoever wrote the programs that made the lists did not go back to D-006.
+- **What it cost.** 33 of the 40 practice companies could not be used, and neither could 8 of the first 12 of the test. Juan had downloaded those files for nothing. About 0.12 $ of readings, inside the 0.15 $ that he had approved.
+- **What was done.** Both lists were made again from the start, and the programs refuse a tender whose first code is not 72 or 48. The files, cases and readings of other sectors that were for practice are deleted, because Juan asked for it.
+- **The code is not enough.** Some tenders have a code of information technology and are about something else. One of them was counted among the companies of the test until the title was read. Now the title of every tender is read before its company counts.
 
 ## E-056. Two excluded companies counted before looking at their tenders
 
