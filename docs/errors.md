@@ -57,6 +57,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
 | [E-057](#e-057-a-requirement-said-to-be-checked-and-a-warning-that-the-program-did-not-see) | 2026-12-26 | A requirement said to be checked, and a warning that the program did not see | Solved |
 | [E-058](#e-058-the-practice-was-measured-with-an-old-list-of-contracts) | 2026-12-26 | The practice was measured with an old list of contracts | Solved |
+| [E-059](#e-059-a-forgotten-amount-made-a-requirement-easier) | 2026-12-26 | A forgotten amount made a requirement easier | Solved |
 
 ## E-001. Old document links are refused
 
@@ -489,3 +490,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was seen.** The file was made again to add the lots (D-087), and it was compared with the old one.
 - **What it cost.** No money: the answers that were paid were used again, because the model never sees the length. One advice of 42 changes. In 17788179 the two similar contracts are from 2022 and lasted 77 and 35 days, so almost all of their work is out of the three years. The practice figures are now 27 of 42, 26 of 27 and 14 of 15, instead of 28 of 42, 27 of 28 and 13 of 14. The ones of the excluded companies do not change, because their file was made later.
 - **What was done.** The file says which version of the programs made it, and a measurement refuses it if they have changed.
+
+## E-059. A forgotten amount made a requirement easier
+
+- **What happened.** 16701761 asks for five similar contracts, each one larger than its value of 18,449.44 €. The model said "five contracts" and forgot the amount. The program counted 56 contracts, most of them of a few thousand euros, and the company was told to bid.
+- **Why.** An amount that the model leaves out was an error in the requirements that add up money, but not in the ones that count contracts. There, no amount meant that any contract would do.
+- **How it was seen.** Every advice that changed with D-087 was read by hand. In the earlier reading the model had said the amount in the first look, so it was luck.
+- **What it cost.** No money: the paid answers were used again. It is the only case in the 58 tenders.
+- **What was done.** If the report has an amount for the requirement and the model does not say it, the requirement is "unclear" and nobody is told to bid. Two tests look at it. One of them took for good that a requirement was met without its amount, and it has been corrected.

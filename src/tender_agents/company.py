@@ -231,7 +231,9 @@ def _asked(said: dict[str, Any], line: dict[str, Any], tender: Tender) -> dict[s
         else:
             raise ValueError(f"the record does not say the {said['of']}")
     number = _number(said["number"], 100) if said.get("number") is not None else None
-    if asks in ("best year", "total", "turnover") and amount is None:
+    # "Five contracts, each one larger than the value": without the amount, any five would do
+    least = asks == "contracts" and "amount" in line["data"]
+    if (asks in ("best year", "total", "turnover") or least) and amount is None:
         raise ValueError("it does not say how much")
     if asks == "time" and number is None:
         raise ValueError("it does not say how many years")

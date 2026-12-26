@@ -410,6 +410,31 @@ def test_a_requirement_that_is_forgotten_or_answered_twice_is_told(
 
 
 # T4.32
+def test_a_forgotten_amount_does_not_make_it_easier(ask: Ask) -> None:
+    """16701761 asks for five contracts, each one larger than its value. The model forgot the
+    amount, and 56 small contracts were enough (E-059)."""
+    data = {"number": "al menos dos servicios", "amount": "superior al valor estimado del contrato"}
+    line = _line("technical solvency", "un importe superior al valor estimado", data=data)
+    two = {"requirement": 1, "asks": "contracts", "number": 2, "years": 3}
+    small = [c | {"price": 100.0} for c in TICKETS]
+
+    def state(contracts: list[dict[str, Any]], **more: Any) -> tuple[str, dict[str, str]]:
+        said = {"requirements": [two | more], "similar": [*range(1, len(contracts) + 1)]}
+        checks, advised, _ = ask([line], said, contracts=contracts)
+        return checks[0]["state"], advised
+
+    large = [c | {"price": 1e6} for c in TICKETS]
+    for contracts in (small, large):
+        assert state(contracts) == ("unclear", {"": NOT_ENOUGH})
+        assert state(contracts, amount=None) == ("unclear", {"": NOT_ENOUGH})
+    assert state(small, times=1, of="value") == ("not shown", {"": NOT_ENOUGH})
+    assert state(large, times=1, of="value") == ("shown", {"": BID})
+    # If the tender only asks for a number of contracts, there is nothing to forget.
+    del data["amount"]
+    assert state(small) == ("shown", {"": BID})
+
+
+# T4.32
 def test_a_record_with_a_budget_of_zero_does_not_make_it_easy(ask: Ask) -> None:
     """Some real records say zero, and anybody would reach a part of it."""
     said = ANSWER | {"amount": None, "times": 1, "of": "budget"}
@@ -534,13 +559,19 @@ def test_with_real_tenders_nothing_that_is_not_public_is_taken_for_granted(
     checks, advised, questions = ask(lines, {"requirements": said, "similar": [1, 2, 3, 4]})
     assert [check["requirement"] for check in checks] == list(range(len(lines)))
     states = {n: check["state"] for n, check in enumerate(checks)}
+    # The model never says the amount: if the tender asks for one, it is not known if it is met.
+    forgotten = {n for n in seen if asks == "contracts" and "amount" in lines[n]["data"]}
     expected = "shown" if asks == "contracts" else "confirm"
-    assert states == {n: expected if n in seen else "confirm" for n in range(len(lines))}
-    assert set(advised.values()) == {BID}
-    assert set(advised) == ({line["lot"] for line in lines if "lot" in line} or {""})
+    assert states == {
+        n: "unclear" if n in forgotten else expected if n in seen else "confirm"
+        for n in range(len(lines))
+    }
+    lots = {line["lot"] for line in lines if "lot" in line} or {""}
+    lost = {lot for n in forgotten for lot in ({lines[n]["lot"]} if "lot" in lines[n] else lots)}
+    assert advised == {lot: NOT_ENOUGH if lot in lost else BID for lot in lots}
     assert len(questions) == 2  # also if it does not ask for earlier work (D-083)
     nobody, advised, _ = ask(lines, {"requirements": said, "similar": []}, contracts=[])
-    assert {check["state"] for check in nobody} <= {"confirm", "not shown"}
+    assert {check["state"] for check in nobody} <= {"confirm", "not shown", "unclear"}
     assert set(advised.values()) == {NOT_ENOUGH}
 
 
