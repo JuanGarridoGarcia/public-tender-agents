@@ -179,6 +179,7 @@ Conditions:
 - The PDF files are not published in this repository, only their link and fingerprint.
 - Going over 300 needs a new decision. If the Ministry says no, the downloads stop.
 - **Changed** (2026-12-25, Juan, D-084). The limit is now 340 tenders. The 50 excluded companies of the test need their documents, and only 13 more tenders fitted. The other conditions stay.
+- **200 a day for a few days** (2026-12-25, Juan). From that day, and only until the lists that exist are finished, at most 200 requests in 24 hours, counting the ones of all the programs. Then it goes back to 100, which is what the program has. The other conditions stay. Waiting one more day stopped the practice with the companies that were excluded. The lists were finished on 26 December, and the limit is 100 again.
 
 ## D-009. The regional dataset is used only for history
 
@@ -481,6 +482,8 @@ What it costs:
 - **Alternatives.** A program that rebuilds the tables. The same reader, with Qwen looking at a picture of the pages without text.
 - **Why.** Measured on the 43 documents saved until then, 1,743 pages. It gives the same words as `pdftotext` in 99.9 % of the cases, and 95 % of the table rows with figures come out whole and in order. It is free, it was already in the image, and all the pages take seconds. The program for tables was about 25 times slower, and in two documents it returned codes without any warning. Qwen would cost about 0.03 $ for each tender without text, which is the whole average of D-020, and it can invent a figure while it copies.
 - **When to look again.** When all the documents of D-028 are downloaded. In the first 51 tenders, 5 have at least one document that cannot be read, 10 %, with four different causes. It was 1 of 21 when this was decided.
+- **Looked at again** (2026-12-26, with 456 of the 460 documents; the platform answers with error 500 for the other four). It stays. In the 208 tenders outside the exam there are 17,602 pages: 62 are `unread`, 0.35 %, and 685 are read from their picture (D-052). No document is `unread` for the most part. Of the pages looked at, the ones that stay `unread` are covers, drawings and forms pasted as small pictures.
+- **A known limit.** In 31 of 497 documents some headings come with their letters apart, "C o n tr a to". It is seen in headings, almost never in a paragraph.
 
 The marks:
 
@@ -502,6 +505,7 @@ Conditions:
 - The kinds of buyer are town and provincial councils, state bodies, the state, the regions, other public bodies, and the rest. Of 2,000 draws, the one closest to the real shares of procedure and size is kept.
 - With 20 tenders nothing can be said about each kind of buyer.
 - **Ten framework agreements, added the same day.** They are two groups of their own: the 2 that can be in the exam, and 8 for the automatic checks. In an agreement the budget is a maximum, and winning only gives the right to later orders. The report has to say so. Their marks are given apart, and ten are too few for a reliable percentage: they are there to find clear mistakes. The alternatives were only the 2 of the exam, or to decide it in phase F4. They follow the same conditions as the others, and 35 meet them. No buyer has two agreements, but one can also have a normal contract in the automatic group. They are drawn by [`evaluation/frameworks.py`](../evaluation/frameworks.py). With them, 250 of the 300 tenders of D-008 are used.
+- **How long they are** (2026-12-26, without the exam). The two documents of a tender have 75 pages and 29,600 words in the middle case. Half of the tenders have between 52 and 104 pages, the shortest 19 and the longest 373, with 165,000 words. In 71 of the 208 some page has a picture of its own, which can be a table.
 - The draw is in [`evaluation/choose.py`](../evaluation/choose.py), with a fixed seed, and its result, with the link and the fingerprint of each document, in [`evaluation/tenders.csv`](../evaluation/tenders.csv).
 
 ## D-029. The company is the real one that won, with what it had won before
@@ -893,6 +897,7 @@ How it works:
 
 - `tesserocr` brings the program inside a Python package, fixed in `uv.lock` like the others. What it knows of Spanish is a file of 2.3 MB of the Tesseract project (Apache 2.0 license), kept in the repository, so the image needs no other download.
 - The pages are drawn at 300 dots per inch. The limit to trust a page, 85 of 100, comes from real pages: those that a person reads well get 86 or more, and a blurred cover and a drawing get 72 and 77.
+- Only the words between the side margins count for that limit, and for the next one. Many offices print the signature there from bottom to top, and it is read badly although the page is clear (E-054). The margin is a tenth of the width at each side. What is printed in it stays in the text.
 - Being sure is not enough, because the program can be sure of three words and miss the rest (E-030). What it reads has to explain the ink of the page: at least one word for each 250 changes between paper and ink. A normal page has one for each 85, and the emptiest of 514 pages with text, a cover, one for each 197. So a page that loses some two thirds of its words stays `unread`. A smaller loss is not seen.
 - If the page also has text of its own that is not garbled, such as a stamp, it goes first.
 - A document of 99 pages takes 33 seconds with four processors and 343 MB of memory.
@@ -1320,6 +1325,11 @@ What came out, after checking every doubt in the documents:
 - **Why the second one is different.** The system cannot know that a certificate is missing if nobody publishes it. What it can do is to name it, so that the company sees it in time. A general warning is not enough.
 - **Which companies.** 40 for practice, in 37 tenders: 15 lacked experience and 25 something that is not public. They are in `evaluation/excluded.json`, each with its source. None of them is a person who works alone, and none is from a tender of the test or from the closed ones. Juan downloaded the minutes by hand, because the platform refuses them to programs (E-051).
 - **50 more for the test.** Juan decided that the 40 are all for practice, and that 50 others are found for the test, because the figures that are shown come from there (D-078). They are found and read in another place by whoever keeps the answers of the test, and not by whoever builds the agents. When it was decided, 2,904 more tenders had a document that seems to decide an exclusion.
+  - **Changed** (2026-12-25, Juan). The test does not get to 50. In information technology only (E-053), Juan downloaded 162 files, and most exclusions in them are for the price, the product, the minimum score or papers. The last 57 files gave a single company, which did not pass the check below. Juan preferred to stop there, with 29.
+  - **Checked** (2026-12-26). The test has 25 companies in 19 tenders: 9 without experience and 16 without something not public. The other four were left out one by one: one is also in the practice, one tender is not really about information technology, and in two the requirement is not in the two documents that the agent reads. The page of every other requirement is written down. This was done before the agent read any of these tenders, and so were the words that count as a warning (E-057).
+  - The list is kept out of the repository until the exam, like the keys (D-054). Its fingerprint is in `evaluation/exam_excluded.txt`.
+  - With 9 companies, the figure about experience is only a hint. If the system were right with 8 of them, its real rate could be anywhere from 56 % to 98 %. That interval is always shown next to it. One of the 9 has no public contracts, so with it the system is right without any merit.
+  - Three companies appear twice, in different tenders. In one tender the documents of the buyer only have the technical report, and not the final agreement to exclude the company.
 - **Limits.**
   - In 13 of the 40 only the sentence of the official register was read, not the minutes.
   - A company without public contracts never gets "bid" (D-083), so with it the first figure is right without any merit. In the practice there is one, in 16459313.

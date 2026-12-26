@@ -37,6 +37,10 @@ POINTS_PER_INCH = 72
 
 _BINARY = bytes(1 if value < DARK else 0 for value in range(256))
 _WORD = re.compile(r"\w+")
+# Word can print two letters as a single drawing, which the file says is a letter that Spanish does
+# not have, or a code that is not a letter.
+_JOINED = {"Ɵ": "ti", "\x1c": "ti", "ơ": "tí", "Ō": "ft", "İ": "fí"}
+_DRAWN_AS_ONE = re.compile(r"[Ɵơ]|(?<=[^\W\d_])[\x1cŌİ]|\x1c(?=[^\W\d_])")
 Box = tuple[float, float, float, float]
 
 
@@ -55,7 +59,7 @@ class Page:
 
 def _clean(text: str) -> str:
     # The reader marks a hyphen at the end of a line with a character that is not one.
-    return text.replace("\ufffe", "-")
+    return _DRAWN_AS_ONE.sub(lambda found: _JOINED[found[0]], text.replace("\ufffe", "-"))
 
 
 def _render(page: pypdfium2.PdfPage, scale: float = 1.0) -> pypdfium2.PdfBitmap:
@@ -134,11 +138,11 @@ def read_document(path: Path) -> list[Page]:
             pictures = (_picture_of(document[number - 1]) for number in blind)
             for number, seen in zip(blind, recognise(pictures), strict=True):
                 # A few words from a page full of ink are not the page.
-                if seen and len(_WORD.findall(seen)) * INK_PER_WORD > inks[number - 1]:
+                if seen and len(_WORD.findall(seen.body)) * INK_PER_WORD > inks[number - 1]:
                     page = pages[number - 1]
                     # A stamp or a heading can have its own text, with its figures right.
                     own = "" if _garbled(page.text) else page.text.strip()
-                    text = f"{own}\n{seen}".strip()
+                    text = f"{own}\n{seen.text}".strip()
                     pages[number - 1] = replace(page, text=text, unread=False, recognised=True)
     except pypdfium2.PdfiumError as error:
         raise DocumentError(f"{path.name}: {error}") from error

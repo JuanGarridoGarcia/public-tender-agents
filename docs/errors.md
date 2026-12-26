@@ -43,6 +43,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-037](#e-037-right-answers-of-the-judges-were-refused-because-of-a-table) | 2026-12-24 | Right answers of the judges were refused because of a table | Solved |
 | [E-038](#e-038-a-good-answer-was-taken-as-an-empty-one) | 2026-12-24 | A good answer was taken as an empty one | Solved |
 | [E-039](#e-039-the-highest-mark-that-was-told-was-too-low) | 2026-12-24 | The highest mark that was told was too low | Solved |
+| [E-040](#e-040-two-letters-drawn-as-one-came-as-a-strange-letter) | 2026-12-24 | Two letters drawn as one came as a strange letter | Solved |
 | [E-041](#e-041-an-old-answer-hid-a-new-line-of-the-key) | 2026-12-24 | An old answer hid a new line of the key | Solved |
 | [E-042](#e-042-the-tests-did-not-fit-in-ten-minutes) | 2026-12-24 | The tests did not fit in ten minutes | Solved |
 | [E-043](#e-043-the-agent-gave-the-printed-number-of-the-page) | 2026-12-24 | The agent gave the printed number of the page | Solved |
@@ -54,6 +55,10 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-049](#e-049-an-example-that-left-out-a-contract) | 2026-12-25 | An example that left out a contract | Solved |
 | [E-050](#e-050-seven-wrong-advices-in-the-practice-with-companies) | 2026-12-25 | Seven wrong advices in the practice with companies | Six solved |
 | [E-051](#e-051-the-minutes-of-the-exclusions-cannot-be-downloaded) | 2026-12-25 | The minutes of the exclusions cannot be downloaded | Solved by hand |
+| [E-052](#e-052-the-fingerprint-of-an-empty-file) | 2026-12-25 | The fingerprint of an empty file | Solved. One tender was left out |
+| [E-053](#e-053-the-excluded-companies-were-looked-for-in-every-sector) | 2026-12-25 | The excluded companies were looked for in every sector | Solved |
+| [E-054](#e-054-the-signature-in-the-margin-made-clear-pages-look-badly-read) | 2026-12-25 | The signature in the margin made clear pages look badly read | Solved |
+| [E-055](#e-055-two-letters-drawn-as-one-came-as-a-code) | 2026-12-25 | Two letters drawn as one came as a code | Solved |
 | [E-056](#e-056-two-excluded-companies-counted-before-looking-at-their-tenders) | 2026-12-25 | Two excluded companies counted before looking at their tenders | Solved |
 | [E-057](#e-057-a-requirement-said-to-be-checked-and-a-warning-that-the-program-did-not-see) | 2026-12-26 | A requirement said to be checked, and a warning that the program did not see | Solved |
 | [E-058](#e-058-the-practice-was-measured-with-an-old-list-of-contracts) | 2026-12-26 | The practice was measured with an old list of contracts | Solved |
@@ -370,6 +375,15 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** The highest mark now sends each line in doubt to the best place that is left, and the lowest one supposes that it spoils something that was right. That range was from 81 % to 94 %. It is wider, and it is true.
 - **What changed.** When a new kind of answer is added, the random answers of T4.15 get it too.
 
+## E-040. Two letters drawn as one came as a strange letter
+
+- **What happened.** In two documents, "contratista" came as "contraƟsta": 92 times in one and 3 in the other. The words had no mark, and a quote written with "ti" would not have been found on its page.
+- **Why.** Word draws "ti" as one letter with some fonts, and those files say that the drawing is "Ɵ".
+- **How it was seen.** Looking for letters that Spanish does not use, in the documents of 24 December.
+- **What was done.** That letter is read as "ti".
+- **There were more.** On 26 December, with almost all the documents, two new ones had it too, and other joined letters: "arơculo" for "artículo", "soŌware" for "software" and "Desaİo" for "Desafío". Claude had written that "Ɵ" was the only one of its kind, and the last one was already in a document of the first look. The four are put back now. No other letter that Spanish does not use is left inside the words of the 497 documents outside the exam.
+- **What changed.** T2.23 has a page with it.
+
 ## E-041. An old answer hid a new line of the key
 
 - **What happened.** The judge had said that some lines of the agents were missing from the keys. Juan accepted some of them, and they were added. When the marks were calculated again, the agents that had said those lines got nothing for them.
@@ -470,6 +484,38 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was wrong in the plan.** Juan was offered this way after counting the links, without trying a single one. One request would have been enough to know it.
 - **What was done.** Nothing to get around the refusal: the program does not pretend to be a person (D-008). The other way to find those companies is a decision of Juan.
 - **Result** (2026-12-25). Juan downloaded the minutes by hand, more than 50 files. The rulings of the court were also downloaded by hand, because its search page asks to prove that one is a person. To find one of them, the number of the ruling is not enough: the number of the appeal is needed too. Some reasons did not need any file, because the buyer writes them in the result of the official register, which is open data (D-084).
+
+## E-052. The fingerprint of an empty file
+
+- **What happened.** The download of 25 December stopped after two documents that did not have the fingerprint that the platform publishes. Both were of tender 16255010.
+- **Why.** For those two, the platform publishes the SHA-1 of an empty file. It does so in 761,227 of the 14,119,716 records of documents that are kept, 5 %. The program saves only what it can check (T2.17), so it refused them.
+- **What was decided.** Juan chose to go on without that tender. The list of `evaluation/tenders.csv` has no document with that fingerprint.
+- **What changed.** Nothing in the program, which did what it should. The next lists leave out the documents with that fingerprint before the download starts.
+
+## E-053. The excluded companies were looked for in every sector
+
+- **What happened.** The agents only read tenders of information technology (D-006), but the companies of D-084 that did not meet a requirement were looked for in tenders of every sector. It was so in the practice and in the test. Juan saw it, in a list of files that he was downloading by hand.
+- **Why.** D-084 said which reasons count and where they come from, and it did not say the sector. Whoever wrote the programs that made the lists did not go back to D-006.
+- **What it cost.** 33 of the 40 practice companies could not be used, and neither could 8 of the first 12 of the test. Juan had downloaded those files for nothing. About 0.12 $ of readings, inside the 0.15 $ that he had approved.
+- **What was done.** Both lists were made again from the start, and the programs refuse a tender whose first code is not 72 or 48. The files, cases and readings of other sectors that were for practice are deleted, because Juan asked for it.
+- **The code is not enough.** Some tenders have a code of information technology and are about something else. One of them was counted among the companies of the test until the title was read. Now the title of every tender is read before its company counts.
+
+## E-054. The signature in the margin made clear pages look badly read
+
+- **What happened.** 17061210 has 41 scanned pages in its two documents, and 14 of them stayed `unread`, although a person reads them without effort. Pages of other tenders had the same problem.
+- **Why.** The limit of D-052 was the average of the whole page. The signature goes up the margin in small letters, the program reads it as "euibed eidoo ejse", and those words lower the average of a page that is clear.
+- **How it was seen.** The documents of 25 December that came out `unread` were looked at one by one. T4.6 did not see it: its photos have nothing in the margins.
+- **What was done.** Only the words between the margins count, for the average and for the ink that they have to explain. Without the second part, a plan with a signature and no words passed as read.
+- **What came out.** It was tried with the 27 documents that had doubtful pages, without the ones of the exam. In 17061210 one page is still `unread`, and at least six pages of other six tenders are read now. One page that was read before is not now: an empty form, the last page of 20611867.
+- **What changed.** T4.5 has a photo signed on each side, and T4.6 a signed drawing.
+
+## E-055. Two letters drawn as one came as a code
+
+- **What happened.** In a technical document, "plástico" came without its "ti", and so did other words, 154 times. It is the fault of E-040 with another disguise: here the file says that the drawing is the code 28, which is not a letter and is not seen when the text is printed.
+- **Why.** Only one of the two disguises was known. Pages full of codes get a mark, but these had less than 1 %.
+- **How it was seen.** Looking for codes inside words in the documents of 25 December. No other document has it among those that are read well.
+- **What was done.** That code is read as "ti" when it touches a letter. All 154 were looked at, and all of them are "ti".
+- **What changed.** T2.23 has a page with it.
 
 ## E-056. Two excluded companies counted before looking at their tenders
 

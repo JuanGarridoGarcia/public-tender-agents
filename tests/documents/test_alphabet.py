@@ -1,4 +1,4 @@
-"""The files that do not say which alphabet their letters belong to (E-031)."""
+"""The files that do not say which alphabet their letters belong to (E-031, E-040)."""
 
 from pathlib import Path
 
@@ -87,3 +87,20 @@ def test_what_is_right_is_not_touched(text: str, tmp_path: Path) -> None:
 def test_a_page_that_cannot_be_put_right_has_a_mark(tmp_path: Path) -> None:
     [page] = read_document(make("another alphabet", tmp_path))
     assert page.unread or page.recognised
+
+
+# T2.23
+@pytest.mark.parametrize(
+    ("kind", "letter"), [("joined letters", "Ɵ"), ("joined letters as a code", "\x1c")]
+)
+def test_two_letters_joined_in_one_drawing_are_two(kind: str, letter: str, tmp_path: Path) -> None:
+    file = make(kind, tmp_path)
+    wrong = pdfium.PdfDocument(file)[0].get_textpage().get_text_range()
+    for word in (f"contra{letter}sta", "Arơculo", "soŌware", "Desaİo"):
+        assert word in wrong
+    [page] = read_document(file)
+    assert page.text == (
+        "El contratista, tiempo, septiembre y anti."
+        " Artículo, título, software, Microsoft, Desafío y İzmir"
+    )
+    assert (page.unread, page.recognised) == (False, False)
