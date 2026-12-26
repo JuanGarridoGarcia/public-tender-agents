@@ -43,9 +43,9 @@ Who writes them, and the limits on cost, are in D-010. In short:
 1. Two models from different companies write their lists separately.
 2. A program checks that every quote is on the page it cites.
 3. What both agree on is accepted. Juan settles the rest.
-4. Juan reviews 3 test tenders in full. The share of requirements missing from their keys is published next to the results.
+4. Claude read the 20 test tenders in full a second time, to check their contradictions, and Juan decided each doubt (E-047).
 
-**Known limits.** Something that both readers miss is not in the key, so recall can look better than it is. This affects every system in the same way, and point 4 measures it. With only 3 tenders, that measure is rough. When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
+**Known limits.** Something that both readers miss is not in the key, so recall can look better than it is. This affects every system in the same way. How much is missing is not measured: Juan was going to review 3 test tenders in full, but he is not a specialist (D-010). Someone who prepares bids for a living could do it. When an agent finds a requirement that is not in the key, it is checked, and the key is corrected for every system.
 
 The [labelling guide](labelling_guide.md) says what counts as one requirement, which ones go in and how each one is marked. It was written before the first key.
 
@@ -60,7 +60,7 @@ The [labelling guide](labelling_guide.md) says what counts as one requirement, w
 
 Most differences in the price are the same formula written in another way. Juan decided the 35 lines that only Gemini had, with the sentence and the page (E-033). He accepted 15: 8 requirements, 4 risks and 3 documents. Four of those requirements were already in the key, as risks. The keys ended with 142 requirements, 127 risks, 235 documents and 20 prices. Two rules that Juan set later changed some lines (D-069 and D-070, with the story in E-047), and they now have 142 requirements, 105 risks, 233 documents and 20 prices.
 
-So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not known yet.
+So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not measured.
 
 The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054).
 
@@ -82,7 +82,9 @@ Chosen in D-011, and changed in D-072.
 | Stability | Does it give the same answer when repeated? | Reported apart |
 | Time per tender | How long does it take? | Reported apart |
 
-The time is compared with that of a person in two ways: Juan doing the same task with 3 test tenders, and the least that is needed to read the words of each one (D-075).
+The time is given next to the least that is needed to read the words of each test tender (D-075).
+
+**A limitation: the time saved is not measured.** The words say how long it takes to read, not to find the requirements and the risks. To know what a company saves, people who prepare bids for a living would have to do the same task with a clock. If they read 3 test tenders in full without seeing the keys, that measures two things at once: the time, and what is missing from the keys. Juan is not one of them, and his time would favour the agent.
 
 When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
 

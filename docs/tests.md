@@ -161,7 +161,7 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 | T4.38 | Every company is told about its corporate purpose (D-085) and its equality plan (D-086). The page and the sentence are the real ones, however the buyer writes it. A plan that only gives points or breaks a tie is not quoted. If the tender does not say it, only the law is cited and no page is made up | `tests/evaluation/test_business.py` |
 | T4.39 | The list of the excluded companies (D-084). The 27 of the decision, each one with its source, none of a tender of ours except one that was already for practice, and none that is a person | `tests/evaluation/test_business.py` |
 
-No test can see that a requirement is missing from a key, or that a document is in the wrong envelope. The readers and the review of Juan are for that (D-010).
+No test can see that a requirement is missing from a key, or that a document is in the wrong envelope. The two readers are for that, and what both miss is not measured (D-010).
 
 ## History
 
