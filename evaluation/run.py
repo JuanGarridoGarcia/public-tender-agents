@@ -23,7 +23,7 @@ from typing import Any
 from evaluation.companies import Case, read_cases
 from evaluation.keys import KEYS, pages_of
 from tender_agents.budget import Budget, LimitReachedError, RoundLimitError
-from tender_agents.company import advice, compare
+from tender_agents.company import advice, always, compare
 from tender_agents.model import Model, ModelError
 from tender_agents.recordings import Recordings
 from tender_agents.report import Documents, Report, ReportError
@@ -76,6 +76,8 @@ def run(
         report, problem = Report(), f"{type(error).__name__}: {error}"
     if case and not problem:
         companies, problem = _advise(trace, report, case)
+    if case:  # a company without an advice is told, so it is not left out of the figures
+        companies = {nif: {"advice": {}} for nif in case.companies} | companies
     lost = [step["lost"] for step in trace.steps if "lost" in step]
     if lost and not problem:  # the report is good, and it is told that it did not use them
         problem = f"some pages were lost: {lost}"
@@ -92,7 +94,7 @@ def run(
         "cost": model.budget.spent(),
         "seconds": round(model.budget.seconds(), 3),
         "problem": problem,
-        **({"companies": companies} if case else {}),
+        **({"companies": companies, "always": always(documents)} if case else {}),
     }
     _write(folder / "traces" / f"{job.name}.json", steps)
     _write(folder / f"{job.name}.json", done)  # the last one: with it, the run is done
