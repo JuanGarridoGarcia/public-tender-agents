@@ -1,6 +1,7 @@
 """What the public contracts of a company show of a tender, and the advice that comes out."""
 
 import json
+import re
 from collections.abc import Callable
 from dataclasses import replace
 from datetime import date, timedelta
@@ -43,6 +44,18 @@ THEATRE = Tender(
 CONCERTS, ELDA, TOWN_HALL = 13836468, 18126940, 14957424
 CONCERTS_BEFORE, ELDA_BEFORE = 3602646, 7884790
 PRACTICE = json.loads((Path(__file__).parents[1] / "fixtures/practice.json").read_text())
+# Real: a tender with two lots, and the contracts of a company that was left out of the second one.
+TWO_LOTS = json.loads((Path(__file__).parents[1] / "fixtures/lots.json").read_text())
+SECURITY = Tender(
+    TWO_LOTS["title"],
+    TWO_LOTS["cpv"],
+    date.fromisoformat(TWO_LOTS["day"]),
+    TWO_LOTS["value"],
+    TWO_LOTS["budget"],
+    TWO_LOTS["days"],
+    TWO_LOTS["lots"],
+)
+WATCHED = [c | {"awarded": date.fromisoformat(c["awarded"])} for c in TWO_LOTS["contracts"]]
 TICKETS = [c for c in CONTRACTS if c["tender"] != TOWN_HALL]
 FAR = date(2100, 1, 1)
 EVER = date(2000, 1, 1)
@@ -86,6 +99,9 @@ def _again(said: Any, last: int) -> Any:
         else one
         for one in said["requirements"]
     ]
+    lots = said.get("lots")
+    if isinstance(lots, dict):
+        said = said | {"lots": {lot: turned(similar) for lot, similar in lots.items()}}
     return said | {"requirements": lines, "similar": turned(said["similar"])}
 
 
@@ -394,6 +410,31 @@ def test_a_requirement_that_is_forgotten_or_answered_twice_is_told(
 
 
 # T4.32
+def test_a_forgotten_amount_does_not_make_it_easier(ask: Ask) -> None:
+    """16701761 asks for five contracts, each one larger than its value. The model forgot the
+    amount, and 56 small contracts were enough (E-059)."""
+    data = {"number": "al menos dos servicios", "amount": "superior al valor estimado del contrato"}
+    line = _line("technical solvency", "un importe superior al valor estimado", data=data)
+    two = {"requirement": 1, "asks": "contracts", "number": 2, "years": 3}
+    small = [c | {"price": 100.0} for c in TICKETS]
+
+    def state(contracts: list[dict[str, Any]], **more: Any) -> tuple[str, dict[str, str]]:
+        said = {"requirements": [two | more], "similar": [*range(1, len(contracts) + 1)]}
+        checks, advised, _ = ask([line], said, contracts=contracts)
+        return checks[0]["state"], advised
+
+    large = [c | {"price": 1e6} for c in TICKETS]
+    for contracts in (small, large):
+        assert state(contracts) == ("unclear", {"": NOT_ENOUGH})
+        assert state(contracts, amount=None) == ("unclear", {"": NOT_ENOUGH})
+    assert state(small, times=1, of="value") == ("not shown", {"": NOT_ENOUGH})
+    assert state(large, times=1, of="value") == ("shown", {"": BID})
+    # If the tender only asks for a number of contracts, there is nothing to forget.
+    del data["amount"]
+    assert state(small) == ("shown", {"": BID})
+
+
+# T4.32
 def test_a_record_with_a_budget_of_zero_does_not_make_it_easy(ask: Ask) -> None:
     """Some real records say zero, and anybody would reach a part of it."""
     said = ANSWER | {"amount": None, "times": 1, "of": "budget"}
@@ -518,13 +559,19 @@ def test_with_real_tenders_nothing_that_is_not_public_is_taken_for_granted(
     checks, advised, questions = ask(lines, {"requirements": said, "similar": [1, 2, 3, 4]})
     assert [check["requirement"] for check in checks] == list(range(len(lines)))
     states = {n: check["state"] for n, check in enumerate(checks)}
+    # The model never says the amount: if the tender asks for one, it is not known if it is met.
+    forgotten = {n for n in seen if asks == "contracts" and "amount" in lines[n]["data"]}
     expected = "shown" if asks == "contracts" else "confirm"
-    assert states == {n: expected if n in seen else "confirm" for n in range(len(lines))}
-    assert set(advised.values()) == {BID}
-    assert set(advised) == ({line["lot"] for line in lines if "lot" in line} or {""})
+    assert states == {
+        n: "unclear" if n in forgotten else expected if n in seen else "confirm"
+        for n in range(len(lines))
+    }
+    lots = {line["lot"] for line in lines if "lot" in line} or {""}
+    lost = {lot for n in forgotten for lot in ({lines[n]["lot"]} if "lot" in lines[n] else lots)}
+    assert advised == {lot: NOT_ENOUGH if lot in lost else BID for lot in lots}
     assert len(questions) == 2  # also if it does not ask for earlier work (D-083)
     nobody, advised, _ = ask(lines, {"requirements": said, "similar": []}, contracts=[])
-    assert {check["state"] for check in nobody} <= {"confirm", "not shown"}
+    assert {check["state"] for check in nobody} <= {"confirm", "not shown", "unclear"}
     assert set(advised.values()) == {NOT_ENOUGH}
 
 
@@ -544,6 +591,116 @@ def test_each_lot_has_its_own_advice(ask: Ask) -> None:
     answer = {"requirements": said, "similar": [1]}
     _, advised, _ = ask(lines, answer, contracts=[contract])
     assert advised == {"1": BID, "2": NOT_ENOUGH}
+
+
+def _of_lots(first: Any, second: Any, *own: Any, names: tuple[str, str] = ("1", "2")) -> Line:
+    """What the model says of the two lots. The centres of security are contracts 1 and 3."""
+    said = [
+        {"requirement": n, "asks": "best year", "amount": amount, "years": 3}
+        for n, amount in enumerate((76987.76, 59467.36), 1)
+    ]
+    for one, similar in zip(said, own, strict=False):
+        one["similar"] = similar
+    return {
+        "requirements": said,
+        "similar": [1, 3],
+        "lots": dict(zip(names, (first, second), strict=True)),
+    }
+
+
+def _in_two_lots(ask: Ask, *said: Any, **more: Any) -> tuple[list[Line], dict[str, str], list[Any]]:
+    return ask(TWO_LOTS["requirements"], *said, **{"contracts": WATCHED, "tender": SECURITY} | more)
+
+
+# T4.33
+@pytest.mark.parametrize("names", [("1", "2"), ("Lote 1", "Lote 2"), ("lot 01", "02")])
+def test_the_work_of_one_lot_does_not_open_another_one(names: tuple[str, str], ask: Ask) -> None:
+    """19357524: the company had only done the work of the first lot (D-087)."""
+    checks, advised, questions = _in_two_lots(ask, _of_lots([1, 3], [], names=names))
+    assert [check["state"] for check in checks] == ["shown", "not shown"]
+    assert (advised, len(questions)) == ({"1": BID, "2": NOT_ENOUGH}, 2)
+    for question in questions:  # it is told what each lot is about, and of which one is each line
+        text = question["messages"][1]["content"]
+        assert all(title in text for title in TWO_LOTS["lots"].values())
+        assert re.findall(r"^\d\. \(lot (\d)\)", text, re.MULTILINE) == ["1", "2"]
+    # The other way round, and with both. It is not that the second lot can never be reached.
+    assert _in_two_lots(ask, _of_lots([], [1], names=names))[1] == {"1": NOT_ENOUGH, "2": BID}
+    assert _in_two_lots(ask, _of_lots([1], [3], names=names))[1] == {"1": BID, "2": BID}
+
+
+# T4.33
+def test_the_list_of_a_requirement_goes_before_the_one_of_its_lot(ask: Ask) -> None:
+    checks, advised, _ = _in_two_lots(ask, _of_lots([1, 3], [1, 3], [3], []))
+    assert [check["contracts"] for check in checks] == [[10971537], []]
+    assert advised == {"1": BID, "2": NOT_ENOUGH}
+    # What a requirement of the lot shows is enough, even if the list of the lot is empty.
+    assert _in_two_lots(ask, _of_lots([], [], [3], []))[1] == {"1": BID, "2": NOT_ENOUGH}
+
+
+# T4.33
+def test_a_requirement_of_all_the_lots_does_not_open_them_all(ask: Ask) -> None:
+    """The work of the first lot shows it, but it does not show work like the second one."""
+    common, *_ = _of_lots([], [])["requirements"]
+    line = {name: value for name, value in TWO_LOTS["requirements"][0].items() if name != "lot"}
+    lines = [line, CERTIFICATE | {"lot": "1"}, CERTIFICATE | {"lot": "Lote 2"}]
+    said = _of_lots([1, 3], []) | {"requirements": [common]}
+    checks, advised, _ = ask(lines, said, contracts=WATCHED, tender=SECURITY)
+    assert (checks[0]["state"], checks[0]["contracts"]) == ("shown", [13577147, 10971537])
+    assert advised == {"1": BID, "Lote 2": NOT_ENOUGH}
+    # If nobody says what the lots are about, there is only the list of the whole tender.
+    unknown = replace(SECURITY, lots={})
+    assert ask(lines, said, contracts=WATCHED, tender=unknown)[1] == {"1": BID, "Lote 2": BID}
+    # And if no requirement is of one lot, there is only one advice.
+    assert ask([line], said, contracts=WATCHED, tender=SECURITY)[1] == {"": BID}
+
+
+# T4.32
+@pytest.mark.parametrize(
+    "lots",
+    [
+        *(None, [], [[1, 3], [1, 3]], "all", 5),
+        *({}, {"1": [1, 3]}, {"2": [1, 3]}, {"3": [1, 3]}),
+        *({"1": None, "2": [1, 3]}, {"1": "2", "2": [1, 3]}, {"1": [1, 3], "2": 1}),
+    ],
+    ids=str,
+)
+def test_an_answer_without_a_list_for_each_lot_is_asked_again(lots: Any, ask: Ask) -> None:
+    good = _of_lots([1, 3], [])
+    bad = good | {"lots": lots}
+    if lots is None:
+        del bad["lots"]
+    turned = _again(good, len(WATCHED))
+    _, advised, questions = _in_two_lots(ask, bad, good, turned)
+    assert (advised, len(questions)) == ({"1": BID, "2": NOT_ENOUGH}, 3)
+    # Once more, and not for ever. Then nothing is shown, also if it is the second look.
+    for said, asked in (((bad, bad), 2), ((good, bad, bad), 3)):
+        _, advised, questions = _in_two_lots(ask, *said)
+        assert (advised, len(questions)) == ({"1": NOT_ENOUGH, "2": NOT_ENOUGH}, asked)
+
+
+# T4.32
+def test_the_contracts_of_a_lot_have_to_be_in_the_two_looks(ask: Ask) -> None:
+    turned = _again(_of_lots([1], [3]), len(WATCHED))
+    checks, advised, _ = _in_two_lots(ask, _of_lots([1, 3], [1]), turned)
+    assert [check["contracts"] for check in checks] == [[13577147], []]
+    assert advised == {"1": BID, "2": NOT_ENOUGH}
+
+
+# T4.32
+@pytest.mark.parametrize("lots", [None, [], "none", {"1": 5}], ids=str)
+def test_if_there_are_no_lots_what_it_says_of_them_does_not_matter(lots: Any, ask: Ask) -> None:
+    said = {"requirements": [], "similar": _given(ELDA), "lots": lots}
+    _, advised, questions = ask([CERTIFICATE], said)
+    assert (advised, len(questions)) == ({"": BID}, 2)
+
+
+# T4.32
+@pytest.mark.parametrize("similar", [[True], ["1"], [99], [[1]], [None], [0], [-1], [1.0]], ids=str)
+def test_a_strange_contract_in_the_list_of_a_lot_does_not_help(
+    similar: list[Any], ask: Ask
+) -> None:
+    advised = _in_two_lots(ask, _of_lots(similar, similar))[1]
+    assert advised == {"1": NOT_ENOUGH, "2": NOT_ENOUGH}
 
 
 # T4.33

@@ -24,6 +24,14 @@ CLAUSE = (
     " comprendidas dentro de los fines, objeto o\námbito de actividad que, a tenor de sus estatutos"
     " o reglas fundacionales, les sean propios."
 )
+PLAN = (
+    "En el caso de que la adjudicataria sea una empresa obligada a contar con un plan de igualdad"
+    " de conformidad con lo dispuesto en el artículo 45.2 de la Ley Orgánica 3/2007"
+)
+POINTS = (
+    "la propuesta de adjudicación se realizará a favor del licitador que acredite que cuenta con"
+    " un plan de igualdad previamente visado por el Instituto Balear de la Mujer"
+)
 
 
 def _run(
@@ -194,16 +202,22 @@ def test_a_warning_that_is_always_given_is_counted_apart(
 
 
 # T4.38
-def test_every_company_is_told_about_its_purpose() -> None:
-    pages = ["ámbito de actividad", "Objeto del contrato: limpieza", CLAUSE, CLAUSE]
-    [line] = always({"administrative": pages, "technical": [CLAUSE]})
-    [place] = line["where"]
-    assert (place["document"], place["page"]) == ("administrative", 3)
-    assert is_on_page(place["quote"], pages[2])
-    assert "66.1" in line["law"]
-    # Without the clause, the law asks for it all the same, and no page is made up.
+def test_every_company_is_told_what_the_law_asks_of_all() -> None:
+    pages = ["ámbito de actividad", "Objeto del contrato: limpieza", CLAUSE, CLAUSE, POINTS, PLAN]
+    purpose, plan = always({"administrative": pages, "technical": [CLAUSE, PLAN]})
+    for line, page in ((purpose, 3), (plan, 6)):
+        [place] = line["where"]
+        assert (place["document"], place["page"]) == ("administrative", page)
+        assert is_on_page(place["quote"], pages[page - 1])
+    assert "66.1" in purpose["law"]
+    assert "71.1" in plan["law"]
+    assert "50" in plan["what"]
+    assert "45.2" in plan["where"][0]["quote"]  # with some words around, to understand it
+    # The words of the law are better than others that come before.
+    assert always({"technical": ["su objeto social", CLAUSE]})[0]["where"][0]["page"] == 2
+    # If the tender does not say it, the law asks for it all the same, and no page is made up.
     for documents in ({"administrative": pages[:2], "technical": [""]}, {}):
-        assert always(documents) == [line | {"where": []}]
+        assert always(documents) == [purpose | {"where": []}, plan | {"where": []}]
 
 
 # T4.38
@@ -216,8 +230,45 @@ def test_every_company_is_told_about_its_purpose() -> None:
     ],
 )
 def test_the_purpose_is_found_as_each_buyer_writes_it(text: str) -> None:
-    [line] = always({"administrative": ["", f"Antes. {text}."]})
-    assert line["where"][0]["page"] == 2
+    purpose, plan = always({"administrative": ["", f"Antes. {text}."]})
+    assert purpose["where"][0]["page"] == 2
+    assert not plan["where"]
+
+
+# The sentences are of real tenders of the practice.
+# T4.38
+@pytest.mark.parametrize(
+    "text",
+    [
+        "relativo a la elaboración y aplicación de un\nplan de igualdad",
+        "Las empresas con más de 49 trabajadores deberán disponer de Plan de Igualdad inscrito",
+        "Documentación acreditativa de disponer de un plan de igualdad",
+        "en el caso de estar obligado legalmente, deberá presentar el plan de igualdad entre",
+        "Declaración relativa a la existencia de un Plan de Igualdad",
+        "para la igualdad de mujeres y hombres, cuenta con un plan de igualdad: Sí/No",
+        "6º Plan de igualdad conforme a lo dispuesto en el artículo 45",
+        "no caso de 50 ou máis traballadores, ten a obrigación de contar cun plan de igualdade",
+        "sus obligaciones legales de elaborar y ejecutar planes de igualdad cuando les corresponda",
+    ],
+)
+def test_the_equality_plan_is_found_as_each_buyer_writes_it(text: str) -> None:
+    purpose, plan = always({"technical": ["", f"Antes. {text}."]})
+    assert plan["where"][0]["page"] == 2
+    assert not purpose["where"]
+
+
+# T4.38
+@pytest.mark.parametrize(
+    "text",
+    [
+        POINTS,
+        "Notificación de registro e inscripción del Plan de Igualdad o Certificado EMAS",
+        "Los licitadores deberán presentar su oferta. Inscripción del Plan de Igualdad o EMAS",
+        "Subdirección General para la Igualdad de Trato y Diversidad Étnico Racial",
+    ],
+)
+def test_a_plan_that_no_company_has_to_have_is_not_quoted(text: str) -> None:
+    assert [line["where"] for line in always({"administrative": [text]})] == [[], []]
 
 
 # T4.39
