@@ -215,6 +215,7 @@ Conditions:
 - The work is done in phase F4. Expected cost: about 6 $, with a limit of 10 $. Models and prices are checked again before spending. Expected time for Juan: about 6 hours, measured with the first three.
 
 - **Changed.** Since step 4.1, Mistral is not used, and the expected cost is about 3.70 $ with a limit of 5 $ (D-056). The rest stays as it is here.
+- **Changed** (2026-12-26). Juan does not review the 3 test tenders in full. He is not a specialist in public procurement, so his reading would not say well what is missing from the keys. That share is not measured, and it is given as a limitation. To solve it, someone who prepares bids for a living reads 3 test tenders in full without seeing the keys. What was done: Claude read the 20 in full a second time, to check their contradictions, and Juan decided each doubt (E-047).
 
 ## D-011. Two main metrics and three limits
 
@@ -919,6 +920,7 @@ What came out, after checking every doubt in the documents:
 - **What the keys had missed.** No requirement. Three risks: two contradictions between the two documents (20897195, days of handover, and 20846195, whether the security clearance can be in process) and a cause of termination (20897195, page 62). One document, which only an annex asks for (20846195, page 50). The keys are corrected.
 - **What was left out, and why.** Keeping 10 % of the price if the bid was abnormally low (20897195, page 43) is not shown before signing (D-050). Rules about subcontractors next to a sentence that forbids subcontracting (20846195, pages 11 and 13) do not say when it would be allowed. The certificate of the register and the questionnaire of data protection (20897195, pages 41 and 91) are only asked of the winner.
 - **What it does not say.** Three tenders are few. The share of requirements missing from the keys of the exam is measured by Juan, who reviews three of them in full (D-010).
+- **Changed** (2026-12-26). That share is not measured (D-010).
 - **What the exam would cost.** It has 1,742 pages, 7.3 times the trial: about 3.70 $ with Gemini and 3.50 $ with Mistral. Most of it is what they think: 83 % of what Gemini writes, and 95 % of what Mistral does.
 
 ## D-054. The keys of the exam stay out of the repository until the exam
@@ -951,6 +953,7 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Gemini and Mistral, for about 7.20 $. Claude reading again, for nothing.
 - **Why.** In the trial (D-053), 11 of the 12 things that Mistral proposed were not missing, and the only one that was missing is not a requirement, which is what the main metric counts. It costs almost the same as Gemini, and each false doubt is time of Juan. Claude reading again would tend to miss the same things.
 - **What is lost.** Mistral saw a document that Claude and Gemini had missed. Three tenders are few to know how often that happens. What both readers miss is still measured by Juan, who reviews three tenders in full.
+- **Changed** (2026-12-26). What both readers miss is not measured (D-010).
 - **Cost.** About 3.70 $ for the 1,742 pages, with a limit of 5 $ for all the runs together.
 - **Only the cheap route.** Gemini costs half in a route that can be busy. The program used to go on with the normal one, at the double price. Now it waits, and in the end it stops and goes on another day.
 - **Where it runs.** Its answers have the content of the exam, so they are kept out of the repository, as the keys are (D-054), and the thread that builds the agents does not open them.
@@ -1185,6 +1188,8 @@ What came out, after checking every doubt in the documents:
 - **Why.** "It saves time" cannot be said without something to compare it with. The words give a minimum for every tender, and the real time says how far from it a person is.
 - **The words.** 238 words a minute, the average for non-fiction of a review of 190 studies in English ([Brysbaert, 2019](https://doi.org/10.1016/j.jml.2019.104047)). No figure for Spanish tenders was found.
 - **What it does not say.** Juan is one person and does not work in public procurement, so an expert can be faster. With 3 tenders there is no useful interval: the three times are given as they are.
+- **Changed** (2026-12-26). Juan does not measure his own time. He is not a specialist in public procurement, so his time would make the agent look better than it is for a real company. No time saved against a person is given. The least that is needed to read the words stays, only as a reference of the size of the task.
+- **How to solve the limitation.** People who prepare bids for a living do the same task with a few tenders, with a clock and without seeing the report of the agent. Nothing has to change in the program.
 
 ## D-076. A rehearsal with five new tenders comes just before the exam
 
