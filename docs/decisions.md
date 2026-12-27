@@ -97,6 +97,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-087](#d-087-the-similar-contracts-of-each-requirement-and-of-each-lot) | 2026-12-26 | 4.3 | The similar contracts of each requirement and of each lot | Active |
 | [D-088](#d-088-the-agents-call-functions-and-the-same-ones-are-offered-through-mcp) | 2026-12-27 | 5.1 | The agents call functions, and the same ones are offered through MCP | Active |
 | [D-089](#d-089-three-tools-and-both-systems-have-them) | 2026-12-27 | 5.1 | Three tools, and both systems have them | Active |
+| [D-090](#d-090-the-team-has-to-beat-two-single-agents) | 2026-12-27 | 5.2 | The team has to beat two single agents | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1419,3 +1420,15 @@ Conditions:
 - **The price model cannot have seen the tender.** The tool uses the newest version that had learnt nothing after that day, and refuses if there is none. Of the 63 tenders for development and practice, 11 were published before the first version stopped learning, so it could know how they ended. No figure had used them.
 - **It changes nothing for the single agent.** The 60 readings of step 4.3 that looked for pages were repeated with the new tools and the answers already paid. The 60 reports are the same.
 - **What is left for phase F6.** Preparing the data of the price model takes about half a minute and up to 7.4 GB of memory. That is too much for a small function, so the data will have to be prepared before.
+
+## D-090. The team has to beat two single agents
+
+2026-12-27 · Step 5.2 · Active
+
+- **Why it came up.** The first proposal of a team was the single agent with two more parts and twice the money. Juan saw the weak point: somebody could say that it is normal that it wins, because it was made by improving the single agent.
+- **Decision.** The team is designed from the problem, with its own roles and instructions, to be as good as it can be. It is compared with the single agent of step 4.3 and also with a reinforced one, which can spend as much as the team: it reads twice and checks its own warnings. The team wins only if it beats both.
+- **Alternative.** Only the agent of step 4.3. It costs nothing more, but if the team won, nobody would know if it was for being a team or for spending more.
+- **What was measured.** The single agent was not at its best for that money. With two of its readings joined, it finds 84.2 % of the serious risks instead of 75.9 %, and its true warnings go down from 80.6 % to 70.3 %. These are development tenders, and the measure was free.
+- **What it costs.** Measuring the reinforced agent on the development set, between 0.30 $ and 0.50 $ (estimated), because its readings are already paid. The exam needs about the same again. Each one needs its own permission.
+- **What it makes harder.** The team has less room to win. That is the point: a win will mean something.
+- **The rest of the rules** are in section 8 of [evaluation.md](evaluation.md): the same number of rounds, each agent earns its place, and the verdict comes from the exam.
