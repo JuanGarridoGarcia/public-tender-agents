@@ -99,6 +99,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-089](#d-089-three-tools-and-both-systems-have-them) | 2026-12-27 | 5.1 | Three tools, and both systems have them | Active |
 | [D-090](#d-090-the-team-has-to-beat-two-single-agents) | 2026-12-27 | 5.2 | The team has to beat two single agents | Active |
 | [D-091](#d-091-three-readers-by-question-and-a-reviewer) | 2026-12-27 | 5.2 | Three readers by question, and a reviewer | Active |
+| [D-092](#d-092-langgraph-runs-the-team) | 2026-12-27 | 5.2 | LangGraph runs the team | Active |
+| [D-093](#d-093-the-business-can-veto-a-winner) | 2026-12-27 | 5.2 | The business can veto a winner | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1449,3 +1451,26 @@ Conditions:
 - **The weak point.** If a reader misses something of its own subject, nobody else looks for it. It has not been measured.
 - **What it costs.** About 0.02 $ per tender (estimated): four calls of 0.005 $, which is the average of the 123 calls of the section "Thinking more" of [evaluation.md](evaluation.md).
 - **The same for everybody.** The price forecast, the contracts of the company and the final advice are the same for the team and for the single agents. No agent of the team uses the tools that look at the tender again, so the single agent does not have to be measured with them (D-089).
+
+## D-092. LangGraph runs the team
+
+2026-12-27 · Step 5.2 · Active
+
+- **Decision.** LangGraph starts the readers at once, waits for them, calls the reviewer and keeps what each one said. It is an open source library made for this.
+- **Alternatives.** Our own code: for such a simple team it is enough, but the pause for a person, and going on days later, would be ours to write and to test. One step of AWS for each agent: it ties the team to AWS, and it is hard to test on another machine.
+- **What was tried.** A team of imitations, with one of them broken. When it was started again, it repeated only the broken one, called the reviewer and stopped to wait for a person.
+- **What it costs.** No money. It takes 58 MB, and the image was 241 MB with a limit of 400. It changes often, six versions between 10 and 22 December 2026, so the version is fixed by `uv.lock`.
+- **It could send data outside.** It brings a library that sends every step to a service if some variables of the machine are set. It was tried: with them, nine requests left. The team closes that door by itself, and then none leaves.
+- **What is left for later.** Where the state is kept while a person decides (step 5.4), and how to wait inside AWS (phase F6).
+
+## D-093. The business can veto a winner
+
+2026-12-27 · Step 5.2 · Active
+
+- **Decision.** The requirements and the serious risks still decide who wins (D-072), but a new version cannot win if the company would be worse off:
+  - its share of true warnings is clearly lower, with the same 97.5 % interval;
+  - or it misses a requirement that leaves the company out in more than one tender more than its rival.
+- **Why.** Juan wants the business figures to be the result that is shown and compared. The rule of before had a gap: the single agent with two readings joined would win, with 30 % of its warnings false instead of 19 %.
+- **Alternatives.** Only the business figures decide: with 20 tenders, a team that is right in all of them would still tie with an agent that is right in 17. Leaving them at the side: a version that is worse for the company could win.
+- **How the result is told.** The business figures go first, and the technical ones after them.
+- **It does not look back.** With this veto, the second look of the single agent (D-068) would not have been accepted, because it gave clearly more false warnings. Juan kept it knowing that, and it stays. The veto is for the comparisons from now on.

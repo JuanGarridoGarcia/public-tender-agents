@@ -134,14 +134,19 @@ def read_twice(trace: Trace, documents: Documents) -> Report:
     except ReportError as error:  # the first report is still good
         trace.note("lost look", lost=name, why=str(error))
         return report
-    risks = report.lists["risks"]
-    before = len(risks)
-    for line in found.lists["risks"]:
-        if not any(_is_same(line, known) for known in risks):
-            risks.append(line)
-    trace.note("join", found=len(found.lists["risks"]), new=len(risks) - before)
+    new = add_contradictions(report.lists["risks"], found.lists["risks"])
+    trace.note("join", found=len(found.lists["risks"]), new=new)
     report.refused += found.refused
     return report
+
+
+def add_contradictions(risks: list[dict[str, Any]], found: list[dict[str, Any]]) -> int:
+    """Puts them with the risks, each one only once, and says how many were new."""
+    before = len(risks)
+    for line in found:
+        if not any(_is_same(line, known) for known in risks):
+            risks.append(line)
+    return len(risks) - before
 
 
 def _is_same(some: dict[str, Any], other: dict[str, Any]) -> bool:

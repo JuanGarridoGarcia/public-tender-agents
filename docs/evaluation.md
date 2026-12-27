@@ -229,12 +229,16 @@ A new version replaces the current one only if all of this is true:
 3. Its precision is at least 85 %.
 4. Its citations are correct at least 95 % of the time.
 5. It stays within the maximum cost per tender.
+6. Its share of true warnings is not clearly lower (D-093).
+7. It does not miss a requirement that leaves the company out in more than one tender more than the other version (D-093).
 
 "Clearly" means that the whole 97.5 % interval of the difference is on one side of zero. Two marks can win, so there are two chances of a lucky win. The 5 % of a 95 % interval is shared between the two, which is the correction of Bonferroni.
 
 These two marks are the mistakes that cost money to a company. A requirement that is missed can leave it out, and a serious risk that is missed can cost it penalties after winning.
 
 **Until 25 December 2026 only the recall counted,** with its 95 % interval (D-011). That rule was older than the mark of the risks. D-072 says why it changed and what it would have decided before. The comparisons below that are older than that day were judged with the first rule.
+
+**The last two are a veto of the business.** They were added on 27 December 2026, before the team was measured, and they are not applied to the comparisons of before.
 
 **A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
 

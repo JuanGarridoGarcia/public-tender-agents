@@ -330,6 +330,28 @@ To use the tools from a program that speaks MCP, this is the command that it has
 uv run python -m tender_agents.mcp_server data/store MODELS DOCUMENTS
 ```
 
-## 14. Private data
+## 14. The team
+
+| File | What it does |
+|---|---|
+| `src/tender_agents/team.py` | The three readers, the program that joins them and the reviewer (D-091), run by LangGraph (D-092) |
+| `src/tender_agents/prompts/access.md`, `money.md`, `contradictions.md` | What each reader is asked. The last one is also the second look of the single agent. `line.md` says how to write a line |
+| `src/tender_agents/prompts/review.md` | What the reviewer is asked |
+
+```
+          ┌─ access ─────────┐
+tender ───┼─ money ──────────┼─── join ─── review ─── report
+          └─ contradictions ─┘
+```
+
+- **The program decides the order,** and never a model. There is no way back, so it cannot go round and round.
+- **The reviewer needs a proof.** It can only throw out a warning with a sentence that is really in the tender, and the program checks it. What it throws out is in `dropped`, with its reason, and is not deleted.
+- **If something fails.** Without the reader of the access there is no report. If one of the other two fails, the report goes on and says what nobody looked for. If the reviewer fails, all the warnings stay.
+- **Starting again** pays only for the answers that are missing.
+- **Its limits** are the ones of the single agent: the same money and calls for each report, shared by the four.
+
+`python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures it. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
+
+## 15. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).

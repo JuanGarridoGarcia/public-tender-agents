@@ -66,6 +66,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-060](#e-060-a-warning-in-english-that-the-program-did-not-see) | 2026-12-26 | A warning in English that the program did not see | Solved |
 | [E-061](#e-061-a-cost-told-too-early-013--instead-of-015-) | 2026-12-26 | A cost told too early: 0.13 $ instead of 0.15 $ | Solved |
 | [E-062](#e-062-two-faults-in-the-draft-of-the-tools) | 2026-12-27 | Two faults in the draft of the tools | Solved, nothing had used them |
+| [E-063](#e-063-two-documents-at-once-stopped-the-server-of-mcp) | 2026-12-27 | Two documents at once stopped the server of MCP | Solved, no measure had used it |
 
 ## E-001. Old document links are refused
 
@@ -570,3 +571,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** DuckDB serves one request at a time in each connection, and it does not make the second one wait. The message was written to help whoever asked, without thinking that it is also kept.
 - **What was done.** Each request has its own connection, and the price, which shares one, makes the others wait. The message says what is expected and does not repeat what was asked.
 - **What changed.** Both are cases of the tests of the tools.
+
+## E-063. Two documents at once stopped the server of MCP
+
+- **What happened.** When several requests through MCP opened different tenders at the same time, the whole program stopped, without any message. With eight real tenders it happened in three of five tries.
+- **Why.** The library that opens the PDF files cannot be used by two threads at once, and the server of MCP attends each request in its own thread. T5.4 asked for prices and contracts at the same time, but not for documents.
+- **How it was found.** While trying the skeleton of the team with 20 tenders at once. The trial read the files in several threads, and it stopped too.
+- **What it touched.** Only the entry through MCP. The agents and all the measures read the files one by one.
+- **What was done.** The files are read one at a time, whoever asks. The same trial, three times, reads the eight tenders.
