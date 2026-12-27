@@ -98,6 +98,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-088](#d-088-the-agents-call-functions-and-the-same-ones-are-offered-through-mcp) | 2026-12-27 | 5.1 | The agents call functions, and the same ones are offered through MCP | Active |
 | [D-089](#d-089-three-tools-and-both-systems-have-them) | 2026-12-27 | 5.1 | Three tools, and both systems have them | Active |
 | [D-090](#d-090-the-team-has-to-beat-two-single-agents) | 2026-12-27 | 5.2 | The team has to beat two single agents | Active |
+| [D-091](#d-091-three-readers-by-question-and-a-reviewer) | 2026-12-27 | 5.2 | Three readers by question, and a reviewer | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1432,3 +1433,19 @@ Conditions:
 - **What it costs.** Measuring the reinforced agent on the development set, between 0.30 $ and 0.50 $ (estimated), because its readings are already paid. The exam needs about the same again. Each one needs its own permission.
 - **What it makes harder.** The team has less room to win. That is the point: a win will mean something.
 - **The rest of the rules** are in section 8 of [evaluation.md](evaluation.md): the same number of rounds, each agent earns its place, and the verdict comes from the exam.
+
+## D-091. Three readers by question, and a reviewer
+
+2026-12-27 · Step 5.2 · Active
+
+- **Decision.** Three readers get the whole tender at the same time, each one with its own instructions:
+  - **Access**: the requirements, and the documents that have to be sent.
+  - **Money**: the penalties, the causes to end the contract, the duties and deadlines, and how the price is scored.
+  - **Contradictions**: what does not match inside the two documents or between them.
+
+  A program joins what they say and checks the quotes. Then a reviewer tries to prove each warning wrong with the tender in front of it. What it throws out is not deleted: the person sees it apart.
+- **Why.** A company needs to know what leaves it out, what can cost it money and where the tender contradicts itself. The single agent answers all of it at once. In step 4.3, one look only for contradictions took the serious ones seen from 34 % to 56 %.
+- **Alternatives.** Readers by pages: nobody sees the whole tender, reading in groups gave more false warnings in step 4.3, and with a lot of thinking it costs about 0.03 $ only to read. A coordinator that decides who to call: every tender needs the same questions, so there is little to decide, and it can forget one.
+- **The weak point.** If a reader misses something of its own subject, nobody else looks for it. It has not been measured.
+- **What it costs.** About 0.02 $ per tender (estimated): four calls of 0.005 $, which is the average of the 123 calls of the section "Thinking more" of [evaluation.md](evaluation.md).
+- **The same for everybody.** The price forecast, the contracts of the company and the final advice are the same for the team and for the single agents. No agent of the team uses the tools that look at the tender again, so the single agent does not have to be measured with them (D-089).
