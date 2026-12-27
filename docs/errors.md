@@ -71,6 +71,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-065](#e-065-faults-in-the-draft-of-the-approval) | 2026-12-27 | Faults in the draft of the approval | Solved, nothing had used it |
 | [E-066](#e-066-correcting-a-line-deleted-its-condition) | 2026-12-27 | Correcting a line deleted its condition | Solved, found in the first review by a person |
 | [E-067](#e-067-the-reinforced-agent-repeated-the-documents-of-envelope-a) | 2026-12-27 | The reinforced agent repeated the documents of envelope "A" | Solved. No conclusion changes |
+| [E-068](#e-068-an-answer-with-two-versions-was-thrown-away) | 2026-12-27 | An answer with two versions was thrown away | Solved, found in the rehearsal |
 
 ## E-001. Old document links are refused
 
@@ -621,3 +622,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was found.** Attacking the draft of the program with the answer keys, before proposing its tests. The scripts that were used to measure in step 5.3 had the same fault.
 - **What was done.** Two values that are written the same are the same. The marks of the 60 reports were calculated again, without paying: 83.3 % of the serious risks and 95.2 % of the documents, as before, and no conclusion changes. The requirements and the risks were not touched.
 - **What was also checked.** Joining does not take any mark away from the reinforced agent. With the lines of the two readings one after the other, without joining them, its marks are the same.
+
+## E-068. An answer with two versions was thrown away
+
+- **What happened.** In the rehearsal (D-100), one of the ten readings of the single agent lost its second look, the one that only searches for contradictions. It was the first reading of 19607417. The report told it, and the reinforced agent, which uses that reading, told it too.
+- **Why.** The model spent the 48,000 tokens of the answer thinking, and wrote nothing. It was asked again, and it answered twice in the same text: a version without places, the words "Corrections, final answer", and a good version. The program expected only one, so it threw both away.
+- **What was done.** If an answer has several versions, the last one is used, and the steps of the run tell it. All of them have to be whole: if the last one is broken it is asked again, because the model did not want the first one any more. It is the same program for the three systems, so it favours none of them.
+- **How it was checked.** With the 7,957 answers of phases F4 and F5 that have the shape of a report, 7,896 are read as before, 60 are refused as before, and only this one changes. The reading was done again from its recordings, without paying, and now it is whole.
+- **What is left.** If the last version were the rest of the first one instead of a correction, the first one would be lost. It has never been seen.

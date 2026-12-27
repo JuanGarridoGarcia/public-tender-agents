@@ -860,6 +860,76 @@ def test_if_the_second_look_fails_twice_the_first_report_stays(
     assert (len(done["report"]["risks"]), done["problem"]) == (1, "")
 
 
+TWO_VERSIONS = (KEYS.parents[1] / "tests/fixtures/two_versions.txt").read_text(encoding="utf-8")
+ONE = json.dumps({"contradictions": [TWO_VALUES]})
+LAST = {"step": "the last version is used", "given": 2}
+
+
+# T5.22
+def test_if_the_model_corrects_itself_in_the_same_answer_the_last_version_is_used(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    """The real answer of the rehearsal: two warnings without a place, and then the good one."""
+    openrouter.plan = [GOOD, {TEXT: TWO_VERSIONS}]
+    assert launch("twice", "--spend") == 0
+    assert len(openrouter.questions) == 2, "what was already paid is not asked again"
+    done, steps = _done(desk, "twice"), _steps(desk, "twice")
+    [warning] = done["report"]["risks"]
+    assert (done["problem"], steps["refused"]) == ("", [])
+    assert "340.211,76" in warning["data"]["first"]
+    assert [place["page"] for place in warning["where"]] == [12, 8]
+    assert LAST in steps["steps"]
+
+
+# T5.22
+def test_the_last_version_of_a_whole_report_is_used_too(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    first = json.dumps(KEY | {"requirements": [], "absent": []})
+    openrouter.plan = [{TEXT: f"{first}\n\nCorrected:\n\n{GOOD[TEXT]}"}]
+    assert launch("whole", "--spend") == 0
+    assert _done(desk, "whole")["report"] == json.loads(GOOD[TEXT])
+    assert LAST in _steps(desk, "whole")["steps"]
+
+
+# T5.22
+@pytest.mark.parametrize(
+    "last",
+    [
+        pytest.param(ONE[:-20], id="cut"),
+        pytest.param('{"contradictions": "none"}', id="without its list"),
+        pytest.param("The place {page 3} was wrong.", id="it is not JSON"),
+    ],
+)
+def test_if_the_last_version_is_broken_it_is_asked_again(
+    last: str, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    """The model did not want the first one any more, so it is not used in its place."""
+    openrouter.plan = [GOOD, {TEXT: f"{ONE}\n\nCorrected:\n\n{last}"}]
+    openrouter.plan.append({TEXT: json.dumps({"contradictions": []})})
+    assert launch("twice", "--spend") == 0
+    assert len(openrouter.questions) == 3
+    assert _done(desk, "twice")["report"]["risks"] == []
+
+
+# T5.22
+@pytest.mark.parametrize(
+    "text",
+    [
+        pytest.param(ONE, id="alone"),
+        pytest.param(f"```json\n{ONE}\n```", id="in a block"),
+        pytest.param(f"I found one.\n{ONE}\nThere are no more.", id="with words around it"),
+    ],
+)
+def test_an_answer_with_one_version_is_read_as_always(
+    text: str, openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    openrouter.plan = [GOOD, {TEXT: text}]
+    assert launch("twice", "--spend") == 0
+    assert (len(openrouter.questions), len(_done(desk, "twice")["report"]["risks"])) == (2, 1)
+    assert LAST["step"] not in [one["step"] for one in _steps(desk, "twice")["steps"]]
+
+
 # T4.30
 def test_a_first_look_that_was_paid_is_not_paid_again(
     openrouter: Imitation, launch: Launch, desk: Path

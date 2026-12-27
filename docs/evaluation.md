@@ -537,6 +537,16 @@ The differences are intervals of 97.5 %.
 - **The reviewer** leaves 41 false warnings of 51, and costs 0.5 points of serious risks.
 - **What these figures are not.** The team was changed in five rounds looking at these tenders, so they are in its favour. The rehearsal with new tenders and the exam will say if it is true. The judge left 18 doubts open.
 
+### The rehearsal
+
+27 December 2026, step 5.5. The single agent read the five tenders of D-100 twice, and the reinforced one and the team once, with the company that won each one. The judge answered 246 doubts. It looked for technical faults, so its marks are not given (D-076).
+
+- **The three systems worked from start to end.** Every report has its advice for the company, the provider did not fail, and every page could be read.
+- **One fault,** in one of the ten readings of the single agent: an answer with two versions was thrown away (E-068). It is corrected.
+- **What it cost.** 0.42 $ in the account of the provider, with a limit of 0.60 $. Two thirds were for the readings, and the rest for the judge. Each report cost 0.014 $ with the single agent, 0.027 $ with the reinforced one and 0.023 $ with the team, counting the company.
+- **How long the slowest took.** Four minutes and eight seconds the single agent, four minutes and a half the reinforced one, and two minutes the team.
+- **What the exam needs because of it.** The judge could not settle 8 of the 246 doubts, 3 %, because it quoted a sentence that is not on its page. In the exam, a person has to settle the ones that are left like that.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |

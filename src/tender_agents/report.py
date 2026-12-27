@@ -44,13 +44,28 @@ def all_pages(documents: Documents) -> dict[str, list[int]]:
     return {name: list(range(1, len(pages) + 1)) for name, pages in documents.items()}
 
 
-def read_object(text: str, lists: Sequence[str] = LISTS) -> dict[str, Any]:
-    """The JSON object that has the lists of a report, even with some words around it."""
-    start, end = text.find("{"), text.rfind("}")
+def versions(text: str) -> list[dict[str, Any]]:
+    """The JSON objects of an answer. It is one, but the model can correct itself (E-068)."""
+    found: list[dict[str, Any]] = []
+    start = text.find("{")
     try:
-        content = json.loads(text[start : end + 1])
+        while start >= 0:
+            content, end = json.JSONDecoder().raw_decode(text, start)
+            found.append(content)
+            start = text.find("{", end)
     except ValueError as error:
         raise ReportError(f"the answer is not JSON: {error}") from None
+    if not found:
+        raise ReportError("the answer is not JSON: it has no object")
+    return found
+
+
+def read_object(text: str, lists: Sequence[str] = LISTS) -> dict[str, Any]:
+    """The JSON object that has the lists of a report, even with some words around it.
+
+    If there are several versions it is the last one, and only if all of them are whole.
+    """
+    content = versions(text)[-1]
     if not isinstance(content, dict) or not all(
         isinstance(content.get(one), list) for one in lists
     ):
