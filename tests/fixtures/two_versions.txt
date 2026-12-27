@@ -1,0 +1,15 @@
+{"contradictions": [{"what": "Minimum turnover for economic solvency vs estimated value", "why": "The clause says the figure must be 1.5 times the estimated value, but it equals three times that value, so both cannot hold.", "data": {"first": "2.187.075,60 € sin IVA", "second": "2.187.075,60 €"}, "where": []}, {"what": "Technical solvency base (70% of average annuity)", "why": "70% of the tender's average annual amount is 283.509,80 €, not the written figure, which comes from the estimated value divided by three.", "data": {"first": "340.211,76 €", "second": "283.509,80 €"}, "where": []}]}
+
+Corrections — final answer:
+
+{"contradictions": [
+  {
+    "what": "Average annual value used to set the technical solvency minimum",
+    "why": "The stated rule is 70% of the contract's average yearly amount (405.014 €), which gives 283.509,80 €, but the tender fixes a higher figure that matches no annuity in its own budget table.",
+    "data": {"first": "igual o superior a 340.211,76 € sin IVA", "second": "283.509,80 € (70% de 405.014,00 €)"},
+    "where": [
+      {"document": "administrative", "page": 12, "quote": "el importe anual de alguno de los tres últimos ejercicios concluidos deberá ser igual o superior a 340.211,76 € sin IVA"},
+      {"document": "administrative", "page": 8, "quote": "TOTAL ANUAL, SIN IVA 405.014,00"}
+    ]
+  }
+]}

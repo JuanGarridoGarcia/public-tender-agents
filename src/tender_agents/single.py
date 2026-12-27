@@ -22,6 +22,7 @@ from tender_agents.report import (
     read_object,
     read_report,
     shown,
+    versions,
 )
 from tender_agents.tools import TOOLS, use
 from tender_agents.trace import Places, Trace
@@ -44,11 +45,11 @@ def _whole[T](
 ) -> T:
     """What the answer says. If it cannot be read, the model has one more chance."""
     try:
-        return _read(answer, read)
+        return _read(trace, answer, read)
     except ReportError as error:
         again = f"That answer cannot be used: {error}. Write it again, whole and shorter."
         messages = [*messages, answer.message, {"role": "user", "content": again}]
-        return _read(trace.ask(f"{name}, again", messages), read)
+        return _read(trace, trace.ask(f"{name}, again", messages), read)
 
 
 def asked_twice[T](
@@ -58,10 +59,13 @@ def asked_twice[T](
     return _whole(trace, name, messages, trace.ask(name, messages), read)
 
 
-def _read[T](answer: Answer, read: Callable[[str], T]) -> T:
+def _read[T](trace: Trace, answer: Answer, read: Callable[[str], T]) -> T:
     if answer.cut_short:
         raise ReportError("it reached the maximum length, so it is not whole")
-    return read(answer.text)
+    said = read(answer.text)
+    if (given := len(versions(answer.text))) > 1:
+        trace.note("the last version is used", given=given)
+    return said
 
 
 def read_whole(trace: Trace, documents: Documents) -> Report:
