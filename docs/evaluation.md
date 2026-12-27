@@ -502,6 +502,32 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 - **What the team still misses** has no common cause: of the serious risks that it does not see at all, most are contradictions between two sentences, and three are penalties, in nine tenders. So the sixth round is kept, because more changes now would fit the team to these 20 tenders.
 - **The advantage over the reinforced agent is not proved.** It is one reading, and this mix was the best of eight that were estimated on the same tenders. Four doubts of the team are still open, and they count against it.
 
+### The frozen team, three readings
+
+27 December 2026, step 5.3. The team of round 5 did not change any more, and it read the 20 development tenders two more times. The reinforced agent joins the three pairs of readings of the single agent. 60 reports of each one. Before measuring, the team was to stay if it was not behind the reinforced agent in serious risks, in tenders with nothing missed or in false warnings. It is ahead in the three.
+
+| 60 reports of 20 tenders | Single agent | Reinforced | Team | Team less reinforced | Team less single |
+|---|---|---|---|---|---|
+| Nothing missed | 85.0 % | 86.7 % | 93.3 % | 0.0 to +20.0 | 0.0 to +23.3 |
+| All of it right | 70.0 % | 70.0 % | 76.7 % | 0.0 to +20.0 | 0.0 to +20.0 |
+| Requirements | 94.0 % | 95.4 % | 96.8 % | 0.0 to +3.6 | 0.0 to +7.5 |
+| Serious risks | 75.9 % | 83.3 % | 86.3 % | -3.5 to +9.9 | +4.8 to +16.7 |
+| True warnings | 80.2 % | 75.5 % | 82.6 % | +1.1 to +12.3 | -1.7 to +5.6 |
+| False warnings | 43 of 217 | 60 of 245 | 41 of 235 | | |
+| Documents to send | 91.3 % | 95.2 % | 97.1 % | -0.3 to +4.5 | +2.5 to +10.1 |
+| Price | 85.4 % | 90.4 % | 89.4 % | -5.1 to +3.2 | +1.0 to +8.1 |
+| Quotes on their page | 98.1 % | 98.0 % | 98.3 % | -0.2 to +0.9 | -0.2 to +0.7 |
+| Says what the tender does not ask for | 90.0 % | 85.6 % | 84.4 % | -6.4 to +2.7 | -11.2 to -1.5 |
+| Cost per tender | 0.0100 $ | 0.0225 $ | 0.0204 $ | | |
+
+The differences are intervals of 97.5 %.
+
+- **Against the single agent,** the team sees more serious risks and more of the documents, and it is not chance.
+- **Against the reinforced agent,** its warnings are true more often. In serious risks it is ahead, but that is not proved.
+- **What is worse.** The team is less right when it says what a tender does not ask for. If any reader finds something of a kind, the report does not say that it is absent.
+- **The reviewer** leaves 41 false warnings of 51, and costs 0.5 points of serious risks.
+- **What these figures are not.** The team was changed in five rounds looking at these tenders, so they are in its favour. The rehearsal with new tenders and the exam will say if it is true. The judge left 18 doubts open.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |

@@ -59,8 +59,10 @@ def _is_inside(some: list[str], others: list[str]) -> bool:
 
 
 def _have_the_same_name(line: Line, known: Line) -> bool:
+    """More than half of the words. "Proof of the economic solvency" and "Proof of the technical
+    solvency" share exactly half, and they are two documents."""
     names, others = (
         {word[:ROOT] for word in pieces(one["what"]) if len(word) > 3 or word[0].isdigit()}
         for one in (line, known)
     )
-    return len(names & others) * 2 >= len(names | others) > 0
+    return len(names & others) * 2 > len(names | others)
