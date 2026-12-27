@@ -10,8 +10,9 @@ Nothing is paid twice: a run that is done is not repeated, and one that was cut 
 The reinforced agent joins two runs of the way `twice` (D-090), so they have to be done before it,
 in the same folder. It only pays for its reviewer.
 
-With `--companies`, it reads the practice tenders of D-078 instead, which have no key. The file is
-the one of `evaluation.companies`. Each report also says what the company that won should do.
+With `--companies`, it reads the practice tenders of D-078 instead, which have no key, or the five
+of the rehearsal (D-100). The file is the one of `evaluation.companies`. Each report also says what
+the company that won should do.
 """
 
 import argparse

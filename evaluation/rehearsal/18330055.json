@@ -1,0 +1,218 @@
+{
+ "tender": "18330055",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "amount": "33.000,00"
+   },
+   "note": "With the resources of others, the company itself has to reach half of it (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles por importe igual o superior al valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Valor Estimado: Valor 33.000,00"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "MEDIO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Certificación de Conformidad con el Esquema Nacional de Seguridad con un nivel MEDIO"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "Certificación de Conformidad con el Esquema Nacional de Seguridad, al menos, con un nivel MEDIO"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE), which is compulsory",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Inscripción ROLECE: Obligatoria √ SI"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "acreditar la constitución de la garantía de un 5% del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the contract or doing it badly",
+   "data": {
+    "amount": "Entre el 10 y el 40 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Entre el 10 y el 40 % del precio de adjudicación IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The software installed and working after signing",
+   "data": {
+    "time": "15 días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Suministro y puesta en marcha 15 días naturales Desde formalización"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "La puesta en marcha se realizará en fecha límite de quince días naturales tras la formalización del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "article 85 of the general regulation"
+   },
+   "note": "The document does not give points or a formula. Saying so, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Procedimiento Tramitación Criterios adjudicación Simplificado art. 159.1 LCSP Ordinaria Precio"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Art. 85 RD 1098/2001, 12 octubre"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "La declaración responsable se presentará conforme al modelo incluido en el Anexo del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Modelo de declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Registration in the official register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "3. Oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Modelo de oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid, with the commitment to form it",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Si varias empresas concurren constituyendo una unión temporal, cada una de las que la componen deberá acreditar su personalidad, capacidad y solvencia, presentando todas y cada una presentar la correspondiente declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "aportando en documento anexo a la presente declaración el compromiso de constitución de la unión"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of the companies that lend their solvency",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "presentará, junto con la Declaración responsable propia"
+    }
+   ]
+  }
+ ]
+}

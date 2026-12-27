@@ -1,0 +1,387 @@
+{
+ "tender": "19607417",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "amount": "2.187.075,60 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "referido al mejor ejercicio de los tres (3) últimos concluidos deberá ser igual o superior al siguiente importe: 2.187.075,60 € sin IVA"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in one of the last three years",
+   "data": {
+    "amount": "340.211,76 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "el importe anual de alguno de los tres últimos ejercicios concluidos deberá ser igual o superior a 340.211,76 € sin IVA"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Certificate of Microsoft as Licensing Solution Provider (LSP), allowed to sell Enterprise Agreement contracts",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberán aportar certificación de Microsoft que las acredite como “Licensing Solution Providers (LSP)” autorizadas para gestionar la venta de contratos Enterprise Agreement (EA)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deben disponer de la certificación de Microsoft que les acredite como “Licensing Solution Providers (LSP)”"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "5% del importe del precio de adjudicación, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "The estimated value is worked out for one year, and it is the one of the 36 months",
+   "data": {
+    "first": "un año",
+    "second": "36 meses"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "teniendo en cuenta las unidades a suministrar para la duración de un año"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Plazo: 36 meses a contar desde el 1 de julio de 2026"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Presupuesto base de licitación 1.215.042,00 €"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Oferta económica: 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Puntuación de la oferta que se valora = 100 x oferta más económica"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Los establecidos en el artículo 85 del RGLCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European declaration (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "una declaración responsable que se ajustará al formulario de documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Yearly turnover, annex VI",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "se incluirán los Anexos VI y VII"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "SOLVENCIA ECONÓMICA Y FINANCIERA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Main supplies of the last three years, annex VII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "se incluirán los Anexos VI y VII"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "DECLARACIÓN RELATIVA A LOS PRINCIPALES SUMINISTROS EFECTUADOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "European declaration of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "cada una de ellas también deberá presentar la anterior declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid, annex III, and the declaration of each company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "cada empresa participante aportará una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Submission to the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of small company and of group of companies, annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "se presentará declaración de PYME y de que la empresa licitadora pertenece o no a un grupo de empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the resources for the contract, annex V",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Las empresas licitadoras deberán presentar compromiso, conforme al Anexo V"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of Microsoft as Licensing Solution Provider",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOBRE Nº 1 DE \"DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Deberán aportarse los documentos acreditativos de que la empresa licitadora cuenta con los certificados que, en su caso, se exijan en el apartado 13.8"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex I, with the prices of each licence (annex A) and of the additional ones (annex B)",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE Nº 2 DE"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Dentro de este sobre se incluirá cumplimentado el Anexo I del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "modelo que se incluye como Anexo A) de la oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Benefits of the licence agreement that the company commits itself to give",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE Nº 2 DE"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "incluirán en este sobre un documento con la descripción de los beneficios asociados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of confidential documents, annex VIII",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Obligatoriamente se deberá presentar en el sobre 2 el Anexo VIII"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about subcontracting, annex IX",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberá presentarse una declaración jurada del representante legal de la empresa indicando si se va a realizar la totalidad de los trabajos con medios propios"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "DECLARACIÓN RELATIVA A LA SUBCONTRATACIÓN"
+    }
+   ]
+  }
+ ]
+}

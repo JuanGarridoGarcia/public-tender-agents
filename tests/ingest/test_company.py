@@ -172,6 +172,25 @@ def test_the_file_of_the_companies_has_what_was_known_when_the_tender_was_publis
     assert [[c["awarded"] for c in rows] for rows in found.values()] == [[date(2019, 4, 5)]] * 2
 
 
+# T5.21
+def test_the_file_of_the_rehearsal_has_only_its_tenders(
+    tiny_months: None, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    load_pages(sorted((MONTHS / "past").glob("*/*.atom")), tmp_path / "state")
+    load_pages(PAGES, tmp_path / "regions")
+    (tmp_path / "practice.txt").write_text("18849016")
+    (tmp_path / "rehearsal").mkdir()
+    (tmp_path / "rehearsal/9297953.json").write_text("{}")
+    monkeypatch.setattr(cases, "PRACTICE", tmp_path / "practice.txt")
+    monkeypatch.setattr(cases, "REHEARSAL", tmp_path / "rehearsal")
+    order = [str(tmp_path), str(tmp_path / "cases.json")]
+    for option, tender in (([], "18849016"), (["--rehearsal"], "9297953")):
+        cases.main([*order, *option])
+        assert [*cases.read_cases(tmp_path / "cases.json")] == [tender]
+    with pytest.raises(SystemExit):
+        cases.main([*order, "--rehearsal", "--excluded"])
+
+
 # T4.34
 def test_the_file_says_what_each_lot_is_about(
     tiny_months: None, tmp_path: Path, monkeypatch: pytest.MonkeyPatch

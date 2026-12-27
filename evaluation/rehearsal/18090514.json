@@ -1,0 +1,452 @@
+{
+ "tender": "18090514",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "amount": "69.421,50 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "deberá ser al menos igual al Valor Estimado del contrato por el que se licita"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Total 69.421,50 €"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Valor estimado del contrato 69.421,50 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "One similar service in the last three years, at least as long as this one",
+   "data": {
+    "contracts": "un servicio",
+    "duration": "igual o superior a este contrato",
+    "amount": "70% del valor estimado"
+   },
+   "note": "It is 48,595.05 €. New companies can prove it in another way (page 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "al menos se acredite la ejecución de un servicio similar al objeto del contrato, de duración igual o superior a este contrato, en el curso de los últimos tres años, y de al menos igual al 70% del valor estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE), on the last day to bid",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "☒ SI ☐ NO Porcentaje de la garantía definitiva 5 %"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Su cuantía será igual al 5 por 100 del importe del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "duty",
+   "what": "News every day of the year, holidays included, five times a day from seven in the morning",
+   "data": {
+    "time": "cinco veces al día, desde las 07:00 h de la mañana, durante todo el año"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Esta plataforma debe actualizarse cinco veces al día, desde las 07:00 h de la mañana, durante todo el año"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The most that can be bid",
+   "data": {
+    "first": "23.140,50 €",
+    "second": "55.176,00€"
+   },
+   "level": "serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Presupuesto base de licitación 23.140,50 €"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Presupuesto base de licitación (IVA INCLUIDO) 28.000,00 €"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "CINCUENTA Y CINCO MIL CIENTO SETENTA Y SEIS EUROS (55.176,00€) IVA INCLUIDO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The day when the contract ends",
+   "data": {
+    "first": "31 de Diciembre de 2026",
+    "second": "15 de Diciembre de 2026"
+   },
+   "level": "serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Desde el 1 de Enero de 2026 hasta el 31 de Diciembre de 2026"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Del 1 de Enero de 2026 al 15 de Diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The points for the radio and television channels that are followed",
+   "data": {
+    "first": "15 Puntos",
+    "second": "10 puntos"
+   },
+   "level": "serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Cobertura de medios audiovisuales. (15 Puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "igual o superior a 360 medios audiovisuales, serán puntuadas con 10 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Cobertura de medios audiovisuales (hasta 15 puntos)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What happens if a special condition is broken: the contract ends, or a penalty of 5 %",
+   "data": {
+    "first": "La resolución del contrato",
+    "second": "5% del precio inicial"
+   },
+   "level": "serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "☐ La aplicación de las penalidades establecidas en el apartado 18 del Anexo I ☒ La resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Por incumplimiento de las condiciones especiales de ejecución Se establece una penalización en la proporción del 5% del precio inicial del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the work is done",
+   "data": {
+    "first": "Cuartel General del Ejercito",
+    "second": "en sus propias dependencias"
+   },
+   "level": "serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Lugar de ejecución de la prestación Cuartel General del Ejercito"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "La empresa contratista estará obligada a ejecutar el contrato \"en sus propias dependencias”"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The total of the three years does not match its sum",
+   "data": {
+    "first": "101.652,89",
+    "second": "69.421,50 €"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Totales 101.652,89 21.347,11 € 84.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Total 69.421,50 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is worked out: by units, or one amount for everything",
+   "data": {
+    "first": "precios unitarios",
+    "second": "tanto alzado"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "El precio del contrato se formula en términos de precios unitarios referidos a los distintos componentes de la prestación, unidades de ejecución o unidades de tiempo SI ☒"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Se estima que el importe máximo a tanto alzado no rebasará la cantidad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the tender is processed",
+   "data": {
+    "first": "ordinaria",
+    "second": "ANTICIPADA"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "☒ Tramitación ordinaria ☐ Tramitación urgente ☐ Tramitación anticipada"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Tramitación del expediente: ☐ ORDINARIA ☐ URGENTE ☒ ANTICIPADA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The number of the file, which goes in every invoice",
+   "data": {
+    "first": "2025/ETSAE0902/00001544E",
+    "second": "2025/ETSAE0902/00000664E"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "2025/ETSAE0902/00001544E"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "EXPEDIENTE 2025/ETSAE0902/00000664E"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60",
+    "formula": "60 * (budget - bid) / (budget - min(70% of the budget, lowest))",
+    "abnormal": "by the final points: one bidder, more than 95 points; two, more than 20 above the other; three or more, more than 10 above the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Importe del precio ofertado para la prestación del servicio completo (hasta 60 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "(P1) = 60 x (PBL (€) (SIN IVA) – Oferta empresa (€) (SIN IVA)"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Para este expediente es el 70% del PBL (sin IVA)"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Cuando, concurriendo un solo licitador, la puntuación final ofertada sea superior a 95 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "la que sea superior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "las que sean superiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II, one for each company of a joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "las proposiciones constarán en un ÚNICO SOBRE"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Declaración responsable, conforme al modelo fijado en el Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the security requirements",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The contract is not classified (page 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Declaración responsable del cumplimiento de los requisitos de seguridad establecida en la cláusula 15 del pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid, annex IV",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se deberá presentar una declaración, conforme al modelo establecido en el Anexo IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of group of companies, annex V",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "DECLARACIÓN DE PERTENENCIA A GRUPO EMPRESARIAL. Conforme al modelo que se acompaña como Anexo V"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and the other criteria, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "La OFERTA ECONÓMICA será formulada conforme al modelo fijado en el Anexo III"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the written and online media that are followed",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Deberá de adjuntarse un listado numérico y nominal de medios que se siguen"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Deberá de adjuntarse un listado numérico y nominal de medios que se siguen"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the radio and television channels that are followed",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Deberá de adjuntarse un listado numérico y nominal de medios audiovisuales que se siguen"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Deberá de adjuntarse un listado numérico y nominal de medios audiovisuales que se siguen"
+    }
+   ]
+  }
+ ]
+}
