@@ -194,14 +194,24 @@ def test_no_forgotten_secret_enters_the_image(tmp_path: Path) -> None:
 # T1.8
 @pytest.mark.image
 def test_the_image_carries_only_what_it_needs() -> None:
-    groups = tomllib.loads((ROOT / "pyproject.toml").read_text())["dependency-groups"]
-    tools = {
-        re.split(r"[<>=~!\[ ]", tool)[0].lower() for group in groups.values() for tool in group
-    }
-    listing = "import importlib.metadata as m; print(*(d.name.lower() for d in m.distributions()))"
-    installed = docker("run", "--rm", "--entrypoint", "python", IMAGE, "-c", listing).split()
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text())
+    tools, asked = (
+        {re.split(r"[<>=~!\[; ]", one)[0].lower() for group in groups for one in group}
+        for groups in (project["dependency-groups"].values(), [project["project"]["dependencies"]])
+    )
+    # A library of the system can bring one that is also a tool, as LangGraph does with PyYAML.
+    assert not tools & asked, "the system itself asks for a development tool"
+    order = "uv export --frozen --no-default-groups --no-hashes --no-annotate --no-header"
+    result = subprocess.run(
+        [*order.split(), "--no-emit-project"], cwd=ROOT, capture_output=True, text=True, check=True
+    )
+    needed = {re.split(r"[=; ]", line)[0] for line in result.stdout.splitlines()}
+    listing = "import importlib.metadata as m; print(*(d.name for d in m.distributions()))"
+    found = docker("run", "--rm", "--entrypoint", "python", IMAGE, "-c", listing).split()
+    installed = {re.sub(r"[-_.]+", "-", name).lower() for name in found}
     assert "tender-agents" in installed
-    assert not tools & set(installed), "development tools inside the image"
+    extra = installed - needed - {"tender-agents"}
+    assert not extra, f"nothing of the system needs {extra}: take it out of the image"
 
     layers = docker("history", "--human=false", "--format", "{{.Size}}", IMAGE).split()
     size = sum(map(int, layers))

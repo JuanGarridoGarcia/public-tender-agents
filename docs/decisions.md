@@ -1460,7 +1460,7 @@ Conditions:
 - **Decision.** LangGraph starts the readers at once, waits for them, calls the reviewer and keeps what each one said. It is an open source library made for this.
 - **Alternatives.** Our own code: for such a simple team it is enough, but the pause for a person, and going on days later, would be ours to write and to test. One step of AWS for each agent: it ties the team to AWS, and it is hard to test on another machine.
 - **What was tried.** A team of imitations, with one of them broken. When it was started again, it repeated only the broken one, called the reviewer and stopped to wait for a person.
-- **What it costs.** No money. It takes 58 MB, and the image was 241 MB with a limit of 400. It changes often, six versions between 10 and 22 December 2026, so the version is fixed by `uv.lock`.
+- **What it costs.** No money. The image goes from 278 to 356 MB, with a limit of 400. It changes often, six versions between 10 and 22 December 2026, so the version is fixed by `uv.lock`.
 - **It could send data outside.** It brings a library that sends every step to a service if some variables of the machine are set. It was tried: with them, nine requests left. The team closes that door by itself, and then none leaves.
 - **What is left for later.** Where the state is kept while a person decides (step 5.4), and how to wait inside AWS (phase F6).
 

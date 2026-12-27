@@ -11,7 +11,7 @@ again with the same recordings pays only for what is missing.
 
 import json
 from collections.abc import Callable
-from dataclasses import asdict, dataclass, replace
+from dataclasses import asdict, dataclass
 from functools import cache, partial
 from typing import Annotated, Any, Protocol, TypedDict
 
@@ -76,10 +76,7 @@ class Desk:
     documents: Documents
 
     def ask[T](self, name: str, task: str, question: str, read: Callable[[str], T]) -> T:
-        # The model remembers its last question to guess the size of the next one, so each agent
-        # has its own. The money and the steps are of all of them.
-        own = Trace(replace(self.trace.model), self.trace.steps)
-        return asked_twice(own, name, task, question, read)
+        return asked_twice(self.trace, name, task, question, read)
 
 
 class _Node(Protocol):

@@ -30,6 +30,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/training/` | Tests of the price model, its rivals, the score, and the locks of its exam |
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
 | `tests/tools/` | Tests of the tools of the agents, directly and through MCP |
+| `tests/team/` | Tests of the team, with recorded answers for each agent |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, a few real records of tenders, and a draw of real awards |
 | `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost the draw of the tenders for the exam, the answer keys and the program that gives the marks. They are not part of the system |
@@ -348,7 +349,7 @@ tender ───┼─ money ──────────┼─── join ─
 - **The reviewer needs a proof.** It can only throw out a warning with a sentence that is really in the tender, and the program checks it. What it throws out is in `dropped`, with its reason, and is not deleted.
 - **If something fails.** Without the reader of the access there is no report. If one of the other two fails, the report goes on, and `missing` says what nobody looked for. If the reviewer fails, all the warnings stay, and `missing` says it (D-094).
 - **Starting again** pays only for the answers that are missing.
-- **Its limits** are the ones of the single agent: the same money and calls for each report, shared by the four.
+- **Its limits** are the ones of the single agent: the same money and calls for each report, shared by the four. A call that does not fit waits for the others to give back what they did not use (E-064).
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures it. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
 

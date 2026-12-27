@@ -26,6 +26,7 @@ from tender_agents.tools import search
 from tender_agents.trace import Trace
 from tests.client.imitation import Imitation, running
 from tests.documents.pages import ANNOUNCEMENT
+from tests.team.agents import INSTRUCTIONS, Agents
 
 # Real tenders, but their documents here are the announcement of the gazette.
 TENDER, OTHER = "20845616", "20876891"
@@ -661,6 +662,63 @@ def test_the_second_look_gets_every_page_and_nothing_of_the_first_report(
     report = _done(desk, "twice")["report"]
     assert report["risks"] == [TWO_VALUES | {"kind": "contradiction"}]
     assert report["requirements"] == [VALUE | {"what": "zzz"}]
+
+
+# T5.7
+def test_the_team_goes_from_the_documents_to_the_mark(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    penalty = _line("penalty", "It is on page 2", {}, 1, "Económico (Ponderación: 60%)")
+    penalty["where"][0]["document"] = "technical"
+    # Seen by the reader of the money too, with its two values the other way round.
+    again = TWO_VALUES | {"kind": "contradiction"}
+    again["data"] = {"first": "60%", "second": "847.583"}
+    team = Agents(
+        openrouter,
+        together=3,
+        access={"requirements": [VALUE, SENT], "documents": [], "absent": ABSENT},
+        money={"risks": [penalty, again], "price": [PRICE]},
+        contradictions={"contradictions": [TWO_VALUES, TWO_VALUES]},
+    )
+    assert launch("team", "--spend") == 0
+    assert not team.at_once.broken, "the readers do not work at the same time"
+    assert team.asked == dict.fromkeys(INSTRUCTIONS, 1)
+    for _, question in team.questions:
+        assert _marks(question["messages"][1]["content"].split("# The warnings")[0]) == EVERY_PAGE
+    done = _done(desk, "team")
+    assert (done["problem"], done["missing"], done["dropped"]) == ("", [], [])
+    assert done["elapsed"] > 0
+    report = done["report"]
+    assert report["requirements"] == [VALUE, SENT]
+    assert (report["price"], report["absent"]) == ([PRICE], ABSENT)
+    assert sorted(line["kind"] for line in report["risks"]) == ["contradiction", "penalty"]
+    [found] = [line for line in report["risks"] if line["kind"] == "penalty"]
+    assert found["where"][0]["page"] == 2
+
+    order = [str(desk / "work/runs"), str(desk / "pdf"), "--keys", str(desk / "keys")]
+    assert score.main([*order, "--verdicts", str(desk / "none.json")]) == 0
+    summary = json.loads((desk / "work/runs/team.score.json").read_text())
+    for name in ("recall", "citations", "price", "abstention"):
+        assert summary["marks"][name]["mark"] == 1, name
+    assert summary["cost per tender"] == pytest.approx(openrouter.bill)
+
+    # The same again, from the recordings: nothing is asked. How long it takes is not known.
+    (desk / f"work/runs/team/{TENDER}.1.json").unlink()
+    assert launch("team", "--spend") == 0
+    assert team.asked.total() == len(INSTRUCTIONS)
+    assert _done(desk, "team") == done | {"elapsed": None}
+
+
+# T5.8
+def test_a_report_of_the_team_tells_who_failed(
+    openrouter: Imitation, launch: Launch, desk: Path
+) -> None:
+    Agents(openrouter, money=USELESS[TEXT])
+    launch("team", "--spend")
+    done = _done(desk, "team")
+    assert done["missing"] == ["money"]
+    assert "money" in done["problem"]
+    assert done["report"]["requirements"]
 
 
 # T4.30
