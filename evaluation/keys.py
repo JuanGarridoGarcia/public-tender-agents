@@ -24,6 +24,7 @@ from tender_agents.pdf import pages_of
 from tender_agents.quotes import is_on_page, pieces
 
 KEYS = Path(__file__).parent / "keys"
+REHEARSAL = Path(__file__).parent / "rehearsal"  # five tenders, read once before the exam (D-076)
 CHECKED = Path(__file__).parent / "checked.json"
 KINDS = {
     "requirements": {
@@ -124,7 +125,7 @@ def line_problems(line: Line, part: str, pages: Pages) -> list[str]:
 def main(folder: Path, tenders: list[str]) -> int:
     wrong = 0
     checked = json.loads(CHECKED.read_text()) if CHECKED.exists() else {}
-    for path in sorted(KEYS.glob("*.json")):
+    for path in sorted([*KEYS.glob("*.json"), *REHEARSAL.glob("*.json")]):
         if tenders and path.stem not in tenders:
             continue
         key = read_key(path)

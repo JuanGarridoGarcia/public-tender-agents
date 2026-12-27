@@ -11,7 +11,7 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import keys
-from evaluation.keys import KEYS, KINDS, fingerprint, problems, read_key
+from evaluation.keys import KEYS, KINDS, REHEARSAL, fingerprint, problems, read_key
 from tender_agents.pdf import DOCUMENTS, pages_of
 from tests.documents.pages import ANNOUNCEMENT
 
@@ -155,9 +155,11 @@ def test_nothing_else_can_be_minor(part: str) -> None:
 
 # T4.3
 def test_no_key_has_changed_since_it_was_checked() -> None:
-    now = {path.stem: fingerprint(path) for path in KEYS.glob("*.json")}
+    both = [[*folder.glob("*.json")] for folder in (KEYS, REHEARSAL)]
+    now = {path.stem: fingerprint(path) for paths in both for path in paths}
     checked = json.loads(keys.CHECKED.read_text(encoding="utf-8"))
-    assert now
+    assert [len(paths) for paths in both] == [20, 5]
+    assert len(now) == 25, "a tender is in the two folders"
     assert now == checked, "run: python -m evaluation.keys FOLDER, with the PDF files at hand"
 
 
@@ -177,6 +179,7 @@ def desk(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
         document.new_page(600, 800, 0)  # so the two documents are not the same
         document.save(tmp_path / "030/ppt.pdf")
     monkeypatch.setattr(keys, "KEYS", tmp_path / "keys")
+    monkeypatch.setattr(keys, "REHEARSAL", tmp_path / "rehearsal")
     monkeypatch.setattr(keys, "CHECKED", tmp_path / "checked.json")
     key = {
         "tender": "030",
@@ -232,6 +235,20 @@ def test_checking_one_key_does_not_touch_the_others(desk: Path) -> None:
     (desk / "keys/031.json").write_text("{}", encoding="utf-8")
     assert keys.main(desk, ["030"]) == 0
     assert _checked(desk) == before
+
+
+# T5.21
+def test_a_key_of_the_rehearsal_is_checked_like_the_others(desk: Path) -> None:
+    path = desk / "rehearsal/031.json"
+    path.parent.mkdir()
+    shutil.copytree(desk / "030", desk / "031")
+    good = (desk / "keys/030.json").read_text(encoding="utf-8").replace('"030"', '"031"')
+    path.write_text(good, encoding="utf-8")
+    assert keys.main(desk, []) == 0
+    assert _checked(desk).keys() == {"030", "031"}
+    path.write_text(good.replace('"page": 4', '"page": 3'), encoding="utf-8")
+    assert keys.main(desk, []) == 1
+    assert _checked(desk).keys() == {"030"}
 
 
 # T4.4

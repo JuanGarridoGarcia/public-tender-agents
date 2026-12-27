@@ -1,9 +1,10 @@
 """Writes the public contracts of the company that won each practice tender (D-078). It is free.
 
-Usage: python -m evaluation.companies STORES OUTPUT.json [--excluded], with the two stores in
-STORES/state and STORES/regions. The contracts are the ones known on the day the tender was
-published (D-029). Only companies: a person who works alone is left out. With `--excluded` it
-writes the companies of `excluded.json` instead, which did not meet a requirement (D-084).
+Usage: python -m evaluation.companies STORES OUTPUT.json [--excluded | --rehearsal], with the two
+stores in STORES/state and STORES/regions. The contracts are the ones known on the day the tender
+was published (D-029). Only companies: a person who works alone is left out. With `--excluded` it
+writes the companies of `excluded.json` instead, which did not meet a requirement (D-084), and with
+`--rehearsal` the ones that won the five tenders of the rehearsal (D-076, D-100).
 """
 
 import argparse
@@ -19,6 +20,7 @@ from itertools import repeat
 from pathlib import Path
 from typing import Any
 
+from evaluation.keys import REHEARSAL
 from tender_agents import past
 from tender_agents.company import Contract, Tender, is_company
 from tender_agents.past import Database, contracts_at, open_past
@@ -73,6 +75,11 @@ def practice() -> list[str]:
     return PRACTICE.read_text(encoding="utf-8").split()
 
 
+def rehearsal() -> list[str]:
+    """Only the ones that have their key, so it is written before anything reads them (D-076)."""
+    return sorted(path.stem for path in REHEARSAL.glob("*.json"))
+
+
 def winners(db: Database, tender: int) -> list[str]:
     """The companies that won it, as the last record says it."""
     found = db.execute(_WINNERS, [tender]).fetchall()
@@ -117,7 +124,7 @@ def case_of(stores: Path, tender: str, companies: Sequence[str] = ()) -> dict[st
 
 def read_cases(path: Path) -> dict[str, Case]:
     """The cases of the file. A tender that is not for practice is refused, and an old file too."""
-    known = {*practice(), *(one.tender for one in read_excluded())}
+    known = {*practice(), *rehearsal(), *(one.tender for one in read_excluded())}
     cases = {}
     content = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(content, dict) or content["made by"] != made_by():
@@ -137,9 +144,13 @@ def main(arguments: list[str]) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stores", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--excluded", action="store_true")
+    which = parser.add_mutually_exclusive_group()
+    which.add_argument("--excluded", action="store_true")
+    which.add_argument("--rehearsal", action="store_true", help="the companies that won those five")
     options = parser.parse_args(arguments)
-    wanted: dict[str, list[str]] = {tender: [] for tender in practice()}
+    wanted: dict[str, list[str]] = {
+        tender: [] for tender in (rehearsal() if options.rehearsal else practice())
+    }
     if options.excluded:
         wanted = {}
         for one in read_excluded():

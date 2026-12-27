@@ -7,6 +7,7 @@ import shutil
 from collections.abc import Callable, Iterator
 from dataclasses import replace
 from functools import cache
+from hashlib import sha256
 from itertools import pairwise
 from pathlib import Path
 from typing import Any
@@ -14,9 +15,9 @@ from typing import Any
 import pypdfium2 as pdfium
 import pytest
 
-from evaluation import run, score
-from evaluation.companies import made_by, practice, read_cases, read_excluded
-from evaluation.keys import KEYS, KINDS, line_problems, read_key
+from evaluation import companies, run, score
+from evaluation.companies import made_by, practice, read_cases, read_excluded, rehearsal
+from evaluation.keys import KEYS, KINDS, REHEARSAL, line_problems, read_key
 from tender_agents.company import BID, NOT_ENOUGH, PLAN, PURPOSE
 from tender_agents.pdf import pages_of, read_pages
 from tender_agents.quotes import pieces
@@ -985,6 +986,11 @@ def test_a_tender_that_could_not_be_read_has_no_advice(
     assert len(openrouter.questions) == 2
 
 
+def _groups() -> dict[str, str]:
+    with (KEYS.parent / "tenders.csv").open() as file:
+        return {row["tender"]: row["group"] for row in csv.DictReader(file)}
+
+
 # T4.34
 def test_only_the_practice_tenders_can_be_read_with_a_company(
     openrouter: Imitation,
@@ -992,11 +998,11 @@ def test_only_the_practice_tenders_can_be_read_with_a_company(
     cases: Callable[..., str],
     capsys: pytest.CaptureFixture[str],
 ) -> None:
-    """The others are closed until the end (D-078), and the exam is never read here."""
-    allowed = set(practice())
-    with (KEYS.parent / "tenders.csv").open() as file:
-        groups = {row["tender"]: row["group"] for row in csv.DictReader(file)}
-    assert len(allowed) == 43
+    """The others are closed until the end (D-078), and the exam is never read here. The five of
+    the rehearsal have their key, so they are open too (D-100)."""
+    allowed = {*practice(), *rehearsal()}
+    groups = _groups()
+    assert (len(practice()), len(allowed)) == (43, 48)
     assert {groups[tender] for tender in allowed} == {"automatic"}
     for tender in sorted(set(groups) - allowed):
         with pytest.raises(ValueError, match="not one of the practice tenders"):
@@ -1015,6 +1021,55 @@ def test_the_tenders_of_the_excluded_companies_can_be_read(cases: Callable[..., 
     """They are for practice too (D-084)."""
     tenders = {one.tender for one in read_excluded()}
     assert set(read_cases(Path(cases(*tenders)))) == tenders
+
+
+# T5.21
+def test_the_rehearsal_has_the_five_tenders_that_were_drawn() -> None:
+    """Nobody can change one for another that is easier: the draw can be done again."""
+    drawn = sorted(
+        (one for one, group in _groups().items() if group == "automatic" and one not in practice()),
+        key=lambda one: sha256(f"D-076 {one}".encode()).hexdigest(),
+    )
+    assert rehearsal() == sorted(drawn[:5])
+
+
+# T5.21
+@pytest.mark.parametrize("missing", rehearsal())
+def test_a_tender_of_the_rehearsal_is_not_read_before_its_key_is_written(
+    missing: str,
+    openrouter: Imitation,
+    launch: Launch,
+    cases: Callable[..., str],
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    written = tmp_path / "written"
+    shutil.copytree(REHEARSAL, written)
+    monkeypatch.setattr(companies, "REHEARSAL", written)
+    assert set(read_cases(Path(cases(*rehearsal())))) == set(rehearsal())
+    (written / f"{missing}.json").unlink()
+    with pytest.raises(ValueError, match=f"{missing} is not one of the practice tenders"):
+        launch("whole", "--companies", cases(PRACTICE_ONE, missing), "--spend")
+    assert openrouter.questions == []
+
+
+# T5.21
+def test_the_rehearsal_goes_from_the_documents_to_its_marks(
+    openrouter: Imitation, launch: Launch, cases: Callable[..., str], desk: Path
+) -> None:
+    """With the companies, and marked with its own keys. The development keys do not have it."""
+    one = rehearsal()[0]
+    shutil.copytree(desk / "pdf" / TENDER, desk / "pdf" / one)
+    order = ("whole", "--companies", cases(one))
+    assert launch(*order, "--spend", tenders=(one,)) == 0
+    assert set(_done(desk, "whole", one)["companies"]) == {COMPANY}
+    marks = [str(desk / "work/runs"), str(desk / "pdf"), "--verdicts", str(desk / "none.json")]
+    assert score.main([*marks, "--keys", str(REHEARSAL)]) == 0
+    summary = json.loads((desk / "work/runs/whole.score.json").read_text())
+    assert (summary["runs"], summary["tenders"]) == (1, 1)
+    # The figures of development cannot get one of these by mistake.
+    with pytest.raises(FileNotFoundError, match=one):
+        score.main(marks)
 
 
 # T4.34

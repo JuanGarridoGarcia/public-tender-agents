@@ -1,0 +1,385 @@
+{
+ "tender": "17942287",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "amount": "37.050,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "El volumen anual deberá ser, como mínimo, de treinta y siete mil cincuenta euros (37.050,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "data": {
+    "amount": "70 % de su anualidad media"
+   },
+   "note": "The yearly average is 24,700 €, so it is 17,290 €. Companies younger than five years do not have to prove it (page 66)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "El importe anual acumulado en el año de mayor ejecución debe ser igual o superior al 70 % de su anualidad media"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "A person for the contract, with studies in computing or a university degree",
+   "data": {
+    "people": "un informático/a",
+    "degree": "licenciado/a universitario/a"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Que como mínimo deberá ser un informático/a o licenciado/a universitario/a"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Que como mínimo deberá ser un informático/a o licenciado/a universitario/a"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE), or the one of the region, on the last day to bid",
+   "data": {},
+   "note": "Having asked for it before that day is enough (page 17)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "deberán estar inscritas en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "una garantía equivalente al 5% del importe de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Garantía definitiva: 5% del presupuesto de adjudicación (IVA excluido): Sí: ☒"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract because of its own budget measures",
+   "data": {
+    "cause": "medidas de estabilidad presupuestaria"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "El contrato podrá resolverse con motivo de la aplicación de medidas de estabilidad presupuestaria"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the information has to be kept secret",
+   "data": {
+    "first": "5 Años",
+    "second": "período indefinido"
+   },
+   "level": "serious",
+   "note": "Breaking it lets the buyer claim damages (page 6 of the technical document)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "nunca será inferior a cinco años (art. 133.2 LCSP): 5 Años"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La obligación de confidencialidad persistirá aún después de resuelto el contrato de prestación de servicios derivado de esta adjudicación, por un período indefinido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can be changed: up to 20 %, or because of budget measures, and the box says no",
+   "data": {
+    "first": "hasta un máximo del 20 por ciento",
+    "second": "No: ☒"
+   },
+   "level": "serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "pudiendo la Universidad Pablo de Olavide reducirlos o ampliarlos hasta un máximo del 20 por ciento"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "El contrato podrá modificarse con motivo de la aplicación de medidas de estabilidad presupuestaria"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Elementos y condiciones: Sí: ☐ No: ☒"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The day when the first licence ends, which sets the day of the delivery",
+   "data": {
+    "first": "20 de noviembre",
+    "second": "21/11/2025"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "al menos 15 días antes al día de vencimiento de la primera de las licencias a expirar: el 20 de noviembre del año en curso"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Education sector. 26 21/11/2025"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How a tie ends: insertion companies second, or fewer temporary contracts second",
+   "data": {
+    "first": "empresas de inserción",
+    "second": "Menor porcentaje de contratos temporales"
+   },
+   "level": "minor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "b) Proposiciones de empresas de inserción reguladas en la Ley 44/2007"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "2. Las empresas de inserción"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "b) Menor porcentaje de contratos temporales en la plantilla de cada una de las empresas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The names of the envelopes: A, B and C, or 1 and 2",
+   "data": {
+    "first": "Sobres B",
+    "second": "sobres/archivos, señalándolos con los números 1 y/o 2"
+   },
+   "level": "minor",
+   "note": "There are no criteria of judgement, so everything goes in one (pages 15 and 68)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "La documentación incluida en los Sobres B “PROPUESTA TÉCNICA I"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "los licitadores presentarán sobres/archivos, señalándolos con los números 1 y/o 2"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "95",
+    "formula": "95 * (budget - bid) / (budget - lowest)",
+    "abnormal": "more than 20 points below the average bid"
+   },
+   "note": "With only one valid bid, 95 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Vi= Pmax * ((PL-POLi)/(PL-PMO))"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Pmax = Puntos máximos a adjudicar = 95"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Que la oferta del licitador se separe de la oferta media en más de 20 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders, with the declaration that its data have not changed",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se presentará un sobre/archivo"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Certificado de inscripción en el Registro Oficial de Licitadores que corresponda, debidamente actualizado, acompañado de una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex XII",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "la Declaración responsable, acreditativa del cumplimiento de los requisitos previos (Anexo XII)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid, annex XVII, and the declaration of each company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids. The others say that it is not their case (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Compromiso de Constitución en Unión Temporal de Empresas, cuando este sea el caso (Anexo XVII)"
+    },
+    {
+     "document": "administrative",
+     "page": 97,
+     "quote": "cada uno de los componentes presentará la declaración correspondiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies that lend their solvency, with the certificate of their board",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 89,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá aportarse certificado emitido por el órgano de dirección de la empresa que preste la citada solvencia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Terms and conditions of the licence",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Términos y condiciones de uso de la licencia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Which information is confidential, annex XI",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "también deberán incluir el Anexo XI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the mark of excellence in equality",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To get its 5 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 85,
+     "quote": "Documentación descriptiva de los criterios evaluables mediante fórmulas"
+    },
+    {
+     "document": "administrative",
+     "page": 85,
+     "quote": "Marca de excelencia en igualdad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex III (A, or B for joint bids)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "conforme al modelo que se adjunta en el Anexo III (A), para personas físicas o empresas individuales, o (B), para UTES"
+    }
+   ]
+  }
+ ]
+}

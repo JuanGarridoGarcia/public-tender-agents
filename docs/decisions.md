@@ -107,6 +107,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-097](#d-097-the-warnings-thrown-out-are-answered-too) | 2026-12-27 | 5.4 | The warnings thrown out are answered too | Active |
 | [D-098](#d-098-until-when-a-report-can-wait) | 2026-12-27 | 5.4 | Until when a report can wait | Active |
 | [D-099](#d-099-each-report-that-waits-has-its-own-file) | 2026-12-27 | 5.4 | Each report that waits has its own file | Active |
+| [D-100](#d-100-the-rehearsal-is-one-reading-of-the-three-systems) | 2026-12-27 | 5.5 | The rehearsal is one reading of the three systems | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1214,7 +1215,7 @@ What came out, after checking every doubt in the documents:
 
 2026-12-25 · Step 4.3 · Active
 
-- **Decision.** At the end of F5, just before the exam, the single agent and the team read five tenders that nobody has used. They are drawn from the automatic set and leave it. Their keys are written before anything reads them.
+- **Decision.** At the end of F5, just before the exam, the single agent and the team read five tenders that nobody has used. They are drawn from the automatic set and leave it. Their keys are written before anything reads them. How it is done, in D-100.
 - **Alternatives.** Doing it now with the single agent, for about 0.35 $: the team would need another five later. Not doing it: any surprise would come up in the exam, which is opened once.
 - **Why.** It looks for technical surprises. In development, one tender of 20 was scanned and could not be read until a program read its picture (D-052). The same five serve for both systems, so the keys are written once.
 - **It does not give a mark.** Five tenders have about 25 requirements, and one that is missed moves the recall by 4 points. It would only show a very large fall.
@@ -1538,3 +1539,14 @@ Conditions:
 - **What it means for LangGraph.** It still runs the team. When the report is ready its work is over, and nothing is running while the person decides.
 - **What it costs.** No money, and three libraries fewer than the other way.
 - **What is left.** Where the file is kept in AWS, and who can approve (phase F6).
+
+## D-100. The rehearsal is one reading of the three systems
+
+2026-12-27 · Step 5.5 · Active. It says how D-076 is done
+
+- **Decision.** Juan chose the complete rehearsal: the single agent, the reinforced one and the team read the five tenders once, look at the company that won and give their advice, and the judge settles the doubts. The reinforced agent needs two readings of the single agent, so that one reads twice.
+- **Which five.** 17942287, 18090514, 18330055, 19607417 and 20000732. They have the lowest SHA-256 of `D-076` and the number of the tender, among the 119 that were closed. 114 are still closed. Anybody can repeat the draw with `evaluation/tenders.csv`, and a test does it.
+- **In what order.** The five keys are written and checked against the documents first, and the programs refuse a tender without its key. Nothing had read them when the keys were written.
+- **Alternatives.** Without the company and the judge it costs less, but those two steps are also in the exam, and a fault there would come up when it is open. Three readings cost three times more, and say nothing else about technical faults.
+- **What it costs.** About 0.35 $, with a limit of 0.60 $: 0.40 $ for the readings and 0.20 $ for the judge. Correcting something and repeating it would be another expense, with another permission.
+- **It does not give a mark,** as D-076 says. The keys have 25 requirements and 10 serious contradictions, too few to compare the systems.
