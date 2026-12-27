@@ -626,6 +626,7 @@ The fixed warnings (D-085, D-086) are not needed for any of the 16.
 |---|---|---|---|---|---|
 | **Requirements** | 93.7 % | 95.1 % | 95.6 % | **+0.3 to +3.2** | -1.6 to +1.9 |
 | **Serious risks** | 57.3 % | 69.4 % | 72.6 % | **+6.1 to +23.7** | -7.2 to +15.0 |
+| Requirements that exclude a bidder | 92.8 % | 94.4 % | 95.0 % | +0.4 to +3.6 | -1.8 to +2.2 |
 | Nothing missed | 83.3 % | 90.0 % | 90.0 % | -8.3 to +23.3 | -20.0 to +20.0 |
 | All of it right | 50.0 % | 58.3 % | 60.0 % | +3.3 to +18.3 | -5.0 to +8.3 |
 | Precision | 98.8 % | 97.6 % | 96.5 % | -4.4 to -1.0 | -3.5 to +0.7 |
@@ -634,6 +635,10 @@ The fixed warnings (D-085, D-086) are not needed for any of the 16.
 | Documents to send | 83.3 % | 88.3 % | 93.8 % | +6.3 to +14.8 | +1.9 to +9.6 |
 | Price | 80.9 % | 85.3 % | 84.8 % | 0.0 to +8.8 | -5.9 to +4.5 |
 | Says what the tender does not ask for | 80.3 % | 72.8 % | 75.1 % | -9.9 to -0.7 | -3.5 to +9.5 |
+| Minor risks | 5.6 % | 11.1 % | 5.6 % | -19.0 to +20.0 | -44.4 to +22.2 |
+| Stability | 97.2 % | 100 % | 100 % | | |
+| Cost per tender | 0.0117 $ | 0.0232 $ | 0.0225 $ | | |
+| Time per tender | 132 s | 262 s | 228 s | | |
 
 Only the first two decide (section 9), and the rest was written before as a minimum, as a veto or apart.
 
