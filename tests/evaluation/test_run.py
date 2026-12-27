@@ -710,7 +710,9 @@ def test_the_team_goes_from_the_documents_to_the_mark(
     (desk / f"work/runs/team/{TENDER}.1.json").unlink()
     assert launch("team", "--spend") == 0
     assert team.asked.total() == len(INSTRUCTIONS)
-    assert _done(desk, "team") == done | {"elapsed": None}
+    unknown = {"elapsed": None}
+    again = done | unknown | {"reading": done["reading"] | unknown}
+    assert _done(desk, "team") == again
 
 
 # T5.8

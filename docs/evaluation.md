@@ -512,7 +512,7 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 
 ### The frozen team, three readings
 
-27 December 2026, step 5.3. The team of round 5 did not change any more, and it read the 20 development tenders two more times. The reinforced agent joins the three pairs of readings of the single agent. 60 reports of each one. Before measuring, the team was to stay if it was not behind the reinforced agent in serious risks, in tenders with nothing missed or in false warnings. It is ahead in the three.
+27 December 2026, step 5.3. The team of round 5 did not change any more, and it read the 20 development tenders two more times. The reinforced agent joins the three pairs of readings of the single agent. It was done with loose scripts, and since step 5.5 [a program](../evaluation/reinforced.py) does it and gives the same marks (E-067). 60 reports of each one. Before measuring, the team was to stay if it was not behind the reinforced agent in serious risks, in tenders with nothing missed or in false warnings. It is ahead in the three.
 
 | 60 reports of 20 tenders | Single agent | Reinforced | Team | Team less reinforced | Team less single |
 |---|---|---|---|---|---|

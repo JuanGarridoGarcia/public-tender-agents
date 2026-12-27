@@ -135,8 +135,11 @@ def _join(state: State, runtime: Runtime[Desk]) -> State:
 
 
 def _review(state: State, runtime: Runtime[Desk]) -> State:
+    return review(state["report"], runtime.context)
+
+
+def review(report: dict[str, Any], desk: Desk) -> State:
     """Throws out the warnings that a sentence of the tender proves wrong, and keeps them apart."""
-    desk, report = runtime.context, state["report"]
     risks = report["lists"]["risks"]
     if not risks:
         return {"dropped": []}

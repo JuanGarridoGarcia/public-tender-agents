@@ -70,6 +70,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-064](#e-064-three-readers-at-once-did-not-fit-in-the-money-of-a-report) | 2026-12-27 | Three readers at once did not fit in the money of a report | Solved before using it |
 | [E-065](#e-065-faults-in-the-draft-of-the-approval) | 2026-12-27 | Faults in the draft of the approval | Solved, nothing had used it |
 | [E-066](#e-066-correcting-a-line-deleted-its-condition) | 2026-12-27 | Correcting a line deleted its condition | Solved, found in the first review by a person |
+| [E-067](#e-067-the-reinforced-agent-repeated-the-documents-of-envelope-a) | 2026-12-27 | The reinforced agent repeated the documents of envelope "A" | Solved. No conclusion changes |
 
 ## E-001. Old document links are refused
 
@@ -612,3 +613,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it touched.** Only that report, which is not used for any figure. Its history keeps the line as it was before. In the 60 reports of the development tenders, 221 of the 1,357 requirements and risks have a condition, and 21 say their lot.
 - **What was done.** If a correction says nothing about the lot or the condition, the program keeps them. To take one away it has to be sent empty.
 - **What is left.** The screen of step 6.4 has to show them. The review also showed that repeated lines get in the way, and that a list of 24 documents confirmed as a whole is hardly read.
+
+## E-067. The reinforced agent repeated the documents of envelope "A"
+
+- **What happened.** Joining the two readings of the reinforced agent (D-090) left the same document twice when it went in envelope "A". It was in three of its 60 development reports, all of one tender, 20876891, with 42 lines too many.
+- **Why.** The program that says if two lines are the same leaves out the words that say nothing, and in Spanish "a" is one of them. So an envelope called "A" had no name left, and it was never the same as itself.
+- **How it was found.** Attacking the draft of the program with the answer keys, before proposing its tests. The scripts that were used to measure in step 5.3 had the same fault.
+- **What was done.** Two values that are written the same are the same. The marks of the 60 reports were calculated again, without paying: 83.3 % of the serious risks and 95.2 % of the documents, as before, and no conclusion changes. The requirements and the risks were not touched.
+- **What was also checked.** Joining does not take any mark away from the reinforced agent. With the lines of the two readings one after the other, without joining them, its marks are the same.

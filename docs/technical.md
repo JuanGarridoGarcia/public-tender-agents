@@ -373,6 +373,8 @@ The file is read from the start each time, so any program can go on with it days
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures the team. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
 
+`--ways reinforced` measures the reinforced single agent ([`evaluation/reinforced.py`](../evaluation/reinforced.py), D-090). It joins two runs of `twice` that are already in the same folder, and it only asks the reviewer. The two readings are counted in its cost and in its time, without the companies that the single agent compared. With three readings it makes three reports: the first with the second, the first with the third, and the second with the third.
+
 ## 15. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).
