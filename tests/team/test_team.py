@@ -24,12 +24,12 @@ from tests.client.imitation import Imitation
 from tests.client.test_limit import LONGEST, REPORT_LIMIT
 from tests.documents.pages import ANNOUNCEMENT
 from tests.repository.files import ROOT
-from tests.team.agents import CLASH, FIRST, SAID, SECOND, USELESS, Agents
+from tests.team.agents import CLASH, FIRST, SAID, SECOND, USELESS, VALUE, WEIGHT, Agents, line
 
 NewModel = Callable[..., Model]
 PAGES = read_pages(ANNOUNCEMENT)
 DOCUMENTS = {"administrative": PAGES, "technical": PAGES}
-READERS = ("access", "money", "contradictions")
+READERS = ("access", "money", "general", "contradictions")
 WHAT = [FIRST["what"], SECOND["what"], CLASH["what"]]
 
 
@@ -59,6 +59,7 @@ def warnings(done: Done) -> list[str]:
     [
         ((), WHAT),
         (("money",), WHAT[2:]),
+        (("general",), WHAT),
         (("contradictions",), WHAT[:2]),
         (("review",), WHAT),
         (("money", "contradictions"), []),
@@ -81,13 +82,46 @@ def test_without_some_agents_the_report_says_what_nobody_did(
 
 
 # T5.8
+def test_the_general_reader_gives_what_the_others_missed_and_repeats_nothing(
+    openrouter: Imitation, desk: Callable[..., Trace]
+) -> None:
+    missed = {**VALUE, "kind": "team", "what": "The team"}
+    Agents(
+        openrouter,
+        access={"requirements": [VALUE], "documents": [], "absent": ["team", "certificate"]},
+        general={
+            "requirements": [VALUE, missed], "documents": [], "risks": [FIRST, SECOND],
+            "price": [WEIGHT], "absent": ["certificate", "habilitation"],
+        },
+    )  # fmt: skip
+    done = read_as_team(desk(), DOCUMENTS)
+    assert done.report.lists["requirements"] == [VALUE, missed]
+    assert done.report.lists["price"] == [WEIGHT]
+    assert warnings(done) == WHAT
+    # What one of them found is not absent, even if another one says so.
+    assert done.report.absent == ["certificate", "habilitation"]
+
+
+# T5.12
+def test_a_contradiction_seen_in_the_two_calls_is_told_once(
+    openrouter: Imitation, desk: Callable[..., Trace]
+) -> None:
+    """The first call cites other sentences of the same page, and the values the other way round."""
+    seen = line("contradiction", "Seen", {"first": "60%", "second": "847.583"}, 1, PAGES[0][:60])
+    general = SAID["general"] | {"risks": [seen]}
+    Agents(openrouter, general=general)
+    done = read_as_team(desk(), DOCUMENTS)
+    assert warnings(done) == [*WHAT[:2], "Seen"]
+
+
+# T5.8
 def test_without_the_reader_of_the_access_there_is_no_report(
     openrouter: Imitation, desk: Callable[..., Trace]
 ) -> None:
     agents = Agents(openrouter, access=USELESS)
     with pytest.raises(ReportError, match="requirements"):
         read_as_team(desk(), DOCUMENTS)
-    assert agents.asked == {"access": 2, "money": 1, "contradictions": 1}
+    assert agents.asked == {"access": 2, "money": 1, "general": 1, "contradictions": 1}
 
 
 # T5.8
@@ -152,7 +186,7 @@ def test_the_money_of_the_round_stops_the_team_and_is_not_a_failure_of_an_agent(
 
 
 def _wrong(number: Any = 1, why: Any = "It is the value", **place: Any) -> dict[str, Any]:
-    return {"number": number, "why": why, "where": [FIRST["where"][0] | place]}
+    return {"number": number, "wrong": True, "why": why, "where": [FIRST["where"][0] | place]}
 
 
 # T5.10
@@ -175,7 +209,10 @@ def _wrong(number: Any = 1, why: Any = "It is the value", **place: Any) -> dict[
         ([_wrong(why=None)], []),
         # And without the number of one warning.
         ([_wrong(0), _wrong(4), _wrong(-1), _wrong("1"), _wrong(True), _wrong(1.0)], []),
-        ([{"number": 1, "why": "x"}, {"number": 1, "why": "x", "where": []}, None, 7], []),
+        ([_wrong() | {"where": None}, _wrong() | {"where": []}, _wrong() | {"where": {}}], []),
+        # It checked the warning and it is right, or it is not clear what it says.
+        ([_wrong() | {"wrong": said} for said in (False, None, "true", "no", 1)], []),
+        ([{"number": 1, "wrong": False, "about": "The value"}, _wrong(2)], [1]),
         # One without shape does not save the others.
         ([None, _wrong(quote="de"), _wrong(2)], [1]),
     ],
@@ -183,14 +220,14 @@ def _wrong(number: Any = 1, why: Any = "It is the value", **place: Any) -> dict[
 def test_a_warning_is_only_thrown_out_with_a_sentence_of_the_tender(
     openrouter: Imitation, desk: Callable[..., Trace], wrong: list[Any], dropped: list[int]
 ) -> None:
-    Agents(openrouter, review={"wrong": wrong})
+    Agents(openrouter, review={"checked": wrong})
     done = read_as_team(desk(), DOCUMENTS)
     assert warnings(done) == [what for number, what in enumerate(WHAT) if number not in dropped]
     # What is thrown out is told apart, with the reason and where it is.
     assert [line["what"] for line in done.dropped] == [WHAT[number] for number in dropped]
-    for line in done.dropped:
-        assert line["dropped"]["why"] == "It is the value"
-        assert line["dropped"]["proof"] == FIRST["where"][0]
+    for one in done.dropped:
+        assert one["dropped"]["why"] == "It is the value"
+        assert one["dropped"]["proof"] == FIRST["where"][0]
     assert done.missing == []
 
 

@@ -34,8 +34,16 @@ CLASH = {
 SAID: dict[str, Any] = {
     "access": {"requirements": [VALUE], "documents": [], "absent": ["team"]},
     "money": {"risks": [FIRST, SECOND], "price": [WEIGHT]},
+    # It says again what another reader has said.
+    "general": {
+        "requirements": [VALUE],
+        "documents": [],
+        "risks": [],
+        "price": [],
+        "absent": ["team"],
+    },
     "contradictions": {"contradictions": [CLASH]},
-    "review": {"wrong": []},
+    "review": {"checked": []},
 }
 
 

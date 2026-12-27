@@ -88,6 +88,14 @@ The time is given next to the least that is needed to read the words of each tes
 
 When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
 
+**Is the team worth what it costs more?** Asked by Juan on 27 December 2026, before opening the exam. Three figures, with the test tenders:
+
+- **The cost of each tender more that is read well**: how much more the team costs in 100 tenders, divided by how many more it reads with nothing missed. It is the incremental cost-effectiveness ratio.
+- **The same, the other way round**: how little a tender would have to be worth for the team not to pay. It is told next to the real amounts of the awards.
+- **How many of the tenders that a company really won** each system would have told it to bid for.
+
+It is not told as money that the company would earn: reading a tender well is not winning it, and there are no data for that.
+
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 
 How the metrics that are reported apart are measured:
@@ -418,6 +426,116 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 - **More than half of what is lost in the risks is seen in some reading.** Reading several times and joining what is found could recover a part. It would also join the false warnings. It has not been measured.
 - **What is never seen** in the risks is mostly contradictions, five of eight. The others are sentences in the middle of another subject.
 - **In the price, everything that is lost is a datum.** About half of them (14 of 29) are the limits of an abnormally low bid.
+
+### The reviewer alone
+
+27 December 2026, step 5.3: the reviewer of the team got the 60 reports of "Thinking more", which were already paid and marked, and tried to prove each warning wrong. This is the first of the six rounds of the team. With its first instructions it saw only the first 20 reports: it threw out 5 false warnings of 17, and a serious one that was true, because it solved with the law what the tender leaves open. Now it answers about every warning, it says what each place is about, and a warning stays if both can apply to the same case.
+
+| 60 reports of the development set | Without reviewer | With reviewer | Difference (97.5 %) |
+|---|---|---|---|
+| False warnings | 42 | 31 | |
+| True warnings | 80.6 % | 84.8 % | +1.2 to +7.6 |
+| Serious risks | 75.9 % | 75.4 % | -1.6 to 0.0 |
+
+- **It is worth its cost,** 0.002 $ per report. It throws out one of every four false warnings, and it lost one true warning of 174.
+- **What it got wrong.** In 21025398 the price of the platform is 387,200 € in one place and 320,000 € in another. It said that the difference is the tax. It is, but the model of the bid adds the amounts with tax and calls the sum "without tax".
+- **What it does not do.** Three of every four false warnings stay. The instructions were changed after seeing the first 20 reports, which are also among the 60.
+
+### The whole team, one reading
+
+27 December 2026, step 5.3, rounds 2 to 4 of six. One reading of the 20 development tenders, next to the first reading of "Thinking more" of the same tenders. These are development figures: they are used to improve the team, never to sell it.
+
+| One reading of 20 tenders | Single agent | Round 2 | Round 3 | Round 4 |
+|---|---|---|---|---|
+| Tenders with nothing missed | 85 % | 90 % | 85 % | 85 % |
+| Tenders with all of it right | 70 % | 70 % | 65 % | 65 % |
+| Requirements | 95.0 % | 96.1 % | 95.2 % | 95.2 % |
+| Serious risks | 76.6 % | 73.7 % | 83.3 % | 73.1 % |
+| True warnings | 77.6 % | 91.9 % | 67.0 % | 74.6 % |
+| False warnings | 17 | 5 | 30 | 18 |
+| Documents to send | 92.3 % | 81.7 % | 93.1 % | 93.1 % |
+
+- **Round 2** was the first one. The reader of contradictions said almost nothing, and the instructions about documents lost some.
+- **Round 3** changed those two readers. The reader of contradictions now writes every doubt, and the reviewer decides. Without the reviewer there would be 48 false warnings, not 30.
+- **Round 4** changed only the reviewer, over the same readings. For each contradiction it had to say if it is the same thing, if both can be met at once, and what goes wrong. Before measuring, the round was to be accepted with 17 false warnings or fewer and at least 80 % of the serious risks. It met neither, so the reviewer of round 3 stays. The question "can both be met at once?" throws out true warnings: a notice of 15 days in one place and of two months in the other can both be met with two months, but the company still has to know it.
+- **More ways to use the same answers** were tried without paying: only what both rounds threw out, what either did, and only what is "not the same thing". None met the two conditions. With these readings, fewer false warnings cost serious risks.
+- **What it does not say.** With one reading, no difference with the single agent is sure: the one of serious risks in round 3 goes from -1.1 to +14.9 points. In rounds 3 and 4 the judge left 6 and 5 doubts open, and they count against the team.
+
+### The reinforced single agent, one reading
+
+27 December 2026, step 5.3: the second rival of D-090. It joins two readings of the single agent, which were already paid, and the reviewer of the team checks its warnings. Same 20 development tenders. The team is the one of round 3.
+
+| 20 tenders | Team | Reinforced | Difference (97.5 %) |
+|---|---|---|---|
+| Tenders with nothing missed | 85 % | 90 % | -20.0 to 0.0 |
+| Tenders with all of it right | 65 % | 70 % | -25.0 to +15.0 |
+| Requirements | 95.2 % | 95.9 % | -3.9 to +1.2 |
+| Serious risks | 83.3 % | 83.3 % | -10.2 to +10.1 |
+| True warnings | 67.0 % | 79.2 % | -26.7 to +0.2 |
+| False warnings | 30 of 91 | 16 of 77 | |
+| Documents to send | 93.1 % | 95.8 % | -8.9 to +2.2 |
+| Cost per tender | 0.0144 $ | 0.0233 $ | |
+
+- **The reinforced agent is ahead.** It finds the same serious risks with half of the false warnings, and no figure of the team is better except the cost and the precision of the requirements.
+- **Its check works.** Joining two readings gives 26 false warnings, and the reviewer leaves 16. It costs 1.3 points of serious risks.
+- **Other mixes were estimated without paying,** eight in total, with what the reviewer had already thrown out. The reader of contradictions brings most of the false warnings of the team. With a general reader in its place, which has the instructions of the single agent, the estimate is 84.9 % of the serious risks and 15 false warnings of 78. With the other two readings of the single agent it is 83.0 % and 84.0 %. It is the best of eight on the same tenders, so it is optimistic until it is measured.
+
+### The team with a general reader
+
+27 December 2026, step 5.3, round 5 of six (D-095). One reading of the 20 development tenders. The answers of the readers were already paid, so only the reviewer was asked.
+
+| 20 tenders | Single agent | Reinforced | Team | Team less reinforced (97.5 %) |
+|---|---|---|---|---|
+| Tenders with nothing missed | 85 % | 90 % | 90 % | 0.0 to 0.0 |
+| Tenders with all of it right | 70 % | 70 % | 75 % | 0.0 to +20.0 |
+| Requirements | 95.0 % | 95.9 % | 96.3 % | 0.0 to +1.7 |
+| Serious risks | 76.6 % | 83.3 % | 84.9 % | -6.6 to +9.5 |
+| True warnings | 77.6 % | 79.2 % | 79.7 % | -8.3 to +9.1 |
+| False warnings | 17 of 76 | 16 of 77 | 16 of 79 | |
+| Documents to send | 92.3 % | 95.8 % | 96.8 % | -2.0 to +4.1 |
+| Cost per tender | 0.0120 $ | 0.0233 $ | 0.0242 $ | |
+
+**What each agent is for.** The same reports, without one of the agents each time. It is free, because what they said is recorded. The reviewer was not asked again.
+
+| Team | Nothing missed | Serious risks | False warnings | Documents |
+|---|---|---|---|---|
+| Whole | 90 % | 84.9 % | 16 of 79 | 96.8 % |
+| Without access | 85 % | 84.9 % | 16 of 79 | 92.3 % |
+| Without money | 90 % | 76.6 % | 13 of 72 | 96.8 % |
+| Without the general one | 85 % | 61.5 % | 5 of 50 | 93.1 % |
+| Without its second call | 90 % | 79.8 % | 11 of 70 | 96.8 % |
+| Without the reviewer | 90 % | 84.9 % | 20 of 83 | 96.8 % |
+
+- **Every agent gives something.** The reviewer threw out five warnings, and none of them was a true one of the key.
+- **What the team still misses** has no common cause: of the serious risks that it does not see at all, most are contradictions between two sentences, and three are penalties, in nine tenders. So the sixth round is kept, because more changes now would fit the team to these 20 tenders.
+- **The advantage over the reinforced agent is not proved.** It is one reading, and this mix was the best of eight that were estimated on the same tenders. Four doubts of the team are still open, and they count against it.
+
+### The frozen team, three readings
+
+27 December 2026, step 5.3. The team of round 5 did not change any more, and it read the 20 development tenders two more times. The reinforced agent joins the three pairs of readings of the single agent. 60 reports of each one. Before measuring, the team was to stay if it was not behind the reinforced agent in serious risks, in tenders with nothing missed or in false warnings. It is ahead in the three.
+
+| 60 reports of 20 tenders | Single agent | Reinforced | Team | Team less reinforced | Team less single |
+|---|---|---|---|---|---|
+| Nothing missed | 85.0 % | 86.7 % | 93.3 % | 0.0 to +20.0 | 0.0 to +23.3 |
+| All of it right | 70.0 % | 70.0 % | 76.7 % | 0.0 to +20.0 | 0.0 to +20.0 |
+| Requirements | 94.0 % | 95.4 % | 96.8 % | 0.0 to +3.6 | 0.0 to +7.5 |
+| Serious risks | 75.9 % | 83.3 % | 86.3 % | -3.5 to +9.9 | +4.8 to +16.7 |
+| True warnings | 80.2 % | 75.5 % | 82.6 % | +1.1 to +12.3 | -1.7 to +5.6 |
+| False warnings | 43 of 217 | 60 of 245 | 41 of 235 | | |
+| Documents to send | 91.3 % | 95.2 % | 97.1 % | -0.3 to +4.5 | +2.5 to +10.1 |
+| Price | 85.4 % | 90.4 % | 89.4 % | -5.1 to +3.2 | +1.0 to +8.1 |
+| Quotes on their page | 98.1 % | 98.0 % | 98.3 % | -0.2 to +0.9 | -0.2 to +0.7 |
+| Says what the tender does not ask for | 90.0 % | 85.6 % | 84.4 % | -6.4 to +2.7 | -11.2 to -1.5 |
+| Cost per tender | 0.0100 $ | 0.0225 $ | 0.0204 $ | | |
+
+The differences are intervals of 97.5 %.
+
+- **Against the single agent,** the team sees more serious risks and more of the documents, and it is not chance.
+- **Against the reinforced agent,** its warnings are true more often. In serious risks it is ahead, but that is not proved.
+- **With the rule of this section,** the team would replace the single agent, and it would tie with the reinforced one. The question is decided with the exam, not here.
+- **What is worse.** The team is less right when it says what a tender does not ask for. If any reader finds something of a kind, the report does not say that it is absent.
+- **The reviewer** leaves 41 false warnings of 51, and costs 0.5 points of serious risks.
+- **What these figures are not.** The team was changed in five rounds looking at these tenders, so they are in its favour. The rehearsal with new tenders and the exam will say if it is true. The judge left 18 doubts open.
 
 ## 10. Expected cost
 

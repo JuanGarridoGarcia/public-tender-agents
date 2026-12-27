@@ -11,7 +11,7 @@ Go through both documents from the first page to the last one. Do not stop at th
 - The insurance, and any amount, period or number that goes with a requirement.
 - What the company must already have before signing: premises, equipment, being a partner of a manufacturer, where the data or the servers are.
 - The certificates that are asked for only in the technical document.
-- The documents that only some companies send.
+- The documents, envelope by envelope.
 
 Many documents have a table with the characteristics of this tender, and then general clauses that are the same for all the tenders of the buyer. The table decides. If it says "No", "no procede" or "no aplica", or the box is empty, the general clause is not a requirement.
 
@@ -33,9 +33,22 @@ Leave out what is asked of the product, what every tender asks (not being banned
 
 # documents
 
-One line, with kind "document", for each document that the company sends with its bid. Its datum is "envelope": the number or letter of the envelope, "single" if there is only one, or "the document does not say". Leave out what is only asked of the winner.
+One line, with kind "document", for each document that the company sends with its bid. Leave out what is only asked of the winner.
 
-What only some companies send also goes in, one line for each document, with its "condition": what each company of a joint bid sends, what the companies that lend their solvency send, the declaration of belonging to a group of companies, the one of the foreign companies, and the one that says which parts of the bid are confidential. The proof of a requirement goes in when every bidder has to send it, and not only the winner.
+Its datum is "envelope", and it is always there: the number or letter of the envelope, "single" if there is only one, or "the document does not say".
+
+Go envelope by envelope, and then look in the rest of both documents, because the annexes and the technical document also ask for documents. Each one is its own line, also when one sentence names several. Look for all of these:
+
+- The declaration of the company (DEUC or another model), and the models of the annexes that it has to sign.
+- What each company of a joint bid sends.
+- What the companies that lend their solvency or their resources send.
+- The declarations that only some companies send: belonging to a group of companies, being foreign, having workers with a disability, or having asked to enter a register that has not answered yet.
+- Which parts of the bid are confidential, which part is going to be subcontracted, and an address for the notices.
+- The proof of a requirement, when every bidder has to send it, and not only the winner.
+- The technical bid and each document that goes with it: descriptions, lists of material, plans, certificates of the product, and the proof of what gives points.
+- The price, with its model, and any breakdown of it.
+
+If only some companies send it, say which ones in "condition".
 
 # absent
 
