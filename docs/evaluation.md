@@ -453,6 +453,25 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 - **More ways to use the same answers** were tried without paying: only what both rounds threw out, what either did, and only what is "not the same thing". None met the two conditions. With these readings, fewer false warnings cost serious risks.
 - **What it does not say.** With one reading, no difference with the single agent is sure: the one of serious risks in round 3 goes from -1.1 to +14.9 points. In rounds 3 and 4 the judge left 6 and 5 doubts open, and they count against the team.
 
+### The reinforced single agent, one reading
+
+27 December 2026, step 5.3: the second rival of D-090. It joins two readings of the single agent, which were already paid, and the reviewer of the team checks its warnings. Same 20 development tenders. The team is the one of round 3.
+
+| 20 tenders | Team | Reinforced | Difference (97.5 %) |
+|---|---|---|---|
+| Tenders with nothing missed | 85 % | 90 % | -20.0 to 0.0 |
+| Tenders with all of it right | 65 % | 70 % | -25.0 to +15.0 |
+| Requirements | 95.2 % | 95.9 % | -3.9 to +1.2 |
+| Serious risks | 83.3 % | 83.3 % | -10.2 to +10.1 |
+| True warnings | 67.0 % | 79.2 % | -26.7 to +0.2 |
+| False warnings | 30 of 91 | 16 of 77 | |
+| Documents to send | 93.1 % | 95.8 % | -8.9 to +2.2 |
+| Cost per tender | 0.0144 $ | 0.0233 $ | |
+
+- **The reinforced agent is ahead.** It finds the same serious risks with half of the false warnings, and no figure of the team is better except the cost and the precision of the requirements.
+- **Its check works.** Joining two readings gives 26 false warnings, and the reviewer leaves 16. It costs 1.3 points of serious risks.
+- **Other mixes were estimated without paying,** eight in total, with what the reviewer had already thrown out. The reader of contradictions brings most of the false warnings of the team. With a general reader in its place, which has the instructions of the single agent, the estimate is 84.9 % of the serious risks and 15 false warnings of 78. With the other two readings of the single agent it is 83.0 % and 84.0 %. It is the best of eight on the same tenders, so it is optimistic until it is measured.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |
