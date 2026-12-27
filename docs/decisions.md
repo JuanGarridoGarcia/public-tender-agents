@@ -1580,6 +1580,8 @@ Conditions:
 - **Alternatives.** Only the exam: it is cheaper, and with 20 tenders a tie is the most likely end. Writing the 114 keys before the exam: the same work and money, even if it was not needed. Twenty more keys: the margin only goes down from about 7 points to 5.
 - **What it costs.** Nothing if there is no tie. With a tie, about 8 hours of work for the keys and about 10 $, 6.6 $ for the readings and 3.3 $ for the judge. It would go over the 25 $ of the project, so it needs its own permission.
 - **Its weak point.** Each key would have only one reader. In the practice, one reader alone missed or misplaced about 6 % of the requirements. The key is the same one for the three systems, so it does not favour any of them.
+- **Done** (2026-12-27, after the exam). The team beat the single agent and tied with the reinforced one ([section 12](evaluation.md#12-the-exam)), so Juan started the tie-break. With the advantage seen in the exam, a simulation says that it would be proved 45 % of the times. If there were none, the team would win by luck 2 % of the times.
+- **Changed in the same day.** Juan asked for the best possible keys, so each tender has two readers and not one, which was the weak point. Two sessions of Claude write half of the keys each, and then read the other half without seeing what was written. The differences are settled with the document. Neither of them builds the agents or has seen what each system got wrong. The two readers are the same model, so they can still forget the same thing. Adding other models, as in the exam (D-056), would cost about 20 $.
 
 ## D-102. The exam is opened by a program, only once
 

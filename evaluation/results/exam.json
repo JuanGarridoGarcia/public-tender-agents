@@ -1,0 +1,561 @@
+{
+ "day": "2026-12-27",
+ "tenders": 20,
+ "repetitions": 3,
+ "opened": "exam_opened.json",
+ "judge": "mistralai/mistral-5-flash",
+ "dollars": {
+  "readings": 3.5935,
+  "judge": 1.54
+ },
+ "who settled the last doubts": {
+  "left by the judge": 30,
+  "closed when asked again": 21,
+  "proposed without knowing the system, and approved by Juan": 9
+ },
+ "systems": {
+  "single": {
+   "runs": 60,
+   "marks": {
+    "recall": {
+     "mark": 0.9366,
+     "interval": [
+      0.9075,
+      0.9605
+     ]
+    },
+    "recall of what leaves out": {
+     "mark": 0.928,
+     "interval": [
+      0.8944,
+      0.9546
+     ]
+    },
+    "tenders with nothing missed": {
+     "mark": 0.8333,
+     "interval": [
+      0.6667,
+      0.95
+     ]
+    },
+    "tenders with all of it right": {
+     "mark": 0.5,
+     "interval": [
+      0.3,
+      0.7
+     ]
+    },
+    "precision": {
+     "mark": 0.988,
+     "interval": [
+      0.969,
+      1.0
+     ]
+    },
+    "citations": {
+     "mark": 0.9733,
+     "interval": [
+      0.9652,
+      0.9806
+     ]
+    },
+    "serious risks": {
+     "mark": 0.5727,
+     "interval": [
+      0.5032,
+      0.651
+     ]
+    },
+    "minor risks": {
+     "mark": 0.0556,
+     "interval": [
+      0.0,
+      0.1667
+     ]
+    },
+    "true risks": {
+     "mark": 0.9026,
+     "interval": [
+      0.8558,
+      0.9474
+     ]
+    },
+    "price": {
+     "mark": 0.8088,
+     "interval": [
+      0.7179,
+      0.8905
+     ]
+    },
+    "documents": {
+     "mark": 0.8333,
+     "interval": [
+      0.7747,
+      0.8871
+     ]
+    },
+    "abstention": {
+     "mark": 0.803,
+     "interval": [
+      0.72,
+      0.8788
+     ]
+    }
+   },
+   "stability": 0.9718,
+   "cost per tender": 0.0117,
+   "seconds per tender": 132.1
+  },
+  "reinforced": {
+   "runs": 60,
+   "marks": {
+    "recall": {
+     "mark": 0.9508,
+     "interval": [
+      0.9222,
+      0.9757
+     ]
+    },
+    "recall of what leaves out": {
+     "mark": 0.9441,
+     "interval": [
+      0.9117,
+      0.972
+     ]
+    },
+    "tenders with nothing missed": {
+     "mark": 0.9,
+     "interval": [
+      0.75,
+      1.0
+     ]
+    },
+    "tenders with all of it right": {
+     "mark": 0.5833,
+     "interval": [
+      0.3833,
+      0.7833
+     ]
+    },
+    "precision": {
+     "mark": 0.9765,
+     "interval": [
+      0.9443,
+      0.9969
+     ]
+    },
+    "citations": {
+     "mark": 0.9742,
+     "interval": [
+      0.9674,
+      0.9806
+     ]
+    },
+    "serious risks": {
+     "mark": 0.6939,
+     "interval": [
+      0.6075,
+      0.7765
+     ]
+    },
+    "minor risks": {
+     "mark": 0.1111,
+     "interval": [
+      0.0,
+      0.3333
+     ]
+    },
+    "true risks": {
+     "mark": 0.8824,
+     "interval": [
+      0.8256,
+      0.9322
+     ]
+    },
+    "price": {
+     "mark": 0.8529,
+     "interval": [
+      0.7744,
+      0.9231
+     ]
+    },
+    "documents": {
+     "mark": 0.8834,
+     "interval": [
+      0.8302,
+      0.9307
+     ]
+    },
+    "abstention": {
+     "mark": 0.7277,
+     "interval": [
+      0.62,
+      0.8293
+     ]
+    }
+   },
+   "stability": 1.0,
+   "cost per tender": 0.0232,
+   "seconds per tender": 261.6
+  },
+  "team": {
+   "runs": 60,
+   "marks": {
+    "recall": {
+     "mark": 0.9558,
+     "interval": [
+      0.9216,
+      0.98
+     ]
+    },
+    "recall of what leaves out": {
+     "mark": 0.9498,
+     "interval": [
+      0.9106,
+      0.977
+     ]
+    },
+    "tenders with nothing missed": {
+     "mark": 0.9,
+     "interval": [
+      0.75,
+      1.0
+     ]
+    },
+    "tenders with all of it right": {
+     "mark": 0.6,
+     "interval": [
+      0.4167,
+      0.7833
+     ]
+    },
+    "precision": {
+     "mark": 0.9648,
+     "interval": [
+      0.9335,
+      0.984
+     ]
+    },
+    "citations": {
+     "mark": 0.9821,
+     "interval": [
+      0.9777,
+      0.9865
+     ]
+    },
+    "serious risks": {
+     "mark": 0.7256,
+     "interval": [
+      0.6353,
+      0.8107
+     ]
+    },
+    "minor risks": {
+     "mark": 0.0556,
+     "interval": [
+      0.0,
+      0.1667
+     ]
+    },
+    "true risks": {
+     "mark": 0.9036,
+     "interval": [
+      0.8545,
+      0.9394
+     ]
+    },
+    "price": {
+     "mark": 0.848,
+     "interval": [
+      0.7681,
+      0.9202
+     ]
+    },
+    "documents": {
+     "mark": 0.9378,
+     "interval": [
+      0.9067,
+      0.9627
+     ]
+    },
+    "abstention": {
+     "mark": 0.7512,
+     "interval": [
+      0.6526,
+      0.8419
+     ]
+    }
+   },
+   "stability": 1.0,
+   "cost per tender": 0.0225,
+   "seconds per tender": 228.4
+  }
+ },
+ "differences": {
+  "team less single": {
+   "sure": 97.5,
+   "intervals": {
+    "recall": [
+     0.0031,
+     0.0317
+    ],
+    "recall of what leaves out": [
+     0.0035,
+     0.0363
+    ],
+    "tenders with nothing missed": [
+     -0.0833,
+     0.2333
+    ],
+    "tenders with all of it right": [
+     0.0333,
+     0.1833
+    ],
+    "precision": [
+     -0.0439,
+     -0.0105
+    ],
+    "citations": [
+     0.001,
+     0.018
+    ],
+    "serious risks": [
+     0.0608,
+     0.2369
+    ],
+    "minor risks": [
+     -0.1905,
+     0.2
+    ],
+    "true risks": [
+     -0.0643,
+     0.0559
+    ],
+    "price": [
+     0.0,
+     0.0882
+    ],
+    "documents": [
+     0.0632,
+     0.1481
+    ],
+    "abstention": [
+     -0.0987,
+     -0.0072
+    ]
+   },
+   "rule": {
+    "clearly better": true,
+    "nothing clearly worse": true,
+    "no more false warnings": true,
+    "no more tenders missed": true,
+    "precision": true,
+    "citations": true,
+    "cost": true
+   }
+  },
+  "team less reinforced": {
+   "sure": 98.75,
+   "intervals": {
+    "recall": [
+     -0.0155,
+     0.0193
+    ],
+    "recall of what leaves out": [
+     -0.0181,
+     0.0218
+    ],
+    "tenders with nothing missed": [
+     -0.2,
+     0.2
+    ],
+    "tenders with all of it right": [
+     -0.05,
+     0.0833
+    ],
+    "precision": [
+     -0.0351,
+     0.0067
+    ],
+    "citations": [
+     -0.0003,
+     0.016
+    ],
+    "serious risks": [
+     -0.0716,
+     0.1505
+    ],
+    "minor risks": [
+     -0.4444,
+     0.2222
+    ],
+    "true risks": [
+     -0.0578,
+     0.0797
+    ],
+    "price": [
+     -0.0588,
+     0.0455
+    ],
+    "documents": [
+     0.0192,
+     0.0965
+    ],
+    "abstention": [
+     -0.0354,
+     0.0953
+    ]
+   },
+   "rule": {
+    "clearly better": false,
+    "nothing clearly worse": true,
+    "no more false warnings": true,
+    "no more tenders missed": true,
+    "precision": true,
+    "citations": true,
+    "cost": true
+   }
+  },
+  "reinforced less single": {
+   "sure": 97.5,
+   "intervals": {
+    "recall": [
+     0.0053,
+     0.0269
+    ],
+    "recall of what leaves out": [
+     0.006,
+     0.0311
+    ],
+    "tenders with nothing missed": [
+     0.0,
+     0.1667
+    ],
+    "tenders with all of it right": [
+     0.0167,
+     0.15
+    ],
+    "precision": [
+     -0.0288,
+     -0.0018
+    ],
+    "citations": [
+     -0.0018,
+     0.0046
+    ],
+    "serious risks": [
+     0.073,
+     0.1572
+    ],
+    "minor risks": [
+     0.0,
+     0.2
+    ],
+    "true risks": [
+     -0.046,
+     0.0002
+    ],
+    "price": [
+     0.0159,
+     0.0746
+    ],
+    "documents": [
+     0.034,
+     0.0681
+    ],
+    "abstention": [
+     -0.119,
+     -0.0349
+    ]
+   },
+   "rule": {
+    "clearly better": true,
+    "nothing clearly worse": true,
+    "no more false warnings": true,
+    "no more tenders missed": true,
+    "precision": true,
+    "citations": true,
+    "cost": true
+   }
+  }
+ },
+ "business": {
+  "winners": 19,
+  "advice of each reading": {
+   "single": {
+    "bid": [
+     14,
+     13,
+     13
+    ],
+    "not enough public information": [
+     5,
+     6,
+     6
+    ],
+    "wrong": [
+     1,
+     1,
+     2
+    ]
+   },
+   "reinforced": {
+    "bid": [
+     13,
+     12,
+     13
+    ],
+    "not enough public information": [
+     6,
+     7,
+     6
+    ],
+    "wrong": [
+     2,
+     3,
+     3
+    ]
+   },
+   "team": {
+    "bid": [
+     12,
+     13,
+     14
+    ],
+    "not enough public information": [
+     7,
+     6,
+     5
+    ],
+    "wrong": [
+     3,
+     1,
+     1
+    ]
+   }
+  },
+  "excluded companies helped": {
+   "lacked experience, of 9": {
+    "single, two readings": [
+     5,
+     4
+    ],
+    "reinforced": 6,
+    "team": 6
+   },
+   "lacked something not public, of 16": {
+    "single, two readings": [
+     16,
+     16
+    ],
+    "reinforced": 16,
+    "team": 16
+   }
+  },
+  "awards in euros": {
+   "lowest": 3974.04,
+   "median": 55154,
+   "highest": 945369.48
+  }
+ }
+}

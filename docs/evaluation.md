@@ -2,6 +2,8 @@
 
 Version 1, 22 December 2026. Written before any agent or model exists, so that the results cannot shape the rules. On 24 December 2026, still before any agent, the [labelling guide](labelling_guide.md) fixed how the requirements are counted and marked (D-048 to D-050), and which risks count (D-051).
 
+The result is in [section 12](#12-the-exam). It was written on 27 December 2026, after opening the exam, and no rule was changed because of it.
+
 Data source: "Origen de los datos: Ministerio de Hacienda". The Ministry does not endorse this project.
 
 ## 1. The question
@@ -577,3 +579,92 @@ Reading in groups passed the maximum of 0.03 $ per tender (D-020) in that trial.
 - Whether the recommendation was right. Nobody publishes what would have happened with a bid that was not made.
 - Whether the system works outside IT tenders, or on documents of other platforms.
 - Whether an improvement smaller than about 10 points is real.
+
+## 12. The exam
+
+It was opened on 27 December 2026, only once ([public mark](../evaluation/results/exam_opened.json), D-102). The three systems read 20 tenders that none of them had seen, three times each. These are the only figures of the agents that can be quoted as a result of the project. They are in [`evaluation/results/exam.json`](../evaluation/results/exam.json).
+
+**The answer.** The team is clearly better than the single agent. It ties with the reinforced single agent, which is one agent that spends as much as the team. So reading better is proved, and that it comes from working as a team is not.
+
+### What a company gets
+
+| | Single agent | Reinforced | Team |
+|---|---|---|---|
+| Tenders where nothing that leaves the company out is missed | 83.3 % | 90.0 % | 90.0 % |
+| Tenders where all of it is also right | 50.0 % | 58.3 % | 60.0 % |
+| Serious risks that it sees | 57.3 % | 69.4 % | 72.6 % |
+| Documents that have to be sent | 83.3 % | 88.3 % | 93.8 % |
+| Warnings that are true | 90.3 % | 88.2 % | 90.4 % |
+| Cost per tender | 0.0117 $ | 0.0232 $ | 0.0225 $ |
+| Time per tender | 2 min 12 s | 4 min 22 s | 3 min 48 s |
+
+**Is the team worth what it costs more?** In 100 tenders it costs 1.09 $ more than the single agent, and it misses nothing in 6.7 more. Each one of those costs **0.16 $**. Told the other way round, the team only stops being worth it if a tender read well is worth less than 16 cents. These 20 contracts were awarded for between 3,974 € and 945,369 €, and half of them for more than 55,154 €. The amount of a contract is not what the company earns, and reading a tender well is not winning it.
+
+With 20 tenders, those 6.7 can still be luck: the interval goes from 8 fewer to 23 more. The ones of the serious risks, below, cannot.
+
+**With the companies that really won.** 19 of the 20 tenders have one with a tax number. Each system advised each company three times, from its public contracts:
+
+| | Single agent | Reinforced | Team |
+|---|---|---|---|
+| "Bid, if you confirm this", of 19, in each reading | 14, 13, 13 | 13, 12, 13 | 12, 13, 14 |
+| Of the 57 advices, how many are right | 53 | 49 | 52 |
+
+None of the three said "do not bid" to a winner. Nearly all the wrong ones are "there is not enough public information" when there was enough, so the company is sent to check, and not told to leave. The team does not advise better than the single agent.
+
+**With the companies that were really left out** (D-084). 25 companies in 19 tenders. A company that lacked experience is helped if it is not told to bid. The others are helped if the report warns them of what they lacked:
+
+| | Single agent, two readings | Reinforced | Team |
+|---|---|---|---|
+| Lacked experience, of 9 | 5 and 4 | 6 | 6 |
+| Lacked something that is not public, of 16 | 16 and 16 | 16 | 16 |
+
+The fixed warnings (D-085, D-086) are not needed for any of the 16.
+
+### The marks and the rule
+
+| | Single agent | Reinforced | Team | Team less single, 97.5 % | Team less reinforced, 98.75 % |
+|---|---|---|---|---|---|
+| **Requirements** | 93.7 % | 95.1 % | 95.6 % | **+0.3 to +3.2** | -1.6 to +1.9 |
+| **Serious risks** | 57.3 % | 69.4 % | 72.6 % | **+6.1 to +23.7** | -7.2 to +15.0 |
+| Requirements that exclude a bidder | 92.8 % | 94.4 % | 95.0 % | +0.4 to +3.6 | -1.8 to +2.2 |
+| Nothing missed | 83.3 % | 90.0 % | 90.0 % | -8.3 to +23.3 | -20.0 to +20.0 |
+| All of it right | 50.0 % | 58.3 % | 60.0 % | +3.3 to +18.3 | -5.0 to +8.3 |
+| Precision | 98.8 % | 97.6 % | 96.5 % | -4.4 to -1.0 | -3.5 to +0.7 |
+| Quotes on their page | 97.3 % | 97.4 % | 98.2 % | +0.1 to +1.8 | 0.0 to +1.6 |
+| True warnings | 90.3 % | 88.2 % | 90.4 % | -6.4 to +5.6 | -5.8 to +8.0 |
+| Documents to send | 83.3 % | 88.3 % | 93.8 % | +6.3 to +14.8 | +1.9 to +9.6 |
+| Price | 80.9 % | 85.3 % | 84.8 % | 0.0 to +8.8 | -5.9 to +4.5 |
+| Says what the tender does not ask for | 80.3 % | 72.8 % | 75.1 % | -9.9 to -0.7 | -3.5 to +9.5 |
+| Minor risks | 5.6 % | 11.1 % | 5.6 % | -19.0 to +20.0 | -44.4 to +22.2 |
+| Stability | 97.2 % | 100 % | 100 % | | |
+| Cost per tender | 0.0117 $ | 0.0232 $ | 0.0225 $ | | |
+| Time per tender | 132 s | 262 s | 228 s | | |
+
+Only the first two decide (section 9), and the rest was written before as a minimum, as a veto or apart.
+
+- **Against the single agent,** the team meets the seven conditions of section 9. It wins in the two marks that decide.
+- **Against the reinforced one,** it meets six. The one it lacks is being clearly better, so it is a tie, in the sense of D-101. The interval is 98.75 % because that decision allows a second look.
+- **The reinforced agent also beats the single one,** with the same rule: from +0.5 to +2.7 in requirements and from +7.3 to +15.7 in serious risks. So most of what the team gains also comes by reading twice.
+- **The team is clearly better than the reinforced one in the documents to send.** It does not decide, and it cannot start to decide after seeing it.
+- **What is worse than in the single agent.** The team gives a few more requirements that are not true, and it is less right when it says what a tender does not ask for. Its precision is still far above the minimum of 85 %.
+
+### How far from development
+
+All the systems do worse than with the tenders used to build them. In serious risks, the single agent goes from 75.9 % to 57.3 %, the reinforced one from 83.3 % to 69.4 %, and the team from 86.3 % to 72.6 %. This is why the development figures cannot be quoted.
+
+### Who settled the doubts
+
+The judge, Mistral, answered nearly 2,950 doubts. It left 30 open, and when it was asked again it closed 21 (D-103). Claude, in the session that wrote the keys and without knowing which system had written each line, proposed the last nine, and Juan approved them. They are five different questions.
+
+The 26 different advices about the winners were checked in the same way. Two were not clear, and Juan decided them without knowing which system had given each one. In a tender that asks for work that took two town councils to a certificate, both advices are right: there is plenty of similar work, and the certificate is what the company has to confirm. In another one that asks for three similar jobs, and where only two can be seen, only "not enough public information" is right (D-080).
+
+### Limitations
+
+- **They are 20 tenders,** all of them of IT and from June to September 2026. A difference of 5 points usually looks like a tie (section 7).
+- **The judge is another AI.** In its measurement it made the precision look about 3 points better than it is. It is the same for the three systems, and none of its answers says which system wrote the line.
+- **Some good quotes count as bad ones.** The check of the quotes takes the "no" of a box for a part of the next sentence (E-069). It was corrected for the judge and not for the agents, which were frozen, so it can only take marks away from the three.
+- **The companies that won are not a proof of good advice by themselves.** All of them could bid, so a system that always says "bid" would look right. The ones that were left out are the other half, and only 9 of them lacked something that can be seen in public data.
+- **The 25 that were left out are not 25 different companies.** Three of them are in two tenders each. And 3 of the 25 have no public contracts, one of them among the 9 of experience: without contracts the program never says "bid" (D-083), so that one is easy.
+- **One of the 20 tenders has an annex that was published blank.** Juan decided, before opening the exam, that it counts like the others.
+
+**What it cost.** 5.14 $: 3.59 $ for the 256 reports and 1.54 $ for the judge. It took an hour, and no report failed.
