@@ -72,6 +72,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-066](#e-066-correcting-a-line-deleted-its-condition) | 2026-12-27 | Correcting a line deleted its condition | Solved, found in the first review by a person |
 | [E-067](#e-067-the-reinforced-agent-repeated-the-documents-of-envelope-a) | 2026-12-27 | The reinforced agent repeated the documents of envelope "A" | Solved. No conclusion changes |
 | [E-068](#e-068-an-answer-with-two-versions-was-thrown-away) | 2026-12-27 | An answer with two versions was thrown away | Solved, found in the rehearsal |
+| [E-069](#e-069-the-no-of-a-box-refused-good-answers-of-the-judge) | 2026-12-27 | The "no" of a box refused good answers of the judge | Solved before the exam |
 
 ## E-001. Old document links are refused
 
@@ -630,3 +631,12 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** If an answer has several versions, the last one is used, and the steps of the run tell it. All of them have to be whole: if the last one is broken it is asked again, because the model did not want the first one any more. It is the same program for the three systems, so it favours none of them.
 - **How it was checked.** With the 7,957 answers of phases F4 and F5 that have the shape of a report, 7,896 are read as before, 60 are refused as before, and only this one changes. The reading was done again from its recordings, without paying, and now it is whole.
 - **What is left.** If the last version were the rest of the first one instead of a correction, the first one would be lost. It has never been seen.
+
+## E-069. The "no" of a box refused good answers of the judge
+
+- **What happened.** The judge has to copy a sentence of the tender, and its answer is not used if the sentence is not on its page. 83 of the 4,432 doubts of all the measurements were left open for it. In 23 of them the sentence was on the page, word by word.
+- **Why.** No sentence can be quoted without the "no" that goes before it, so that "no se exige seguro" never becomes "se exige seguro". But the forms of a tender have boxes, and their text is "¿Más de 50 trabajadores? SI NO Si la empresa tiene más de 50...". That "NO" is of the box, and the program took it for a part of the next sentence.
+- **How it was found.** Juan asked if the judge should get instructions before answering again. Looking for what to tell it, the 83 sentences were compared with their pages. Claude had just told him that one of them was not on its page, and it was.
+- **What was done.** For the judge, a "no" that ends something does not count: one with a sign after it, or one that follows a box or a full stop and has a new sentence behind. 21 of the 83 are accepted now. The "no" of "NO SE EXIGE SEGURO" and of "poder no adjudicador" still count.
+- **How it was checked.** With the 3,926 places of the documents already measured where a sentence follows a "no". It accepts 203, and in a sample of about 50 all are boxes or ends of a sentence.
+- **What is left.** The agents have the same check, and it was not changed, because they are frozen until the exam. It is the same for the three systems. A sentence of theirs just after a box can be told as badly quoted.
