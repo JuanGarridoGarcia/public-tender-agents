@@ -27,9 +27,16 @@ STORES = ("state", "regions")
 class Record:
     """What the program asks for. Several agents can ask at once."""
 
-    def __init__(self, stores: Path, models: Path, library: Path = LIBRARY) -> None:
+    def __init__(
+        self,
+        stores: Path,
+        models: Path,
+        library: Path = LIBRARY,
+        records: Sequence[Path] = RECORDS,
+    ) -> None:
         """`models` has one folder for each version of the price model, such as `version_2`."""
         self._stores, self._models, self._library = stores, models, library
+        self._records = records
         self._dbs = [open_past(stores / name) for name in STORES]
         self._examples: Database | None = None  # what the price model asks, when it is needed
         self._versions: dict[int, PriceModel] = {}
@@ -62,7 +69,7 @@ class Record:
 
     def price(self, tender: int) -> list[dict[str, Any]]:
         """The chance of a single bid and the winning discount, of the tender or of each lot."""
-        record = record_for(self.published(tender))
+        record = record_for(self.published(tender), self._records)
         with self._lock:  # the first request takes half a minute, and the others wait for it
             if self._examples is None:
                 db = open_past(self._stores / STORES[0])
@@ -127,5 +134,5 @@ def _day(written: str) -> datetime:
 
 def _number(tender: int) -> int:
     if type(tender) is not int or not 0 < tender < 2**63:
-        raise ToolError(f"{tender!r} is not the number of a tender, such as 20845616.")
+        raise ToolError("That is not the number of a tender, such as 20845616.")
     return tender

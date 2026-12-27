@@ -163,6 +163,17 @@ T3.1 to T3.3, T3.10 and the last part of T3.6 use real records, and the others a
 
 No test can see that a requirement is missing from a key, or that a document is in the wrong envelope. The two readers are for that, and what both miss is not measured (D-010).
 
+### Phase F5. The team of agents
+
+| ID | What it protects | Where |
+|---|---|---|
+| T5.1 | The tools do not show the future. With real contracts that arrive file by file, the contracts of the companies and the price are the same with and without the later files. What was already known that day is given, and the day is the one of the announcement, not the one of its correction | `tests/tools/test_record.py` |
+| T5.2 | The price model had not seen how the tender ended. One second before the day it stopped learning it refuses, and from that day on the newest version allowed answers. Small models trained with real awards, because the real ones weigh 143 and 178 MB, and the records of the real versions | `tests/tools/test_record.py` |
+| T5.3 | An absurd request does not stop the agent or open anything else: impossible numbers, paths, pages that do not exist and the made-up tax number of a person, which is not repeated. It says how to ask well, and the next correct request is answered. No answer goes over its limit | `tests/tools/test_pages.py`, `tests/tools/test_record.py` |
+| T5.4 | Eight requests at once get the same as one by one, and the data of the price are prepared only once | `tests/tools/test_record.py` |
+| T5.5 | No barrier is skipped through MCP. Both ways give the same, asking for another date changes nothing, and what fails inside shows no path and no data. Another program can start the server, and every tool only reads | `tests/tools/test_mcp.py` |
+| T5.6 | The tools work inside the image, which does not have the library of MCP (D-088) | `tests/image/test_image.py` |
+
 ## History
 
 | Date | Tests | Change | Why |
@@ -246,3 +257,4 @@ No test can see that a requirement is missing from a key, or that a document is 
 | 2026-12-26 | T4.32, T4.33 | More cases | An amount that the model forgets does not make a requirement easier (E-059). T4.33 took for good that a requirement was met without its amount, in 14 of the 20 development tenders. Now it expects "unclear" there. The review broke the correction in four ways, and all of them were noticed |
 | 2026-12-26 | T4.39 | Another count | 27 companies: the last three, once their tenders were downloaded and checked (D-084). The list is whole |
 | 2026-12-26 | T2.23 | The other joined letters | Two new documents had "tí" and "ft" as one letter, and an old one had "fí" (E-040). "İzmir" does not change. The review broke the new part in 7 ways, and all are noticed |
+| 2026-12-27 | T5.1 to T5.6 | Written (step 5.1) | First version. Attacking the draft found two faults (E-062). The review broke the programs in 27 ways, and two were not noticed at first: taking the day of a correction for the day of the announcement, and preparing the data of the price once for each agent, which with the real store needs several gigabytes each time. All 27 are noticed now. One check is not a test, because it needs documents that are not published: the 60 paid readings of the single agent that searches, repeated with the new tools from their recorded answers, give the same 60 reports |

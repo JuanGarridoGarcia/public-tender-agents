@@ -29,6 +29,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
 | `tests/training/` | Tests of the price model, its rivals, the score, and the locks of its exam |
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
+| `tests/tools/` | Tests of the tools of the agents, directly and through MCP |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, a few real records of tenders, and a draw of real awards |
 | `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost the draw of the tenders for the exam, the answer keys and the program that gives the marks. They are not part of the system |
@@ -312,14 +313,15 @@ The single agent and the team have the same ones (D-088, D-089).
 from pathlib import Path
 from tender_agents.record import Record
 
-record = Record(Path("data/store"), Path("MODELS"))  # MODELS has the folders version_2 and version_3
+# MODELS has the folders version_2 and version_3
+record = Record(Path("data/store"), Path("MODELS"))
 print(record.price(21025398))
 print(record.contracts(21025398, "B82387770"))
 ```
 
 - **Nobody gives a date.** Each request looks for the day of the tender by itself.
 - **The version of the price model** is the newest one that had learnt nothing after that day. If there is none, it refuses.
-- **A wrong request** says how to ask well, and does not repeat what was asked (E-062). The agent goes on.
+- **A wrong request** says how to ask well, and the record does not repeat what was asked (E-062). The agent goes on.
 - **How long it takes.** The contracts of a large company, between 5 and 22 seconds. The first price, about half a minute and up to 7.4 GB of memory, and the next ones less than a tenth of a second. Phase F6 has to prepare those data before.
 
 To use the tools from a program that speaks MCP, this is the command that it has to start. DOCUMENTS has a folder for each tender, with its PDF files:

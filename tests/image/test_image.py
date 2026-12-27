@@ -206,3 +206,24 @@ def test_the_image_carries_only_what_it_needs() -> None:
     layers = docker("history", "--human=false", "--format", "{{.Size}}", IMAGE).split()
     size = sum(map(int, layers))
     assert size <= LARGEST, f"the image takes {size / 1e6:.0f} MB, the limit is {LARGEST / 1e6:.0f}"
+
+
+# T5.6
+@pytest.mark.image
+def test_the_tools_work_in_the_image_without_mcp() -> None:
+    code = """
+import importlib.util
+from pathlib import Path
+from tender_agents.pdf import read_pages
+from tender_agents.record import Record
+from tender_agents.tools import search
+print(importlib.util.find_spec("mcp"), Record.__name__)
+print(search({"administrative": read_pages(Path("/document.pdf"))}, "ofertas"))
+"""
+    said = docker(
+        "run", *AS_LAMBDA, "--network", "none", "--volume", f"{ANNOUNCEMENT}:/document.pdf:ro",
+        "--entrypoint", "python", IMAGE, "-c", code,
+    )  # fmt: skip
+    library, found = said.splitlines()
+    assert library == "None Record"
+    assert "administrative" in found
