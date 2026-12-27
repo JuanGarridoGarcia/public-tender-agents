@@ -342,9 +342,14 @@ def same_thing(one: Line, other: Line) -> bool:
         and same_sentence(one, other) >= SAME_SENTENCE
         and figures_of(one) == figures_of(other)
         and len(names & others) >= len(names | others) / 2
-        and all(same_value(str(values[name]), str(more[name])) for name in values.keys() & more)
+        and all(_same_words(str(values[name]), str(more[name])) for name in values.keys() & more)
         and bool(values) == bool(more)
     )
+
+
+def _same_words(one: str, other: str) -> bool:
+    """Envelope "A" is envelope "A", and `same_value` takes it for a word that says nothing."""
+    return pieces(one) == pieces(other) or same_value(one, other)
 
 
 def _names(line: Line) -> set[str]:
