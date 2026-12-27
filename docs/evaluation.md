@@ -62,7 +62,7 @@ Most differences in the price are the same formula written in another way. Juan 
 
 So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not measured.
 
-The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054).
+The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054). A program checks them and opens the exam, only once (D-102).
 
 ## 5. Metrics
 
@@ -86,7 +86,7 @@ The time is given next to the least that is needed to read the words of each tes
 
 **A limitation: the time saved is not measured.** The words say how long it takes to read, not to find the requirements and the risks. To know what a company saves, people who prepare bids for a living would have to do the same task with a clock. If they read 3 test tenders in full without seeing the keys, that measures two things at once: the time, and what is missing from the keys. Juan is not one of them, and his time would favour the agent.
 
-When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads the 114 automatic tenders that are still closed, and its figures are given apart (D-078).
+When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders, and the ones about winners are given out of 19, because one of the 20 has no company with a tax number as its winner (D-102). Then the system that wins reads the 114 automatic tenders that are still closed, and its figures are given apart (D-078).
 
 **Is the team worth what it costs more?** Asked by Juan on 27 December 2026, before opening the exam. Three figures, with the test tenders:
 

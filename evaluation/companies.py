@@ -11,7 +11,7 @@ import argparse
 import json
 import re
 import sys
-from collections.abc import Sequence
+from collections.abc import Collection, Sequence
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass
 from datetime import date
@@ -66,8 +66,8 @@ def made_by() -> str:
     return sha256(b"".join(one.read_bytes() for one in programs)).hexdigest()
 
 
-def read_excluded() -> list[Excluded]:
-    cases = json.loads(EXCLUDED.read_text(encoding="utf-8"))
+def read_excluded(path: Path | None = None) -> list[Excluded]:
+    cases = json.loads((path or EXCLUDED).read_text(encoding="utf-8"))
     return [Excluded(**one | {"warnings": tuple(one.get("warnings", ()))}) for one in cases]
 
 
@@ -122,9 +122,23 @@ def case_of(stores: Path, tender: str, companies: Sequence[str] = ()) -> dict[st
         }
 
 
-def read_cases(path: Path) -> dict[str, Case]:
-    """The cases of the file. A tender that is not for practice is refused, and an old file too."""
-    known = {*practice(), *rehearsal(), *(one.tender for one in read_excluded())}
+def write_cases(stores: Path, wanted: dict[str, list[str]], path: Path) -> list[str]:
+    """Writes the cases of those tenders, and gives the ones that have no company."""
+    with ProcessPoolExecutor(4) as pool:
+        cases = list(pool.map(case_of, repeat(stores), wanted, wanted.values()))
+    text = json.dumps(
+        {"made by": made_by(), "cases": cases}, ensure_ascii=False, indent=1, default=str
+    )
+    path.write_text(text + "\n", encoding="utf-8")
+    return [case["tender"] for case in cases if not case["companies"]]
+
+
+def read_cases(path: Path, known: Collection[str] = ()) -> dict[str, Case]:
+    """The cases of the file. A tender that is not for practice is refused, and an old file too.
+
+    Only the program that opens the exam says which others it can read (D-102).
+    """
+    known = known or {*practice(), *rehearsal(), *(one.tender for one in read_excluded())}
     cases = {}
     content = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(content, dict) or content["made by"] != made_by():
@@ -155,14 +169,8 @@ def main(arguments: list[str]) -> int:
         wanted = {}
         for one in read_excluded():
             wanted.setdefault(one.tender, []).append(one.company)
-    with ProcessPoolExecutor(4) as pool:
-        cases = list(pool.map(case_of, repeat(options.stores), wanted, wanted.values()))
-    text = json.dumps(
-        {"made by": made_by(), "cases": cases}, ensure_ascii=False, indent=1, default=str
-    )
-    options.output.write_text(text + "\n", encoding="utf-8")
-    without = [case["tender"] for case in cases if not case["companies"]]
-    print(f"{len(cases)} tenders, without a company: {without}")
+    without = write_cases(options.stores, wanted, options.output)
+    print(f"{len(wanted)} tenders, without a company: {without}")
     return 0
 
 
