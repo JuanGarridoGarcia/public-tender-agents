@@ -1,4 +1,4 @@
-"""Runs the single agent over the development tenders. THIS SPENDS MONEY.
+"""Runs the single agent, or the team, over the development tenders. THIS SPENDS MONEY.
 
 Usage: python -m evaluation.run PDF_FOLDER --work FOLDER --limit DOLLARS [--ways whole ...]
        [--tenders 20846195 ...] [--times 3] [--workers 4] [--companies FILE] [--spend]
@@ -14,6 +14,7 @@ the one of `evaluation.companies`. Each report also says what the company that w
 import argparse
 import json
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -30,9 +31,11 @@ from tender_agents.recordings import Recordings
 from tender_agents.report import Documents, Report, ReportError
 from tender_agents.settings import Settings, read_settings
 from tender_agents.single import WAYS, read_tender
+from tender_agents.team import read_as_team
 from tender_agents.trace import Trace
 
 REPOSITORY = Path(__file__).resolve().parents[1]
+TEAM = "team"
 EFFORTS = ("none", "low", "high")  # there is no "medium": it is taken in silence
 MOST_FAILURES = 3  # more than these, and the fault is not of one tender
 
@@ -69,8 +72,15 @@ def run(
     """One run, with its two files. A report that fails is an empty one, and says why."""
     trace, problem = Trace(model), ""
     companies: dict[str, Any] = {}
+    extra: dict[str, Any] = {}
+    start = time.monotonic()
     try:
-        report = read_tender(job.way, trace, documents)
+        if job.way == TEAM:
+            done_by_all = read_as_team(trace, documents)
+            report = done_by_all.report
+            extra = {"dropped": done_by_all.dropped, "missing": done_by_all.missing}
+        else:
+            report = read_tender(job.way, trace, documents)
     except RoundLimitError:
         raise
     except (ReportError, LimitReachedError) as error:
@@ -79,9 +89,13 @@ def run(
         companies, problem = _advise(trace, report, case)
     if case:  # a company without an advice is told, so it is not left out of the figures
         companies = {nif: {"advice": {}} for nif in case.companies} | companies
+    # Asking several agents at once takes less than the sum of what each one takes. It is not known
+    # if part of the answers had been paid before.
+    whole = all(step.get("paid now", True) for step in trace.steps)
+    elapsed = round(time.monotonic() - start, 3) if whole else None
     lost = [step["lost"] for step in trace.steps if "lost" in step]
     if lost and not problem:  # the report is good, and it is told that it did not use them
-        problem = f"some pages were lost: {lost}"
+        problem = f"{'without' if job.way == TEAM else 'some pages were lost'}: {lost}"
     pages = {name: len(texts) for name, texts in documents.items()}
     steps = {
         "problem": problem,
@@ -94,7 +108,9 @@ def run(
         "report": report.content(),
         "cost": model.budget.spent(),
         "seconds": round(model.budget.seconds(), 3),
+        "elapsed": elapsed,
         "problem": problem,
+        **extra,
         **({"companies": companies, "always": always(documents)} if case else {}),
     }
     _write(folder / "traces" / f"{job.name}.json", steps)
@@ -130,7 +146,7 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("documents", type=Path)
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--limit", type=float, required=True, help="dollars, for all the runs")
-    parser.add_argument("--ways", nargs="+", choices=WAYS, default=list(WAYS))
+    parser.add_argument("--ways", nargs="+", choices=[*WAYS, TEAM], default=list(WAYS))
     parser.add_argument("--tenders", nargs="+")
     parser.add_argument("--companies", type=Path, help="reads the practice tenders, with a company")
     parser.add_argument("--times", type=int, default=3)

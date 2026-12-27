@@ -97,6 +97,11 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-087](#d-087-the-similar-contracts-of-each-requirement-and-of-each-lot) | 2026-12-26 | 4.3 | The similar contracts of each requirement and of each lot | Active |
 | [D-088](#d-088-the-agents-call-functions-and-the-same-ones-are-offered-through-mcp) | 2026-12-27 | 5.1 | The agents call functions, and the same ones are offered through MCP | Active |
 | [D-089](#d-089-three-tools-and-both-systems-have-them) | 2026-12-27 | 5.1 | Three tools, and both systems have them | Active |
+| [D-090](#d-090-the-team-has-to-beat-two-single-agents) | 2026-12-27 | 5.2 | The team has to beat two single agents | Active |
+| [D-091](#d-091-three-readers-by-question-and-a-reviewer) | 2026-12-27 | 5.2 | Three readers by question, and a reviewer | Active |
+| [D-092](#d-092-langgraph-runs-the-team) | 2026-12-27 | 5.2 | LangGraph runs the team | Active |
+| [D-093](#d-093-the-business-can-veto-a-winner) | 2026-12-27 | 5.2 | The business can veto a winner | Active |
+| [D-094](#d-094-what-the-team-does-when-one-of-its-agents-fails) | 2026-12-27 | 5.2 | What the team does when one of its agents fails | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1419,3 +1424,66 @@ Conditions:
 - **The price model cannot have seen the tender.** The tool uses the newest version that had learnt nothing after that day, and refuses if there is none. Of the 63 tenders for development and practice, 11 were published before the first version stopped learning, so it could know how they ended. No figure had used them.
 - **It changes nothing for the single agent.** The 60 readings of step 4.3 that looked for pages were repeated with the new tools and the answers already paid. The 60 reports are the same.
 - **What is left for phase F6.** Preparing the data of the price model takes about half a minute and up to 7.4 GB of memory. That is too much for a small function, so the data will have to be prepared before.
+
+## D-090. The team has to beat two single agents
+
+2026-12-27 · Step 5.2 · Active
+
+- **Why it came up.** The first proposal of a team was the single agent with two more parts and twice the money. Juan saw the weak point: somebody could say that it is normal that it wins, because it was made by improving the single agent.
+- **Decision.** The team is designed from the problem, with its own roles and instructions, to be as good as it can be. It is compared with the single agent of step 4.3 and also with a reinforced one, which can spend as much as the team: it reads twice and checks its own warnings. The team wins only if it beats both.
+- **Alternative.** Only the agent of step 4.3. It costs nothing more, but if the team won, nobody would know if it was for being a team or for spending more.
+- **What was measured.** The single agent was not at its best for that money. With two of its readings joined, it finds 84.2 % of the serious risks instead of 75.9 %, and its true warnings go down from 80.6 % to 70.3 %. These are development tenders, and the measure was free.
+- **What it costs.** Measuring the reinforced agent on the development set, between 0.30 $ and 0.50 $ (estimated), because its readings are already paid. The exam needs about the same again. Each one needs its own permission.
+- **What it makes harder.** The team has less room to win. That is the point: a win will mean something.
+- **The rest of the rules** are in section 8 of [evaluation.md](evaluation.md): the same number of rounds, each agent earns its place, and the verdict comes from the exam.
+
+## D-091. Three readers by question, and a reviewer
+
+2026-12-27 · Step 5.2 · Active
+
+- **Decision.** Three readers get the whole tender at the same time, each one with its own instructions:
+  - **Access**: the requirements, and the documents that have to be sent.
+  - **Money**: the penalties, the causes to end the contract, the duties and deadlines, and how the price is scored.
+  - **Contradictions**: what does not match inside the two documents or between them.
+
+  A program joins what they say and checks the quotes. Then a reviewer tries to prove each warning wrong with the tender in front of it. What it throws out is not deleted: the person sees it apart.
+- **Why.** A company needs to know what leaves it out, what can cost it money and where the tender contradicts itself. The single agent answers all of it at once. In step 4.3, one look only for contradictions took the serious ones seen from 34 % to 56 %.
+- **Alternatives.** Readers by pages: nobody sees the whole tender, reading in groups gave more false warnings in step 4.3, and with a lot of thinking it costs about 0.03 $ only to read. A coordinator that decides who to call: every tender needs the same questions, so there is little to decide, and it can forget one.
+- **The weak point.** If a reader misses something of its own subject, nobody else looks for it. It has not been measured.
+- **What it costs.** About 0.02 $ per tender (estimated): four calls of 0.005 $, which is the average of the 123 calls of the section "Thinking more" of [evaluation.md](evaluation.md).
+- **The same for everybody.** The price forecast, the contracts of the company and the final advice are the same for the team and for the single agents. No agent of the team uses the tools that look at the tender again, so the single agent does not have to be measured with them (D-089).
+
+## D-092. LangGraph runs the team
+
+2026-12-27 · Step 5.2 · Active
+
+- **Decision.** LangGraph starts the readers at once, waits for them, calls the reviewer and keeps what each one said. It is an open source library made for this.
+- **Alternatives.** Our own code: for such a simple team it is enough, but the pause for a person, and going on days later, would be ours to write and to test. One step of AWS for each agent: it ties the team to AWS, and it is hard to test on another machine.
+- **What was tried.** A team of imitations, with one of them broken. When it was started again, it repeated only the broken one, called the reviewer and stopped to wait for a person.
+- **What it costs.** No money. The image goes from 278 to 356 MB, with a limit of 400. It changes often, six versions between 10 and 22 December 2026, so the version is fixed by `uv.lock`.
+- **It could send data outside.** It brings a library that sends every step to a service if some variables of the machine are set. It was tried: with them, nine requests left. The team closes that door by itself, and then none leaves.
+- **What is left for later.** Where the state is kept while a person decides (step 5.4), and how to wait inside AWS (phase F6).
+
+## D-093. The business can veto a winner
+
+2026-12-27 · Step 5.2 · Active
+
+- **Decision.** The requirements and the serious risks still decide who wins (D-072), but a new version cannot win if the company would be worse off:
+  - its share of true warnings is clearly lower, with the same 97.5 % interval;
+  - or it misses a requirement that leaves the company out in more than one tender more than its rival.
+- **Why.** Juan wants the business figures to be the result that is shown and compared. The rule of before had a gap: the single agent with two readings joined would win, with 30 % of its warnings false instead of 19 %.
+- **Alternatives.** Only the business figures decide: with 20 tenders, a team that is right in all of them would still tie with an agent that is right in 17. Leaving them at the side: a version that is worse for the company could win.
+- **How the result is told.** The business figures go first, and the technical ones after them.
+- **It does not look back.** With this veto, the second look of the single agent (D-068) would not have been accepted, because it gave clearly more false warnings. Juan kept it knowing that, and it stays. The veto is for the comparisons from now on.
+
+## D-094. What the team does when one of its agents fails
+
+2026-12-27 · Step 5.2 · Active
+
+- **What failing is.** An agent gives an answer that cannot be read, and another one when it is asked again. In the last measure of step 4.3, 3 of the 120 first answers were cut because they reached the longest answer allowed, and the three were good the second time.
+- **Decision.** It depends on who fails:
+  - **Access**: there is no report. An empty list of requirements would look like a tender that asks for nothing, and the company could be told to bid.
+  - **Money or contradictions**: the report goes on, and `missing` says what nobody has looked for.
+  - **The reviewer**: all the warnings stay, and `missing` says that nobody has checked them.
+- **Alternatives.** No report if anybody fails: a report that is almost whole, and already paid, would be lost. A spare reader that covers the gap: one more call and more code for something that hardly ever happens.
+- **If the provider is the one that fails,** everything stops. Starting again pays only for what was missing.

@@ -197,6 +197,29 @@ The single agent and the team get:
 
 A third and simpler system, one call with the whole document, is also measured.
 
+### The two rivals of the team
+
+The team is built to be as good as it can be, and the comparison has to be hard for it. If it were only the single agent with more parts and more money, it would be normal that it won, and that would not say anything about working as a team. So it has to beat two rivals (D-090):
+
+1. **The single agent of step 4.3** (D-073), which costs 0.010 $ per tender.
+2. **The reinforced single agent.** The same agent can spend as much as the team. It reads the tender twice, joins what it finds and checks its own warnings. What it does is fixed before the team is measured.
+
+The team wins only if it is clearly better than both, with the rule of section 9. If it only beats the first one, what helps is spending more, and not the team.
+
+- **The same effort.** The single agent had six rounds on the development set: the three ways of reading, the complete instructions, the second look, the rule about what the tender explains, the groups again, and thinking more. The team has six at most.
+- **Each agent earns its place.** The team is measured without each of its agents. The one that does not improve anything is removed.
+- **The verdict comes from the exam,** with tenders that none of them has seen. If the team does not win, it is said.
+
+**Why the second rival is needed.** On 27 December 2026 the readings of the section "Thinking more" were joined, with the tenders of development and without spending anything:
+
+| Readings joined | Serious risks | True risks | Recall of requirements | Cost per tender |
+|---|---|---|---|---|
+| 1 | 75.9 % | 80.6 % | 94.0 % | 0.010 $ |
+| 2 | 84.2 % | 70.3 % | 95.4 % | 0.020 $ |
+| 3 | 89.7 % | 63.1 % | 95.9 % | 0.030 $ |
+
+The same agent finds more only by reading more, and it also gives more false warnings. Some answers of the joined reports have not been settled: 25 in the 60 pairs and 11 in the 20 groups of three.
+
 ## 9. When a new version is accepted
 
 A new version replaces the current one only if all of this is true:
@@ -206,12 +229,16 @@ A new version replaces the current one only if all of this is true:
 3. Its precision is at least 85 %.
 4. Its citations are correct at least 95 % of the time.
 5. It stays within the maximum cost per tender.
+6. Its share of true warnings is not clearly lower (D-093).
+7. It does not miss a requirement that leaves the company out in more than one tender more than the other version (D-093).
 
 "Clearly" means that the whole 97.5 % interval of the difference is on one side of zero. Two marks can win, so there are two chances of a lucky win. The 5 % of a 95 % interval is shared between the two, which is the correction of Bonferroni.
 
 These two marks are the mistakes that cost money to a company. A requirement that is missed can leave it out, and a serious risk that is missed can cost it penalties after winning.
 
 **Until 25 December 2026 only the recall counted,** with its 95 % interval (D-011). That rule was older than the mark of the risks. D-072 says why it changed and what it would have decided before. The comparisons below that are older than that day were judged with the first rule.
+
+**The last two are a veto of the business.** They were added on 27 December 2026, before the team was measured, and they are not applied to the comparisons of before.
 
 **A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
 

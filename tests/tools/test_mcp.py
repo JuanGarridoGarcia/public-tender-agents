@@ -4,9 +4,11 @@ import asyncio
 import json
 import shutil
 import sys
+import time
 from pathlib import Path
 from typing import Any
 
+import pypdfium2
 import pytest
 from mcp import Client, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -80,6 +82,41 @@ def test_both_doors_give_the_same(record: Record, folder: Path) -> None:
     # Asking for another day changes nothing.
     with_a_date: list[Request] = [(name, given | later) for name, given in requests]
     assert ask(serve(record, folder), *with_a_date) == answers
+
+
+# T5.4
+def test_several_tenders_are_opened_at_the_same_time(
+    record: Record, folder: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The library of the PDF files stops the whole program with two at once (E-063)."""
+    tenders = (8027306, 16051904, 16559659, 17275270)
+    for tender in tenders:
+        shutil.copytree(folder / str(TENDER), tmp_path / str(tender))
+    now, most = [], []
+
+    class Watched(pypdfium2.PdfDocument):  # type: ignore[misc]
+        def __enter__(self) -> Any:
+            now.append(self)
+            most.append(len(now))
+            time.sleep(0.05)  # time for the others to come in, if nobody stops them
+            return super().__enter__()
+
+        def __exit__(self, *failure: Any) -> None:
+            super().__exit__(*failure)
+            now.remove(self)
+
+    monkeypatch.setattr(pypdfium2, "PdfDocument", Watched)
+
+    async def talk() -> list[Any]:
+        async with Client(serve(record, tmp_path)) as client:
+            given = [{"tender": tender, "words": "contrato"} for tender in tenders]
+            return await asyncio.gather(*(client.call_tool("search_tender", one) for one in given))
+
+    answers = asyncio.run(talk())
+    assert len(most) == 2 * len(tenders)
+    assert max(most) == 1
+    documents = {name: read_pages(ANNOUNCEMENT) for name in ("administrative", "technical")}
+    assert {one.content[0].text for one in answers} == {found_by(documents, "contrato")}
 
 
 # T5.5

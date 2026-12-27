@@ -53,6 +53,7 @@ SAID = ("kind", "lot", "what", "data", "where")
 LEAST_PRECISION, LEAST_CITATIONS, MOST_COST = 0.85, 0.95, 0.03  # D-011 and D-020
 DECIDE = ("recall", "serious risks")  # either of them can win, so each one has half of the 5 %
 SURE = 97.5  # D-072
+MORE_MISSED = 1  # tenders with a requirement missed, more than the other one (D-093)
 
 
 @dataclass
@@ -297,9 +298,14 @@ def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
     if left := sum(run.doubts for run in [*new, *old]):
         raise ValueError(f"nobody has won yet: {left} doubts have to be settled first")
     changes = [interval(new, name, old, SURE) for name in DECIDE]
+    _, false = interval(new, "true risks", old, SURE)
+    whole, tenders = "tenders with nothing missed", len({run.tender for run in new})
+    missed = (share(old, whole) - share(new, whole)) * tenders
     return {
         "clearly better": any(low > 0 for low, _ in changes),
         "nothing clearly worse": not any(high < 0 for _, high in changes),
+        "no more false warnings": not false < 0,  # without any warning there is no number
+        "no more tenders missed": missed <= MORE_MISSED + 1e-9,
         "precision": share(new, "precision") >= LEAST_PRECISION,
         "citations": share(new, "citations") >= LEAST_CITATIONS,
         "cost": sum(run.cost for run in new) / len(new) <= MOST_COST,

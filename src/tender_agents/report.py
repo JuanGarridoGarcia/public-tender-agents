@@ -58,10 +58,11 @@ def read_object(text: str, lists: Sequence[str] = LISTS) -> dict[str, Any]:
     return content
 
 
-def read_report(text: str) -> Report:
-    content = read_object(text)
-    report = Report({name: [] for name in LISTS})
-    for name in LISTS:
+def read_report(text: str, lists: Sequence[str] = LISTS) -> Report:
+    """The lists that an agent was asked for, which are all of them if it works alone."""
+    content = read_object(text, lists)
+    report = Report({name: [] for name in lists})
+    for name in lists:
         for line in content[name]:
             try:
                 report.lists[name].append(_line(line))

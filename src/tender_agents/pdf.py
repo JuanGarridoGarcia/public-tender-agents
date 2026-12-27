@@ -17,6 +17,7 @@ from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass, replace
 from pathlib import Path
+from threading import Lock
 from unicodedata import category
 
 import pypdfium2
@@ -42,6 +43,8 @@ _WORD = re.compile(r"\w+")
 _JOINED = {"Ɵ": "ti", "\x1c": "ti", "ơ": "tí", "Ō": "ft", "İ": "fí"}
 _DRAWN_AS_ONE = re.compile(r"[Ɵơ]|(?<=[^\W\d_])[\x1cŌİ]|\x1c(?=[^\W\d_])")
 Box = tuple[float, float, float, float]
+# The library that opens the files stops the whole program if two threads use it at once (E-063).
+_ONE_AT_A_TIME = Lock()
 
 
 class DocumentError(Exception):
@@ -130,9 +133,9 @@ def _garbled(text: str) -> bool:
 
 
 def read_document(path: Path) -> list[Page]:
-    """Every page, in order."""
+    """Every page, in order. Only one document at a time, whoever asks."""
     try:
-        with pypdfium2.PdfDocument(path) as document:
+        with _ONE_AT_A_TIME, pypdfium2.PdfDocument(path) as document:
             pages, inks = _read(document)
             blind = [page.number for page in pages if page.unread]
             pictures = (_picture_of(document[number - 1]) for number in blind)

@@ -244,6 +244,8 @@ def _run(
         "serious risks": (3, 5),
         "precision": (90, 100),
         "citations": (98, 100),
+        "true risks": (4, 5),
+        "tenders with nothing missed": (1, 1),
     }
     marks |= got or {}
     return Run(str(tender), str(repetition), marks, cost=cost)
@@ -313,6 +315,11 @@ OLD = [_run(tender, 4) for tender in range(20)]
         ({"got": {"serious risks": (4, 5)}}, set()),
         ({"got": {"serious risks": (2, 5)}}, {"nothing clearly worse"}),
         ({"got": {"recall": (3, 7), "serious risks": (4, 5)}}, {"nothing clearly worse"}),
+        # The business can veto a winner (D-093).
+        ({"got": {"true risks": (3, 5)}}, {"no more false warnings"}),
+        ({"got": {"true risks": (5, 5)}}, set()),
+        ({"got": {"true risks": (0, 0)}}, set()),  # it does not warn about anything
+        ({"got": {"tenders with nothing missed": (0, 1)}}, {"no more tenders missed"}),
     ],
 )
 def test_a_new_version_needs_all_the_conditions(change: dict[str, Any], fails: set[str]) -> None:
@@ -326,6 +333,26 @@ def test_what_can_be_luck_does_not_win() -> None:
     new = [_run(tender, 5 if tender % 10 < 6 else 3) for tender in range(20)]
     assert share(new, "recall") > share(OLD, "recall")
     assert not is_better(new, OLD)["clearly better"]
+
+
+# T4.16
+@pytest.mark.parametrize(("missed", "good"), [(0, True), (1, True), (2, False)])
+def test_a_winner_cannot_leave_out_a_requirement_in_more_tenders(missed: int, good: bool) -> None:
+    """One tender more can be luck, and two are not accepted. The rival already misses two."""
+    whole = "tenders with nothing missed"
+    old = [_run(t, 4, r, got={whole: (t >= 2, 1)}) for t in range(20) for r in range(3)]
+    new = [_run(t, 5, r, got={whole: (t >= 2 + missed, 1)}) for t in range(20) for r in range(3)]
+    fails = {name for name, passed in is_better(new, old).items() if not passed}
+    assert fails == (set() if good else {"no more tenders missed"})
+
+
+# T4.16
+def test_some_more_false_warnings_can_be_luck() -> None:
+    """Worse in some tenders and better in others is not a veto."""
+    new = [_run(t, 5, got={"true risks": (3 if t % 5 < 2 else 5, 5)}) for t in range(20)]
+    new_worse = [_run(t, 5, got={"true risks": (3 if t % 5 else 5, 5)}) for t in range(20)]
+    assert is_better(new, OLD)["no more false warnings"]
+    assert not is_better(new_worse, OLD)["no more false warnings"]
 
 
 # T4.16
