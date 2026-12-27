@@ -53,7 +53,8 @@ SAID = ("kind", "lot", "what", "data", "where")
 LEAST_PRECISION, LEAST_CITATIONS, MOST_COST = 0.85, 0.95, 0.03  # D-011 and D-020
 DECIDE = ("recall", "serious risks")  # either of them can win, so each one has half of the 5 %
 SURE = 97.5  # D-072
-MORE_MISSED = 1  # tenders with a requirement missed, more than the other one (D-093)
+SURE_IN_TWO_LOOKS = 98.75  # two chances of a lucky win, the exam and the tie-break (D-101)
+MORE_MISSED = 1 / 20  # of the tenders: one of the 20 of the exam (D-093)
 
 
 @dataclass
@@ -251,12 +252,24 @@ def _mistake(tender: str, repetition: str, part: str, mark: Mark) -> dict[str, A
 
 
 def _by_tender(runs: Sequence[Run], name: str) -> tuple[np.ndarray, np.ndarray]:
-    """What each tender got and out of how much, with all its repetitions together."""
+    """What each tender got and out of how much: the mean of its readings.
+
+    So a tender of the exam, read three times, is worth the same as one of the tie-break (D-101).
+    """
     table: dict[str, np.ndarray] = defaultdict(lambda: np.zeros(2))
+    times = Counter(run.tender for run in runs)
     for run in runs:
-        table[run.tender] += run.got[name]
+        table[run.tender] += np.array(run.got[name]) / times[run.tender]
     both = np.array([table[tender] for tender in sorted(table)])
     return both[:, 0], both[:, 1]
+
+
+def _mean_cost(runs: Sequence[Run]) -> float:
+    """Of the tenders, each one with the mean of its readings (D-101)."""
+    costs: dict[str, list[float]] = defaultdict(list)
+    for run in runs:
+        costs[run.tender].append(run.cost)
+    return float(np.mean([np.mean(each) for each in costs.values()]))
 
 
 def share(runs: Sequence[Run], name: str) -> float:
@@ -291,25 +304,40 @@ def stability(runs: Sequence[Run]) -> float:
     return sum(always) / len(always)
 
 
-def is_better(new: Sequence[Run], old: Sequence[Run]) -> dict[str, bool]:
+def is_better(new: Sequence[Run], old: Sequence[Run], sure: float = SURE) -> dict[str, bool]:
     """The rule to accept a version (section 9 of the protocol). All of it has to be true."""
     if {(r.tender, r.repetition) for r in new} != {(r.tender, r.repetition) for r in old}:
         raise ValueError("the two systems have to read the same tenders, the same times")
     if left := sum(run.doubts for run in [*new, *old]):
         raise ValueError(f"nobody has won yet: {left} doubts have to be settled first")
-    changes = [interval(new, name, old, SURE) for name in DECIDE]
-    _, false = interval(new, "true risks", old, SURE)
-    whole, tenders = "tenders with nothing missed", len({run.tender for run in new})
-    missed = (share(old, whole) - share(new, whole)) * tenders
+    changes = [interval(new, name, old, sure) for name in DECIDE]
+    _, false = interval(new, "true risks", old, sure)
+    whole = "tenders with nothing missed"
     return {
         "clearly better": any(low > 0 for low, _ in changes),
         "nothing clearly worse": not any(high < 0 for _, high in changes),
         "no more false warnings": not false < 0,  # without any warning there is no number
-        "no more tenders missed": missed <= MORE_MISSED + 1e-9,
+        "no more tenders missed": share(old, whole) - share(new, whole) <= MORE_MISSED + 1e-9,
         "precision": share(new, "precision") >= LEAST_PRECISION,
         "citations": share(new, "citations") >= LEAST_CITATIONS,
-        "cost": sum(run.cost for run in new) / len(new) <= MOST_COST,
+        "cost": _mean_cost(new) <= MOST_COST + 1e-9,
     }
+
+
+def with_tie_break(
+    exam: dict[str, list[Run]], more: dict[str, list[Run]], new: str, old: str
+) -> dict[str, list[Run]]:
+    """The tenders of the exam and the ones that break the tie, together (D-101).
+
+    Only after a tie: the new system lacks nothing but being clearly better. If it won, if it lost
+    or if it does not reach a minimum, the exam has already answered.
+    """
+    rule = is_better(exam[new], exam[old], SURE_IN_TWO_LOOKS)
+    if {name for name, good in rule.items() if not good} != {"clearly better"}:
+        raise ValueError(f"the exam was not a tie between {new} and {old}: {rule}")
+    if twice := {run.tender for run in exam[new]} & {run.tender for run in more[new]}:
+        raise ValueError(f"these tenders are already in the exam: {sorted(twice)}")
+    return {name: [*exam[name], *more[name]] for name in (new, old)}
 
 
 def _answers(question: dict[str, Any]) -> list[str]:
@@ -445,6 +473,14 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("--keys", type=Path, default=KEYS)
     parser.add_argument("--verdicts", type=Path, nargs="+", default=[VERDICTS])
     parser.add_argument("--winner", nargs=2, metavar=("NEW", "OLD"), help="apply the rule")
+    parser.add_argument("--two-looks", action="store_true", help="a tie can be broken (D-101)")
+    parser.add_argument(
+        "--tie-break",
+        nargs=3,
+        type=Path,
+        metavar=("RUNS", "DOCUMENTS", "KEYS"),
+        help="the tenders that break a tie, to be judged together with the others (D-101)",
+    )
     args = parser.parse_args(arguments)
     verdicts = read_verdicts(*args.verdicts)
     left: dict[str, Any] = {}
@@ -472,10 +508,15 @@ def main(arguments: list[str]) -> int:
         print(f"{len(again)} answers leave out a sentence that the key has: see look_again.json")
     if args.winner:
         new, old = args.winner
-        rule = is_better(marked[new], marked[old])
-        print(f"{new} against {old}, {SURE} % of the times")
+        sure = SURE_IN_TWO_LOOKS if args.two_looks or args.tie_break else SURE
+        if args.tie_break:
+            runs, documents, keys = args.tie_break
+            more = {one: measure(runs / one, documents, keys, verdicts)[2] for one in (new, old)}
+            marked = with_tie_break(marked, more, new, old)
+        rule = is_better(marked[new], marked[old], sure)
+        print(f"{new} against {old}, {sure} % of the times")
         for name in DECIDE:
-            low, high = interval(marked[new], name, marked[old], SURE)
+            low, high = interval(marked[new], name, marked[old], sure)
             print(f"  {name:21} from {low:+.1%} to {high:+.1%}")
         for name, good in rule.items():
             print(f"  {name:21} {'yes' if good else 'no'}")

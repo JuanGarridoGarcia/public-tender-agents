@@ -238,7 +238,7 @@ A new version replaces the current one only if all of this is true:
 4. Its citations are correct at least 95 % of the time.
 5. It stays within the maximum cost per tender.
 6. Its share of true warnings is not clearly lower (D-093).
-7. It does not miss a requirement that leaves the company out in more than one tender more than the other version (D-093).
+7. It does not miss a requirement that leaves the company out in more tenders than the other version, except one of each 20 (D-093, D-101).
 
 "Clearly" means that the whole 97.5 % interval of the difference is on one side of zero. Two marks can win, so there are two chances of a lucky win. The 5 % of a 95 % interval is shared between the two, which is the correction of Bonferroni.
 
@@ -248,7 +248,7 @@ These two marks are the mistakes that cost money to a company. A requirement tha
 
 **The last two are a veto of the business.** They were added on 27 December 2026, before the team was measured, and they are not applied to the comparisons of before.
 
-**A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it.
+**A tie is won by the simpler and cheaper system.** For the final question, this means that the single agent stays unless the team clearly beats it. If the team beats it and ties with the reinforced agent, the 114 closed tenders break the tie, with a 98.75 % interval and rules that were written before the exam (D-101).
 
 **Every figure below in this section comes from the development tenders.** The agent was improved while looking at them, so it will probably do worse with others. They must not be quoted as the result of the project.
 

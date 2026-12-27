@@ -108,6 +108,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-098](#d-098-until-when-a-report-can-wait) | 2026-12-27 | 5.4 | Until when a report can wait | Active |
 | [D-099](#d-099-each-report-that-waits-has-its-own-file) | 2026-12-27 | 5.4 | Each report that waits has its own file | Active |
 | [D-100](#d-100-the-rehearsal-is-one-reading-of-the-three-systems) | 2026-12-27 | 5.5 | The rehearsal is one reading of the three systems | Active |
+| [D-101](#d-101-how-a-tie-in-the-exam-is-broken) | 2026-12-27 | 5.5 | How a tie in the exam is broken | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1255,7 +1256,7 @@ What came out, after checking every doubt in the documents:
 
 - **Decision.** Juan set the order:
   1. The single agent and the team read the 20 test tenders. They get their marks, and it is decided which one wins. The three figures of D-077 are calculated on those same 20.
-  2. Only the winner reads 119 automatic tenders, once. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
+  2. Only the winner reads 119 automatic tenders (114 since D-100), once. If the exam ends in a tie, D-101 says what is done. There is no key: it reads the tender, looks at the company and says what it would do. Then it is compared with who really won. It is the closest thing to real use.
 - **The two results are given apart.** The first one has 20 tenders, and one mistake is worth 5 points. With 119, a figure of 95 % would have an interval of about 90 % to 98 %.
 - **40 automatic tenders are for practice.** Looking at the company is a new task, and it has to be corrected while it is built. The 20 development tenders cannot be used, because none of them has a winner yet. The figures of these 40 are never shown as a result.
 - **Alternatives.** Putting the test and the automatic tenders together in one figure: it would mix what has a key with what has not. No tenders for practice: the first mistakes with companies would come up in the test.
@@ -1550,3 +1551,30 @@ Conditions:
 - **Alternatives.** Without the company and the judge it costs less, but those two steps are also in the exam, and a fault there would come up when it is open. Three readings cost three times more, and say nothing else about technical faults.
 - **What it costs.** About 0.35 $, with a limit of 0.60 $: 0.40 $ for the readings and 0.20 $ for the judge. Correcting something and repeating it would be another expense, with another permission.
 - **It does not give a mark,** as D-076 says. The keys have 25 requirements and 10 serious contradictions, too few to compare the systems.
+
+## D-101. How a tie in the exam is broken
+
+2026-12-27 · Step 5.5 · Active. Written before the exam is opened
+
+- **Decision.** Juan chose it. If the team beats the single agent and ties with the reinforced one, the keys of the 114 closed tenders are written, the three systems read them once, and the conclusion comes from the 134 tenders together. If the exam has a clear winner, only the winner reads the 114, without keys, as D-078 says.
+- **The rules, fixed now:**
+  1. It is a tie only if the one thing that the team lacks against the reinforced agent is being clearly better. If it is clearly worse in something, if the business vetoes it or if it does not reach a minimum, there is no second chance.
+  2. Against the reinforced agent, "clearly" means a 98.75 % interval, in the exam and in the tie-break. There are two chances of a lucky win, so the 2.5 % of D-072 is shared between them. Against the single agent there is only one look, and it is still 97.5 %.
+  3. Each of the 134 tenders is worth the same. The ones of the exam count with the mean of their three readings.
+  4. The veto of D-093 was one tender more with a requirement missed, among 20. Now it is that same share, one of each 20. Otherwise, with 134 tenders it would be almost seven times harder, and nobody would have decided it.
+  5. The keys are written before anything reads those tenders, by somebody who has not seen what each system got wrong in the exam.
+  6. The team stays frozen all the time. If they still tie, it is said, and the cheaper one wins.
+- **Why the closed tenders need keys.** Without them, only the company that won is known, so the only question is if the system says "bid". All of them won, so "bid" is nearly always right, also for a system that does not see a requirement. It could give the victory to the one that reads worse.
+- **Why it is needed.** It was simulated with the 60 development reports of each system, moving the advantage of the team in serious risks:
+
+| Real advantage of the team | The exam sees it | With the tie-break |
+|---|---|---|
+| None (it would win by luck) | 1 % | 1 % |
+| 3 points, the one of development | 9 % | 46 % |
+| 5 points | 29 % | 89 % |
+| 8 points | 67 % | 100 % |
+
+- **What the table does not say.** It has 400 trials in each row, so each figure can be some 5 points away. And it supposes that the new tenders are like the development ones.
+- **Alternatives.** Only the exam: it is cheaper, and with 20 tenders a tie is the most likely end. Writing the 114 keys before the exam: the same work and money, even if it was not needed. Twenty more keys: the margin only goes down from about 7 points to 5.
+- **What it costs.** Nothing if there is no tie. With a tie, about 8 hours of work for the keys and about 10 $, 6.6 $ for the readings and 3.3 $ for the judge. It would go over the 25 $ of the project, so it needs its own permission.
+- **Its weak point.** Each key would have only one reader. In the practice, one reader alone missed or misplaced about 6 % of the requirements. The key is the same one for the three systems, so it does not favour any of them.
