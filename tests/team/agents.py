@@ -35,7 +35,7 @@ SAID: dict[str, Any] = {
     "access": {"requirements": [VALUE], "documents": [], "absent": ["team"]},
     "money": {"risks": [FIRST, SECOND], "price": [WEIGHT]},
     "contradictions": {"contradictions": [CLASH]},
-    "review": {"wrong": []},
+    "review": {"checked": []},
 }
 
 

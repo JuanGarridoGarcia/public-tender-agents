@@ -268,3 +268,4 @@ No test can see that a requirement is missing from a key, or that a document is 
 | 2026-12-27 | T5.4 | Several tenders at once through MCP | E-063 |
 | 2026-12-27 | T1.16 | The team can use LangGraph | It only gives the turns: every question goes through `model.py` (D-092) |
 | 2026-12-27 | T1.8 | Compares with what the system needs | LangGraph brings PyYAML, which is also a development tool. The new rule is stricter: any library that nobody asks for is refused |
+| 2026-12-27 | T5.10 | More cases | The reviewer answers about every warning (step 5.3), so saying that one is right, or not saying clearly that it is wrong, leaves it in the report |

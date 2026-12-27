@@ -419,6 +419,20 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 - **What is never seen** in the risks is mostly contradictions, five of eight. The others are sentences in the middle of another subject.
 - **In the price, everything that is lost is a datum.** About half of them (14 of 29) are the limits of an abnormally low bid.
 
+### The reviewer alone
+
+27 December 2026, step 5.3: the reviewer of the team got the 60 reports of "Thinking more", which were already paid and marked, and tried to prove each warning wrong. This is the first of the six rounds of the team. With its first instructions it saw only the first 20 reports: it threw out 5 false warnings of 17, and a serious one that was true, because it solved with the law what the tender leaves open. Now it answers about every warning, it says what each place is about, and a warning stays if both can apply to the same case.
+
+| 60 reports of the development set | Without reviewer | With reviewer | Difference (97.5 %) |
+|---|---|---|---|
+| False warnings | 42 | 31 | |
+| True warnings | 80.6 % | 84.8 % | +1.2 to +7.6 |
+| Serious risks | 75.9 % | 75.4 % | -1.6 to 0.0 |
+
+- **It is worth its cost,** 0.002 $ per report. It throws out one of every four false warnings, and it lost one true warning of 174.
+- **What it got wrong.** In 21025398 the price of the platform is 387,200 € in one place and 320,000 € in another. It said that the difference is the tax. It is, but the model of the bid adds the amounts with tax and calls the sum "without tax".
+- **What it does not do.** Three of every four false warnings stay. The instructions were changed after seeing the first 20 reports, which are also among the 60.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |

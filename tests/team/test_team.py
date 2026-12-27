@@ -152,7 +152,7 @@ def test_the_money_of_the_round_stops_the_team_and_is_not_a_failure_of_an_agent(
 
 
 def _wrong(number: Any = 1, why: Any = "It is the value", **place: Any) -> dict[str, Any]:
-    return {"number": number, "why": why, "where": [FIRST["where"][0] | place]}
+    return {"number": number, "wrong": True, "why": why, "where": [FIRST["where"][0] | place]}
 
 
 # T5.10
@@ -175,7 +175,10 @@ def _wrong(number: Any = 1, why: Any = "It is the value", **place: Any) -> dict[
         ([_wrong(why=None)], []),
         # And without the number of one warning.
         ([_wrong(0), _wrong(4), _wrong(-1), _wrong("1"), _wrong(True), _wrong(1.0)], []),
-        ([{"number": 1, "why": "x"}, {"number": 1, "why": "x", "where": []}, None, 7], []),
+        ([_wrong() | {"where": None}, _wrong() | {"where": []}, _wrong() | {"where": {}}], []),
+        # It checked the warning and it is right, or it is not clear what it says.
+        ([_wrong() | {"wrong": said} for said in (False, None, "true", "no", 1)], []),
+        ([{"number": 1, "wrong": False, "about": "The value"}, _wrong(2)], [1]),
         # One without shape does not save the others.
         ([None, _wrong(quote="de"), _wrong(2)], [1]),
     ],
@@ -183,7 +186,7 @@ def _wrong(number: Any = 1, why: Any = "It is the value", **place: Any) -> dict[
 def test_a_warning_is_only_thrown_out_with_a_sentence_of_the_tender(
     openrouter: Imitation, desk: Callable[..., Trace], wrong: list[Any], dropped: list[int]
 ) -> None:
-    Agents(openrouter, review={"wrong": wrong})
+    Agents(openrouter, review={"checked": wrong})
     done = read_as_team(desk(), DOCUMENTS)
     assert warnings(done) == [what for number, what in enumerate(WHAT) if number not in dropped]
     # What is thrown out is told apart, with the reason and where it is.

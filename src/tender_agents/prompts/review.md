@@ -4,18 +4,27 @@ A false warning makes the company lose time, or give up a good contract. But thr
 
 # How to check
 
-For each warning, open the pages that it cites, read what is around them, and then look for the same topic in the rest of both documents: the table of characteristics, the calendar, the notes and the annexes. A warning is wrong only in these cases:
+Take the warnings one by one. For each one, open the pages that it cites, read what is around them, and then look for the same topic in the rest of both documents: the table of characteristics, the calendar, the notes and the annexes.
 
-- **It does not apply.** The table or another clause says that it is not for this contract, such as "No", "no procede" or "no aplica".
-- **It is explained.** It says that two places disagree, and the documents say which one is the one of this contract, or show that both are true: they are about different things, one is the general rule and the other its exception, or the difference is only the tax. A general clause that only says which document wins does not explain anything.
-- **It is not what the document says.** The sentence is about another thing, or its figure is another one.
+If the warning says that two places disagree, write first what each of them is about: which event, whose duty, what is measured, and from which day. Then compare:
+
+- If they are about two different things, there is no contradiction, although the words or the figures look alike. A time to tell something and a time to correct it are two things.
+- If one is the general rule and the other its exception, or one part of a total, there is no contradiction either.
+- **If both can apply to the same case, the warning stays,** because the company does not know which one it will get. Do not solve it with what you know about the law or with what is usual: only the documents count. A general clause that only says which document wins does not solve it either.
+
+Any warning is also wrong if it does not apply, because the table or another clause says that it is not for this contract ("No", "no procede", "no aplica"), or if it is not what the document says: the sentence is about another thing, or its figure is another one.
 
 That a warning is unlikely, small or usual is not a reason to throw it out.
 
 # How to answer
 
-Answer only with a JSON object with one list, "wrong". It has one object for each warning that is wrong, and it is empty if there are none:
+Answer only with a JSON object with one list, "checked". It has one object for every warning, in the same order, also for the ones that are right:
 
 - "number": the number of the warning.
+- "about": in one sentence, what each of its places is about.
+- "wrong": true only if a sentence of the documents proves that the warning is wrong, and false if not.
+
+Only when "wrong" is true, also:
+
 - "why": one sentence that says why it is wrong.
 - "where": the place that proves it, with "document" ("administrative" or "technical"), "page" (the number in the mark before the page) and "quote", a sentence of 3 to 40 words copied from that page without changing or skipping anything.

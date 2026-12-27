@@ -155,10 +155,15 @@ def _review(state: State, runtime: Runtime[Desk]) -> State:
 
 
 def _read_review(text: str) -> list[dict[str, Any]]:
-    """What the reviewer calls wrong. What has no shape is left out, so that warning stays."""
+    """What the reviewer calls wrong. What has no shape is left out, so that warning stays.
+
+    It has to answer about every warning, so it looks at all of them, but only these count.
+    """
     found = []
-    for one in read_object(text, ["wrong"])["wrong"]:
+    for one in read_object(text, ["checked"])["checked"]:
         try:
+            if one["wrong"] is not True:
+                continue
             place = one["where"][0] if isinstance(one["where"], list) else one["where"]
             where = {
                 "document": str(place["document"]),
