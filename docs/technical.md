@@ -13,7 +13,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
 | Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). They are read as they were known on each date (step 2.3) |
 | Model of competition and price | Estimates a single bid and the winning discount | What it learns from and its two rivals are ready (step 3.1). The model comes in step 3.2 |
-| Agents | Read the documents and write the report | Planned, phases F4 and F5 |
+| Agents | Read the documents and write the report | There is a single agent (phase F4). The team is being built, and it has its tools (step 5.1) |
 | Cloud | Runs the system on AWS without servers | Planned, phase F6 |
 
 ## 2. Where each thing is
@@ -29,6 +29,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | `tests/ingest/` | Tests of the download, the reader and the data store, with real records |
 | `tests/training/` | Tests of the price model, its rivals, the score, and the locks of its exam |
 | `tests/documents/` | Tests of the slow download and of the reader of PDF, with the announcement of the gazette turned into what a program cannot read |
+| `tests/tools/` | Tests of the tools of the agents, directly and through MCP |
 | `tests/image/` | Tests that build the image and use it |
 | `tests/fixtures/` | The one real document of the repository, with its source (D-014), the real answers of the model about it, a few real records of tenders, and a draw of real awards |
 | `audit/`, `evaluation/` | The analysis of phase F0, what the bids and the discount depend on (`audit/exploration.py`, D-030), the measurement of the cost the draw of the tenders for the exam, the answer keys and the program that gives the marks. They are not part of the system |
@@ -298,6 +299,37 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 - **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` and `evaluation/excluded.json` with `--companies` (D-078, D-084).
 - **The business figures** come out with `python -m evaluation.business FOLDER/runs/<way> --checked FILE`. FILE says, for each company, if a person found the advice right. With `--excluded` and the folder of the excluded companies, it also says one by one which ones were helped.
 
-## 13. Private data
+## 13. The tools
+
+The single agent and the team have the same ones (D-088, D-089).
+
+| File of `src/tender_agents/` | What it does |
+|---|---|
+| `tools.py` | What an agent asks for: `search` says which pages have some words, and `read_pages` opens 12 pages at most. It writes down which ones were opened |
+| `record.py` | What the program asks for: `contracts` of a company and `price` of a tender, as they were on the day the tender was published |
+| `mcp_server.py` | The same tools for other programs, through MCP. The image does not have its library |
+
+```python
+from pathlib import Path
+from tender_agents.record import Record
+
+# MODELS has the folders version_2 and version_3
+record = Record(Path("data/store"), Path("MODELS"))
+print(record.price(21025398))
+print(record.contracts(21025398, "B82387770"))
+```
+
+- **Nobody gives a date.** Each request looks for the day of the tender by itself.
+- **The version of the price model** is the newest one that had learnt nothing after that day. If there is none, it refuses.
+- **A wrong request** says how to ask well, and the record does not repeat what was asked (E-062). The agent goes on.
+- **How long it takes.** The contracts of a large company, between 5 and 22 seconds. The first price, about half a minute and up to 7.4 GB of memory, and the next ones less than a tenth of a second. Phase F6 has to prepare those data before.
+
+To use the tools from a program that speaks MCP, this is the command that it has to start. DOCUMENTS has a folder for each tender, with its PDF files:
+
+```
+uv run python -m tender_agents.mcp_server data/store MODELS DOCUMENTS
+```
+
+## 14. Private data
 
 The public records name the winner of each contract, who can be a person. No tax number of a person is published in this repository, and a test looks for them in every file (T1.3). The data store does not keep them either: neither the number nor the name of a person who wins, nor a number written inside a text (T2.6).

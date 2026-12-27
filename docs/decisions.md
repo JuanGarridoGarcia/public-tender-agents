@@ -95,6 +95,8 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-085](#d-085-every-company-is-told-to-check-its-corporate-purpose) | 2026-12-25 | 4.3 | Every company is told to check its corporate purpose | Active |
 | [D-086](#d-086-every-company-is-told-to-check-its-equality-plan) | 2026-12-26 | 4.3 | Every company is told to check its equality plan | Active |
 | [D-087](#d-087-the-similar-contracts-of-each-requirement-and-of-each-lot) | 2026-12-26 | 4.3 | The similar contracts of each requirement and of each lot | Active |
+| [D-088](#d-088-the-agents-call-functions-and-the-same-ones-are-offered-through-mcp) | 2026-12-27 | 5.1 | The agents call functions, and the same ones are offered through MCP | Active |
+| [D-089](#d-089-three-tools-and-both-systems-have-them) | 2026-12-27 | 5.1 | Three tools, and both systems have them | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1389,3 +1391,31 @@ What came out, after checking every doubt in the documents:
 - **What each lot is about** is taken from the first announcement that says it. The first one of 19357524 came without its lots, and another one brought them three days later, long before the offers were due.
 - **Result (2026-12-26, practice).** The question about the company was asked again in the 58 tenders, for 0.15 $ (E-061). Of the 7 companies that lacked experience, 6 are helped now instead of 4. The ones that lacked something not public do not change: 15 of 17 without the fixed warnings. Of the winners, there is enough information in 29 of 42 instead of 27, and the advice is right in 28 of those 29 instead of 26 of 27. These figures have the corrections of E-058 and E-059.
 - **What the result does not prove.** The change was made after seeing two of these cases, and it was measured once. The one that is still wrong, 17580421, cannot be told by the titles: the company had sold software for teaching, but it had never set up a platform. In 16567378 the winner loses its "bid": the tender asks for platforms that are integrated with four services, and no title says it.
+
+## D-088. The agents call functions, and the same ones are offered through MCP
+
+2026-12-27 · Step 5.1 · Active
+
+- **Decision.** The agents of the project call the tools as normal functions. The same functions are also published through MCP, a standard way of connecting tools, so that other programs can use them.
+- **Alternatives.** Everything through MCP: one more piece running in AWS that can fail. No MCP: nobody else could use the tools.
+- **What was measured.** Asking for 12 pages of a real tender takes 0.002 milliseconds with a function and 2.7 through MCP in another program, which also needs 0.6 seconds to start. A report takes about two minutes, so the speed does not decide. The library of MCP and what it needs take 34 MB.
+- **What it does not do.** MCP does not make an agent read better. The agent gets the same pages in the two ways.
+
+Conditions:
+
+- The limits and the date are inside each function, so nobody can go around them, whichever way they come in.
+- The library of MCP does not enter the image.
+- The server of MCP only reads, and it answers to the program that starts it. It opens no port.
+
+## D-089. Three tools, and both systems have them
+
+2026-12-27 · Step 5.1 · Active
+
+- **Decision.** Three tools are built: looking for pages of the tender and opening them, the public contracts of a company, and the forecast of the price model.
+- **Who calls them.** The program always asks for the contracts and the price, so they are never forgotten. The pages are asked for by the agent, and the program writes down which ones it opened (E-012).
+- **Alternatives.** Only the contracts and the price: nobody could look again at a page. Two more tools, similar tenders that are already decided and a calculator of points. The price model has already learnt from those tenders: for 21025398 it says a discount of 9 % and a single bid 47 % of the times, and the 381 awards of the same kind had 8.5 % and 43 %. The calculator often needs to know what the rivals will offer. Neither changes a mark of the evaluation. They are left for the interface, in phase F6.
+- **The same for the single agent.** If the team uses the tools that look at the tender again, the single agent is measured with them too before both are compared. If not, the team could win because of the tools and not because it is a team. It needs its own permission to spend.
+- **No tool takes a date.** It looks for the day the tender was published by itself, and answers with what was known then.
+- **The price model cannot have seen the tender.** The tool uses the newest version that had learnt nothing after that day, and refuses if there is none. Of the 63 tenders for development and practice, 11 were published before the first version stopped learning, so it could know how they ended. No figure had used them.
+- **It changes nothing for the single agent.** The 60 readings of step 4.3 that looked for pages were repeated with the new tools and the answers already paid. The 60 reports are the same.
+- **What is left for phase F6.** Preparing the data of the price model takes about half a minute and up to 7.4 GB of memory. That is too much for a small function, so the data will have to be prepared before.

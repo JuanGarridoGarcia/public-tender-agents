@@ -11,7 +11,8 @@ import pypdfium2 as pdfium
 import pytest
 
 from evaluation import keys
-from evaluation.keys import DOCUMENTS, KEYS, KINDS, fingerprint, problems, read_key
+from evaluation.keys import KEYS, KINDS, fingerprint, problems, read_key
+from tender_agents.pdf import DOCUMENTS, pages_of
 from tests.documents.pages import ANNOUNCEMENT
 
 REAL = read_key(KEYS / "20876891.json")
@@ -236,16 +237,16 @@ def test_checking_one_key_does_not_touch_the_others(desk: Path) -> None:
 # T4.4
 def test_the_documents_are_found_with_either_name(desk: Path) -> None:
     folder = desk / "030"
-    before = keys.pages_of(folder)
+    before = pages_of(folder)
     (folder / "pcap.pdf").rename(folder / "administrative.pdf")
     (folder / "ppt.pdf").rename(folder / "technical.pdf")
-    assert keys.pages_of(folder) == before
+    assert pages_of(folder) == before
     assert [len(pages) for pages in before.values()] == [3, 4]
     (folder / "technical.pdf").rename(folder / "another.pdf")
     with pytest.raises(FileNotFoundError, match=r"technical\.pdf"):
-        keys.pages_of(folder)
+        pages_of(folder)
     # With both names nobody knows which one is the good one.
     shutil.copy(folder / "another.pdf", folder / "technical.pdf")
     shutil.copy(folder / "administrative.pdf", folder / "ppt.pdf")
     with pytest.raises(FileNotFoundError, match="2"):
-        keys.pages_of(folder)
+        pages_of(folder)

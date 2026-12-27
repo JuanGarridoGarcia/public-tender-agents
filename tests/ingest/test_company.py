@@ -10,6 +10,7 @@ import pytest
 
 from evaluation import companies as cases
 from tender_agents import past
+from tender_agents.company import is_company
 from tender_agents.past import contracts_at, open_past
 from tests.ingest.conftest import MONTHS, arrival, load_pages
 
@@ -231,8 +232,8 @@ def test_every_excluded_company_is_in_the_file_with_its_contracts(
     "number", ["12345678A", "X1234567A", "****1234*", "", "B1234567", "ESB82387770", "B88888888"]
 )
 def test_a_person_is_not_a_company(number: str) -> None:
-    assert not cases.is_company(number)
-    assert cases.is_company(EVERIS)
+    assert not is_company(number)
+    assert is_company(EVERIS)
 
 
 # T4.34

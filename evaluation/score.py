@@ -39,7 +39,8 @@ from evaluation.grade import (
     on_its_page,
     same_thing,
 )
-from evaluation.keys import KEYS, KINDS, Line, Pages, pages_of, read_key
+from evaluation.keys import KEYS, KINDS, Line, Pages, read_key
+from tender_agents.pdf import pages_of
 from tender_agents.quotes import pieces
 
 VERDICTS = Path(__file__).with_name("verdicts.json")

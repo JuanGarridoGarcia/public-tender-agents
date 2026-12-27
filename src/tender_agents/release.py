@@ -13,6 +13,8 @@ from tender_agents.engine import LIBRARY
 from tender_agents.forecast import PriceModel
 
 RECORD = Path(__file__).with_name("price_model.json")
+LATEST = RECORD.with_name("price_model_latest.json")  # the one that learnt until today (D-046)
+RECORDS = (RECORD, LATEST)
 FILES = ("discount.json.gz", "single.cbm")  # all the ones that `PriceModel` reads
 
 

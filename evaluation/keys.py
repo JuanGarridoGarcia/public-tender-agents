@@ -20,16 +20,11 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from tender_agents.pdf import read_pages
+from tender_agents.pdf import pages_of
 from tender_agents.quotes import is_on_page, pieces
 
 KEYS = Path(__file__).parent / "keys"
 CHECKED = Path(__file__).parent / "checked.json"
-# The development tenders were downloaded for the audit, with the short Spanish names.
-DOCUMENTS = {
-    "administrative": ("administrative.pdf", "pcap.pdf"),
-    "technical": ("technical.pdf", "ppt.pdf"),
-}
 KINDS = {
     "requirements": {
         "economic solvency",
@@ -65,16 +60,6 @@ def read_key(path: Path) -> dict[str, Any]:
 
 def fingerprint(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def pages_of(folder: Path) -> Pages:
-    pages = {}
-    for name, files in DOCUMENTS.items():
-        found = [folder / file for file in files if (folder / file).exists()]
-        if len(found) != 1:
-            raise FileNotFoundError(f"{folder}: it needs one of {files}, and it has {len(found)}")
-        pages[name] = read_pages(found[0])
-    return pages
 
 
 def problems(key: dict[str, Any], pages: Pages) -> list[str]:
