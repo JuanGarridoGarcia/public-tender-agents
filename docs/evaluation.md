@@ -433,6 +433,26 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 - **What it got wrong.** In 21025398 the price of the platform is 387,200 € in one place and 320,000 € in another. It said that the difference is the tax. It is, but the model of the bid adds the amounts with tax and calls the sum "without tax".
 - **What it does not do.** Three of every four false warnings stay. The instructions were changed after seeing the first 20 reports, which are also among the 60.
 
+### The whole team, one reading
+
+27 December 2026, step 5.3, rounds 2 to 4 of six. One reading of the 20 development tenders, next to the first reading of "Thinking more" of the same tenders. These are development figures: they are used to improve the team, never to sell it.
+
+| One reading of 20 tenders | Single agent | Round 2 | Round 3 | Round 4 |
+|---|---|---|---|---|
+| Tenders with nothing missed | 85 % | 90 % | 85 % | 85 % |
+| Tenders with all of it right | 70 % | 70 % | 65 % | 65 % |
+| Requirements | 95.0 % | 96.1 % | 95.2 % | 95.2 % |
+| Serious risks | 76.6 % | 73.7 % | 83.3 % | 73.1 % |
+| True warnings | 77.6 % | 91.9 % | 67.0 % | 74.6 % |
+| False warnings | 17 | 5 | 30 | 18 |
+| Documents to send | 92.3 % | 81.7 % | 93.1 % | 93.1 % |
+
+- **Round 2** was the first one. The reader of contradictions said almost nothing, and the instructions about documents lost some.
+- **Round 3** changed those two readers. The reader of contradictions now writes every doubt, and the reviewer decides. Without the reviewer there would be 48 false warnings, not 30.
+- **Round 4** changed only the reviewer, over the same readings. For each contradiction it had to say if it is the same thing, if both can be met at once, and what goes wrong. Before measuring, the round was to be accepted with 17 false warnings or fewer and at least 80 % of the serious risks. It met neither, so the reviewer of round 3 stays. The question "can both be met at once?" throws out true warnings: a notice of 15 days in one place and of two months in the other can both be met with two months, but the company still has to know it.
+- **More ways to use the same answers** were tried without paying: only what both rounds threw out, what either did, and only what is "not the same thing". None met the two conditions. With these readings, fewer false warnings cost serious risks.
+- **What it does not say.** With one reading, no difference with the single agent is sure: the one of serious risks in round 3 goes from -1.1 to +14.9 points. In rounds 3 and 4 the judge left 6 and 5 doubts open, and they count against the team.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |
