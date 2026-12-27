@@ -13,7 +13,17 @@ import pytest
 from evaluation import judge, score
 from evaluation.grade import ANSWERS, SAME_AS, Doubt
 from evaluation.keys import KEYS, KINDS, Pages, read_key
-from evaluation.score import Run, interval, is_better, mark_run, settled, share, stability
+from evaluation.score import (
+    SURE_IN_TWO_LOOKS,
+    Run,
+    interval,
+    is_better,
+    mark_run,
+    settled,
+    share,
+    stability,
+    with_tie_break,
+)
 from tender_agents.pdf import DOCUMENTS, pages_of
 from tests.documents.pages import ANNOUNCEMENT
 
@@ -387,6 +397,104 @@ def test_nobody_wins_with_doubts_or_with_other_tenders() -> None:
             is_better(first, second)
 
 
+def _exam(ups: list[int], **change: Any) -> list[Run]:
+    """20 tenders read three times. It finds some requirements more, or fewer, than `OLD`."""
+    return [_run(t, 4 + ups[t % len(ups)], r, **change) for t in range(20) for r in range(3)]
+
+
+def _closed(ups: list[int]) -> list[Run]:
+    """The 114 closed tenders, read once."""
+    return [_run(100 + t, 4 + ups[t % len(ups)]) for t in range(114)]
+
+
+SAME, LUCK = [0], [1, 1, 1, -2, 0]  # `LUCK` is a little better, and 20 tenders do not prove it
+TIED = {"old": _exam(SAME), "new": _exam(LUCK)}
+
+
+# T5.23
+def test_a_tie_in_the_exam_is_broken_with_the_closed_tenders() -> None:
+    """The advantage is the same one in the 134, and now it can be told from luck."""
+    rule = is_better(TIED["new"], TIED["old"], SURE_IN_TWO_LOOKS)
+    assert [name for name, good in rule.items() if not good] == ["clearly better"]
+    more = {"new": _closed([1, 1, 1, -1, 0]), "old": _closed(SAME)}
+    together = with_tie_break(TIED, more, "new", "old")
+    assert {name: len(runs) for name, runs in together.items()} == {"new": 174, "old": 174}
+    assert all(is_better(together["new"], together["old"], SURE_IN_TWO_LOOKS).values())
+    # If the closed ones do not say so either, the one that was there stays.
+    still = with_tie_break(TIED, more | {"new": _closed([1, -1])}, "new", "old")
+    assert not is_better(still["new"], still["old"], SURE_IN_TWO_LOOKS)["clearly better"]
+
+
+# T5.23
+@pytest.mark.parametrize(
+    "new",
+    [
+        pytest.param(_exam([1]), id="it won"),
+        pytest.param(_exam([-1]), id="it lost"),
+        pytest.param(_exam(LUCK, cost=0.031), id="it is too expensive"),
+        pytest.param(_exam(LUCK, got={"precision": (84, 100)}), id="too much is false"),
+        pytest.param(_exam(LUCK, got={"citations": (94, 100)}), id="its pages are wrong"),
+        pytest.param(_exam(LUCK, got={"true risks": (3, 5)}), id="more false warnings"),
+        pytest.param(_exam([1], got={"true risks": (3, 5)}), id="better, and vetoed"),
+    ],
+)
+def test_there_is_no_second_chance_if_the_exam_has_already_answered(new: list[Run]) -> None:
+    more = {"new": _closed([1]), "old": _closed(SAME)}
+    with pytest.raises(ValueError, match="not a tie"):
+        with_tie_break(TIED | {"new": new}, more, "new", "old")
+
+
+# T5.23
+def test_a_tender_of_the_exam_cannot_break_the_tie_too() -> None:
+    again = {"new": [_run(3, 5)], "old": [_run(3, 4)]}
+    with pytest.raises(ValueError, match=r"already in the exam: \['3'\]"):
+        with_tie_break(TIED, again, "new", "old")
+
+
+# T5.23
+def test_two_chances_of_winning_need_to_be_surer() -> None:
+    """Better in 10 tenders and worse in 2: enough for one look, and not for two."""
+    ups = [1] * 10 + [-1] * 2 + [0] * 8
+    new, old = _exam(ups), _exam(SAME)
+    assert is_better(new, old)["clearly better"]
+    assert not is_better(new, old, SURE_IN_TWO_LOOKS)["clearly better"]
+    # So in the exam it is still a tie, and the closed tenders are read.
+    more = {"new": _closed([1]), "old": _closed(SAME)}
+    assert len(with_tie_break({"new": new, "old": old}, more, "new", "old")["new"]) == 174
+    # The veto for false warnings is just as sure.
+    worse = [_run(t, 5, got={"true risks": (4 - up, 5)}) for t, up in enumerate(ups)]
+    assert not is_better(worse, OLD)["no more false warnings"]
+    assert is_better(worse, OLD, SURE_IN_TWO_LOOKS)["no more false warnings"]
+
+
+# T5.23
+def test_a_tender_is_worth_the_same_read_once_or_three_times() -> None:
+    whole = "tenders with nothing missed"
+    marks = [(4, 7), (5, 7), (6, 7)]
+    often = [_run(1, got, n, cost=0.01 * n) for n, (got, _) in enumerate(marks, 1)]
+    once = _run(2, 7, cost=0.04, got={"recall": (7, 7), whole: (0, 1)})
+    assert share([*often, once], "recall") == pytest.approx((5 + 7) / 14)
+    assert share([*often, once], whole) == pytest.approx(1 / 2)
+    # Its cost is 0.02 and 0.04 $, which is just the most that is accepted.
+    assert is_better([*often, once], [*often, once])["cost"]
+    once.cost = 0.041
+    assert not is_better([*often, once], [*often, once])["cost"]
+    # With the same readings of every tender nothing changes: 15 of 21.
+    assert share(often, "recall") == pytest.approx(15 / 21)
+
+
+# T5.23
+@pytest.mark.parametrize(("missed", "good"), [(6, True), (7, False)])
+def test_the_veto_for_missed_requirements_is_one_of_each_20_tenders(
+    missed: int, good: bool
+) -> None:
+    """One more was accepted in 20 tenders, and in 134 it is the same share."""
+    whole = "tenders with nothing missed"
+    old = [_run(t, 4, got={whole: (1, 1)}) for t in range(134)]
+    new = [_run(t, 5, got={whole: (t >= missed, 1)}) for t in range(134)]
+    assert is_better(new, old, SURE_IN_TWO_LOOKS)["no more tenders missed"] == good
+
+
 # T4.16
 def test_a_requirement_is_stable_if_it_is_always_seen_or_never() -> None:
     seen = [(True, True, False), (True, False, False), (True, True, False)]
@@ -467,6 +575,39 @@ def test_the_whole_way_from_the_reports_to_the_winner(
     row, _ = json.loads((desk / "runs/old.mistakes.json").read_text())
     assert (row["not right"], row["where"]) == ({"amount": "wrong"}, [["administrative", 1]])
     assert row["how far"] == {"amount": 0.118}
+
+
+# T5.23
+def test_the_tie_break_goes_from_the_reports_to_the_winner(
+    desk: Path, tmp_path_factory: pytest.TempPathFactory, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """The closed tenders have their own reports, documents and keys, in other folders."""
+    more = tmp_path_factory.mktemp("more")
+    for folder in ("keys", "pdf"):
+        shutil.copytree(desk / folder, more / folder)
+    (more / "pdf/030").rename(more / "pdf/031")
+    (more / "keys/030.json").unlink()
+    (more / "keys/031.json").write_text(json.dumps(KEY | {"tender": "031"}))
+    for system in ("new", "old"):
+        (more / "runs" / system).mkdir(parents=True)
+        shutil.copy(desk / f"runs/{system}/030.1.json", more / f"runs/{system}/031.1.json")
+    order = [str(desk / "runs"), str(desk / "pdf"), "--keys", str(desk / "keys")]
+    order += ["--verdicts", str(desk / "verdicts.json"), "--winner", "new", "old"]
+    tie = ["--tie-break", *(str(more / folder) for folder in ("runs", "pdf", "keys"))]
+
+    # In the exam both say the same, and in the closed one `old` has a wrong figure.
+    for repetition in (1, 2):
+        shutil.copy(desk / f"runs/new/030.{repetition}.json", desk / "runs/old")
+    with pytest.raises(ValueError, match="nobody has won yet"):
+        score.main([*order, *tie])  # its doubts count too
+    shutil.copy(more / "runs/new/031.1.json", more / "runs/old")
+    capsys.readouterr()
+    for looks in (["--two-looks"], tie):
+        assert score.main([*order, *looks]) == 0
+        assert "98.75 %" in (said := capsys.readouterr().out)
+        assert "old stays" in said
+    assert score.main(order) == 0
+    assert "97.5 %" in capsys.readouterr().out
 
 
 # T4.15
