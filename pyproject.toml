@@ -121,6 +121,7 @@ source = [
     "evaluation.companies",
     "evaluation.compare",
     "evaluation.exam",
+    "evaluation.tie_break",
     "evaluation.judge",
     "evaluation.readers",
     "evaluation.reinforced",
