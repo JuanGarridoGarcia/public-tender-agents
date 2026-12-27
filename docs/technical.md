@@ -346,7 +346,7 @@ tender ───┼─ money ──────────┼─── join ─
 
 - **The program decides the order,** and never a model. There is no way back, so it cannot go round and round.
 - **The reviewer needs a proof.** It can only throw out a warning with a sentence that is really in the tender, and the program checks it. What it throws out is in `dropped`, with its reason, and is not deleted.
-- **If something fails.** Without the reader of the access there is no report. If one of the other two fails, the report goes on and says what nobody looked for. If the reviewer fails, all the warnings stay.
+- **If something fails.** Without the reader of the access there is no report. If one of the other two fails, the report goes on, and `missing` says what nobody looked for. If the reviewer fails, all the warnings stay, and `missing` says it (D-094).
 - **Starting again** pays only for the answers that are missing.
 - **Its limits** are the ones of the single agent: the same money and calls for each report, shared by the four.
 

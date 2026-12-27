@@ -10,10 +10,14 @@ import json
 import os
 from collections.abc import Iterator
 from contextlib import contextmanager
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
+from threading import Condition
 from typing import Any, TextIO
 from uuid import uuid4
+
+# The longest wait for another call of the same report, in seconds. No call takes this long.
+PATIENCE = 1200
 
 
 class LimitReachedError(RuntimeError):
@@ -33,9 +37,28 @@ class Budget:
     report_limit: float
     report_calls: int
     round_limit: float
+    # The calls of this report that have not come back, when several agents work at once.
+    _away: set[str] = field(default_factory=set, init=False, repr=False, compare=False)
+    _back: Condition = field(default_factory=Condition, init=False, repr=False, compare=False)
 
     def reserve(self, most: float) -> str:
-        """Sets aside the most that a call can cost and gives its number, or refuses it."""
+        """Sets aside the most that a call can cost and gives its number, or refuses it.
+
+        A call costs much less than what is set aside for it. So, if it does not fit while other
+        calls of the same report are away, it waits for what they give back (E-064).
+        """
+        with self._back:
+            while True:
+                try:
+                    number = self._reserve(most)
+                except LimitReachedError:
+                    if not self._away or not self._back.wait(PATIENCE):
+                        raise
+                else:
+                    self._away.add(number)
+                    return number
+
+    def _reserve(self, most: float) -> str:
         with self._open() as file:
             calls = _calls(file)
             mine = [call for call in calls.values() if call["report"] == self.report]
@@ -61,6 +84,9 @@ class Budget:
         """Writes what the call cost in the end."""
         with self._open() as file:
             _write(file, {"call": number, "cost": cost, **details})
+        with self._back:
+            self._away.discard(number)
+            self._back.notify_all()
 
     def spent(self) -> float:
         """What this report has cost so far."""

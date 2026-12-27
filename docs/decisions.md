@@ -101,6 +101,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-091](#d-091-three-readers-by-question-and-a-reviewer) | 2026-12-27 | 5.2 | Three readers by question, and a reviewer | Active |
 | [D-092](#d-092-langgraph-runs-the-team) | 2026-12-27 | 5.2 | LangGraph runs the team | Active |
 | [D-093](#d-093-the-business-can-veto-a-winner) | 2026-12-27 | 5.2 | The business can veto a winner | Active |
+| [D-094](#d-094-what-the-team-does-when-one-of-its-agents-fails) | 2026-12-27 | 5.2 | What the team does when one of its agents fails | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1474,3 +1475,15 @@ Conditions:
 - **Alternatives.** Only the business figures decide: with 20 tenders, a team that is right in all of them would still tie with an agent that is right in 17. Leaving them at the side: a version that is worse for the company could win.
 - **How the result is told.** The business figures go first, and the technical ones after them.
 - **It does not look back.** With this veto, the second look of the single agent (D-068) would not have been accepted, because it gave clearly more false warnings. Juan kept it knowing that, and it stays. The veto is for the comparisons from now on.
+
+## D-094. What the team does when one of its agents fails
+
+2026-12-27 · Step 5.2 · Active
+
+- **What failing is.** An agent gives an answer that cannot be read, and another one when it is asked again. In the last measure of step 4.3, 3 of the 120 first answers were cut because they reached the longest answer allowed, and the three were good the second time.
+- **Decision.** It depends on who fails:
+  - **Access**: there is no report. An empty list of requirements would look like a tender that asks for nothing, and the company could be told to bid.
+  - **Money or contradictions**: the report goes on, and `missing` says what nobody has looked for.
+  - **The reviewer**: all the warnings stay, and `missing` says that nobody has checked them.
+- **Alternatives.** No report if anybody fails: a report that is almost whole, and already paid, would be lost. A spare reader that covers the gap: one more call and more code for something that hardly ever happens.
+- **If the provider is the one that fails,** everything stops. Starting again pays only for what was missing.

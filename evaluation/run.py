@@ -72,11 +72,13 @@ def run(
     """One run, with its two files. A report that fails is an empty one, and says why."""
     trace, problem = Trace(model), ""
     companies: dict[str, Any] = {}
-    dropped: list[dict[str, Any]] = []
+    extra: dict[str, Any] = {}
     start = time.monotonic()
     try:
         if job.way == TEAM:
-            report, dropped = read_as_team(trace, documents)
+            done_by_all = read_as_team(trace, documents)
+            report = done_by_all.report
+            extra = {"dropped": done_by_all.dropped, "missing": done_by_all.missing}
         else:
             report = read_tender(job.way, trace, documents)
     except RoundLimitError:
@@ -93,7 +95,7 @@ def run(
     elapsed = round(time.monotonic() - start, 3) if whole else None
     lost = [step["lost"] for step in trace.steps if "lost" in step]
     if lost and not problem:  # the report is good, and it is told that it did not use them
-        problem = f"some pages were lost: {lost}"
+        problem = f"{'without' if job.way == TEAM else 'some pages were lost'}: {lost}"
     pages = {name: len(texts) for name, texts in documents.items()}
     steps = {
         "problem": problem,
@@ -108,7 +110,7 @@ def run(
         "seconds": round(model.budget.seconds(), 3),
         "elapsed": elapsed,
         "problem": problem,
-        **({"dropped": dropped} if job.way == TEAM else {}),
+        **extra,
         **({"companies": companies, "always": always(documents)} if case else {}),
     }
     _write(folder / "traces" / f"{job.name}.json", steps)

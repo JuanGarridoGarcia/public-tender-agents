@@ -200,9 +200,17 @@ def team() -> CompiledStateGraph[State, Desk, State, State]:
     return graph.compile()
 
 
-def read_as_team(trace: Trace, documents: Documents) -> tuple[Report, list[dict[str, Any]]]:
-    """The report of the team, and the warnings that its reviewer threw out."""
+@dataclass(frozen=True)
+class Done:
+    """The report of the team, and what whoever reads it has to know."""
+
+    report: Report
+    dropped: list[dict[str, Any]]  # the warnings that the reviewer threw out, and why
+    missing: list[str]  # what nobody did: "money", "contradictions" or "review" (D-094)
+
+
+def read_as_team(trace: Trace, documents: Documents) -> Done:
     # LangGraph brings a library that can send every step to a service. Here it never does.
     with tracing_context(enabled=False):
         done = team().invoke({"said": {}, "lost": {}}, context=Desk(trace, documents))
-    return Report(**done["report"]), done["dropped"]
+    return Done(Report(**done["report"]), done["dropped"], sorted(done["lost"]))
