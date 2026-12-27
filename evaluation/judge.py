@@ -10,6 +10,7 @@ doubts of a tender at once. Without it, it gets one doubt and the pages around i
 
 import argparse
 import json
+import re
 import sys
 from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor
@@ -17,14 +18,14 @@ from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
-from evaluation.grade import ANSWERS, FALSE, RIGHT, SAME, WRONG, on_its_page
+from evaluation.grade import ANSWERS, FALSE, RIGHT, SAME, WRONG
 from evaluation.keys import KEYS, Pages, read_key
 from evaluation.readers import GUIDE, shown
 from evaluation.score import UNSURE
 from tender_agents.budget import Budget, LimitReachedError
 from tender_agents.model import Message, Model, ModelError
 from tender_agents.pdf import pages_of
-from tender_agents.quotes import is_across_columns
+from tender_agents.quotes import is_across_columns, is_on_page
 from tender_agents.recordings import Recordings
 from tender_agents.report import ReportError
 from tender_agents.settings import Settings, read_settings
@@ -37,6 +38,15 @@ UNTRUE = {FALSE, WRONG}
 SECTIONS = {"requirements": (1, 2, 3, 5), "risks": (5, 7), "price": (3, 5, 8), "documents": (5, 9)}
 FAILURES = 3  # questions without an answer before it stops: something is wrong, and it costs
 LEAST = 0.90  # of what deserves the mark, and of what does not
+
+# A "no" that ends something, as in a form: "¿Más de 50 trabajadores? SI NO Si la empresa tiene".
+# What comes after it is another sentence. It is not the "no" of "no se exige seguro" or of "poder
+# no adjudicador": without that one, the sentence would say something else.
+_ANSWERED = re.compile(
+    r"\bno\b(?=\s*[.:;)\]☐☒□✓√])"
+    r"|(?:(?<=[.:?)\]☐☒□✓√/])|(?<=\bs[ií]))\s*\bno\b(?=\s+(?-i:[A-ZÁÉÍÓÚÑ][a-záéíóúñ]|\d{1,2}[.)]))",
+    re.IGNORECASE,
+)
 
 type Doubt = dict[str, Any]
 type Verdict = dict[str, Any]
@@ -70,7 +80,10 @@ def near(doubts: Iterable[Doubt], pages: Pages) -> dict[str, tuple[int, ...]]:
     return {name: tuple(sorted(numbers)) for name, numbers in found.items()}
 
 
-def question(doubts: list[Doubt], key: dict[str, Any], pages: Pages, whole: bool) -> list[Message]:
+def question(
+    doubts: list[Doubt], key: dict[str, Any], pages: Pages, whole: bool, again: bool = False
+) -> list[Message]:
+    """With `again`, it is told what went wrong the first time, and not what it had answered."""
     tender, parts = doubts[0]["tender"], sorted({doubt["list"] for doubt in doubts})
     given = {name: tuple(range(1, len(texts) + 1)) for name, texts in pages.items()}
     texts = [
@@ -90,6 +103,8 @@ def question(doubts: list[Doubt], key: dict[str, Any], pages: Pages, whole: bool
         for n, d in enumerate(doubts, 1)
     ]
     task = (JUDGES / "judge.md").read_text(encoding="utf-8") + rules(parts, tender)
+    if again:
+        asked.append((JUDGES / "again.md").read_text(encoding="utf-8"))
     content = "\n\n".join([*texts, "# The lines of the key", *lines, "# The doubts", *asked])
     return [{"role": "system", "content": task}, {"role": "user", "content": content}]
 
@@ -119,8 +134,11 @@ def _was_read(place: dict[str, Any], pages: Pages) -> bool:
     if type(number) is not int or not isinstance(quote, str):
         return False
     texts = pages.get(place["document"], []) if isinstance(place["document"], str) else []
-    return on_its_page(place, pages) or (
-        1 <= number <= len(texts) and is_across_columns(quote, texts[number - 1])
+    if not 1 <= number <= len(texts):
+        return False
+    text = texts[number - 1]
+    return is_across_columns(quote, text) or any(
+        is_on_page(quote, one) for one in (text, _ANSWERED.sub(" ", text))
     )
 
 
@@ -145,9 +163,14 @@ def _verdict(said: dict[str, Any], doubt: Doubt, lines: list[Any], pages: Pages)
 
 
 def settle(
-    model: Model, doubts: list[Doubt], key: dict[str, Any], pages: Pages, whole: bool
+    model: Model,
+    doubts: list[Doubt],
+    key: dict[str, Any],
+    pages: Pages,
+    whole: bool,
+    again: bool = False,
 ) -> list[Verdict]:
-    trace, messages = Trace(model), question(doubts, key, pages, whole)
+    trace, messages = Trace(model), question(doubts, key, pages, whole, again)
     for name in ("judge", "judge, again"):
         answer = trace.ask(name, messages)
         try:
@@ -155,8 +178,8 @@ def settle(
                 raise ReportError("it reached the maximum length, so it is not whole")
             return read_answers(answer.text, doubts, key, pages)
         except ReportError as error:
-            again = f"That answer cannot be used: {error}. Write it again, whole."
-            messages = [*messages, answer.message, {"role": "user", "content": again}]
+            more = f"That answer cannot be used: {error}. Write it again, whole."
+            messages = [*messages, answer.message, {"role": "user", "content": more}]
     return [
         {"answer": UNSURE, "line": "", "where": {}, "why": "", "problem": "no answer could be read"}
     ] * len(doubts)
@@ -212,6 +235,7 @@ def main(arguments: list[str]) -> int:
     parser.add_argument("--limit", type=float, required=True, help="dollars, for all the judges")
     parser.add_argument("--keys", type=Path, default=KEYS)
     parser.add_argument("--whole", action="store_true")
+    parser.add_argument("--again", action="store_true", help="what it could not settle before")
     parser.add_argument("--against", type=Path, help="the sample already settled")
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--spend", action="store_true")
@@ -249,7 +273,7 @@ def main(arguments: list[str]) -> int:
         tender = asked[0]["tender"]
         model = new_model(settings, options.name, group, options.work, options.limit)
         try:
-            found = settle(model, asked, keys[tender], pages[tender], options.whole)
+            found = settle(model, asked, keys[tender], pages[tender], options.whole, options.again)
         except (LimitReachedError, ModelError) as error:
             problems.append(f"{group}: {error}")
             return
@@ -271,6 +295,7 @@ def main(arguments: list[str]) -> int:
                 keys[doubts[g[0]]["tender"]],
                 pages[doubts[g[0]]["tender"]],
                 options.whole,
+                options.again,
             )
         )
         print(f"{size} characters to send")

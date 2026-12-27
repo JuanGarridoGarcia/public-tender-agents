@@ -110,6 +110,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-100](#d-100-the-rehearsal-is-one-reading-of-the-three-systems) | 2026-12-27 | 5.5 | The rehearsal is one reading of the three systems | Active |
 | [D-101](#d-101-how-a-tie-in-the-exam-is-broken) | 2026-12-27 | 5.5 | How a tie in the exam is broken | Active |
 | [D-102](#d-102-the-exam-is-opened-by-a-program-only-once) | 2026-12-27 | 5.5 | The exam is opened by a program, only once | Active |
+| [D-103](#d-103-who-settles-the-doubts-that-the-judge-leaves-open-in-the-exam) | 2026-12-27 | 5.5 | Who settles the doubts that the judge leaves open in the exam | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1593,3 +1594,17 @@ Conditions:
 - **What it does not stop.** Somebody who deletes the mark from the repository and the folder with the readings could open it again. The mark is public, so the history of the repository would show it.
 - **19 winners, not 20.** One of the 20 tenders has no company with a tax number as its winner, so the business figures about winners (D-077) are given out of 19. It was counted by somebody who does not build the agents, and it is said before opening.
 - **What it costs.** About 4 $ for the readings and 1.30 $ for the judge, with limits of 5.50 $ and 2 $. It needs its own permission. It was calculated with the readings of the rehearsal and the size of the documents.
+
+## D-103. Who settles the doubts that the judge leaves open in the exam
+
+2026-12-27 · Step 5.5 · Active. Written before the exam is opened. It completes D-064
+
+- **Decision.** Juan chose it, and the second step was his idea. The program does not say who wins while a doubt is open, so they are closed in this order:
+  1. The judge answers as always, with the correction of E-069.
+  2. It gets the open ones once more, with a note: its sentence was not found, it has to think again from the start and copy a short one letter by letter. It is not told what it had answered, so that it does not defend it.
+  3. For the ones that are still open, whoever wrote the keys proposes an answer with its sentence and its page. Juan approves or changes each one. Neither of them is told which system wrote the line, and the one who proposes has not built the agents.
+- **Why the note.** In 50 of the 83 answers that were refused, the judge had changed a letter or skipped some words. Asking the same again without saying anything had closed 16 of 26.
+- **What was measured.** The 62 doubts that were still open after the correction were asked with the note. It closed 57. 24 of the 62 had the answer of a person: it closed 21 of them, and 19 were right. It cost 0.047 $.
+- **What it does not show.** 19 of 21 is a small sample. It can be anything from 71 % to 97 %.
+- **Alternatives.** Accepting the answer without its sentence: of the 35 that could be checked, 27 were right. All of them for Juan: between 45 and 70 technical questions. Asking again without a note.
+- **What it means for the exam.** About 5 doubts for Juan instead of 45 to 70. The judge costs some cents more, inside its limit of 2 $.

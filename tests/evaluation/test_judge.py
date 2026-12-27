@@ -6,6 +6,7 @@ asked to be lazy or to break its answers.
 
 import json
 import re
+import shutil
 from collections.abc import Callable, Iterator
 from dataclasses import replace
 from pathlib import Path
@@ -208,6 +209,49 @@ def test_what_cannot_be_believed_is_unsure(
     verdict = _verdicts(tmp_path)["a"]
     assert (verdict["answer"], verdict["line"]) == (answer, line)
     assert ("problem" in verdict) == (answer == "unsure" != said["answer"])
+
+
+# T4.24
+@pytest.mark.parametrize(
+    ("page", "quote", "read"),
+    [  # The first ones are of real forms, and the judge was right in all of them (E-069)
+        (
+            "¿Tiene más de 50 trabajadores? SI NO Si la empresa tiene más",
+            "Si la empresa tiene",
+            True,
+        ),
+        (
+            "Garantía provisional: No Garantía complementaria : No",
+            "Garantía complementaria : No",
+            True,
+        ),
+        (
+            "14.1 Garantía provisional. No. 14.2 Garantía definitiva. Sí.",
+            "14.2 Garantía definitiva",
+            True,
+        ),
+        ("8.1.- Prórrogas. No 8.2.- Programa de trabajo. No.", "8.2.- Programa de trabajo", True),
+        (
+            "ofertas √ SI ☐ NO Criterios de valoración √ Art. 85",
+            "Criterios de valoración √ Art. 85",
+            True,
+        ),
+        ("No se exige seguro alguno", "se exige seguro alguno", False),
+        ("Clasificación. NO SE EXIGE SEGURO ALGUNO", "SE EXIGE SEGURO ALGUNO", False),
+        (
+            "un poder no Administración Pública de acuerdo",
+            "Administración Pública de acuerdo",
+            False,
+        ),
+        ("sin No. Seguro de vida ni Seguro de daños propios", "Seguro de daños propios", False),
+    ],
+)
+def test_the_no_of_a_box_is_not_part_of_the_next_sentence(
+    page: str, quote: str, read: bool
+) -> None:
+    text = json.dumps({"answers": [says("ignored", page=1, quote=quote)]})
+    [found] = judge.read_answers(text, [DOUBTS["a"]], KEY, {"administrative": [page]})
+    assert found["answer"] == ("ignored" if read else "unsure")
 
 
 # T4.24
@@ -419,3 +463,22 @@ def test_each_judge_only_gets_what_it_accepts(openrouter: Imitation, run: Run, n
     assert run("--spend", name=name) == 0
     assert openrouter.questions[0].get("temperature") == (None if name == "mistral" else 1.0)
     assert ("temperature" in openrouter.questions[0]) == (name == "deepseek")
+
+
+# T4.40
+def test_the_second_time_it_is_told_what_went_wrong_and_not_what_it_had_said(
+    openrouter: Imitation, run: Run, tmp_path: Path
+) -> None:
+    first = says("ignored", quote="una frase que nadie escribió nunca", why="A first reason.")
+    openrouter.plan = [reply(first), reply(says("missed"))]
+    assert run("--spend") == 0
+    assert _verdicts(tmp_path)["a"]["answer"] == "unsure"
+    shutil.move(tmp_path / "work", tmp_path / "first")
+    assert run("--spend", "--again") == 0
+    assert _verdicts(tmp_path)["a"]["answer"] == "missed"
+    before, now = (_sent(openrouter, number) for number in (0, 1))
+    note = (judge.JUDGES / "again.md").read_text(encoding="utf-8")
+    assert now == (before[0], f"{before[1]}\n\n{note}")
+    assert len(openrouter.questions[1]["messages"]) == 2
+    assert first["quote"] not in now[1]
+    assert first["why"] not in now[1]
