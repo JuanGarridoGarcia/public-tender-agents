@@ -24,7 +24,7 @@ from tests.client.imitation import Imitation
 from tests.client.test_limit import LONGEST, REPORT_LIMIT
 from tests.documents.pages import ANNOUNCEMENT
 from tests.repository.files import ROOT
-from tests.team.agents import CLASH, FIRST, SAID, SECOND, USELESS, Agents
+from tests.team.agents import CLASH, FIRST, SAID, SECOND, USELESS, VALUE, WEIGHT, Agents, line
 
 NewModel = Callable[..., Model]
 PAGES = read_pages(ANNOUNCEMENT)
@@ -79,6 +79,39 @@ def test_without_some_agents_the_report_says_what_nobody_did(
     # Who fails is asked again once, and nobody else is. Without warnings there is no review.
     working = {*READERS, *(["review"] if kept else [])}
     assert agents.asked == {name: 2 if name in useless else 1 for name in working}
+
+
+# T5.8
+def test_the_general_reader_gives_what_the_others_missed_and_repeats_nothing(
+    openrouter: Imitation, desk: Callable[..., Trace]
+) -> None:
+    missed = {**VALUE, "kind": "team", "what": "The team"}
+    Agents(
+        openrouter,
+        access={"requirements": [VALUE], "documents": [], "absent": ["team", "certificate"]},
+        general={
+            "requirements": [VALUE, missed], "documents": [], "risks": [FIRST, SECOND],
+            "price": [WEIGHT], "absent": ["certificate", "habilitation"],
+        },
+    )  # fmt: skip
+    done = read_as_team(desk(), DOCUMENTS)
+    assert done.report.lists["requirements"] == [VALUE, missed]
+    assert done.report.lists["price"] == [WEIGHT]
+    assert warnings(done) == WHAT
+    # What one of them found is not absent, even if another one says so.
+    assert done.report.absent == ["certificate", "habilitation"]
+
+
+# T5.12
+def test_a_contradiction_seen_in_the_two_calls_is_told_once(
+    openrouter: Imitation, desk: Callable[..., Trace]
+) -> None:
+    """The first call cites other sentences of the same page, and the values the other way round."""
+    seen = line("contradiction", "Seen", {"first": "60%", "second": "847.583"}, 1, PAGES[0][:60])
+    general = SAID["general"] | {"risks": [seen]}
+    Agents(openrouter, general=general)
+    done = read_as_team(desk(), DOCUMENTS)
+    assert warnings(done) == [*WHAT[:2], "Seen"]
 
 
 # T5.8
@@ -192,9 +225,9 @@ def test_a_warning_is_only_thrown_out_with_a_sentence_of_the_tender(
     assert warnings(done) == [what for number, what in enumerate(WHAT) if number not in dropped]
     # What is thrown out is told apart, with the reason and where it is.
     assert [line["what"] for line in done.dropped] == [WHAT[number] for number in dropped]
-    for line in done.dropped:
-        assert line["dropped"]["why"] == "It is the value"
-        assert line["dropped"]["proof"] == FIRST["where"][0]
+    for one in done.dropped:
+        assert one["dropped"]["why"] == "It is the value"
+        assert one["dropped"]["proof"] == FIRST["where"][0]
     assert done.missing == []
 
 

@@ -679,7 +679,7 @@ def test_the_team_goes_from_the_documents_to_the_mark(
     again["data"] = {"first": "60%", "second": "847.583"}
     team = Agents(
         openrouter,
-        together=3,
+        together=4,
         access={"requirements": [VALUE, SENT], "documents": [], "absent": ABSENT},
         money={"risks": [penalty, again], "price": [PRICE]},
         contradictions={"contradictions": [TWO_VALUES, TWO_VALUES]},
