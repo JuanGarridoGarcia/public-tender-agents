@@ -1527,7 +1527,7 @@ Conditions:
 - **Decision.** A report can be approved until the last moment to send the bid. If the documents of the tender change, it is no longer good and the new ones have to be read, which costs about 0.02 $ and asks for permission. If only the deadline changes, the report goes on with the new one.
 - **Why.** Of the 1,969 open tenders of computing published between January and September 2026, half give 21 days or less. About 10 % change their deadline, and another 10 % their documents.
 - **Alternatives.** A fixed number of days: 7 would throw away good reports, and 30 would let people approve late ones, because 73 % of the tenders give 30 days or less. No limit: somebody could approve a bid that can no longer be sent.
-- **What is left.** Nobody looks at the Platform every day until phase F6. Until then, the person is shown the day when the documents were read and the link to the Platform, and has to confirm that they are the same.
+- **What is left.** Nobody looks at the Platform every day until phase F6. Until then, the person is shown the day when the documents were read and the link to the Platform, and has to confirm that they are the same. That confirmation is good for one day: said on the first day, it would prove nothing on the ninth.
 
 ## D-099. Each report that waits has its own file
 
