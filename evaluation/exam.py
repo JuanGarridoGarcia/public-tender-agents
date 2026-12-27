@@ -80,15 +80,15 @@ class Part:
         return (work / self.runs / job.system / f"{job.name}.json").exists()
 
 
-def _rows() -> list[dict[str, str]]:
+def rows_of(group: str) -> list[dict[str, str]]:
     with TENDERS.open(newline="", encoding="utf-8") as text:
-        return [row for row in csv.DictReader(text) if row["group"] == "test"]
+        return [row for row in csv.DictReader(text) if row["group"] == group]
 
 
 def check_keys(folder: Path) -> list[str]:
     """The tenders of the exam, if their keys are the ones that were sealed (D-054)."""
     paths = sorted(folder.glob("*.json"))
-    tenders = sorted({row["tender"] for row in _rows()})
+    tenders = sorted({row["tender"] for row in rows_of("test")})
     if [path.stem for path in paths] != tenders:
         raise ExamError(f"{folder} does not have one key for each tender of the exam")
     if [fingerprint(path) for path in paths] != SEALS.read_text(encoding="utf-8").split():
@@ -102,9 +102,9 @@ def check_excluded(path: Path) -> list[Excluded]:
     return read_excluded(path)
 
 
-def check_documents(folder: Path) -> None:
+def check_documents(folder: Path, rows: list[dict[str, str]]) -> None:
     """The ones that the platform published, which are the ones that the keys quote."""
-    for row in _rows():
+    for row in rows:
         content = (folder / row["tender"] / f"{row['kind']}.pdf").read_bytes()
         found = base64.b64encode(sha1(content, usedforsecurity=False).digest()).decode()
         if found != row["hash"]:
@@ -113,42 +113,42 @@ def check_documents(folder: Path) -> None:
 
 def program() -> str:
     """The fingerprint of the systems that are examined."""
-    names = _git("ls-files", *PROGRAMS).split()
+    names = git("ls-files", *PROGRAMS).split()
     return sha256(b"".join((REPOSITORY / name).read_bytes() for name in names)).hexdigest()
 
 
-def _git(*order: str) -> str:
+def git(*order: str) -> str:
     order = ("git", *order)
     done = subprocess.run(order, cwd=REPOSITORY, check=True, capture_output=True)  # noqa: S603
     return done.stdout.decode().strip()
 
 
-def check_mark(work: Path) -> dict[str, Any] | None:
+def check_mark(work: Path, opened: Path) -> dict[str, Any] | None:
     """The mark of an exam that can go on. None if it was never opened."""
-    own = work / OPENED.name
-    if not OPENED.exists() and not own.exists():
+    own = work / opened.name
+    if not opened.exists() and not own.exists():
         if (work / "ledger.jsonl").exists():
             raise ExamError(f"{work} has the money of something else: the exam needs its own")
         return None
-    if not own.exists() or (OPENED.exists() and OPENED.read_bytes() != own.read_bytes()):
-        raise ExamError(f"the exam was already opened, and not in {work}: see {OPENED}")
+    if not own.exists() or (opened.exists() and opened.read_bytes() != own.read_bytes()):
+        raise ExamError(f"the exam was already opened, and not in {work}: see {opened}")
     mark: dict[str, Any] = json.loads(own.read_text(encoding="utf-8"))
     if mark["program"] != program():
         raise ExamError("the exam was opened with another program: it cannot go on with this one")
-    shutil.copyfile(own, OPENED)
+    shutil.copyfile(own, opened)
     return mark
 
 
-def write_mark(work: Path) -> None:
+def write_mark(work: Path, opened: Path) -> None:
     mark = {
         "opened": datetime.now(UTC).isoformat(timespec="milliseconds"),
-        "commit": _git("rev-parse", "HEAD"),
+        "commit": git("rev-parse", "HEAD"),
         "program": program(),
         "model": read_settings().model,
     }
     # First in its folder: if it is cut between the two, the exam can still go on.
-    (work / OPENED.name).write_text(json.dumps(mark, indent=1) + "\n", encoding="utf-8")
-    shutil.copyfile(work / OPENED.name, OPENED)
+    (work / opened.name).write_text(json.dumps(mark, indent=1) + "\n", encoding="utf-8")
+    shutil.copyfile(work / opened.name, opened)
 
 
 def cases_of(part: Part, stores: Path, work: Path) -> dict[str, Case]:
@@ -159,8 +159,8 @@ def cases_of(part: Part, stores: Path, work: Path) -> dict[str, Case]:
     return read_cases(path, part.companies)
 
 
-def main(arguments: list[str]) -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+def read_options(arguments: list[str], about: str | None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=about)
     parser.add_argument("exam", type=Path)
     parser.add_argument("documents", type=Path)
     parser.add_argument("stores", type=Path)
@@ -173,21 +173,24 @@ def main(arguments: list[str]) -> int:
     if options.work.resolve().is_relative_to(REPOSITORY):
         parser.error("--work has to be out of the repository: it will have texts of the tenders")
     options.work.mkdir(parents=True, exist_ok=True)
-    mark = check_mark(options.work)
-    if not mark and (loose := _git("status", "--porcelain", *PROGRAMS)):
+    return options
+
+
+def check_kept(mark: dict[str, Any] | None) -> None:
+    if not mark and (loose := git("status", "--porcelain", *PROGRAMS)):
         raise ExamError(f"these programs have changes that are not in the repository: {loose}")
+
+
+def read_them(
+    parts: tuple[Part, ...],
+    options: argparse.Namespace,
+    mark: dict[str, Any] | None,
+    opened: Path,
+) -> int:
+    """Makes the reports that are missing. The mark is written before the first question."""
     settings = read_settings()
     if options.address:
         settings = replace(settings, address=options.address)
-    tenders = check_keys(options.exam / "keys")
-    check_documents(options.documents)
-    left_out: dict[str, list[str]] = {}
-    for one in check_excluded(options.exam / "excluidas" / "excluidas_test.json"):
-        left_out.setdefault(one.tender, []).append(one.company)
-    parts = (
-        Part("runs", options.documents, {tender: [] for tender in tenders}, TIMES),
-        Part("excluded", options.exam / "excluidas" / "pliegos", left_out, EXCLUDED_TIMES),
-    )
     # The reinforced agent goes after the two readings that it joins.
     steps = [(part, part.jobs(ways)) for ways in ((READING, TEAM), (REINFORCED,)) for part in parts]
     missing = {
@@ -204,13 +207,29 @@ def main(arguments: list[str]) -> int:
         print("everything is ready. Nothing has been read and nothing has been spent")
         return 0
     if not mark:
-        write_mark(options.work)
+        write_mark(options.work, opened)
     asked = Round(settings, options.work, options.limit, options.workers)
     for part, jobs in steps:
         if not asked.do(missing[id(jobs)], documents, cases[part.runs], part.runs):
             print("it stopped. The same order goes on with what is missing")
             return 1
     return 0
+
+
+def main(arguments: list[str]) -> int:
+    options = read_options(arguments, __doc__)
+    mark = check_mark(options.work, OPENED)
+    check_kept(mark)
+    tenders = check_keys(options.exam / "keys")
+    check_documents(options.documents, rows_of("test"))
+    left_out: dict[str, list[str]] = {}
+    for one in check_excluded(options.exam / "excluidas" / "excluidas_test.json"):
+        left_out.setdefault(one.tender, []).append(one.company)
+    parts = (
+        Part("runs", options.documents, {tender: [] for tender in tenders}, TIMES),
+        Part("excluded", options.exam / "excluidas" / "pliegos", left_out, EXCLUDED_TIMES),
+    )
+    return read_them(parts, options, mark, OPENED)
 
 
 if __name__ == "__main__":
