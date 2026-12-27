@@ -88,6 +88,14 @@ The time is given next to the least that is needed to read the words of each tes
 
 When the system compares the tender with a company, three more figures are given: of the tenders that the company won, in how many it said "bid" and in how many "do not bid", and in how many it said "bid" to a company that did not meet the requirements (D-077). "Bid" always comes with what the company has to confirm, because certificates, staff and insurance are not public (D-081). They come first from the test tenders. Then the system that wins reads 119 automatic tenders, and its figures are given apart (D-078).
 
+**Is the team worth what it costs more?** Asked by Juan on 27 December 2026, before opening the exam. Three figures, with the test tenders:
+
+- **The cost of each tender more that is read well**: how much more the team costs in 100 tenders, divided by how many more it reads with nothing missed. It is the incremental cost-effectiveness ratio.
+- **The same, the other way round**: how little a tender would have to be worth for the team not to pay. It is told next to the real amounts of the awards.
+- **How many of the tenders that a company really won** each system would have told it to bid for.
+
+It is not told as money that the company would earn: reading a tender well is not winning it, and there are no data for that.
+
 Every requirement is worth the same: the recall is the sum of the marks of all of them, in all the tenders, divided by how many there are. The mean of the tenders is given next to it (D-059). The risks have a mark of their own, which only counts the serious ones (D-058).
 
 How the metrics that are reported apart are measured:
@@ -524,6 +532,7 @@ The differences are intervals of 97.5 %.
 
 - **Against the single agent,** the team sees more serious risks and more of the documents, and it is not chance.
 - **Against the reinforced agent,** its warnings are true more often. In serious risks it is ahead, but that is not proved.
+- **With the rule of this section,** the team would replace the single agent, and it would tie with the reinforced one. The question is decided with the exam, not here.
 - **What is worse.** The team is less right when it says what a tender does not ask for. If any reader finds something of a kind, the report does not say that it is absent.
 - **The reviewer** leaves 41 false warnings of 51, and costs 0.5 points of serious risks.
 - **What these figures are not.** The team was changed in five rounds looking at these tenders, so they are in its favour. The rehearsal with new tenders and the exam will say if it is true. The judge left 18 doubts open.
