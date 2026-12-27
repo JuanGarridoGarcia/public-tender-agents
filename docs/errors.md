@@ -68,6 +68,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-062](#e-062-two-faults-in-the-draft-of-the-tools) | 2026-12-27 | Two faults in the draft of the tools | Solved, nothing had used them |
 | [E-063](#e-063-two-documents-at-once-stopped-the-server-of-mcp) | 2026-12-27 | Two documents at once stopped the server of MCP | Solved, no measure had used it |
 | [E-064](#e-064-three-readers-at-once-did-not-fit-in-the-money-of-a-report) | 2026-12-27 | Three readers at once did not fit in the money of a report | Solved before using it |
+| [E-065](#e-065-faults-in-the-draft-of-the-approval) | 2026-12-27 | Faults in the draft of the approval | Solved, nothing had used it |
 
 ## E-001. Old document links are refused
 
@@ -590,3 +591,15 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was found.** Attacking the draft with the longest tenders and the cheap route busy, before proposing its tests. The tries were free.
 - **What was done.** A call that does not fit waits while other calls of the same report are away, because they give back what they did not use. If it still does not fit when nobody is away, it is refused as before. The limits do not change (D-019).
 - **What changed.** The same tenders have a whole report on that day, and spend between 0.027 and 0.031 $ in the trial.
+
+## E-065. Faults in the draft of the approval
+
+- **What happened.** The draft of the file where a report waits was attacked with the 60 reports of the development tenders before proposing its tests. It failed in five things:
+  - Of 1,357 requirements and risks, 35 have a sentence that is not on the page they say, and the person was not told.
+  - 41 of the 1,357 could not be corrected, not even their figure, because the sentence of the agent was not exact.
+  - Making the advice again was paid for, and only then it looked at whether the report could still be approved.
+  - A line that was removed by mistake could not be put back, and a warning that was recovered could not be corrected.
+  - If the documents changed and then were the old ones again, the report was lost.
+- **Why.** The draft was written thinking of somebody who does everything well and in order.
+- **What was done.** The file says which lines have a sentence that was not found. Only the new sentences are checked. Nothing is paid before looking. Every answer can be changed until the report is approved, and all of them stay written.
+- **What changed.** All of them are cases of its tests.

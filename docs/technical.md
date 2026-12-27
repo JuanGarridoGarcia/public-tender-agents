@@ -81,6 +81,7 @@ docker run --rm --entrypoint python -v "$PWD/document.pdf:/document.pdf:ro" \
 | `settings.py` | Reads that file |
 | `model.py` | The only code that calls the model. It waits, repeats and uses the backup as decided in D-018 |
 | `budget.py` | The accounts of a round, in a file. It refuses a call that may not fit (D-019) |
+| `journal.py` | A file where things are only added, by one user at a time. A line cut in half never happened |
 | `recordings.py` | Saves answers and repeats them without paying |
 
 What happens in each call:
@@ -355,7 +356,22 @@ tender ───┤                            ├─── join ─── revie
 - **Starting again** pays only for the answers that are missing.
 - **Its limits** are the ones of the single agent: the same money and calls for each report, shared by all of them. A call that does not fit waits for the others to give back what they did not use (E-064).
 
-`python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures it. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
+### The person who approves
+
+`src/tender_agents/approval.py` keeps each report until a person approves it (D-096 to D-099). `final()` is the only way to get an approved report, and it refuses without that.
+
+| What is done | What it does |
+|---|---|
+| `Approval.open(...)` | Leaves the report waiting, in a file with the number of the tender and the fingerprint of its documents |
+| `case()` | How it is now, with what is left to answer (`pending`) and the lines whose sentence was not found (`unproven`) |
+| `answer(...)`, `correct(...)` | What the person says of each line. A new sentence has to be in the tender |
+| `advise(...)` | Makes the advice again if a requirement changed. **It spends money** |
+| `published(...)` | What the Platform says today: other documents, or another deadline |
+| `approve(...)`, `reject(...)` | The end. Only one fits, and the next person is told who did it and when |
+
+The file is read from the start each time, so any program can go on with it days later.
+
+`python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures the team. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
 
 ## 15. Private data
 
