@@ -579,3 +579,5 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was found.** While trying the skeleton of the team with 20 tenders at once. The trial read the files in several threads, and it stopped too.
 - **What it touched.** Only the entry through MCP. The agents and all the measures read the files one by one.
 - **What was done.** The files are read one at a time, whoever asks. The same trial, three times, reads the eight tenders.
+- **What waiting costs.** Reading the two documents takes less than 2.5 seconds in 17 of the 20 development tenders, and 26 in the worst one, which is scanned. The agents of a report never wait: they get the text, which is read once before they start.
+- **What is left.** Reading each file in a program of its own takes away the turns: with four at once, the 20 tenders took 24 seconds instead of 51. It needs more memory. It is worth it if in phase F6 the same program attends several companies.
