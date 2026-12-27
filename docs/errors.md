@@ -69,6 +69,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-063](#e-063-two-documents-at-once-stopped-the-server-of-mcp) | 2026-12-27 | Two documents at once stopped the server of MCP | Solved, no measure had used it |
 | [E-064](#e-064-three-readers-at-once-did-not-fit-in-the-money-of-a-report) | 2026-12-27 | Three readers at once did not fit in the money of a report | Solved before using it |
 | [E-065](#e-065-faults-in-the-draft-of-the-approval) | 2026-12-27 | Faults in the draft of the approval | Solved, nothing had used it |
+| [E-066](#e-066-correcting-a-line-deleted-its-condition) | 2026-12-27 | Correcting a line deleted its condition | Solved, found in the first review by a person |
 
 ## E-001. Old document links are refused
 
@@ -603,3 +604,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **Why.** The draft was written thinking of somebody who does everything well and in order.
 - **What was done.** The file says which lines have a sentence that was not found. Only the new sentences are checked. Nothing is paid before looking. Every answer can be changed until the report is approved, and all of them stay written.
 - **What changed.** All of them are cases of its tests.
+
+## E-066. Correcting a line deleted its condition
+
+- **What happened.** Juan reviewed a report of a development tender, 20957024, as the first person to use the approval. He corrected the text of the insurance. The line also said "Only if Ibermutua requires it before formalising the contract", and the approved report lost it.
+- **Why.** The page made for that review did not show the condition and did not send it back. The program took the silence as wanting to delete it. The tests always sent whole lines.
+- **What it touched.** Only that report, which is not used for any figure. Its history keeps the line as it was before. In the 60 reports of the development tenders, 221 of the 1,357 requirements and risks have a condition, and 21 say their lot.
+- **What was done.** If a correction says nothing about the lot or the condition, the program keeps them. To take one away it has to be sent empty.
+- **What is left.** The screen of step 6.4 has to show them. The review also showed that repeated lines get in the way, and that a list of 24 documents confirmed as a whole is hardly read.

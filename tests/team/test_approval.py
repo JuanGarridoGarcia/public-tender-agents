@@ -319,6 +319,32 @@ def test_a_line_is_corrected_with_a_sentence_of_the_tender(tmp_path: Path) -> No
 
 
 # T5.16
+@pytest.mark.parametrize(
+    ("name", "part"), [("requirements/1", "lot"), ("requirements/11", "condition")]
+)
+def test_a_correction_does_not_delete_what_it_does_not_name(
+    tmp_path: Path, name: str, part: str
+) -> None:
+    """A screen that did not show the condition deleted it, and nobody knew (E-066)."""
+    tender = "20845616"  # with two lots, and a guarantee only for abnormally low bids
+    report, documents = read(tender)
+    line = report.lists["requirements"][int(name.split("/")[1]) - 1]
+    silent = {field: value for field, value in line.items() if field != part}
+    file = waiting(tmp_path, tender)
+
+    def now() -> Line:
+        return file.case().lists["requirements"][name]
+
+    file.correct(name, silent | {"what": "Better said"}, documents, "Ana", NOW)
+    assert now() == line | {"what": "Better said"}
+    file.correct(name, line | {part: "Another one"}, documents, "Ana", NOW)
+    file.correct(name, silent, documents, "Ana", NOW)
+    assert now() == line | {part: "Another one"}  # as the person left it, not the agents
+    file.correct(name, line | {part: ""}, documents, "Ana", NOW)
+    assert now() == silent
+
+
+# T5.16
 def test_a_sentence_that_is_not_in_the_tender_is_told(tmp_path: Path) -> None:
     """Three of every hundred lines of the agents have one. The person can still correct them."""
     report, documents = read(NET_WORTH)

@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 from tender_agents.company import Contract, Tender, advice, compare
 from tender_agents.journal import alone, write
 from tender_agents.quotes import is_across_columns, is_on_page
-from tender_agents.report import LISTS, Documents, Report, read_line
+from tender_agents.report import LISTS, OPTIONAL, Documents, Report, read_line
 from tender_agents.trace import Trace
 
 type Line = dict[str, Any]
@@ -350,7 +350,9 @@ def _checked(line: Line, old: Line, documents: Documents) -> Line:
     for place in _not_there(read, documents):
         if place not in old.get("where", []):
             raise NotPossibleError(f"that sentence is not on page {place['page']}")
-    return read
+    # A screen that does not show the lot or the condition would delete them without anybody
+    # knowing (E-066). To take one away it has to be sent empty.
+    return {name: old[name] for name in OPTIONAL if name in old and name not in line} | read
 
 
 def _entries(file: TextIO) -> list[dict[str, Any]]:
