@@ -29,7 +29,7 @@ from tests.team.agents import CLASH, FIRST, SAID, SECOND, USELESS, Agents
 NewModel = Callable[..., Model]
 PAGES = read_pages(ANNOUNCEMENT)
 DOCUMENTS = {"administrative": PAGES, "technical": PAGES}
-READERS = ("access", "money", "contradictions")
+READERS = ("access", "money", "general", "contradictions")
 WHAT = [FIRST["what"], SECOND["what"], CLASH["what"]]
 
 
@@ -59,6 +59,7 @@ def warnings(done: Done) -> list[str]:
     [
         ((), WHAT),
         (("money",), WHAT[2:]),
+        (("general",), WHAT),
         (("contradictions",), WHAT[:2]),
         (("review",), WHAT),
         (("money", "contradictions"), []),
@@ -87,7 +88,7 @@ def test_without_the_reader_of_the_access_there_is_no_report(
     agents = Agents(openrouter, access=USELESS)
     with pytest.raises(ReportError, match="requirements"):
         read_as_team(desk(), DOCUMENTS)
-    assert agents.asked == {"access": 2, "money": 1, "contradictions": 1}
+    assert agents.asked == {"access": 2, "money": 1, "general": 1, "contradictions": 1}
 
 
 # T5.8

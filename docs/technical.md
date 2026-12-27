@@ -335,21 +335,25 @@ uv run python -m tender_agents.mcp_server data/store MODELS DOCUMENTS
 
 | File | What it does |
 |---|---|
-| `src/tender_agents/team.py` | The three readers, the program that joins them and the reviewer (D-091), run by LangGraph (D-092) |
-| `src/tender_agents/prompts/access.md`, `money.md`, `clashes.md` | What each reader is asked. The last one looks for contradictions, and it is told to write down what it doubts, because the reviewer looks after it. `line.md` says how to write a line |
+| `src/tender_agents/team.py` | The three readers, the program that joins them and the reviewer (D-091, D-095), run by LangGraph (D-092) |
+| `src/tender_agents/joining.py` | Puts together what the readers say. A line is left out only if it adds nothing to another one |
+| `src/tender_agents/prompts/access.md`, `money.md` | What the first two readers are asked. `line.md` says how to write a line |
+| `src/tender_agents/prompts/report.md`, `contradictions.md` | What the general reader is asked, in two calls. They are the ones of the single agent |
 | `src/tender_agents/prompts/review.md` | What the reviewer is asked |
 
 ```
-          ┌─ access ─────────┐
-tender ───┼─ money ──────────┼─── join ─── review ─── report
-          └─ contradictions ─┘
+          ┌─ access ───────────────────┐
+          ├─ money ────────────────────┤
+tender ───┤                            ├─── join ─── review ─── report
+          ├─ general                   │
+          └─ general, contradictions ──┘
 ```
 
 - **The program decides the order,** and never a model. There is no way back, so it cannot go round and round.
 - **The reviewer needs a proof.** It can only throw out a warning with a sentence that is really in the tender, and the program checks it. What it throws out is in `dropped`, with its reason, and is not deleted.
-- **If something fails.** Without the reader of the access there is no report. If one of the other two fails, the report goes on, and `missing` says what nobody looked for. If the reviewer fails, all the warnings stay, and `missing` says it (D-094).
+- **If something fails.** Without the reader of the access there is no report. If the one of the money or one of the two calls of the general one fails, the report goes on, and `missing` says which. If the reviewer fails, all the warnings stay, and `missing` says it (D-094).
 - **Starting again** pays only for the answers that are missing.
-- **Its limits** are the ones of the single agent: the same money and calls for each report, shared by the four. A call that does not fit waits for the others to give back what they did not use (E-064).
+- **Its limits** are the ones of the single agent: the same money and calls for each report, shared by all of them. A call that does not fit waits for the others to give back what they did not use (E-064).
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures it. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
 

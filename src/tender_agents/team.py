@@ -1,12 +1,16 @@
-"""A team reads the tender: three readers at once, each with its own question, and a reviewer.
+"""A team reads the tender: three readers at once, and a reviewer.
+
+One reader looks only for what leaves the company out, and another one only for the money. The
+general one answers every question, so what one of them misses has a second chance. It works in two
+calls, as the single agent does (D-068): the whole report, and then only the contradictions.
 
 The order is fixed (D-091), so the program decides who works, and never a model. LangGraph runs it
 (D-092): it starts the readers at once, waits for them and keeps what each one said.
 
-If the readers of the money or of the contradictions fail, the report goes on and says what nobody
-looked for. Without the one of the access there is no report: a list without requirements would
-look like a tender that asks for nothing. If the reviewer fails, all the warnings stay. Running it
-again with the same recordings pays only for what is missing.
+If the reader of the money or the general one fail, the report goes on and says what is missing.
+Without the one of the access there is no report: a list without requirements would look like a
+tender that asks for nothing. If the reviewer fails, all the warnings stay. Running it again with
+the same recordings pays only for what is missing.
 """
 
 import json
@@ -22,6 +26,7 @@ from langsmith import tracing_context
 
 from tender_agents.budget import LimitReachedError, RoundLimitError
 from tender_agents.citations import on_their_pages
+from tender_agents.joining import add_lines
 from tender_agents.quotes import is_on_page
 from tender_agents.report import (
     LISTS,
@@ -51,7 +56,8 @@ class Reader:
 READERS = {
     "access": Reader(("access", "line"), partial(read_report, lists=("requirements", "documents"))),
     "money": Reader(("money", "line"), partial(read_report, lists=("risks", "price"))),
-    "contradictions": Reader(("clashes",), read_contradictions),
+    "general": Reader(("report",), read_report),
+    "contradictions": Reader(("contradictions",), read_contradictions),  # the general one, again
 }
 
 
@@ -108,7 +114,7 @@ def _join(state: State, runtime: Runtime[Desk]) -> State:
     said, lost = state.get("said", {}), state.get("lost", {})
     if NEEDED not in said:
         raise ReportError(f"nobody read the requirements: {lost.get(NEEDED)}")
-    report = Report({name: [] for name in LISTS}, absent=said[NEEDED]["absent"])
+    report = Report({name: [] for name in LISTS})
     for name in READERS:
         if name not in said:
             continue
@@ -117,7 +123,11 @@ def _join(state: State, runtime: Runtime[Desk]) -> State:
             if name == "contradictions":
                 add_contradictions(report.lists[part], lines)
             else:
-                report.lists[part] += lines
+                add_lines(report.lists[part], lines)
+    # What one of them did not find can be in the list of another one.
+    found = {line["kind"] for line in report.lists["requirements"]}
+    absent = [kind for name in READERS if name in said for kind in said[name]["absent"]]
+    report.absent = [kind for kind in dict.fromkeys(absent) if kind not in found]
     report, moved = on_their_pages(report, runtime.context.documents)
     count = {name: len(lines) for name, lines in report.lists.items()}
     runtime.context.trace.note("join", lines=count, moved=moved)
@@ -208,7 +218,7 @@ class Done:
 
     report: Report
     dropped: list[dict[str, Any]]  # the warnings that the reviewer threw out, and why
-    missing: list[str]  # what nobody did: "money", "contradictions" or "review" (D-094)
+    missing: list[str]  # what nobody did: "money", "general", "contradictions", "review"
 
 
 def read_as_team(trace: Trace, documents: Documents) -> Done:

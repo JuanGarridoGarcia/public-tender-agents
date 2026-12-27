@@ -98,10 +98,11 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-088](#d-088-the-agents-call-functions-and-the-same-ones-are-offered-through-mcp) | 2026-12-27 | 5.1 | The agents call functions, and the same ones are offered through MCP | Active |
 | [D-089](#d-089-three-tools-and-both-systems-have-them) | 2026-12-27 | 5.1 | Three tools, and both systems have them | Active |
 | [D-090](#d-090-the-team-has-to-beat-two-single-agents) | 2026-12-27 | 5.2 | The team has to beat two single agents | Active |
-| [D-091](#d-091-three-readers-by-question-and-a-reviewer) | 2026-12-27 | 5.2 | Three readers by question, and a reviewer | Active |
+| [D-091](#d-091-three-readers-by-question-and-a-reviewer) | 2026-12-27 | 5.2 | Three readers by question, and a reviewer | Active, one reader changed by D-095 |
 | [D-092](#d-092-langgraph-runs-the-team) | 2026-12-27 | 5.2 | LangGraph runs the team | Active |
 | [D-093](#d-093-the-business-can-veto-a-winner) | 2026-12-27 | 5.2 | The business can veto a winner | Active |
 | [D-094](#d-094-what-the-team-does-when-one-of-its-agents-fails) | 2026-12-27 | 5.2 | What the team does when one of its agents fails | Active |
+| [D-095](#d-095-a-general-reader-instead-of-the-one-of-contradictions) | 2026-12-27 | 5.3 | A general reader instead of the one of contradictions | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1439,7 +1440,7 @@ Conditions:
 
 ## D-091. Three readers by question, and a reviewer
 
-2026-12-27 · Step 5.2 · Active
+2026-12-27 · Step 5.2 · Active. D-095 changes the third reader
 
 - **Decision.** Three readers get the whole tender at the same time, each one with its own instructions:
   - **Access**: the requirements, and the documents that have to be sent.
@@ -1487,3 +1488,13 @@ Conditions:
   - **The reviewer**: all the warnings stay, and `missing` says that nobody has checked them.
 - **Alternatives.** No report if anybody fails: a report that is almost whole, and already paid, would be lost. A spare reader that covers the gap: one more call and more code for something that hardly ever happens.
 - **If the provider is the one that fails,** everything stops. Starting again pays only for what was missing.
+
+## D-095. A general reader instead of the one of contradictions
+
+2026-12-27 · Step 5.3 · Active
+
+- **Decision.** The third reader of the team answers every question, with the instructions of the single agent and in two calls: the whole report, and then only the contradictions (D-068). The readers of the access and of the money, and the reviewer, stay.
+- **Why.** The weak point of D-091 was real: what a reader missed of its own subject, nobody else looked for. The reinforced single agent, which reads twice, was ahead of the team. The reader of contradictions gave most of the false warnings and helped in nothing else. The figures are in [evaluation.md](evaluation.md).
+- **Alternatives.** Adding the general reader and keeping the other three: more serious risks, 89 %, but 39 false warnings, and close to the limit of 0.03 $ per tender. Leaving the team as it was, behind its rival.
+- **Is it not the single agent, improved?** One of its readers is. Its rival is two readings of the same agent, with the same reviewer and almost the same cost: 0.0233 $ per tender, and 0.0242 $ for the team. So if the team wins, it is because the work is shared out, and if it does not, that is what will be told.
+- **How they are joined.** A line is left out only if it adds nothing: the same kind and lot, a sentence that is in the other one, and no new figure. If it is not clear, both stay.

@@ -472,6 +472,36 @@ In 17 of the 20 tenders the agent never missed a requirement that leaves a compa
 - **Its check works.** Joining two readings gives 26 false warnings, and the reviewer leaves 16. It costs 1.3 points of serious risks.
 - **Other mixes were estimated without paying,** eight in total, with what the reviewer had already thrown out. The reader of contradictions brings most of the false warnings of the team. With a general reader in its place, which has the instructions of the single agent, the estimate is 84.9 % of the serious risks and 15 false warnings of 78. With the other two readings of the single agent it is 83.0 % and 84.0 %. It is the best of eight on the same tenders, so it is optimistic until it is measured.
 
+### The team with a general reader
+
+27 December 2026, step 5.3, round 5 of six (D-095). One reading of the 20 development tenders. The answers of the readers were already paid, so only the reviewer was asked.
+
+| 20 tenders | Single agent | Reinforced | Team | Team less reinforced (97.5 %) |
+|---|---|---|---|---|
+| Tenders with nothing missed | 85 % | 90 % | 90 % | 0.0 to 0.0 |
+| Tenders with all of it right | 70 % | 70 % | 75 % | 0.0 to +20.0 |
+| Requirements | 95.0 % | 95.9 % | 96.3 % | 0.0 to +1.7 |
+| Serious risks | 76.6 % | 83.3 % | 84.9 % | -6.6 to +9.5 |
+| True warnings | 77.6 % | 79.2 % | 79.7 % | -8.3 to +9.1 |
+| False warnings | 17 of 76 | 16 of 77 | 16 of 79 | |
+| Documents to send | 92.3 % | 95.8 % | 96.8 % | -2.0 to +4.1 |
+| Cost per tender | 0.0120 $ | 0.0233 $ | 0.0242 $ | |
+
+**What each agent is for.** The same reports, without one of the agents each time. It is free, because what they said is recorded. The reviewer was not asked again.
+
+| Team | Nothing missed | Serious risks | False warnings | Documents |
+|---|---|---|---|---|
+| Whole | 90 % | 84.9 % | 16 of 79 | 96.8 % |
+| Without access | 85 % | 84.9 % | 16 of 79 | 92.3 % |
+| Without money | 90 % | 76.6 % | 13 of 72 | 96.8 % |
+| Without the general one | 85 % | 61.5 % | 5 of 50 | 93.1 % |
+| Without its second call | 90 % | 79.8 % | 11 of 70 | 96.8 % |
+| Without the reviewer | 90 % | 84.9 % | 20 of 83 | 96.8 % |
+
+- **Every agent gives something.** The reviewer threw out five warnings, and none of them was a true one of the key.
+- **What the team still misses** has no common cause: of the serious risks that it does not see at all, most are contradictions between two sentences, and three are penalties, in nine tenders. So the sixth round is kept, because more changes now would fit the team to these 20 tenders.
+- **The advantage over the reinforced agent is not proved.** It is one reading, and this mix was the best of eight that were estimated on the same tenders. Four doubts of the team are still open, and they count against it.
+
 ## 10. Expected cost
 
 | Item | Calculation | Cost |
