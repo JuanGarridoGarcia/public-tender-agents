@@ -6,7 +6,19 @@ A small company that wants to work for the public sector has to read long docume
 
 ## Status
 
-The project is being built, phase by phase. There is a team of agents, and a single agent, which is the rival that it has to beat. There is no result to publish yet. The figures in the [protocol](docs/evaluation.md#9-when-a-new-version-is-accepted) come from the 20 tenders that were used to improve the agent, so they only help to choose between versions. The result will come from 20 other tenders that the agent has not seen.
+The project is being built, phase by phase. The agents have already been tried with 20 tenders that they had never seen, against two rivals: one agent alone, and the same agent spending as much as the team.
+
+**The team is clearly better than the single agent, and it ties with the one that spends the same.**
+
+| 20 new tenders, three readings of each | Single agent | Single agent, same budget as the team | Team |
+|---|---|---|---|
+| Tenders where nothing that leaves the company out is missed | 83 % | 90 % | 90 % |
+| Serious risks that it sees | 57 % | 69 % | 73 % |
+| Documents that have to be sent | 83 % | 88 % | 94 % |
+| Warnings that are true | 90 % | 88 % | 90 % |
+| Cost per tender | 0.012 $ | 0.023 $ | 0.023 $ |
+
+The rules were written before opening the exam. How sure each figure is, what each better reading costs and the limitations are in the [protocol](docs/evaluation.md#12-the-exam). Which system stays is not decided yet. The rules for a tie were also written before (D-101).
 
 | Phase | Content | Status |
 |---|---|---|
@@ -20,15 +32,13 @@ The project is being built, phase by phase. There is a team of agents, and a sin
 | F7 | Monitoring, and a trial with tenders not yet awarded | |
 | F8 | Final documentation | |
 
-If the team does not beat the single agent, the single agent is kept and the result is published.
-
 ## Documents
 
 | Document | What it answers |
 |---|---|
 | [Problem](docs/problem.md) | Who uses it, what they receive and what it does not do |
 | [Data audit](docs/data_audit.md) | What the public data contains and which defects it has |
-| [Evaluation](docs/evaluation.md) | How it will be judged, written before any agent exists |
+| [Evaluation](docs/evaluation.md) | How it is judged, written before any agent existed, and the result of the exam |
 | [Labelling guide](docs/labelling_guide.md) | How the correct answers are written and marked |
 | [Technical document](docs/technical.md) | How it is built, and where each thing is |
 | [Card of the price model](docs/model_card.md) | What it is for, how much it misses and when not to use it |
