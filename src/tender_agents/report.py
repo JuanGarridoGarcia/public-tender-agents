@@ -65,7 +65,7 @@ def read_report(text: str, lists: Sequence[str] = LISTS) -> Report:
     for name in lists:
         for line in content[name]:
             try:
-                report.lists[name].append(_line(line))
+                report.lists[name].append(read_line(line))
             except (AttributeError, KeyError, TypeError, ValueError) as error:
                 report.refused.append(f"{name}: {error!r} in {json.dumps(line)[:200]}")
     absent = content.get("absent")
@@ -78,7 +78,7 @@ def read_contradictions(text: str) -> Report:
     report = Report({"risks": []})
     for said in read_object(text, ["contradictions"])["contradictions"]:
         try:
-            line = _line(said | {"kind": "contradiction"})
+            line = read_line(said | {"kind": "contradiction"})
             line["data"] = {name: line["data"][name] for name in ("first", "second")}
             if not line["where"] or pieces(line["data"]["first"]) == pieces(line["data"]["second"]):
                 raise ValueError("no place, or the same value twice")
@@ -88,7 +88,7 @@ def read_contradictions(text: str) -> Report:
     return report
 
 
-def _line(line: Any) -> dict[str, Any]:
+def read_line(line: Any) -> dict[str, Any]:
     return {
         **{name: str(line[name]) for name in OPTIONAL if line.get(name)},
         "kind": str(line["kind"]),

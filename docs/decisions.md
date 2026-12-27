@@ -103,6 +103,10 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-093](#d-093-the-business-can-veto-a-winner) | 2026-12-27 | 5.2 | The business can veto a winner | Active |
 | [D-094](#d-094-what-the-team-does-when-one-of-its-agents-fails) | 2026-12-27 | 5.2 | What the team does when one of its agents fails | Active |
 | [D-095](#d-095-a-general-reader-instead-of-the-one-of-contradictions) | 2026-12-27 | 5.3 | A general reader instead of the one of contradictions | Active |
+| [D-096](#d-096-what-matters-is-reviewed-line-by-line) | 2026-12-27 | 5.4 | What matters is reviewed line by line | Active |
+| [D-097](#d-097-the-warnings-thrown-out-are-answered-too) | 2026-12-27 | 5.4 | The warnings thrown out are answered too | Active |
+| [D-098](#d-098-until-when-a-report-can-wait) | 2026-12-27 | 5.4 | Until when a report can wait | Active |
+| [D-099](#d-099-each-report-that-waits-has-its-own-file) | 2026-12-27 | 5.4 | Each report that waits has its own file | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1498,3 +1502,39 @@ Conditions:
 - **Alternatives.** Adding the general reader and keeping the other three: more serious risks, 89 %, but 39 false warnings, and close to the limit of 0.03 $ per tender. Leaving the team as it was, behind its rival.
 - **Is it not the single agent, improved?** One of its readers is. Its rival is two readings of the same agent, with the same reviewer and almost the same cost: 0.0233 $ per tender, and 0.0242 $ for the team. So if the team wins, it is because the work is shared out, and if it does not, that is what will be told.
 - **How they are joined.** A line is left out only if it adds nothing: the same kind and lot, a sentence that is in the other one, and no new figure. If it is not clear, both stay.
+
+## D-096. What matters is reviewed line by line
+
+2026-12-27 · Step 5.4 · Active
+
+- **Decision.** A person reviews each report once, at the end. Each requirement and each risk is confirmed, corrected or removed on its own, next to its sentence of the tender. The documents and the price are confirmed as a whole, and can be corrected too. If a requirement changes, the advice is made again and shown before approving.
+- **Why.** A report has about 49 lines, and 19 of them are requirements or risks. Those are the ones that can leave the company out or cost it money.
+- **Alternatives.** One button for the whole report: it is fast, and nobody reads. Every line on its own: 49 answers, and people end up pressing without looking. A review after each agent: the person would be asked several times, before the reviewer has thrown anything out.
+- **What it costs.** Making the advice again costs about 0.002 $.
+
+## D-097. The warnings thrown out are answered too
+
+2026-12-27 · Step 5.4 · Active
+
+- **Decision.** The warnings that the reviewer threw out are shown with its reason, and the person answers each one: rightly thrown out, or recover it. Without that, the report cannot be approved.
+- **Why.** In 60 reports of the development tenders it threw out 15 warnings: 10 rightly, 2 that did not count, and 3 that were true, all about money. In 47 of the 60 reports there is nothing to answer, so it is little work.
+- **Alternatives.** Showing them at the end without asking: the three true ones could go unseen. Not showing them: the person would not know that something was deleted.
+
+## D-098. Until when a report can wait
+
+2026-12-27 · Step 5.4 · Active
+
+- **Decision.** A report can be approved until the last moment to send the bid. If the documents of the tender change, it is no longer good and the new ones have to be read, which costs about 0.02 $ and asks for permission. If only the deadline changes, the report goes on with the new one.
+- **Why.** Of the 1,969 open tenders of computing published between January and September 2026, half give 21 days or less. About 10 % change their deadline, and another 10 % their documents.
+- **Alternatives.** A fixed number of days: 7 would throw away good reports, and 30 would let people approve late ones, because 73 % of the tenders give 30 days or less. No limit: somebody could approve a bid that can no longer be sent.
+- **What is left.** Nobody looks at the Platform every day until phase F6. Until then, the person is shown the day when the documents were read and the link to the Platform, and has to confirm that they are the same. That confirmation is good for one day: said on the first day, it would prove nothing on the ninth.
+
+## D-099. Each report that waits has its own file
+
+2026-12-27 · Step 5.4 · Active. It changes one reason of D-092
+
+- **Decision.** The report waits in a file where things are only added: the report as the agents left it, from which documents it was made, until when it is good, and each answer with who gave it and when. Only one approval fits in it.
+- **Why not the pause of LangGraph.** It was one of the reasons to choose it (D-092), and it was tried with its store in SQLite. Two people approved at the same moment, the last step was done twice, and only the second name was kept. And when a step of the program had another name, as in a new version, the approval did nothing and gave no error.
+- **What it means for LangGraph.** It still runs the team. When the report is ready its work is over, and nothing is running while the person decides.
+- **What it costs.** No money, and three libraries fewer than the other way.
+- **What is left.** Where the file is kept in AWS, and who can approve (phase F6).
