@@ -336,7 +336,7 @@ uv run python -m tender_agents.mcp_server data/store MODELS DOCUMENTS
 | File | What it does |
 |---|---|
 | `src/tender_agents/team.py` | The three readers, the program that joins them and the reviewer (D-091), run by LangGraph (D-092) |
-| `src/tender_agents/prompts/access.md`, `money.md`, `contradictions.md` | What each reader is asked. The last one is also the second look of the single agent. `line.md` says how to write a line |
+| `src/tender_agents/prompts/access.md`, `money.md`, `clashes.md` | What each reader is asked. The last one looks for contradictions, and it is told to write down what it doubts, because the reviewer looks after it. `line.md` says how to write a line |
 | `src/tender_agents/prompts/review.md` | What the reviewer is asked |
 
 ```

@@ -534,7 +534,11 @@ def test_the_agent_does_not_see_the_key(openrouter: Imitation, launch: Launch) -
 
 # T4.21
 def test_the_instructions_do_not_give_away_any_answer() -> None:
-    told = prompt("report", "search", "notes", "join", "contradictions")
+    names = sorted(
+        path.stem for path in (run.REPOSITORY / "src/tender_agents/prompts").glob("*.md")
+    )
+    assert {"report", "review"} <= set(names)
+    told = prompt(*names)
     assert not re.search(r"\b\d{8}\b", told)  # no tender is named
     words = " ".join(pieces(told))
     for path in KEYS.glob("*.json"):

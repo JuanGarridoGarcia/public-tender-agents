@@ -51,7 +51,7 @@ class Reader:
 READERS = {
     "access": Reader(("access", "line"), partial(read_report, lists=("requirements", "documents"))),
     "money": Reader(("money", "line"), partial(read_report, lists=("risks", "price"))),
-    "contradictions": Reader(("contradictions",), read_contradictions),
+    "contradictions": Reader(("clashes",), read_contradictions),
 }
 
 
