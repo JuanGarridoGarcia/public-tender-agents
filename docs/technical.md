@@ -291,6 +291,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 | `evaluation/excluded.json` | The practice companies that did not meet a requirement, with what they lacked and the document that says it (D-084) |
 | `evaluation/business.py` | Turns the advices into the business figures (D-077). It is free |
 | `evaluation/run.py` | Runs the agent over the development tenders, or over the practice ones with `--companies`. **It spends money** |
+| `evaluation/exam.py` | Checks that the exam can be opened, and opens it only once with `--open` (D-102). **It spends money** |
 
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The reports are left in `FOLDER/runs`, ready for `make eval`.
 
@@ -374,6 +375,8 @@ The file is read from the start each time, so any program can go on with it days
 `python -m evaluation.run PDF --work FOLDER --limit DOLLARS --ways team` measures the team. **It spends money** with `--spend`. `elapsed` is how long the report took, which is less than `seconds`, the sum of all the answers.
 
 `--ways reinforced` measures the reinforced single agent ([`evaluation/reinforced.py`](../evaluation/reinforced.py), D-090). It joins two runs of `twice` that are already in the same folder, and it only asks the reviewer. The two readings are counted in its cost and in its time, without the companies that the single agent compared. With three readings it makes three reports: the first with the second, the first with the third, and the second with the third.
+
+`python -m evaluation.exam EXAM PDF STORES --work FOLDER --limit DOLLARS` checks that the exam can be opened, for free ([`evaluation/exam.py`](../evaluation/exam.py), D-102). With `--open` it opens it, only once, and **it spends money**. If it is cut, the same order goes on with what is missing. EXAM is the folder with the keys, which is out of the repository.
 
 ## 15. Private data
 

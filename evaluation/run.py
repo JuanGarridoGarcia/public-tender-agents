@@ -173,6 +173,49 @@ def _write(path: Path, content: dict[str, Any]) -> None:
     half.replace(path)
 
 
+@dataclass(frozen=True)
+class Round:
+    """Several runs with the same money."""
+
+    settings: Settings
+    work: Path
+    limit: float
+    workers: int
+
+    def do(
+        self,
+        jobs: list[Job],
+        documents: dict[str, Documents],
+        cases: dict[str, Case],
+        runs: str = "runs",
+    ) -> bool:
+        """Makes the runs, and says if it got to the end."""
+        stop, failures = Event(), []
+
+        def attend(job: Job) -> None:
+            if stop.is_set():
+                return
+            own = replace(self.settings, reasoning=job.effort or self.settings.reasoning)
+            model = new_model(own, job, self.work, self.limit)
+            folder = self.work / runs / job.system
+            try:
+                problem = run(job, documents[job.tender], model, folder, cases.get(job.tender))
+            except (RoundLimitError, ModelError) as error:
+                stop.set()
+                problem = f"stopped: {error}"
+            if problem:
+                failures.append(job)
+                if len(failures) > MOST_FAILURES:
+                    stop.set()
+            print(f"{job.system} {job.name}: {model.budget.spent():.4f} $ {problem}", flush=True)
+
+        with ThreadPoolExecutor(self.workers) as pool:
+            list(pool.map(attend, jobs))
+        spent = Budget(self.work / "ledger.jsonl", "", 0, 0, 0).round_spent()
+        print(f"{spent:.4f} $ in total")
+        return not stop.is_set()
+
+
 def main(arguments: list[str]) -> int:
     known = sorted(path.stem for path in KEYS.glob("*.json"))
     parser = argparse.ArgumentParser()
@@ -220,29 +263,8 @@ def main(arguments: list[str]) -> int:
     if not options.spend or not left:
         return 0
     documents = {one: pages_of(options.documents / one) for one in {job.tender for job in left}}
-    stop, failures = Event(), []
-
-    def attend(job: Job) -> None:
-        if stop.is_set():
-            return
-        own = replace(settings, reasoning=job.effort or settings.reasoning)
-        model = new_model(own, job, options.work, options.limit)
-        try:
-            case = cases.get(job.tender)
-            problem = run(job, documents[job.tender], model, runs / job.system, case)
-        except (RoundLimitError, ModelError) as error:
-            stop.set()
-            problem = f"stopped: {error}"
-        if problem:
-            failures.append(job)
-            if len(failures) > MOST_FAILURES:
-                stop.set()
-        print(f"{job.system} {job.name}: {model.budget.spent():.4f} $ {problem}", flush=True)
-
-    with ThreadPoolExecutor(options.workers) as pool:
-        list(pool.map(attend, left))
-    print(f"{Budget(options.work / 'ledger.jsonl', '', 0, 0, 0).round_spent():.4f} $ in total")
-    return 1 if stop.is_set() else 0
+    read = Round(settings, options.work, options.limit, options.workers)
+    return 0 if read.do(left, documents, cases) else 1
 
 
 if __name__ == "__main__":

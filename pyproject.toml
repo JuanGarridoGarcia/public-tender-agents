@@ -120,6 +120,7 @@ source = [
     "evaluation.keys",
     "evaluation.companies",
     "evaluation.compare",
+    "evaluation.exam",
     "evaluation.judge",
     "evaluation.readers",
     "evaluation.reinforced",

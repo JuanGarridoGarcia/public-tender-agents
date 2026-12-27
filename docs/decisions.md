@@ -109,6 +109,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-099](#d-099-each-report-that-waits-has-its-own-file) | 2026-12-27 | 5.4 | Each report that waits has its own file | Active |
 | [D-100](#d-100-the-rehearsal-is-one-reading-of-the-three-systems) | 2026-12-27 | 5.5 | The rehearsal is one reading of the three systems | Active |
 | [D-101](#d-101-how-a-tie-in-the-exam-is-broken) | 2026-12-27 | 5.5 | How a tie in the exam is broken | Active |
+| [D-102](#d-102-the-exam-is-opened-by-a-program-only-once) | 2026-12-27 | 5.5 | The exam is opened by a program, only once | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1578,3 +1579,17 @@ Conditions:
 - **Alternatives.** Only the exam: it is cheaper, and with 20 tenders a tie is the most likely end. Writing the 114 keys before the exam: the same work and money, even if it was not needed. Twenty more keys: the margin only goes down from about 7 points to 5.
 - **What it costs.** Nothing if there is no tie. With a tie, about 8 hours of work for the keys and about 10 $, 6.6 $ for the readings and 3.3 $ for the judge. It would go over the 25 $ of the project, so it needs its own permission.
 - **Its weak point.** Each key would have only one reader. In the practice, one reader alone missed or misplaced about 6 % of the requirements. The key is the same one for the three systems, so it does not favour any of them.
+
+## D-102. The exam is opened by a program, only once
+
+2026-12-27 · Step 5.5 · Active. Written before the exam is opened
+
+- **Decision.** Juan chose it. [`evaluation/exam.py`](../evaluation/exam.py) opens the exam, and nothing else can read its tenders. Before the first question it writes a public mark, `evaluation/results/exam_opened.json`, with the date, the commit and the fingerprint of the programs that make the reports. With that mark the exam cannot start again.
+- **If it is cut,** it goes on with the reports that are missing, in the same folder and with the same programs. What is done is not touched. A report that failed because of the system is done too: it counts as it is, and nobody asks for it again.
+- **What it checks before spending.** That the 20 keys and the list of excluded companies are the ones that were sealed (D-054), that the documents are the ones that the platform published, that every document can be read, that the programs have no change out of the repository, and that the folder has no money of something else. Without `--open` it does only this, for free.
+- **What it reads.** The 20 test tenders, three times with each system, and the 19 tenders of the 25 excluded companies (D-084), once with the team and the reinforced agent and twice with the single one, because the reinforced agent joins those two. They are 256 reports.
+- **The agents never see a key.** The program only looks at the fingerprint of each one.
+- **Alternatives.** Once, and without going on: a cut of the connection would count as a fault of the agents. No program, only the rule: it would depend on somebody keeping it.
+- **What it does not stop.** Somebody who deletes the mark from the repository and the folder with the readings could open it again. The mark is public, so the history of the repository would show it.
+- **19 winners, not 20.** One of the 20 tenders has no company with a tax number as its winner, so the business figures about winners (D-077) are given out of 19. It was counted by somebody who does not build the agents, and it is said before opening.
+- **What it costs.** About 4 $ for the readings and 1.30 $ for the judge, with limits of 5.50 $ and 2 $. It needs its own permission. It was calculated with the readings of the rehearsal and the size of the documents.
