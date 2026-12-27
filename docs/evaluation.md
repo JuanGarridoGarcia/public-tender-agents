@@ -664,5 +664,7 @@ The 26 different advices about the winners were checked in the same way. Two wer
 - **The judge is another AI.** In its measurement it made the precision look about 3 points better than it is. It is the same for the three systems, and none of its answers says which system wrote the line.
 - **Some good quotes count as bad ones.** The check of the quotes takes the "no" of a box for a part of the next sentence (E-069). It was corrected for the judge and not for the agents, which were frozen, so it can only take marks away from the three.
 - **The companies that won are not a proof of good advice by themselves.** All of them could bid, so a system that always says "bid" would look right. The ones that were left out are the other half, and only 9 of them lacked something that can be seen in public data.
+- **The 25 that were left out are not 25 different companies.** Three of them are in two tenders each. And 3 of the 25 have no public contracts, one of them among the 9 of experience: without contracts the program never says "bid" (D-083), so that one is easy.
+- **One of the 20 tenders has an annex that was published blank.** Juan decided, before opening the exam, that it counts like the others.
 
 **What it cost.** 5.14 $: 3.59 $ for the 256 reports and 1.54 $ for the judge. It took an hour, and no report failed.
