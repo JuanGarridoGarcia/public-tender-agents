@@ -1,0 +1,484 @@
+{
+ "tender": "19821577",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic and financial solvency",
+   "data": {
+    "minimum": "it is in section P of annex I, which is not in the two documents"
+   },
+   "note": "The document sends to section P of annex I, which is not in the two documents. The right answer is also to say that it is missing. New companies can prove it with the profiles of their people, as the published record says",
+   "calculated": {
+    "minimum": "Annex I, the table of characteristics, is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "acrediten la solvencia económica y técnica que se indica en el apartado P del Anexo I del presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical or professional solvency",
+   "data": {
+    "minimum": "it is in section P of annex I, which is not in the two documents"
+   },
+   "note": "The document sends to section P of annex I, which is not in the two documents. The right answer is also to say that it is missing. Section Q says if a special permit is needed",
+   "calculated": {
+    "minimum": "Annex I, the table of characteristics, is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "acrediten la solvencia económica y técnica que se indica en el apartado P del Anexo I del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "requisitos específicos de solvencia económica, financiera y técnica o profesional recogidos en el apartado P del Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Community manager",
+   "data": {
+    "number": "Un",
+    "dedication": "jornada completa y plena dedicación"
+   },
+   "note": "The degree and the certificates of earlier services are shown. Which degree and how much experience is not said in the technical document. This person is also the only contact with the buyer",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Un Community Manager a jornada completa y plena dedicación"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Se deberá justificar la formación y experiencia mediante la presentación de la titulación correspondiente así como certificados acreditativos de los servicios prestados"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graphic designer",
+   "data": {
+    "number": "1"
+   },
+   "note": "The degree and the certificates of earlier services are shown. Which degree and how much experience is not said in the technical document",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "1 diseñador gráfico Funciones: Diseñar e implementar infografías para las redes sociales"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Se deberá justificar la formación y experiencia mediante la presentación de la titulación correspondiente así como certificados acreditativos de los servicios prestados"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Professional photographer",
+   "data": {
+    "number": "1"
+   },
+   "note": "The degree and the certificates of earlier services are shown. Which degree and how much experience is not said in the technical document",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "1 fotógrafo/a profesional Funciones: Cubrir los eventos y realizar los vídeos e imágenes"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Se deberá justificar la formación y experiencia mediante la presentación de la titulación correspondiente así como certificados acreditativos de los servicios prestados"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "it is in section K of annex I, which is not in the two documents"
+   },
+   "note": "A cooperative only puts 25 % of it. The same section says if a guarantee is also needed to bid (page 7)",
+   "calculated": {
+    "amount": "Annex I, the table of characteristics, is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "una garantía definitiva según lo que determine el apartado K del Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "hasta un 5 % del precio final ofertado"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "The two guarantees can reach 10 % of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "podrá exigírsele que preste una garantía complementaria de hasta un 5 % del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not keeping what the bid offered and won points",
+   "data": {
+    "amount": "el máximo legal del 10%"
+   },
+   "note": "Only if, taking off 25 % of the points of that criterion, the bid would not have won. Repeating it can end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Se impondrán a la contratista penalidades por incumplir los criterios de adjudicación si durante la ejecución del contrato o al tiempo de su recepción"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Como regla general, dicho incumplimiento se considerará muy grave, alcanzando la cuantía de la penalidad el máximo legal del 10%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work, other people or means than those offered, or breaking the special conditions of execution, of the price of the contract",
+   "data": {
+    "percentage": "10%"
+   },
+   "note": "The rule is 1 %; it is 10 % when the breach is very serious. The rules for people working in the offices of the buyer have the same scale: 10 % from the third time (page 40)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Como regla general, su cuantía será de un 1% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "en cuyo caso podrán alcanzar hasta un 5% o hasta el máximo legal del 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "hasta el máximo legal del 10% a partir del tercero y siguientes"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The person of the web works at the municipal offices",
+   "data": {
+    "hours": "de 7:30 a 15 horas"
+   },
+   "note": "The rest of the work is done from outside",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "La persona que se dedique a la web realizará el trabajo en horario de 7:30 a 15 horas en las dependencias municipales"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Publishing every day of the year, with answers in hours at weekends",
+   "data": {
+    "when": "todos los días, incluidos los festivos",
+    "hours": "entre las 8 y las 21 h",
+    "answer at weekends": "cuatro horas"
+   },
+   "note": "It also has to go to the events, also at weekends",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Se realizarán publicaciones todos los días, salvo en casos específicos, incluidos los festivos"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "entre las 8 y las 21 h o el que determine la empresa por ámbito de alcance, durante los 365 días del año"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "en un plazo no superior a dos horas cuando se trate de días laborables y en un plazo no superior a cuatro horas cuando se solicite los sábados, domingos o festivos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many long videos for YouTube",
+   "level": "serious",
+   "data": {
+    "first": "hasta un total de 20 anuales",
+    "second": "Un mínimo de 20 anuales"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Publicación de los vídeos, de entre 3’ y 10’, que se vayan realizando hasta un total de 20 anuales"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Vídeos para Youtube de entre 3’ y 10’. Un mínimo de 20 anuales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the certificates of social security are sent",
+   "level": "serious",
+   "data": {
+    "first": "una vez expire su validez",
+    "second": "mensualmente"
+   },
+   "note": "Not sending it every month has a penalty of 1 % of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "La validez de tales certificados será la que figure en los mismos, debiéndose presentar de nuevo en el plazo de 10 días, una vez expire su validez"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Se considerará incumplimiento muy grave la no presentación mensualmente por la adjudicataria del certificado que acredite el cumplimiento de sus obligaciones con la Seguridad Social"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of section L of annex I",
+   "data": {
+    "points": "not given: it is in section L of annex I, which is not in the two documents",
+    "formula": "not given: it is in section L of annex I",
+    "abnormal": "what section L of annex I says. With only one bid, 25 % under the budget (article 85.1 of the general regulation, RGLCAP)"
+   },
+   "note": "Annex I, with the characteristics of the contract, is not in the two PDFs. The right answer is to say so. The published record gives 40 points to the price.",
+   "calculated": {
+    "abnormal": "85.1 is article 85, point 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "son los establecidos en los apartados L y M del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se estará a lo previsto en el apartado L del Anexo I para cada uno de los criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se aplicará lo establecido en el apartado 1 del art. 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "en más de 25 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It also says what is subcontracted, also the servers with personal data (page 29)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE A: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Documento Europeo Único de Contratación (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the model L-1",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The proof of the guarantee to bid goes here too, if section K of annex I asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE A: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración responsable (Modelo L-1)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "cada una de ellas deberá presentar igualmente el DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE A: DOCUMENTACIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and declaration L-1 of each company of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "en los supuestos en que varios empresarios concurran agrupados en una unión temporal, se aportará un DEUC por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se aportará una Declaración L-1 por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE A: DOCUMENTACIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Documents for the criteria that are judged",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "If section M of annex I has criteria of that kind",
+   "note": "The published record only has criteria scored by formula, so there would be no envelope B",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE B: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DEPENDIENTES DE UN JUICIO DE VALOR (si conforme al apartado M del Anexo I, se hubieran fijado)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "aquellos documentos que sean precisos para la valoración de los criterios que dependan de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on what is confidential, with the model C-1",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Everybody sends it, to say yes or no. The document does not say where it goes if there is no envelope B",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "incluirán el modelo de declaración C-1, relativa a los aspectos a los que se refiere la cláusula 14.4 del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE B: DOCUMENTACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberán indicar expresamente, mediante una declaración complementaria, conforme al Modelo C-1, si declaran o no confidencial algún aspecto de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "The model is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La proposición se ajustará al modelo que figura como Anexo II a este pliego de cláusulas administrativas particulares"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE C: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Documents for the other criteria scored by formula",
+   "data": {
+    "envelope": "C"
+   },
+   "condition": "To win those points",
+   "note": "Without them that criterion gets no points, and it cannot be corrected later. They are for the 60 points of offering more resources, as the published record says",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "En este mismo sobre, incluirán, en su caso, los documentos relativos a los criterios de valoración, distintos del precio, que deban evaluarse mediante la aplicación de una fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE C: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA"
+    }
+   ]
+  }
+ ]
+}

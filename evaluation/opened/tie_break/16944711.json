@@ -1,0 +1,284 @@
+{
+ "tender": "16944711",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders, of the State or of the region",
+   "data": {
+    "when": "en la fecha final de presentación de ofertas"
+   },
+   "note": "No solvency has to be proved (page 6) and no guarantee is asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the special condition on energy and emissions, for each breach or day",
+   "data": {
+    "most": "no superior al 10 % del precio de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se consideran muy graves los incumplimientos por parte del adjudicatario de cualquiera de las condiciones especiales de ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "no superior al 10 % del precio de adjudicación IVA excluido, por cada infracción y/o día de incumplimiento de plazos"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition or any other duty, for each fault or each day, of the price",
+   "data": {
+    "maximum": "10 %"
+   },
+   "note": "Breaking something offered also costs the difference with the next bid (page 26)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "penalidades coercitivas no superior al 10 % del precio de adjudicación IVA excluido, por cada infracción y/o día de incumplimiento de plazos"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "cualquier otra de sus obligaciones contractuales o su cumplimiento defectuoso conllevará igualmente una multa coercitiva no superior al 10 % del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Essential duties: keeping what was offered, the people and means promised and the rules on subcontracting",
+   "data": {
+    "duty": "obligaciones esenciales"
+   },
+   "note": "Every three months the company shows that it pays wages, Social Security and subcontractors; without a favourable report the invoice is not paid (pages 20 and 21)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "en relación con la adscripción de medios personales y materiales a la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "las establecidas como obligaciones esenciales por el órgano de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "siendo su reiteración causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences active on the day that the present ones end, whatever the day of signing",
+   "data": {
+    "date": "19 de Julio de 2025"
+   },
+   "note": "Other software can be offered, but then the company also installs it on every computer, and trains the users, by that day",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "contado a partir de la activación de las licencias, que deberá coincidir obligatoriamente con la fecha de renovación de las mismas"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "las cuales tienen vigencia hasta el 19 de Julio de 2025"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The time to ask questions: twelve days before the end, when the whole time to bid is ten days",
+   "level": "minor",
+   "data": {
+    "first": "una antelación mínima de doce días",
+    "second": "en el plazo de DIEZ DÍAS"
+   },
+   "note": "Following it, no question can be asked in time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "siempre que dicha petición se presente con una antelación mínima de doce"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "días respecto de aquella fecha"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "en el plazo de DIEZ DÍAS contados a partir del día siguiente al de publicación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "Five working days to justify a bid that looks too low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "1.- Oferta económica (Máximo 100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "( Precio de la oferta mas barata ) VO= ---------------------------------------------------------- X 100 ( Precio de la oferta a valorar )"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "los parámetros objetivos que se establezcan en el artículo 85 del Real Decreto 1098/2001"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, with the model of the clause",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Foreign companies accept the Spanish courts in it. The bid also says who will run the servers, if they are subcontracted, but the contract has no personal data (page 2)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración Responsable del licitador indicativa del cumplimiento de las condiciones establecidas legalmente para contratar con la Administración"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Las proposiciones para tomar parte en la licitación se presentarán en un único archivo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, with the model of the clause",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Proposición económica. Se presentará conforme al siguiente modelo"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Las proposiciones para tomar parte en la licitación se presentarán en un único archivo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "presentando todas y cada una presentar la correspondiente declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Las proposiciones para tomar parte en la licitación se presentarán en un único archivo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each outside means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En caso de que la adscripción de medios exigida se cumpla con medios externos al licitador, deberá presentarse una declaración responsable por el licitador y por cada uno de los medios adscritos"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Las proposiciones para tomar parte en la licitación se presentarán en un único archivo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Who is going to run the servers or their services, if they are subcontracted",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the servers or their services are going to be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se presentarán en un único archivo, firmado por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Previsión de subcontratación de los servidores o servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof that the software does the same as AutoCAD, and the training plan for the users",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that offer another software",
+   "note": "Only the technical document asks for it, under the papers of the winner",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "En el caso en el que licitador oferte un software similar, deberá aportar la documentación que acredite que posee las mismas funcionalidades y características, además del plan de formación"
+    }
+   ]
+  }
+ ]
+}

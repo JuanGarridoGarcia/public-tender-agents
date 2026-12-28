@@ -1,0 +1,612 @@
+{
+ "tender": "19910822",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, in the best of the last three years",
+   "data": {
+    "amount": "32.360€"
+   },
+   "note": "Proved with a declaration of the company",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiere el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "por importe igual o superior a: 32.360€"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance, before signing",
+   "data": {
+    "amount": "150.000 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El adjudicatario deberá suscribir, con carácter previo a la formalización del contrato, una póliza de seguro de responsabilidad civil que incluya la garantía de Responsabilidad civil profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "con un límite de indemnización, como mínimo, por siniestro y año, de 150.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the last three years",
+   "data": {
+    "number": "Al menos 2",
+    "amount": "32.360€",
+    "years": "tres últimos años"
+   },
+   "note": "Same first three figures of the CPV code, 488. Several supplies for one client can be added up. Companies younger than five years can show a quality department instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Relación de los principales suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Al menos 2 de estos suministros deberán presentar, cada uno, un importe igual o superior a: 32.360€"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Official partner or authorised distributor of the maker of REMPe",
+   "data": {
+    "maker": "REMPe®"
+   },
+   "note": "Before signing. The maker itself sends a declaration instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Acreditación de la condición de Partner Oficial o distribuidor autorizado, mediante certificado, que deberá ser el más reciente disponible, emitido por el fabricante de la solución de receta electrónica REMPe®"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Definitive guarantee",
+   "data": {
+    "amount": "5% del presupuesto para la duración inicial del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "garantía definitiva, equivalente al 5% del presupuesto para la duración inicial del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "5% del presupuesto para la duración inicial del contrato"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "podrá requerir, mediante resolución motivada, la constitución de una garantía complementaria por importe del 5% del presupuesto para la duración inicial del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "en los casos en los que la oferta del adjudicatario hubiese resultado inicialmente incursa en presunción de anormalidad"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Missing the times to answer and solve incidents",
+   "data": {
+    "penalty": "20%",
+    "base": "cuota anual"
+   },
+   "note": "It starts at 5% when more than 10% of the times are missed",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "en un periodo anual de referencia, si se excede del tiempo de respuesta o resolución establecido en un porcentaje de ocasiones, se penalizará con un importe a calcular con arreglo a la siguiente tabla"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Superior a un 20% 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Penalización en % de la cuota anual de uso, administración"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "1 hora dentro del horario de 8h a 18h de lunes a viernes laborables"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "System down more than allowed",
+   "data": {
+    "penalty": "30%",
+    "base": "cuota anual"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "En caso de no cumplirse el nivel mínimo de disponibilidad del sistema establecido durante un periodo anual"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Incumplimiento por 1ª vez 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Incumplimiento por 3ª o mayor número de veces 30%"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Penalización en % de la cuota anual de uso, administración"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Disponibilidad del sistema 98%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Delivering the improvements late",
+   "data": {
+    "penalty": "20%",
+    "base": "importe de los trabajos solicitados"
+   },
+   "note": "The deadline is one month. The smallest delay costs 10%",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "% de incumplimiento del plazo máximo Penalización en % del importe de los trabajos solicitados"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Superior a un 50% 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Plazo de ejecución de trabajos de desarrollo de mejoras y evolutivos"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the invoicing rules",
+   "data": {
+    "penalty": "10%",
+    "base": "importe correspondiente a la factura"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "podrá conllevar la aplicación de una penalidad del 10% del importe correspondiente a la factura en la que se haya producido el incumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Las facturas deberán expedirse antes del día 16 del mes siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not meeting the special conditions of the contract",
+   "data": {
+    "penalty": "10 %",
+    "base": "importe correspondiente a la factura"
+   },
+   "note": "They are the insurance and keeping the same workers (page 38)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "El incumplimiento de las condiciones especiales de ejecución establecida en el presente Pliego dará lugar a la imposición de una penalidad, consistente en el 10 % del importe correspondiente a la factura en la que se produzca la incidencia, hasta que se acredite el cumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the condition of partner of the maker",
+   "data": {
+    "duty": "mantener la condición de partner"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Se consideran condiciones esenciales del contrato, pudiendo conllevar su incumplimiento la resolución del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El adjudicatario deberá mantener la condición de partner o distribuidor autorizado por el fabricante del software"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the insurance",
+   "data": {
+    "duty": "mantener vigente la póliza de seguro"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Se consideran condiciones esenciales del contrato, pudiendo conllevar su incumplimiento la resolución del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "El adjudicatario del contrato deberá mantener vigente la póliza de seguro descrita"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Answering critical incidents at any hour, any day",
+   "data": {
+    "service": "8 horas fuera del anterior horario"
+   },
+   "note": "Out of office hours, critical incidents have to be answered in 8 hours",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "1 hora dentro del horario de 8h a 18h de lunes a viernes laborables 8 horas fuera del anterior horario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "One discount or one for each price",
+   "level": "serious",
+   "data": {
+    "first": "un porcentaje de reducción sobre los importes unitarios máximos",
+    "second": "los porcentajes de descuento ofertados sobre cada uno de los importes unitarios"
+   },
+   "note": "The model has room for only one, and changing it can leave the bid out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "con la oferta económica consistente en un porcentaje de reducción sobre los importes unitarios máximos de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "la media ponderada de los porcentajes de descuento ofertados sobre cada uno de los importes unitarios máximos de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "sin que se admita modificación, variación, inclusión ni tachadura en el mismo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether a technical proposal has to be sent",
+   "level": "serious",
+   "data": {
+    "first": "la propuesta técnica presentada por cada licitador",
+    "second": "Proposición económica"
+   },
+   "note": "The bid that is not suitable is left out, but no list of documents asks for that proposal",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "valorará la propuesta técnica presentada por cada licitador calificándola como APTA o NO APTA"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "En este sobre deberá incluirse: ▪ La documentación indicada en la parte general del presente Pliego. ▪ Proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "De solicitar confidencialidad de algún/os documento/s de la oferta, Declaración de confidencialidad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Hours of the support",
+   "level": "serious",
+   "data": {
+    "first": "8h a / 18h de lunes a viernes",
+    "second": "Viernes: 09:00-14:00h"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "1 hora dentro del horario de 8h a 18h de lunes a viernes laborables"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Lunes a jueves: 09:00-17:00h • Viernes: 09:00-14:00h"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the points of the discount are worked out: the formula gives 10 points to a discount of 10 %, and the example gives 63",
+   "level": "serious",
+   "data": {
+    "first": "100 * (Descuento / 100)",
+    "second": "63,0957 puntos"
+   },
+   "note": "The example fits if the discount is raised to 1/5. The formula has lost that exponent",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Puntuación = 100 * (Descuento / 100)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "una oferta con un descuento medio ponderado del 10%, obtendrá una puntuación de 63,0957 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Puntuación = 100 * (Descuento 100)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The highest price for using the system: 2,530 € a month, or a year",
+   "level": "serious",
+   "data": {
+    "first": "2.530,00 € 94% Mensual",
+    "second": "2.530 €/año"
+   },
+   "note": "The budget of 30,360 € a year only fits with the month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Cuota de uso, administración, mantenimiento de la integración y soporte técnico 2.530,00 € 94% Mensual"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "2.530 €/año, IVA no incluido"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Cuota mensual de uso, administración, mantenimiento técnico de la integración y soporte para el dimensionamiento y requisitos de funcionamiento establecidos en el Pliego de Prescripciones Técnicas: 2.530 €/año"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "2.530,00 € 94% Mensual 30.360,00 €"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Average discount, weighted by the two prices (94 % and 6 %)",
+   "data": {
+    "points": "100",
+    "formula": "100 * (budget - bid) / budget",
+    "abnormal": "one bidder, a discount over 30 %; more than one, more than 20 points above the average discount"
+   },
+   "note": "It is the only criterion. The formula with the discount raised to 1/5, which is the one of the example, is right too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "La puntuación que se podrá obtener en este criterio es de 100 puntos como máximo"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Puntuación = 100 * (Descuento / 100)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "cuando el porcentaje medio de descuento ofertado sea superior a un 30%"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "aquellas cuyo descuento medio ofertado sea superior en un 20% a la media aritmética de los descuentos medios ofertados de todas las proposiciones admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Puntuación = 100 * (Descuento 100)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of the previous requirements, on the model",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It includes the Spanish courts for foreign companies and the servers that will be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Contenido del Sobre 1: Documentación General"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo Requisitos Previos de Participación con el siguiente contenido"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Excel file with the companies of the group",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that belong to a group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Contenido del Sobre 1: Documentación General"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "para aquellas empresas que sí pertenezcan a un grupo de empresas, del excel publicado junto al resto de la documentación de la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, on the model",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Contenido del Sobre 2: Documentación Técnica y Criterios Cuantificables Automáticamente"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "cumplimentada de acuerdo con el modelo del Anexo “Oferta económica” del pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE 2: Documentación Técnica y Criterios Cuantificables Automáticamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the confidential files, on the model",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Contenido del Sobre 2: Documentación Técnica y Criterios Cuantificables Automáticamente"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "De solicitar confidencialidad de algún/os documento/s de la oferta, Declaración de confidencialidad"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La documentación a incluir en este sobre es la siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, with the share of each company",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Un compromiso suscrito por las empresas de constituirse formalmente en unión temporal de empresas en caso de resultar adjudicatarias"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El porcentaje en que cada una participará en la unión temporal de empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends its solvency",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the company uses the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "En los casos en que el empresario recurra a la solvencia y medios de otras empresas de conformidad con el artículo 75 de la LCSP, cada una de ellas también deberá presentar una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report that their country admits Spanish companies",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Dicho informe será elaborado por la correspondiente Oficina Económica y Comercial de España en el exterior y se acompañará a la documentación que se presente"
+    }
+   ]
+  }
+ ]
+}

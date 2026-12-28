@@ -1,0 +1,538 @@
+{
+ "tender": "18182889",
+ "requirements": [
+  {
+   "kind": "team",
+   "what": "Technician certified by the maker",
+   "data": {
+    "certificate": "técnicos certificados del propio fabricante de la solución contratada"
+   },
+   "note": "The document does not say how much experience. By agreement the maker itself can do the work",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La migración deberá ser realizada por técnicos certificados del propio fabricante de la solución contratada"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "El licitador deberá presentar, junto con su oferta, las certificaciones y experiencia del técnico propuesto"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium level",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "level": "MEDIO"
+   },
+   "note": "It has to be kept during the whole contract. Only the winner proves it, before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "se requiere que la adjudicataria acredite que está en posesión de certificado de cumplimiento del Esquema Nacional de Seguridad con un nivel de conformidad MEDIO"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "cumplimiento del Esquema Nacional de Seguridad con un nivel de conformidad MEDIO"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Nacional de Seguridad con un nivel de conformidad MEDIO"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Product with the LINCE certificate and in the catalogue of the CCN",
+   "data": {
+    "certificate": "certificación LINCE",
+    "catalogue": "Catálogo de productos STIC del Centro Criptológico Nacional (CCN)"
+   },
+   "note": "It is asked of the product, but it is one of the means that the winner has to prove before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "COMPROMISO DE ADSCRIPCIÓN DE MEDIOS. SI, el-la propuesto-a como adjudicatario-a deberá acreditar"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "el producto tendrá que haber obtenido la certificación LINCE que acredita la solución como un producto de seguridad TIC cualificado y por lo tanto formar parte del Catálogo de productos STIC del Centro Criptológico Nacional (CCN)"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of the maker",
+   "data": {
+    "level": "Advanced Partner y MSSP Partner"
+   },
+   "note": "Only the winner proves it, before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "COMPROMISO DE ADSCRIPCIÓN DE MEDIOS. SI, el-la propuesto-a como adjudicatario-a deberá acreditar"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Se requiere, como adscripción de medios, que la empresa licitadora sea partner del fabricante con nivel Advanced Partner y MSSP Partner"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Se requiere que la empresa licitadora sea partner del fabricante con nivel Advanced Partner y MSSP Partner"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the register of bidders",
+   "data": {},
+   "note": "Only the model of declaration of annex VIII says it. The law asks for it in this kind of procedure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Que la entidad se halla inscrita en el Registro de Licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "se adjudicará mediante procedimiento abierto simplificado de tramitación abreviada"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping the means promised",
+   "data": {
+    "cause": "el incumplimiento del compromiso de adscripción de medios del apartado 18"
+   },
+   "note": "They are being a partner of the maker, the certificate of the product and the ENS certificate",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Así como el incumplimiento del compromiso de adscripción de medios del apartado 18 de este cuadro de características técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "obligación que tiene la consideración de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "como, del compromiso de mantener el nivel de certificación durante el periodo de ejecución del presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Attending incidents at any hour, by web or email",
+   "data": {
+    "hours": "24/7 vía web/email",
+    "answer": "inferior o igual a 4 horas"
+   },
+   "note": "Only the queries are limited to working days. The answer is a real action or useful information, not an automatic message",
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Asistencia telefónica en horario laboral y 24/7 vía web/email"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Soporte con respuesta a incidencias graves inferior o igual a 4 horas"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Platform and console working one week after signing",
+   "data": {
+    "days": "como máximo, una semana"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Una vez formalizado el contrato, se deberá coordinar la implantación de la solución"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La coordinación durará, como máximo, una semana y a su finalización se comenzará inmediatamente con el despliegue de la solución"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Durante la coordinación se creará y dará forma a la plataforma de la solución y su consola, que será facilitada totalmente configurada y operativa"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Installed in 90% of the machines in the first week of the roll-out",
+   "data": {
+    "days": "en la primera semana",
+    "amount": "90% de los equipos del sistema"
+   },
+   "note": "There are 500 licences and the old antivirus has to be removed at the same time",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "deberá alcanzar en la primera semana al 90% de los equipos del sistema"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Durante la segunda semana de despliegue la solución deberá haber alcanzado a entre el 95/99% del sistema a proteger"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "El incumplimiento de los plazos podrá dar lugar a las penalidades que se indican en el pliego de cláusulas administrativas particulares"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the certificates and the experience of the technician are shown: with the bid, or only by the winner",
+   "level": "serious",
+   "data": {
+    "first": "junto con su oferta",
+    "second": "Solo el ganador"
+   },
+   "note": "Page 46 also says that only the winner proves that it has what is asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "El licitador deberá presentar, junto con su oferta, las certificaciones y experiencia del técnico propuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Solo el ganador deberá acreditar disponer de dichos medios materiales establecidos en el apartado 18"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there are special conditions for doing the contract",
+   "level": "minor",
+   "data": {
+    "first": "No se establecen",
+    "second": "declaración jurada de garantizar la seguridad y la protección de la salud"
+   },
+   "note": "The table adds a sworn declaration on health and safety and another on the code of ethics of the town hall",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Condiciones especiales de ejecución No se establecen"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "DE CONTRATAR UN PORCENTAJE DE PERSONAS CON DISCAPACIDAD No. 21.- CONDICIONES ESPECIALES DE EJECUCIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "declaración jurada de garantizar la seguridad y la protección de la salud en el lugar de trabajo y el cumplimiento de los convenios colectivos sectoriales y territoriales aplicables"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "29.- PENALIDADES POR INCUMPLIMIENTO DE LAS CONDICIONES ESPECIALES DE EJECUCIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "CONDICIONES ESPECIALES DE EJECUCIÓN (deberá incluirse al menos una"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60",
+    "formula": "60 * lowest / bid if sigma is under 5, and 60 * (budget - bid) / (budget - lowest) if it is 5 or more",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The document does not say what sigma is or how it is worked out. It seems to be how far apart the bids are",
+   "calculated": {
+    "formula": "sigma is how spread the bids are, and the document does not say how it is worked out"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Criterio 1.- Proposición económica. 60 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Así si sigma < 5, se empleará una fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "POi= MaxP* (MO)/ (Oi)"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "POi=Max P*(PBL-Oi)/(PBL-MO)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Se estará a lo dispuesto en el art2 85 del RD"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "en relación al criterio de valoración relativo a la proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "la dispersión es pequeña cuando sigma <5 y que la dispersión es grande a partir de sigma >5"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single document (DEUC)",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The document calls it annex 1 in one place and annex II in another",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El Sobre electrónico incluirá declaración responsable que se ajustará al formulario de documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to assign the means, annex XIII",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Los licitadores presentarán, junto al DEUC, Declaración Responsable de Compromiso de Adscripción de Medios, según modelo Anexo XIII"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the companies that lend their means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Cuando el licitador desee recurrir a las capacidades de otras entidades, compromiso por escrito de dichas entidades de que va a disponer de los recursos necesarios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex XI",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En el supuesto de que la oferta se presentará por una unión temporal de empresarios, deberá acompañar el compromiso de constitución de la unión"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "ANEXO XI - COMPROMISO DE FORMALIZACIÓN DE UNIÓN TEMPORAL DE EMPRESARIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid and criteria by formula, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Companies that are not Spanish use annex IV, which also accepts the Spanish courts.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En este sobre o archivo electrónico se incluirá la oferta económica y documentación relativa a criterios evaluables mediante fórmulas"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "ANEXO III - MODELO DE PROPOSICIÓN ECONÓMICA y otros CRITERIOS OBJETIVOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates and experience of the technician",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "El licitador deberá presentar, junto con su oferta, las certificaciones y experiencia del técnico propuesto"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El licitador deberá presentar, junto con su oferta, las certificaciones y experiencia del técnico propuesto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report with the plan to install the solution and remove the old one",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It gives no points. The bid also has to describe how to report a fault by telephone, web or email",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Cuando conforme al pliego de prescripciones técnicas deban incluirse otros documentos en ordena a permitir verificar que la proposición cumple con las especificaciones técnicas requeridas"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "memoria del plan de despliegue de la solución y desinstalación de la solución actual"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "La oferta contendrá una descripción detallada del procedimiento a seguir para la apertura de incidencias o de consultas técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents, annex X",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Que la información facilitada en los documentos y datos presentados en el sobre que considera de carácter confidencial son los que a continuación se relacionan"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "la información facilitada por los empresarios que éstos hayan designado como confidencial en el momento de presentar su oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "MODELO DE DECLARACIÓN DE CONFIDENCIALIDAD DE DATOS Y DOCUMENTOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of how to open incidents and technical queries",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "La oferta contendrá una descripción detallada del procedimiento a seguir para la apertura de incidencias o de consultas técnicas"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "tender": "19964875",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years",
+   "data": {
+    "amount": "86.000,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Tener un volumen de negocios referido al mejor de los tres últimos ejercicios disponibles por importe de 86.000,00€ euros"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Maker or authorised partner of GlobalSUITE",
+   "data": {
+    "what": "fabricante o partner autorizado de la herramienta GlobalSUITE"
+   },
+   "note": "The certificate goes in envelope A",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Disponer de certificación acreditativa de ser el fabricante o partner autorizado de la herramienta GlobalSUITE para la prestación de los servicios de licenciamiento y soporte y mantenimiento"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Los licitadores deberán aportar certificados que les acrediten como distribuidores o propietarios de este producto"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "aportando el nivel de clasificación de la empresa para distribuir los productos"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract at any time without a cause",
+   "data": {
+    "notice": "60 días naturales"
+   },
+   "note": "It pays only the work already done. It can also end single services at any time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Cesce podrá en cualquier momento desistir del presente Contrato, sin necesidad de justa causa y a su conveniencia mediante preaviso escrito dirigido al adjudicatario con una antelación mínima de 60 días naturales, sin obligación de satisfacer indemnización ninguna"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The company is bought by or merged with another",
+   "data": {
+    "cause": "La absorción o fusión del Adjudicatario por otra compañía"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "La absorción o fusión del Adjudicatario por otra compañía, en cuyo caso Cesce podrá optar por la continuidad o la resolución anticipada"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A case of force majeure that stops the service",
+   "data": {
+    "cause": "durante más de 15 días naturales consecutivos"
+   },
+   "note": "Until then the company pays the cost of putting the service back (page 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Si cualquier supuesto de caso fortuito o fuerza mayor impidiera sustancialmente la"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "prestación de los Servicios necesarios para la satisfacción de las necesidades de Cesce durante más de 15 días naturales consecutivos, Cesce podrá terminar los Servicios afectados"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends when its amount runs out",
+   "data": {
+    "cause": "Cuando se haya finalizado el saldo destinado al contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Cuando se haya finalizado el saldo destinado al contrato objeto de la licitación, se extinguirá el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bidder gives a price for the hours of support or they have a fixed one",
+   "level": "serious",
+   "data": {
+    "first": "los licitadores deberán incluir la cotización de una bolsa de horas",
+    "second": "Se reserva una bolsa de horas por importe de 5.000,00 €"
+   },
+   "note": "The model of the bid has only one row, the licence for 4 years, and the points are for the price of the licences",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "los licitadores deberán incluir la cotización de una bolsa de horas"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Se reserva una bolsa de horas por importe de 5.000,00 €, tal y como se ha descrito en el Pliego Técnico"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "El coste de las licencias nopuede superar el presupuesto base de licitación que asciende a 81.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The hour at which the time to bid ends",
+   "level": "serious",
+   "data": {
+    "first": "10:00",
+    "second": "14:00"
+   },
+   "note": "Page 7 of the administrative document and the published record also say ten o'clock.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "Fecha límite el 13 de Julio de 2026 a las 10:00 horas"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "Fecha límite el 13 de Julio de 2026 a las 14:00 horas"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "antes del 13 de Julio de 2026 a las 10:00 horas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The hours of support for the four years",
+   "level": "serious",
+   "data": {
+    "first": "40 horas para el total del contrato",
+    "second": "48 horas para los 4 años"
+   },
+   "note": "10 hours a year are 40, and 40 at 125 € are the 5,000 € of the budget; 48 would be 6,000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "estimándose 40 horas para el total del contrato, a razón de 10 anuales, por importe de 125 €/hora"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "a razón de 10 horas anuales y un total de 48 horas para los 4 años"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the four years start: on signing or on a fixed day",
+   "level": "minor",
+   "data": {
+    "first": "desde la fecha de su formalización",
+    "second": "28 de julio de 2026"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "será de 4 años (48 meses), a contar desde la fecha de su formalización"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La duración del Contrato se iniciará el 28 de julio de 2026"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who settles a dispute: the Spanish courts or an arbitration",
+   "level": "minor",
+   "data": {
+    "first": "jurisdicción de los juzgados y tribunales españoles",
+    "second": "aceptar el arbitraje como único procedimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "las empresas extranjeras, en los casos en que el contrato vaya a ejecutarse en España, deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "su voluntad de aceptar el arbitraje como único procedimiento para dirimir toda controversia"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "con renuncia a ejercitar su derecho ante la jurisdicción ordinaria"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the licences",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 10 points below the average, leaving out the highest one if it is more than 10 points above, and always from 25 points below the budget; four or more, more than 10 points below the average, worked out again without those that are more than 10 points above it"
+   },
+   "note": "It is the only criterion. The buyer can also look at the solvency of the company, and there are two working days to explain the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Precio (100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "P=PM x OMB/O"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Precio de las licencias 100 % Coste total de las licencias 100 100% 100"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration, annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración responsable según modelo del Anexo I que deberá estar firmada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex Ab",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "debiendo indicar en documento privado los nombres y circunstancias de los empresarios que la suscriban, la participación de cada uno de ellos, el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "MODELO DE DECLARACIÓN DE UTE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company whose means are used, annex Ac",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información solicitada en el Anexo Ac"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of accepting the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "las empresas extranjeras, en los casos en que el contrato vaya a ejecutarse en España, deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the social security",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Issued after the tender was published",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificaciones acreditativas de estar al corriente en el cumplimiento de las Obligaciones Tributarias y de la Seguridad Social"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Quality and security certificates (ISO 9001, ISO 14001, ISO/IEC 27001 or similar)",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the company has them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En caso de contar con ellos, se incluirán, los certificados de calidad y cumplimiento de las normas ISO 9001-2000 y 14001 y/o de la ISO/IEC 27001 o similar. Este punto no resulta excluyente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of a compliance system",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the company has it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En su caso, Certificación de haber adaptado un Sistema de Gestión de Cumplimiento mediante un Código Ético, Plan de Prevención de riesgos penales o similar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of knowing and accepting the ethical code of the buyer, annex Ah",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "declaración de conocer y aceptar el Código Ético del Grupo Cesce"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annual accounts",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Those who do not have to file them: the legalised accounting books",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "ESTA DOCUMENTACIÓN DEBE INCLUIRSE EN EL SOBRE “A” DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las cuentas anuales presentadas en el Registro Mercantil o en el Registro oficial que corresponda"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Documentación solicitada en el punto 1.5.3.1 y 1.5.3.2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of being the maker or an authorised partner of GlobalSUITE",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "ESTA DOCUMENTACIÓN DEBE INCLUIRSE EN EL SOBRE “A” DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Certificación acreditativa de ser el fabricante o partner autorizado de GlobalSUITE"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Documentación solicitada en el punto 1.5.3.1 y 1.5.3.2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the people and means, annex Ai",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "ESTA DOCUMENTACIÓN DEBE INCLUIRSE EN EL SOBRE “A” DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se deberá documentar que se dispone de una organización de elementos materiales y personales suficientes para la ejecución del trabajo"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "CUMPLIMIENTO DEL COMPROMISO DE ADSCRIPCIÓN DE LOS MEDIOS PERSONALES Y MATERIALES EXIGIDOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with disabilities and equality plan, annex Aj",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración responsable relativa al compromiso de tener contratados trabajadores con discapacidad y plan de igualdad (ver modelo Anexo Aj)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the registration of the equality plan",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies with more than 50 workers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "junto con copia de la inscripción de este último en el registro laboral correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "SOLO SI TIENEN MAS DE 50 TRABAJADORES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about data protection, annex III",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Anexo III - “Declaración responsable del cumplimiento de las condicione exigidas legalmente en materia de protección de datos”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B): Oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se presentará la oferta económica tal y como se indica en el Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "cada uno de los empresarios que la componen deberán aportar una declaración responsable por cada empresa participante"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the tax agency",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Issued after the tender was published",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre A): Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificaciones acreditativas de estar al corriente en el cumplimiento de las Obligaciones Tributarias y de la Seguridad Social"
+    }
+   ]
+  }
+ ]
+}

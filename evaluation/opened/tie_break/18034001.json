@@ -1,0 +1,818 @@
+{
+ "tender": "18034001",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "1.392.762,00 euros",
+    "period": "tres (3) últimos"
+   },
+   "note": "The official classification V-5-4 proves it too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá contar con un volumen anual de negocios de, al menos, 1.392.762,00 euros, referido al mejor ejercicio dentro de los tres (3) últimos disponibles"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Three projects of computer infrastructure services as big as this one in the last three years",
+   "data": {
+    "number": "tres (3) proyectos",
+    "period": "últimos tres (3) años"
+   },
+   "note": "The contract is 2.808.204,00 € for three years. The official classification V-5-4 proves it too. The winner shows the certificates",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "tres (3) proyectos en la prestación de servicios de infraestructura informática en los últimos tres (3) años de, al menos, los volúmenes y características al que constituye el objeto de la presente contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Subgrupo 5. Servicios de explotación y control de sistemas informáticos e infraestructuras telemáticas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Service manager: computer engineer with 9 years as service delivery manager",
+   "data": {
+    "experience": "9 años",
+    "certificate": "ITILv4 Foundation",
+    "degree": "Ingeniero informático"
+   },
+   "note": "At least 50 % of the working time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Ingeniero informático o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Experiencia de, al menos, 9 años como Service Delivery Manager en servicios de infraestructura tecnológica"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación en ITILv4 Foundation"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Reference technician: higher vocational training and 7 years of experience",
+   "data": {
+    "experience": "7 años",
+    "degree": "Formación Profesional de Grado Superior en Administración de Sistemas Informáticos en Red"
+   },
+   "note": "At least 85 % of the working time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Formación Profesional de Grado Superior en Administración de Sistemas Informáticos en Red"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Experiencia de, al menos, 7 años, en administración de sistemas como técnico de referencia en cliente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "User support technician: higher vocational training and 3 years of experience",
+   "data": {
+    "support": "3 años en soporte microinformático",
+    "systems": "3 años en entornos Microsoft Windows Server, Linux y Microsoft 365",
+    "degree": "Formación Profesional de Grado Superior en Administración de Sistemas Informáticos en Red"
+   },
+   "note": "All the working time, at the offices of the buyer",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Formación Profesional de Grado Superior en Administración de Sistemas Informáticos en Red"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Experiencia de, al menos, 3 años en soporte microinformático en entornos corporativos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Experiencia de, al menos, 3 años en entornos Microsoft Windows Server, Linux y Microsoft 365, y despliegue de versiones"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001 certificate",
+   "data": {
+    "certificate": "ISO 9001"
+   },
+   "note": "Other proof of equal measures is also accepted (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación ISO 9001. Sistema de gestión de calidad"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001 certificate",
+   "data": {
+    "certificate": "ISO 27001"
+   },
+   "note": "Other proof of equal measures is also accepted (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación ISO 27001. Sistemas de gestión de la seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 20000-1 certificate",
+   "data": {
+    "certificate": "ISO/IEC 20000-1"
+   },
+   "note": "Other proof of equal measures is also accepted (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación ISO/IEC 20000-1. Gestión de Servicios TI"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 22301 certificate",
+   "data": {
+    "certificate": "ISO 22301"
+   },
+   "note": "Other proof of equal measures is also accepted (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ISO 22301. Sistema de gestión de la continuidad de negocio"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS) certificate, high level, for the systems behind the service",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad (ENS)",
+    "level": "ALTO"
+   },
+   "note": "Other proof of equal measures is also accepted (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de conformidad con el Esquema Nacional de Seguridad (ENS) de los sistemas de información en los que se sustenten"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "servicios objeto del contrato de nivel ALTO"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "cumpliendo los requisitos de ENS en categoría ALTA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "note": "In 10 working days",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "una garantía de un 5% del precio final ofertado (IVA no incluido)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "en caso de que la oferta resultara inicialmente incursa en presunción de anormalidad, se deberá constituir además una garantía complementaria del 5% del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Service levels: each point takes 1 % off the monthly invoice, the points add up and double if it happens again",
+   "data": {
+    "amount": "un porcentaje idéntico a los puntos de penalización",
+    "repeated": "se multiplicará por 2"
+   },
+   "note": "There are 14 indicators and no ceiling for the month. The only ceiling is the one of the law, 10 % of the price for each penalty and 50 % in all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "restándose del importe mensual a facturar un porcentaje idéntico a los puntos de penalización del mes anterior"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Mayor que seis horas: 2 puntos por cada bloque de 30 minutos"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "por cada repetición sucesiva, se multiplicará por 2 los puntos incurridos en el mes anterior"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Delay in having the new systems working, for each day",
+   "data": {
+    "amount": "el doble del importe equivalente a un día de ejecución del contrato"
+   },
+   "note": "On the budget it is about 5.129 € a day, 1,83 € for every 1.000 € of the contract, three times the one of the law",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se penalizará diariamente por el doble del importe equivalente a un día de ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "resultante de dividir entre 365 el precio de adjudicación anualizado"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end after three penalties",
+   "data": {
+    "number": "tres penalidades"
+   },
+   "note": "For breaking the special conditions or the service levels, which are measured every month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En caso de la imposición de tres penalidades por estos conceptos, el órgano de contratación podrá proceder a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people that were promised",
+   "data": {
+    "duty": "obligación esencial"
+   },
+   "note": "Secrecy, which never ends, and the protection of data are also essential duties (page 29)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "tendrá el carácter de obligación esencial a los efectos previstos en el artículo 211 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "El cumplimiento del compromiso de adscripción de medios previsto en la cláusula 7"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Service day and night, every day of the year, with people on call",
+   "data": {
+    "hours": "24*7"
+   },
+   "note": "Up to 4 hours a month of patches out of office hours (page 16) and 12 hours a year of support (page 31) are inside the price",
+   "where": [
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "con capacidad de contacto, mediante guardias, en festivos y fuera de dicho horario normal (servicio 24*7)"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "El desempeño efectivo del servicio deberá garantizarse en todo momento, todos los días del año (cobertura 24*7)"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "A support technician at the offices of the buyer every working day",
+   "data": {
+    "place": "oficinas del FROB",
+    "days": "todas las jornadas del calendario laboral del municipio de Madrid"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "el servicio de soporte microinformático se prestará desde las oficinas del FROB"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "Este servicio cubrirá todas las jornadas del calendario laboral del municipio de Madrid"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Grado de dedicación comprometido: 100%"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Work out of office hours without extra pay",
+   "data": {
+    "servers": "4 horas al mes",
+    "users": "12 horas anuales"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "podría requerir el parcheo de servidores con intervención de personal y fuera de horario de oficina, hasta un máximo de 4 horas al mes"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "se incluye una bolsa adicional de 12 horas anuales para actuaciones de soporte fuera de horario de oficina"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The plans of the service, the security, the recovery and the move, from the award",
+   "data": {
+    "days": "quince días naturales"
+   },
+   "note": "This phase is not paid, and the delay has a daily penalty",
+   "where": [
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "Tendrá una duración máxima de quince días naturales tras la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 39,
+     "quote": "se deberá contar con la aprobación por parte del FROB de la documentación generada"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Moving all the services, applications and data to the new data centres",
+   "data": {
+    "days": "quince días naturales"
+   },
+   "note": "This phase is not paid either. The bid gives its own dates (technical document, page 53)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 39,
+     "quote": "Tendrá una duración máxima de quince días naturales, y se desarrollará tras la finalización de la fase de planificación"
+    },
+    {
+     "document": "technical",
+     "page": 39,
+     "quote": "se llevará a cabo la transición de los servicios, desde su ubicación actual a la nueva ubicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price works: a fixed amount for everything, or what is used each month",
+   "level": "serious",
+   "data": {
+    "first": "a tanto alzado",
+    "second": "unidades efectivamente consumidas"
+   },
+   "note": "Most of the prices are for units, and only the data centre, the network, the directory and the user support are fixed each month (pages 7 and 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Su sistema de determinación es a tanto alzado"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "El coste del servicio de cómputo se realizará en base a las unidades efectivamente consumidas en el mes"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "será consumido total o parcialmente atendiendo a las necesidades del FROB"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the extension needs the agreement of the company",
+   "level": "serious",
+   "data": {
+    "first": "por mutuo acuerdo de las partes",
+    "second": "será obligatoria para el contratista"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "La prórroga será expresa y por mutuo acuerdo de las partes antes de la finalización del plazo inicial"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "la prórroga será acordada por el órgano de contratación y será obligatoria para el contratista"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the work starts: after the award or after signing",
+   "level": "serious",
+   "data": {
+    "first": "quince días naturales tras la adjudicación",
+    "second": "desde su fecha de formalización"
+   },
+   "note": "The planning can end before the contract is signed, because signing has to wait 15 working days after the award",
+   "where": [
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "Tendrá una duración máxima de quince días naturales tras la adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "La vigencia del contrato será de tres (3) años desde el 10 de diciembre de 2025 o desde su fecha de formalización si fuese posterior"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "quince días hábiles desde que se remita la notificación de la adjudicación a los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How early the planned maintenance has to be announced",
+   "level": "minor",
+   "data": {
+    "first": "al menos 72 horas de antelación",
+    "second": "una antelación mínima de una semana"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 44,
+     "quote": "Paradas por mantenimiento programado, notificadas con al menos 72 horas de antelación y autorizadas por el FROB"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "dichas actuaciones deberán comunicarse al FROB con una antelación mínima de una semana"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "48 of 100",
+    "formula": "points * (1 - (bid - lowest) / budget)",
+    "abnormal": "one bidder, more than 25 % below the budget; two, more than 20 % below the other bid; three, more than 20 % below the average, leaving out the highest one if it is more than 10 % above; four or more, more than 20 % below the average, worked out again without those that are more than 10 % above it",
+    "minimum": "25 of the 50 points that depend on a judgement"
+   },
+   "note": "A unit price over its maximum leaves the bid out. The other 2 points are for free hours of audit and advice, up to 180",
+   "calculated": {
+    "points": "100 is 50 + 50",
+    "formula": "1 is the full score"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Criterio 1. Precio. Hasta 48 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Criterios evaluables mediante juicios de valor 50 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Criterios evaluables de forma automática mediante fórmulas 50 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Ofx = Oferta licitador “X” - Ofb = Oferta más baja - PL = Presupuesto de licitación - Pc = Puntos criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Si solo concurre un licitador: si su precio es inferior al presupuesto base de licitación en más de un 25%"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Si concurren dos licitadores: la oferta que sea más de un 20% inferior a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Cuando concurran tres licitadores: las que sean inferiores en más de un 20% a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "si existen ofertas superiores a dicha media en más de un 10%, se procederá al cálculo de una nueva media"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "al menos, 25 puntos en la valoración de los criterios evaluables mediante juicios de valor para continuar en el procedimiento"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also has to say whether the servers will be subcontracted, and to whom (page 32)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración responsable ajustada al formulario de documento europeo único de contratación (DEUC), debidamente firmada por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre electrónico nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Complementary responsible declaration, annex 1",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Group of companies, disability quota, equality plan and, for foreign companies, the Spanish courts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración responsable complementaria, debidamente firmada por el licitador o persona que lo represente"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre electrónico nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people for the contract, annex 2",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Compromiso de adscribir a la ejecución del contrato los medios personales indicados en la cláusula 7"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre electrónico nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and annex 1 of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their written promise is only asked of the winner (page 21)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información pertinente para estos casos con arreglo al formulario normalizado del DEUC (un DEUC por cada empresa)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre electrónico nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and annex 1 of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se aportará una declaración responsable por cada empresa participante en la que figurará la información requerida en estos casos en el formulario del DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre electrónico nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se aportará el compromiso de constitución de la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre electrónico nº 1. Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical offer",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Summary, technical solution, security, plan to put it in place and management of the service. What is confidential has to be marked (page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberá incluirse toda la documentación necesaria para proceder a su valoración de acuerdo con los criterios de adjudicación evaluables mediante juicios de valor"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "La oferta deberá estar estructurada de la siguiente forma"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre electrónico nº 2. Criterios evaluables mediante juicios de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise that the data centres meet what is asked",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Inside the technical offer",
+   "where": [
+    {
+     "document": "technical",
+     "page": 52,
+     "quote": "Documento de compromiso donde se señale que los centros reúnen los requisitos necesarios para la prestación de los servicios"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre electrónico nº 2. Criterios evaluables mediante juicios de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CVs without names of the three profiles, with their share of time",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Inside the technical offer",
+   "where": [
+    {
+     "document": "technical",
+     "page": 54,
+     "quote": "Currículums anonimizados y dedicación del personal (porcentaje de tiempo)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre electrónico nº 2. Criterios evaluables mediante juicios de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The technical offer has a place for it in the part of the data centres",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and extra hours, annex 3",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cada licitador deberá presentar su oferta, de acuerdo con el modelo que se adjunta como Anexo 3 a este PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre electrónico nº 3. Criterios evaluables de forma automática mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part of the bid is confidential",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Los licitadores deberán indicar la documentación o información aportada a la licitación que tenga carácter confidencial"
+    }
+   ]
+  }
+ ]
+}

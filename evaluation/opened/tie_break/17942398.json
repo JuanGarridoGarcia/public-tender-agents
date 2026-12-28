@@ -1,0 +1,410 @@
+{
+ "tender": "17942398",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last five years",
+   "data": {
+    "minimum": "219.271,22€",
+    "period": "cinco últimos concluidos"
+   },
+   "note": "Only the winner proves it. Being in the register of bidders (ROLECE) is enough if the figure is there",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "referido al año de mayor volumen de negocio de los cinco últimos concluidos deberá ser al menos de 219.271,22€, IVA incluido"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "One similar contract in the last three years",
+   "data": {
+    "amount": "102.326,57€",
+    "number": "un contrato similar",
+    "period": "últimos tres años"
+   },
+   "note": "Only the winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Experiencia de la empresa en haber realizado un contrato similar por importe de 102.326,57€, en los últimos tres años"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Contracts and permits of Oracle to supply its licences",
+   "data": {
+    "maker": "ORACLE"
+   },
+   "note": "The document does not say with which paper it is proved",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "el adjudicatario deberá disponer de los necesarios Contratos y autorizaciones por parte del fabricante ORACLE"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "el adjudicatario deberá disponer de los necesarios Contratos y autorizaciones por parte del fabricante ORACLE"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "GARANTÍA DEFINITIVA: 5% del importe de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Bad work, or breaking a promise or a special condition, when it is very serious, of the budget of the contract",
+   "data": {
+    "amount": "hasta el máximo legal del 10%"
+   },
+   "note": "As a rule 1 % the first time, 3 % the second and 5 % the third. The table of the contract says that there are no other penalties than the legal ones (page 35)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Si el órgano de contratación estima que el incumplimiento es grave o muy grave, aunque se trate de la primera penalización, ésta podrá alcanzar hasta un 5% o hasta el máximo legal del 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Como regla general, la primera penalización será del 1% del importe total del presupuesto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Share of the direct costs in the budget",
+   "level": "minor",
+   "data": {
+    "first": "81 % Costes Directos",
+    "second": "244.082,17 €"
+   },
+   "note": "244.082,17 € is 83,5 % of the budget. The total is right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "81 % Costes Directos"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "TOTAL, COSTES DIRECTOS 244.082,17 €"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "TOTAL, PBL sin IVA 292.361,62 €"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price without VAT",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bid: 25 % under the budget. Two: 20 % under the other one. Three: 10 % under the average, without the highest one if it is 10 % over it, and always 25 % or more. Four or more: 10 % under the average, worked out again without those 10 % over it"
+   },
+   "note": "The price is the only criterion. The formula is a picture in page 33. The winner also pays the announcement in the official bulletin, up to 2.000 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Criterio automático único: Precio ofertado 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El resto de las Ofertas recibirá el valor inversamente proporcional que le corresponda"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex 1 is only for contracts that are not subject to harmonised regulation, and this one is",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "DEUC Si la empresa cuenta con cincuenta o más trabajadores"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración responsable ajustada al formulario Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ELECTRÓNICO o SOBRE 1:  DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of having an equality plan in the register",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with 50 workers or more",
+   "note": "If the register has not answered in three months, the application is sent instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberá presentar declaración responsable indicando que cumple con la obligación de contar con un Plan de Igualdad inscrito en el Registro Laboral correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on belonging or not to a group of companies",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Everybody sends it, and each company of a joint venture. The summary table does not name it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración responsable de pertenencia o no a grupo empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "deberá presentarse igualmente la declaración, haciendo constar esta circunstancia"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el caso de que el licitador sea una UTE, deberá presentarse un DEUC por cada miembro"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "note": "Their written commitment is only asked of the winner (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "cada entidad a la que se recurra deberá presentar un DEUC adicional"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Las empresas extranjeras deberán presentar una declaración de sumisión a la jurisdicción de los Juzgados y Tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on whether that country admits Spanish companies",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "Not needed for countries of the agreement of the World Trade Organization",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberán justificar mediante informe que el Estado de procedencia de la empresa extranjera admite a su vez la participación de empresas españolas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 1 - Documentación acreditativa del cumplimiento de los requisitos previos para contratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex 2",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "There is no envelope 2. The model is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHIVO ELECTRÓNICO o SOBRE 3: Anexo 2 firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La proposición relativa a criterios automáticos, necesariamente firmada por el representante, se ajustará al modelo incluido como Anexo 2"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre 3 - Documentación relativa a los criterios de adjudicación evaluables mediante la utilización de fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHICO ELECTRÓNICO o SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que resulten parte de la misma"
+    }
+   ]
+  }
+ ]
+}

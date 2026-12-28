@@ -1,0 +1,862 @@
+{
+ "tender": "18184140",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "minimum": "una vez y media el valor anual medio del contrato"
+   },
+   "note": "One year of the contract is 23.000,00 €, so 34.500 €. Proved only by the winner, envelope D",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "como mínimo, una vez y media el valor anual medio del contrato, si su duración es superior a un año"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance",
+   "data": {
+    "minimum": "96.600,00€"
+   },
+   "note": "The amount is the estimated value of the contract. The certificate of the insurer goes with a commitment to renew it (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Seguro de responsabilidad civil por riesgos profesionales vigente hasta el fin del plazo de presentación de ofertas, por importe no inferior al valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "96.600,00€, desglosado por anualidades"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Valor estimado del contrato (IVA excluido): 96.600,00€"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "minimum": "70 por ciento de la anualidad media del contrato",
+    "period": "tres últimos años"
+   },
+   "note": "One year of the contract is 23.000,00 €, so 16.100 €. Proved with certificates of good work (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años, cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "References of projects with the same scope in other companies",
+   "data": {
+    "number": "dos",
+    "period": "últimos tres años"
+   },
+   "note": "Compulsory: without it the company is out (technical document, page 13)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Referencias: se proporcionará como mínimo dos referencias en otras empresas en proyecto con el mismo alcance en los últimos tres años"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "como mínimo dos referencias en otras empresas en proyecto con el mismo alcance en los últimos tres años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Three out of four technicians, experts in the tool",
+   "data": {
+    "minimum": "75%",
+    "period": "últimos 3 años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Un 75% del personal técnico propuesto deberá acreditar ser experto en la herramienta ofertada durante los últimos 3 años. En caso de no acreditar este punto, la oferta quedará automáticamente excluida"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Certifications of the team in the tool",
+   "data": {
+    "certificates": "Certificaciones de la herramienta ofertada"
+   },
+   "note": "Shown in envelope B",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Elequipo presentado debe estar acreditado en Certificaciones de la herramienta ofertada para el ámbito de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "El equipo presentado está acreditado en Certificaciones de la herramienta ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technical manager of the service",
+   "data": {
+    "experience": "DOS (2) años durante los últimos tres (3) años"
+   },
+   "note": "Somebody has to be able to attend in Basque (technical, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "se requiere la experiencia MÍNIMA que se describe a continuación DOS (2) años durante los últimos tres (3) años para todos los recursos asignados al Equipo de Trabajo"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El equipo deberá estar compuesto por los siguientes perfiles como mínimo"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Coordinador/a del Servicio e Responsable técnico del Servicio"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Todos los miembros del equipo deberán disponer de experiencia mínima de dos años en la realización de los trabajos iguales a los indicados en el presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Coordinator or manager of the service",
+   "data": {
+    "experience": "DOS (2) años",
+    "period": "últimos tres (3) años"
+   },
+   "note": "Experience in this kind of work, with at least the same dedication as offered",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Coordinador/a del Servicio e Responsable técnico del Servicio"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Todos los miembros del equipo deberán disponer de experiencia mínima de dos años en la realización de los trabajos iguales a los indicados en el presente pliego"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "DOS (2) años durante los últimos tres (3) años para todos los recursos asignados al Equipo de Trabajo"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technicians",
+   "data": {
+    "experience": "DOS (2) años",
+    "period": "últimos tres (3) años"
+   },
+   "note": "Experience in this kind of work, with at least the same dedication as offered. The document does not say how many. One of them has to be able to attend incidents in Basque (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Responsable técnico del Servicio e Técnicos"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Todos los miembros del equipo deberán disponer de experiencia mínima de dos años en la realización de los trabajos iguales a los indicados en el presente pliego"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "DOS (2) años durante los últimos tres (3) años, y al menos con la misma dedicación que la ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "A technician who can attend incidents in Basque",
+   "data": {
+    "language": "Euskera"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "La empresa adjudicataria debe garantizar que en el equipo de técnicos algún componente podrá atender las incidencias que se abran en Euskera"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001 certificate of the company",
+   "data": {},
+   "note": "Or an equivalent one",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Se debe estar acreditado con la ISO 27001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Está acreditado con la ISO 27001 o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the national security scheme (ENS) of the company",
+   "data": {
+    "level": "Nivel Medio o superior"
+   },
+   "note": "Or an equivalent one",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Se debe estar acreditado en Esquema Nacional de Seguridad - ENS Nivel Medio"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Está acreditado en Esquema Nacional de Seguridad - ENS Nivel Medio o superior o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification of the company in the tool, at the highest level that exists",
+   "data": {
+    "level": "máxima certificación existente"
+   },
+   "note": "Declared in annex XIII and proved by the winner. The tool of the contract is IvNEOS, made by Ivnosys Soluciones",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Estar actualmente acreditado en la herramienta de seguridad ofertada en la máxima certificación existente"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Está actualmente acreditado en la herramienta de seguridad ofertada en la máxima certificación existente"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Five faults in the service",
+   "data": {
+    "number": "cinco disconformidades"
+   },
+   "note": "Before that, the second fault costs 1 % of the budget of the contract, the third 2 %, the fourth 3 % and the fifth 4 %. Hindering the inspection again and again also ends the contract (page 74)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Las reiteradas deficiencias en la ejecución del contrato, entendiendo por tales, la imposición de al menos cinco disconformidades"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La quinta disconformidad manifiesta conllevaría una penalización del 4% del presupuesto del contrato y conllevará la posibilidad de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer runs out of budget",
+   "data": {
+    "compensation": "sin derecho alguno a percibir cualquier otra indemnización"
+   },
+   "note": "The company accepts it just by bidding. It is only paid for the work already done",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "tal circunstancia constituirá causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "pero sin derecho alguno a percibir cualquier otra indemnización"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "No contar con crédito presupuestario suficiente para el abono de la prestación será causa de resolución inmediata del contrato, bastando para ello una comunicación fehaciente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "no se dispusiera de presupuesto suficiente para los ejercicios durante los cuales se prevé la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing a licence or permit needed for the work",
+   "data": {
+    "cause": "perdida sobrevenida de la habilitación profesional"
+   },
+   "note": "The same clause names falling into a ban on contracting.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Incurrir el/la contratista durante la vigencia del contrato en alguna de las prohibiciones para contratar previstas en el artículo 71 de la LCSP o la perdida sobrevenida de la habilitación profesional"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Work out of office hours, at weekends or on holidays, at no extra price",
+   "data": {
+    "when": "fuera de horario de oficina, fines de semana o festivos"
+   },
+   "note": "In critical incidents, specialists have to be at the offices of the buyer in 1 hour (technical document, page 6)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Las instalaciones que provoquen una parada de servicio o tengan impacto en el servicio, se realizarán fuera de horario de oficina, fines de semana o festivos"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "La adjudicataria deberá comprometerse a una plena disponibilidad, sin que la realización del trabajo tenga una consideración especial a efectos de cómputo de horas o tarifa aplicable a las mismas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the two references are proved",
+   "level": "serious",
+   "data": {
+    "first": "se acreditarán en el criterio correspondiente del sobre electrónico B",
+    "second": "En el sobre D deberá certificarse los cuatro primeros requisitos"
+   },
+   "note": "In annex XIII the references are one of the last two requirements, so they go in envelope B with the bid. In the technical document they are the fourth, so only the winner proves them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Exceptuando los dos últimos requisitos, marcados con (*), que se acreditarán en el criterio correspondiente del sobre electrónico B, el resto deberá acreditarse en el sobre D"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "En el sobre D deberá certificarse los cuatro primeros requisitos declarados en el Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "en proyecto con el mismo alcance en los últimos tres años. (*)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company can subcontract without asking",
+   "level": "serious",
+   "data": {
+    "first": "No se prevén condiciones particulares a este respecto siendo de aplicación el régimen general",
+    "second": "no podrá ceder este contrato ni subcontratar la realización de los servicios objeto del mismo, salvo que MUTUALIA lo autorice de forma previa y expresa"
+   },
+   "note": "The technical document wants the permission asked by e-mail before the bid is sent",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SI O NO No se prevén condiciones particulares a este respecto siendo de aplicación el régimen general establecido en el artículo 215"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "La empresa adjudicataria no podrá ceder este contrato ni subcontratar la realización de los servicios objeto del mismo, salvo que MUTUALIA lo autorice de forma previa y expresa"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the ISO 27001 and ENS certificates are compulsory: a company without them is out, or it can declare that it does not have them and commit to some measures",
+   "level": "serious",
+   "data": {
+    "first": "automáticamente quedará excluida",
+    "second": "NO DISPONE de una certificación"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Se debe estar acreditado con la ISO 27001 o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Si una empresa no cumple cualquiera de los requisitos obligatorios, automáticamente quedará excluida del concurso"
+    },
+    {
+     "document": "administrative",
+     "page": 95,
+     "quote": "La empresa NO DISPONE de una certificación (emitida por entidad auditora externa) de Seguridad de la Información tipo ISO 27001 y/o del cumplimiento en su organización del Esquema Nacional de Seguridad (ENS), pero SE COMPROMETE"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid, for the four years",
+   "data": {
+    "points": "65",
+    "formula": "65 * lowest / bid",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 10 points below the average, leaving out the highest one if it is more than 10 points above, and always from 25 points below; four or more, more than 10 points below the average, worked out again without those that are more than 10 points above it",
+    "minimum": "17.5 of the 35 points that depend on a judgement"
+   },
+   "calculated": {
+    "minimum": "17,5 puntos is 17.5"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "OFERTA ECONOMICA: 65 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Puntuación = Máxima puntuación X Mejor Oferta Oferta a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Umbral Mínimo de puntuación que debe obtenerse en los criterios no cuantificables automáticamente: 17,5 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Criterios evaluables mediante juicio de valor 35"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Todo ello de acuerdo con el modelo del DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of no incompatibilities, annex VIII",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable de no estar incurso en incompatibilidades, según modelo de que se acompaña como Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on environmental, social and labour duties, annex IX",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable sobre el cumplimiento de obligaciones en materia medioambiental, social o laboral, según modelo de que se acompaña como Anexo IX"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "en el Sobre A mediante cumplimentación de la plantilla Anexo IX"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the equality plan, annex X",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable de Plan de igualdad según modelo que se acompaña como Anexo X"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on data protection and information security, annex XI",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable sobre garantías suficientes de aplicación de las medidas técnicas y organizativas apropiadas para cumplir los requisitos del RGPD"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on subcontracting, annex XII",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable sobre subcontratación, según modelo de que se acompaña como Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "declaración responsable según modelo de que se acompaña como Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las empresas licitadoras deberán presentar en el “Sobre electrónico A” declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the technical requirements are met, annex XIII",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable de cumplimiento técnico, según modelo que se acompaña como Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE ELECTRÓNICO A"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "que integrará el sobre A"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Índice de documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE ELECTRÓNICO B"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report with the team and the project plan",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Project planning, detail of the solution, tests, training, start and incidents, follow-up. The technical document gives its sections (page 21) and gives points to a demonstration",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Memoria expresando las siguientes cuestiones"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE ELECTRÓNICO B"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CV of each person of the team, without names, annex I of the technical document",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Calificaciones del personal de gestión asignado. curriculum vitae"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Se deberá adjuntar el currículo individual anonimizado y detallado de todos/as y cada uno/a de los/as componentes del equipo propuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE ELECTRÓNICO B"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Se deberá incluir el Anexo"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "los dos últimos requisitos, marcados con (*) que deberán incluirse en el sobre electrónico B"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Identificación de la documentación que la empresa licitadora haya designado como confidencia"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE ELECTRÓNICO B"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex I (a)",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "It carries the declaration of foreign companies on the Spanish courts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Presentar oferta económica de acuerdo con el modelo del ANEXO"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "SOBRE ELECTRÓNICO C"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "no se valorarán los siguientes precios solicitados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, and the declaration of each company",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "En caso de una unión temporal, se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration (DEUC) of the other companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of who will run the servers or their services",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the servers or their services are going to be subcontracted",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "La obligación de los licitadores de indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the certifications of the team in the tool",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Exceptuando los dos últimos requisitos, marcados con (*), que se acreditarán en el criterio correspondiente del sobre electrónico B"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "a excepción de los dos últimos requisitos, marcados con (*) que deberán incluirse en el sobre electrónico B"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the two references",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "The technical document says envelope D, only for the winner (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Exceptuando los dos últimos requisitos, marcados con (*), que se acreditarán en el criterio correspondiente del sobre electrónico B"
+    }
+   ]
+  }
+ ]
+}

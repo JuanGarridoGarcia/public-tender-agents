@@ -1,0 +1,728 @@
+{
+ "tender": "17603673",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "180.992,35 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser al menos el valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "180.992,35 euros. Se acreditará mediante la presentación de cualquiera de las tres últimas cuentas anuales"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Supplies like these in the best of the last three years",
+   "data": {
+    "minimum": "60.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Relación de los principales suministros o trabajos similares realizados en los últimos tres años"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "el importe anual acumulado en el año de mayor ejecución en suministros similares sea igual o superior al importe anual del contrato: 60.000,00 euros"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the National Security Scheme (ENS)",
+   "data": {
+    "category": "Categoría Alta"
+   },
+   "note": "Page 24 also asks the winner for a declaration of high level",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Para poder participar en esta licitación será indispensable presentar Certificación ENS Categoría Alta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft 365 Teams Administrator",
+   "data": {
+    "certificate": "Microsoft 365 Teams Administrator"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft 365 Teams Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft 365 Messaging Administrator",
+   "data": {
+    "certificate": "Microsoft 365 Messaging Administrator"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft 365 Messaging Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft Endpoint Administrator",
+   "data": {
+    "certificate": "Microsoft Endpoint Administrator"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft Endpoint Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft Identity and Access Administrator",
+   "data": {
+    "certificate": "Microsoft Identity and Access Administrator"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft Identity and Access Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft Security Administrator",
+   "data": {
+    "certificate": "Microsoft Security Administrator"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft Security Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft Information Protection Administrator",
+   "data": {
+    "certificate": "Microsoft Information Protection Administrator"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft Information Protection Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft Azure Security Engineer",
+   "data": {
+    "certificate": "Microsoft Azure Security Engineer"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft Azure Security Engineer"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft 365 Certified Administration Expert",
+   "data": {
+    "certificate": "Microsoft 365 Certified Administration Expert"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft 365 Certified Administration Expert"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certification: Microsoft Azure Solutions Architect Expert",
+   "data": {
+    "certificate": "Microsoft Azure Solutions Architect Expert"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Microsoft Azure Solutions Architect Expert"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Certified partner of Microsoft",
+   "data": {
+    "level": "Partner certificado de Microsoft"
+   },
+   "note": "With nine certifications, each one in its own line",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ser Partner certificado de Microsoft con al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "En el supuesto de que algún licitador no acredite estos requisitos mínimos, su oferta no será tenida en cuenta"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "4.958,68 euros"
+   },
+   "condition": "Winner only",
+   "note": "It is 5 % of the budget without VAT",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "DEFINITIVA: 4.958,68 euros"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract at once, with no compensation, for a late delivery of licences, any limit on the service or not keeping the prices",
+   "data": {
+    "compensation": "sin que el adjudicatario tenga derecho a compensación alguna"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "el incumplimiento de los plazos de entrega de licencias"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "podrá ser causa de resolu-ción del contrato de forma inmediata y unilateral por parte del Ayuntamiento"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "sin que el adjudicatario tenga derecho a compensación alguna"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the certificates have to be proved: with the bid, or only if the company is chosen as winner",
+   "level": "serious",
+   "data": {
+    "first": "estar obligatoriamente estructurada",
+    "second": "requerirá a la persona licitadora que haya presentado la oferta con mejor relación calidad-precio"
+   },
+   "note": "It is safer to send them with the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ésta deberá estar obligatoriamente estructurada de la siguiente forma: • Datos y descripción de la empresa. Aceptación de las condiciones reflejadas en el pliego. • Documentación acreditativa de las certificaciones requeridas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El órgano de contratación requerirá a la persona licitadora que haya presentado la oferta con mejor relación calidad-precio para que, dentro del plazo de diez días hábiles"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Para poder participar en esta licitación será indispensable presentar Certificación ENS Categoría Alta"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The estimated value and the sum that explains it",
+   "level": "minor",
+   "data": {
+    "first": "180.992,35 euros",
+    "second": "49.586,78/1,21*3"
+   },
+   "note": "The sum takes the VAT off an amount that has no VAT, and gives about 150.000 €. The published record has 180.992,35 €, and the turnover asked for is that figure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "siendo el de la presente licitación de 180.992,35 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "siendo el de la presente licitación de 180.992,35 euros [(49.586,78/1,21*3)+ 2.479,34+(49.586,78/1,21*3* 20%)]"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the winner shows the ENS: a certificate, or a declaration",
+   "level": "serious",
+   "data": {
+    "first": "indispensable presentar Certificación ENS Categoría Alta",
+    "second": "presentar declaración responsable de acreditar el cumplimiento del ENS al menos en nivel ALTO"
+   },
+   "note": "The clause on solvency is the clear one: the certificate is needed",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "será indispensable presentar Certificación ENS Categoría Alta"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La entidad adjudicataria debe presentar declaración responsable de acreditar el cumplimiento del ENS al menos en nivel ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bids are opened in public",
+   "level": "minor",
+   "data": {
+    "first": "apertura en público de las mismas",
+    "second": "sin que se precise acto público"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "hasta el momento en que deba procederse a la apertura en público de las mismas"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se efectuará por la Mesa de Contratación, sin que se precise acto público por emplearse en la licitación medios electrónicos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of each kind of licence",
+   "data": {
+    "points": "90 of 100, split among the 15 kinds of licence with the weights of page 8",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "one bid: more than 25 % under the budget; two: more than 20 % under the other bid; three or more: more than 10 % under the average, worked out again without the bids over 10 % above it"
+   },
+   "note": "The formula is the discount over the highest discount, for each kind of licence, and the points of each are its weight. The other 10 points are for more hours of help. The company has 5 working days to explain a low bid",
+   "calculated": {
+    "points": "15 is the number of rows of the table of page 8, and 8 is the page"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Valoración económica 90"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Podrán obtenerse hasta 90 puntos por la valoración económica, a la baja"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "correspondiendo la puntuación máxima a la baja máxima y cero a una baja del 0%"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Bolsa horas 10 Suma: 100"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Quiosco de Exchange OnLine 2,30 € 9,75 %"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "B0 la Baja Ofertada (en tanto por ciento) considerando dos decimales Bmax es la Baja Máxima (en tanto por ciento)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El modelo de declaración responsable se incluye como ANEXO II a este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La mencionada declaración responsable deberá presentarse dentro del sobre “DOCUMENTACIÓN”"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del Sobre nº1 “DOCUMENTACIÓN ADMINISTRATIVA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "si el licitador recurre a la solvencia y medios de otras empresas de conformidad con el artículo 75 LCSP, cada una de ellas también deberá presentar el mismo tipo de declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del Sobre nº1 “DOCUMENTACIÓN ADMINISTRATIVA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "note": "Only the instructions inside the DEUC ask for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "junto con otros? ❑ Sí ❑ No • Asegúrese de que los demás interesados presentan un formulario DEUC separado"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del Sobre nº1 “DOCUMENTACIÓN ADMINISTRATIVA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "en el interior de cada sobre se incluirá, en archivo independiente, una relación de su contenido enunciado numéricamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies of the same group that bid separately",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las empresas de un mismo grupo que concurran a la licitación deberán presentar declaración sobre los extremos reseñados en el artículo 86 RD 1098/2001"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price of each kind of licence, annex I",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It also says the hours of help offered on top. The price for each user goes by month and by year, without tax",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Contendrá la oferta económica y demás criterios objetivos (Apartado 5 PCJA), conforme al modelo que figura en el ANEXO I MODELO DE OFERTA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Bolsa de horas. Nº de horas ofertadas adicionales a las exigidas en el pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del sobre nº 2 “OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Data and description of the company",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It is part of the compulsory structure of the bid, with the acceptance of the conditions",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Datos y descripción de la empresa. Aceptación de las condiciones reflejadas en el pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del sobre nº 2 “OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the certificates asked for",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The ENS one and the nine of Microsoft. Another page asks only the winner for them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Documentación acreditativa de las certificaciones requeridas"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del sobre nº 2 “OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical document with the services: first set-up and service levels",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It has inside the general service level agreement of Microsoft",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Se acompañará un documento técnico a la oferta con el detalle de los servicios siguientes"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "que se incluirá en la documentación técnica a presentar en la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ACOMPAÑA DESCRIPCIÓN DE LA OFERTA"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del sobre nº 2 “OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company follows the data protection rules, annex IV",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ACOMPAÑA DESCRIPCIÓN DE LA OFERTA Y DECLARACIÓN RESPONSABLE CUMPLIMIENTO NORMATIVA PROTECCIÓN DE DATOS"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "mediante declaración responsable de dicho cumplimiento, disponible en este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "apertura del sobre nº 2 “OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of where the servers are, with the promise to follow the data rules and to tell any change",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "It is asked \"in the proposal\", without saying the envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "El compromiso claro e inequívoco del licitante de someterse en todo caso a la normativa nacional y de la Unión Europea en materia de protección de datos"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Una declaración en la que ponga de manifiesto dónde van a estar ubicados los servidores y desde dónde se van a prestar los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Previsión de subcontratación de los servidores o los servicios asociados a los mis-mos, incluyendo el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on tax havens",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se exige a las personas o entidades licitadoras, contratistas o subcontratistas o empresas filiales o empresas interpuestas, la aportación de la correspondiente declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Collective agreement of the sector, and the fewest people and hours needed",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se establece la obligación de que las personas o entidades licitadoras indiquen el convenio colectivo sectorial de referencia"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Indicarán, asimismo, una plantilla mínima, expresada en número de personas trabajadoras y número de horas de trabajo"
+    }
+   ]
+  }
+ ]
+}

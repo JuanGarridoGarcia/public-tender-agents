@@ -1,0 +1,674 @@
+{
+ "tender": "19569142",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, added up over the last three years",
+   "data": {
+    "amount": "200.182,00 €",
+    "years": "tres años"
+   },
+   "note": "It is 50% of the value of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "el volumen anual de negocios en el ámbito al que se refiere el contrato durante los tres años inmediatamente anteriores a la fecha de publicación de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "cuando iguale o supere DOSCIENTOS MIL CIENTO OCHENTA Y DOS EUROS (200.182,00 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La solvencia quedará acreditada cuando el volumen acumulado en el periodo de referencia iguale o supere el 50% del valor estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance",
+   "data": {
+    "amount": "300.000,00 €"
+   },
+   "note": "Its certificate goes in the bid, and it has to be kept during the whole contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Acreditación de tener contratado y en vigor un Seguro de Responsabilidad Civil por riesgos profesionales con un capital mínimo asegurado de TRESCIENTOS MIL EUROS (300.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years",
+   "data": {
+    "number": "al menos dos servicios",
+    "amount": "60.054,60 €",
+    "years": "tres años"
+   },
+   "note": "Each one of that amount, with certificates",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La solvencia quedará acreditada cuando se acredite haber realizado al menos dos servicios de características similares al objeto de este contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "por importe cada uno de ellos de al menos SESENTA MIL CINCUENTA Y CUATRO EUROS Y SESENTA CÉNTIMOS DE EURO (60.054,60 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "en el curso de los tres años inmediatamente anteriores a la fecha de publicación de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "relación de los principales servicios realizados de igual o similar naturaleza a los que constituyen el objeto del contrato, en el curso de los tres años inmediatamente anteriores"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Permit or registration for the activity",
+   "data": {
+    "permit": "autorización administrativa o inscripción en cualquier registro"
+   },
+   "condition": "If the activity needs one",
+   "note": "The document does not say which one. The service is mobile data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Cuando sea necesaria autorización administrativa o inscripción en cualquier registro para el desarrollo de la actividad objeto de contratación, acreditación de contar con la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "únicamente pueden ser prestados por operadores especializados en el ámbito de las comunicaciones y que dispongan de los medios y autorizaciones necesarios"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the budget without VAT",
+   "data": {
+    "percentage": "5%",
+    "amount": "20.018,20 €"
+   },
+   "note": "It can be paid at the first request of the buyer",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "por importe del 5% del presupuesto base de licitación excluido el IVA, esto es por importe de VEINTE MIL DIECIOCHO EUROS Y VEINTE CÉNTIMOS DE EURO (20.018,20 €)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each breach of the contract",
+   "data": {
+    "penalty": "10%",
+    "base": "importe de adjudicación del contrato"
+   },
+   "note": "The first breach costs 1% to 3% and the second 4% to 7%. The document does not say what a breach is",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "en el supuesto de tercer incumplimiento, EMT podrá aplicar la penalización de entre el 8% y el 10% del importe de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "en el supuesto de primer incumplimiento, EMT podrá aplicar la penalización de entre el 1% y el 3%"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "en el supuesto de segundo incumplimiento, EMT podrá aplicar la penalización de entre el 4% y el 7%"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El incumplimiento por parte del adjudicatario de su obligación principal según las especificaciones contratadas podrá dar lugar a la aplicación de las siguientes penalizaciones"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The third breach of the contract",
+   "data": {
+    "cause": "tercer incumplimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "en el supuesto de tercer incumplimiento, EMT podrá aplicar la penalización de entre el 8% y el 10% del importe de adjudicación del contrato, IVA excluido, y quedará facultada para resolver el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "La aplicación por parte de EMT de resolución contractual prevista en el apartado de penalizaciones"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, the total of the unit prices",
+   "data": {
+    "points": "75",
+    "formula": "75 * lowest / bid",
+    "abnormal": "more than 25 percentage points below the average of all the bids that are not left out"
+   },
+   "note": "A bid over any of the highest unit prices of page 7 is left out. The abnormal rule is applied again after each bid that is rejected",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "PRECIO: DE 0 A 75 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Puntos OA = 75 x (MO) / (OA)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Se considerarán anormalmente bajas las ofertas cuyo valor sea inferior en 25 puntos porcentuales a la media aritmética de todas las ofertas presentadas y no excluidas"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Puntos OA = 75 x (MO) (OA)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex III, or DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración Responsable, según modelo del ANEXO III, o bien mediante la cumplimentación del Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the official register of bidders, and a declaration that nothing has changed",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies in the official register of bidders (ROLECE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberá anexar certificación, emitida en fecha posterior a la publicación de estos pliegos, acreditando la inscripción en el cotado Registro"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración Responsable poniendo de manifiesto que no han variado los datos que figuran en la certificación"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the census of economic activities",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "mediante la aportación de Certificado de Situación en el Censo de Actividades Económicas emitido por la Agencia Estatal de Administración Tributaria con fecha posterior a la convocatoria de la licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the permit or registration for the activity",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the activity needs one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "mediante copia compulsada de la autorización o certificación de inscripción en el Registro"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Extract of the commercial register",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that are not a single person",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Para los supuestos en que el licitador sea persona jurídica, Nota simple de su inscripción en el Registro Mercantil"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Tax number card (NIF)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Certificado o copia de la Tarjeta del Número de Identificación Fiscal"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Identity card of the person who signs",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Fotocopia completa del Documento Nacional de Identidad de la persona física que actúe como, o por cuenta del, licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed letter with the e-mail for the notices, a telephone and a contact person",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Escrito firmado con la designación de cuenta de correo electrónico que se acepta como válida para la realización de todas las notificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the name or profile of the subcontractor",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If something is subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "deberá aportar una Declaración Responsable indicando el nombre de la empresa que se vaya a subcontratar o su perfil"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the turnover",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración Responsable poniendo de manifiesto el volumen anual de negocios"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the liability insurance",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "mediante la aportación de Certificado emitido por compañía en el que se establezca el período de vigencia del seguro"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of similar services, with their certificates",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración Responsable con una relación de los principales servicios realizados de igual o similar naturaleza"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Los trabajos efectuados se acreditarán mediante los correspondientes certificados de buena ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE 1 Los requisitos mínimos que deben reunir los licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the mobile coverage in Valencia",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE 2 7.4) DOCUMENTACIÓN RELATIVA A CRITERIOS PONDERABLES MEDIANTE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Descripción detallada de la cobertura de la red móvil en la zona de Valencia y alrededores donde opere EMT"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the security system and the design",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE 2 7.4) DOCUMENTACIÓN RELATIVA A CRITERIOS PONDERABLES MEDIANTE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Descripción detallada del sistema de seguridad y diseño de la solución ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work that the subcontractor will do",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "If something is subcontracted",
+   "note": "Not needed if another document already says it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE 2 7.4) DOCUMENTACIÓN RELATIVA A CRITERIOS PONDERABLES MEDIANTE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberá indicarse las actividades que asumirá la empresa subcontratada salvo que la citada información ya haya sido facilitada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "The annex is not in the published document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "SOBRE 3 7.5) DOCUMENTACIÓN RELATIVA A CRITERIOS CUANTIFICABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Precio, cumplimentando debidamente el ANEXO II “Oferta Económica”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the amount that will be subcontracted",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "If something is subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "SOBRE 3 7.5) DOCUMENTACIÓN RELATIVA A CRITERIOS CUANTIFICABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "al ANEXO II deberá acompañarse una Declaración Responsable indicando el importe de la oferta que corresponde a la subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed list of the documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cada sobre incluirá un listado firmado en el que se relacionarán todos los documentos que contiene"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the confidential documents, annex IV",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "que hayan designado expresamente como “confidencial” mediante la cumplimentación del ANEXO IV “Declaración de Confidencialidad”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration or DEUC of each company that lends its solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company uses the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Para los supuestos en que el empresario recurra a la solvencia y medios de otras empresas, estas últimas deberán presentar también las respectivas Declaraciones Responsables o DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration or DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "note": "Each one also sends the rest of the documents of this envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a través de los documentos indicados que irán incorporados al sobre n.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cada uno de los mismos deberá aportar la correspondiente Declaración Responsable o DEUC"
+    }
+   ]
+  }
+ ]
+}

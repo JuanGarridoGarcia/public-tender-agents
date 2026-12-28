@@ -1,0 +1,552 @@
+{
+ "tender": "18377066",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "117.357,63 €",
+    "period": "mejor ejercicio de los tres últimos ejercicios (2022, 2023, 2024)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "durante el mejor ejercicio de los tres últimos ejercicios (2022, 2023, 2024), justificando que ha mantenido un volumen de facturación igual o superior a 117.357,63 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services done",
+   "data": {
+    "amount": "54.766,89 €",
+    "period": "2022 / 2023 / 2024"
+   },
+   "note": "The document does not say if it is one year or the three together.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Relación de los principales servicios o trabajos realizados de igual o similar naturaleza al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "AÑO IMPORTE FECHA ENTIDAD CONTRATANTE 2022 2023 2024"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "El importe referido a la solvencia técnica o profesional deberá ser igual o superior a 54.766,89 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Staff who know augmented reality and virtual guides",
+   "data": {
+    "experience": "que además haya participado activamente en la prestación de servicios similares"
+   },
+   "note": "No number of people, years or degree are given. The bid names the technical manager and the team, with their CVs.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "se requiere la dotación de personal cualificado en el ámbito de la realidad aumentada y guías virtuales, que además haya participado activamente en la prestación de servicios similares. La no inclusión de esta información supondrá la no consideración de la propuesta"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid",
+   "data": {
+    "amount": "5 por 100"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Su cuantía será igual al 5 por 100 del importe del precio final ofertado por el licitador, excluido el Impuesto sobre el Valor Añadido"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "EL 5% DEL IMPORTE DE ADJUDICACIÓN"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "Who gets the most points for the price",
+   "level": "serious",
+   "data": {
+    "first": "Se le asignará la máxima puntuación a la oferta más baja",
+    "second": "40*(Oferta a valorar/ Oferta económica más baja)"
+   },
+   "note": "The fraction is upside down: as it is written, a dearer bid gets more than 40 points.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se le asignará la máxima puntuación a la oferta más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Puntuación = 40*(Oferta a valorar/ Oferta económica más baja)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points for finishing 4 weeks earlier",
+   "level": "serious",
+   "data": {
+    "first": "Mejora de 4 a 7 semanas del plazo ejecución 10 puntos",
+    "second": "Mejora de 2 a 4 semanas del plazo ejecución 5 puntos"
+   },
+   "note": "Four weeks fall in both steps.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Mejora de 4 a 7 semanas del plazo ejecución 10 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Mejora de 2 a 4 semanas del plazo ejecución 5 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Line spacing of the technical report",
+   "level": "serious",
+   "data": {
+    "first": "interlineado 1,5",
+    "second": "interlineado 1,15"
+   },
+   "note": "With the wrong format the bid gets no points in that criterion.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "en letra Arial, tamaño 11, interlineado 1,5"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "tipo de letra “Arial”, interlineado 1,15"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Se valorará con 0 (cero) puntos todo aquel criterio de valoración cuyo documento no se presente, esté vacío, no se ajuste al formato indicado"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "“Arial”, interlineado 1,15 y la página deberá ser A4"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The lowest score needed in what depends on a judgement, to go on",
+   "level": "serious",
+   "data": {
+    "first": "puntuación mínima de 10 puntos en este criterio",
+    "second": "50 por ciento de la puntuación en el conjunto de los criterios cualitativos"
+   },
+   "note": "Half of the 25 points would be 12.5. The second sentence is for procedures with several phases, and the document does not say if this one has them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Será requisito necesario obtener una puntuación mínima de 10 puntos en este criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "estableciendo un umbral mínimo del 50 por ciento de la puntuación en el conjunto de los criterios cualitativos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "CRITERIOS DE EVALUACIÓN NO SUJETOS A FÓRMULAS 25 PUNTOS"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the price of the bid is for",
+   "level": "serious",
+   "data": {
+    "first": "SEIS MESES (6 MESES) de duración del contrato",
+    "second": "€/ANUAL"
+   },
+   "note": "The model asks for a yearly price and gives as its maximum the budget of the six months.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El presupuesto base de la licitación, para SEIS MESES (6 MESES) de duración del contrato, será de 94.668,49 euros IVA incluido"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "OFERTA ECONÓMICA _ _. _ _ _ . _ €/ANUAL *El importe máximo a ofertar será de 78.238,42 € sin IVA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What happens if the report is too long",
+   "level": "serious",
+   "data": {
+    "first": "la puntuación sólo hasta dicho máximo de páginas",
+    "second": "Se valorará con 0 (cero) puntos"
+   },
+   "note": "The maximum is 40 pages, without the cover.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "teniendo en cuenta para la puntuación sólo hasta dicho máximo de páginas establecido"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Se valorará con 0 (cero) puntos todo aquel criterio de valoración cuyo documento no se presente, esté vacío, no se ajuste al formato indicado anteriormente o supere el número máximo de páginas exigido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What happens if the bid does not describe the team",
+   "level": "serious",
+   "data": {
+    "first": "la no consideración de la propuesta",
+    "second": "Se valorará con 0 (cero) puntos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "La no inclusión de esta información supondrá la no consideración de la propuesta"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Se valorará con 0 (cero) puntos todo aquel criterio de valoración cuyo documento no se presente"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "40",
+    "formula": "points * lowest / bid",
+    "abnormal": "with one bid, more than 20 % below the budget; with more, more than 15 % below the average of the bids",
+    "minimum": "10 points in what depends on a judgement (25 points)"
+   },
+   "note": "The formula is written upside down, bid / lowest",
+   "calculated": {
+    "minimum": "25 is 20 and 5 together"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "OFERTA ECONÓMICA, hasta un máximo de 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se le asignará la máxima puntuación a la oferta más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "la oferta económica presentada con un porcentaje en más de un 20% de baja con respecto al presupuesto base de licitación anual sin IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "En el supuesto que se presentaran varios licitadores, las ofertas económica que sean superiores en más de un 15% de baja con respecto a la media aritmética de baja de las ofertas admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Será requisito necesario obtener una puntuación mínima de 10 puntos en este criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Puntuación = 40*(Oferta a valorar/ Oferta económica más baja)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of conformity, Annex X, or DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also gives the e-mail address for the notices.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable de conformidad con lo dispuesto en el artículo 140 LCSP según ANEXO X"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of solvency, Annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable relativa a la solvencia económica-financiera y técnica o profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Se acreditará mediante el presente modelo de declaración responsable cumplimentado y firmado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on workers with a disability and labour rules, Annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "los licitadores deberán aportar declaración responsable, conforme al modelo fijado en el Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Declaración responsable conforme al modelo del ANEXO IV relativa al cumplimiento de la obligación de contar con un dos por ciento de trabajadores con discapacidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends its means, Annexes X and IV",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company relies on the means of another one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "cada una de ellas deberán presentar la declaración responsable del ANEXO X debidamente cumplimentada y firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Además deberán presentar la siguiente documentación: - Declaración responsable conforme al modelo del ANEXO IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each member of the joint venture, Annex X",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "cada empresa participante aportará la declaración responsable contemplada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Adicionalmente a la declaración se aportará el compromiso de constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, Annex XII",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies of the group bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "que presenten distintas proposiciones para concurrir individualmente a la licitación, deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Declaración de empresas pertenecientes a un mismo grupo, en su caso. (ANEXO XII)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Record of the real owner of the company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the contract is paid with the Recovery Plan",
+   "note": "The administrative document does not say if this one is, but the technical document has the logos of the Recovery Plan and the published record says European funds.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE 1. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "En el caso de contratos financiados con PRTR se deberá aportar acta de titularidad real"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid, Annex VI",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It also holds the weeks saved and the months of free maintenance.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE 2 – CRITERIOS SUJETOS A EVALUACIÓN MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se incluirá la proposición económica que se presentará redactada conforme al modelo fijado en el ANEXO VI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is confidential, with the reasons",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial, fundamentando el motivo de tal carácter"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 40 pages at most, with the curricula of the team",
+   "data": {
+    "envelope": "1"
+   },
+   "calculated": {
+    "envelope": "SOBRE 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "El texto de la memoria técnica no podrá exceder de 40 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Se añadirá un apartado en la memoria técnica a presentar, en donde se incluirá los perfiles profesionales adscritos al proyecto, currículos individuales"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "criterios que dependan de juicio de valor, deberán incluirse en el SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Esta documentación se incluirá en el SOBRE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Se presentará una memoria técnica en la que se definirá por parte de la empresa licitadora todos los requisitos técnicos"
+    }
+   ]
+  }
+ ]
+}

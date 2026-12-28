@@ -1,0 +1,923 @@
+{
+ "tender": "20416752",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the field of the contract, best of the last three years",
+   "data": {
+    "amount": "272.250 €",
+    "years": "tres últimos disponibles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Tener un volumen anual de negocio en el ámbito objeto de este contrato de al menos 272.250 € referido al mejor ejercicio dentro de los tres últimos disponibles"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, before the award",
+   "data": {
+    "insurance": "Póliza de Responsabilidad Civil"
+   },
+   "note": "The document gives no minimum amount",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "9º Póliza de Responsabilidad Civil"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "dentro del plazo de diez días hábiles desde la fecha del envío de la comunicación aporte"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar human resources systems in Spanish ports of general interest, last three years",
+   "data": {
+    "number": "al menos dos (2) puertos de interés estatal",
+    "years": "últimos tres años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "relación de los principales servicios o trabajos similares en desarrollo, implantación y mantenimiento de plataformas de gestión integral de RRHH en el ámbito de la gestión operacional en al menos dos (2) puertos de interés estatal durante los últimos tres años"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación es causa de inadmisión"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "en al menos dos (2) puertos de interés estatal durante los últimos tres años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "The whole team on the company's own payroll when the bid is sent",
+   "data": {
+    "team": "pertenezca a la plantilla laboral de la empresa licitadora"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Es condición indispensable para la aceptación de las ofertas que el personal integrante del equipo de trabajo propuesto pertenezca a la plantilla laboral de la empresa licitadora en el momento de la presentación de la oferta"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "el personal integrante del equipo de trabajo propuesto pertenezca a la plantilla laboral de la empresa licitadora en el momento de la presentación de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "degree": "Titulación universitaria nivel MECES 2 o superior",
+    "experience": "jefe/a de proyecto en gestión de proyectos de gestión de rrhh"
+   },
+   "note": "The same person can also be the consultant (technical document, page 14)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Perfil 1: Responsable de proyecto • Titulación universitaria nivel MECES 2 o superior"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Experiencia como jefe/a de proyecto en gestión de proyectos de gestión de rrhh"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Perfil 1: Responsable de proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Experiencia como jefe/a de proyecto en gestión de proyectos de gestión de rrhh"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior consultant",
+   "data": {
+    "degree": "titulación universitaria nivel MECES 2 o superior",
+    "experience": "consultor en proyectos similares"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Perfil 2: Consultor/a senior. • Todos ellos, titulación universitaria nivel MECES 2 o superior"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Experiencia como consultor en proyectos similares"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Perfil 2: Consultor/a senior"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst programmer",
+   "data": {
+    "degree": "titulación universitaria nivel MECES 2 (Grado) o superior en estudios relacionados con las TIC",
+    "experience": "al menos dos años"
+   },
+   "note": "Also experience as analyst programmer in similar projects, with no minimum",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Perfil 3: Analista programador/a – integrador/a. • Todos ellos, titulación universitaria nivel MECES 2 (Grado) o superior en estudios relacionados con las TIC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Experiencia de al menos dos años como analista – programador/a en las herramientas de desarrollo utilizadas en la plataforma ofertada y en la utilización de conectores"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Perfil 3: Analista programador/a – integrador/a"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Trainer",
+   "data": {
+    "degree": "Titulación universitaria nivel MECES 2 (Grado) o superior en estudios relacionados con las TIC",
+    "experience": "al menos dos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Perfil 4: Formador/a. • Titulación universitaria nivel MECES 2 (Grado) o superior en estudios relacionados con las TIC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Experiencia de al menos dos años como impartiendo formación en las herramientas de desarrollo utilizadas en la plataforma ofertada"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Perfil 4: Formador/a"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001",
+   "data": {
+    "certificate": "ISO 9001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ISO 9001 Sistemas de Gestión de la Calidad"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La adjudicataria debe disponer de las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "ISO 9001 Sistemas de Gestión de la Calidad"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "ISO 27001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ISO 27001 Gestión de la seguridad de la información"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La adjudicataria debe disponer de las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "ISO 27001 Gestión de la seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ENS certificate, medium level or higher",
+   "data": {
+    "certificate": "ENS",
+    "level": "nivel medio o alto"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ENS nivel medio o alto"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La adjudicataria debe disponer de las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "El licitador deberá acreditar la Certificación de Conformidad con el Esquema Nacional de Seguridad en su CATEGORÍA MEDIA"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "ENS nivel medio o alto"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las empresas deberán figurar inscritas en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público o haber efectuado la solicitud de inscripción en fecha anterior a la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Definitive guarantee",
+   "data": {
+    "percent": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "deberá acreditar, en su caso, la constitución de la garantía de un 5% del precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "DEFINITIVA: SI ASCIENDE A 5 % SOBRE ADJUDICACIÓN"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Being late to solve an incident or a question",
+   "data": {
+    "penalty": "50€/hora retraso"
+   },
+   "note": "In one working day of ten hours it is 500 €, more than 0.60 € a day per 1,000 €. The other incidents cost 10 € an hour. Being late with the installation and the service being down cost 0.5% of their part",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Crítica Instantáneo Antes de 2 horas 50€/hora retraso"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Grave Instantáneo Antes de 12 horas 50€/hora retraso"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Consulta Antes de 4 horas Antes de 12 horas 50€/hora retraso"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "La penalización se refiere a cada incidencia cuyos tiempos no se cumplan"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points, or the technical document",
+   "data": {
+    "cause": "cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Tendrán la condición de obligaciones esenciales de ejecución del contrato, el cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "así como de las prescripciones técnicas previstas en el pliego específico regulador de las mismas"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "serán causas de resolución del contrato al amparo del artículo 211 f) de la LCSP, las establecidas como obligaciones esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The whole team joins the day the contract starts, the day after signing",
+   "data": {
+    "time": "el día siguiente al de la firma del contrato"
+   },
+   "note": "Page 45 counts from the signing of the record of the start. See the contradiction. All the modules have to work in twelve months",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El plazo de ejecución se iniciará el día siguiente al de la firma del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "se incorporarán en la fecha de inicio de la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Budget of the tender, before VAT",
+   "level": "serious",
+   "data": {
+    "first": "231.500,00 euros",
+    "second": "181.500,00 €"
+   },
+   "note": "The model of the bid asks for the price of the five years, extensions included",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "231.500,00 euros 48.615,00 euros 280.115,00 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "El Presupuesto Base de Licitación en el tiempo de duración inicial del contrato (3) AÑOS, EXCLUIDAS PRÓRROGAS, es 181.500,00 € (IVA excluido)"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "siendo el presupuesto base total máximo para la presentación de ofertas 231.500,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Presupuesto base de licitación excluidas prórrogas (IVA excluido) 181.500,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether changes to the contract are planned",
+   "level": "serious",
+   "data": {
+    "first": "MODIFICACIONES CONTRACTUALES PREVISTAS",
+    "second": "No se han propuesto modificaciones por el órgano que promueve la contratación"
+   },
+   "note": "The box SI is ticked in the table of page 2, whose amount for changes is 0,00 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "MODIFICACIONES CONTRACTUALES PREVISTAS SI"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "No se han propuesto modificaciones por el órgano que promueve la contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Importe de las modificaciones previstas art.204 (IVA excluido): 0,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who profile 3 of the team is",
+   "level": "serious",
+   "data": {
+    "first": "Técnicos/as de Soporte y mantenimiento",
+    "second": "Analista programador/a – integrador/a"
+   },
+   "note": "The bidder has to show the analyst programmer, who is the one with conditions",
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Perfil 3: Técnicos/as de Soporte y mantenimiento"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Perfil 3: Analista programador/a – integrador/a"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Perfil 3: Analista programador/a – integrador/a"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The first length of the contract: five years or three",
+   "level": "serious",
+   "data": {
+    "first": "cinco (5) años de duración inicial del contrato",
+    "second": "TRES (3) AÑOS"
+   },
+   "note": "The rest of both documents says three years and two extensions of one",
+   "where": [
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "deberá reflejarse el importe total por la prestación completa de los cinco (5) años de duración inicial del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El plazo de vigencia inicial del contrato será de TRES (3) AÑOS"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "El periodo de prestación del servicio será de tres (3) años"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The budget that the discounts of the abnormal rule are worked out with",
+   "level": "serious",
+   "data": {
+    "first": "PB",
+    "second": "VE"
+   },
+   "note": "VE is the estimated value, 231,500 €, and PB should be the budget, which has two figures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "le corresponda un valor BOh= 100 (1-Ofh/PB), que cumpla la condición"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "le corresponda un valor BOh= 100 (1-Ofh/VE), que cumpla la condición"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "la diferencia entre el valor estimado del contrato y el presupuesto de la oferta correspondiente"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often it is invoiced",
+   "level": "minor",
+   "data": {
+    "first": "expedida mensualmente",
+    "second": "trimestralmente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se realizará contra factura, expedida mensualmente de acuerdo con la normativa vigente"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "El concepto 11 por Hosting, mantenimiento y soporte se facturarán trimestralmente"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "se facturarán a medida que se realicen las actas de recepción de cada uno de ellos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Day the contract starts to count",
+   "level": "serious",
+   "data": {
+    "first": "día siguiente al de la firma del contrato",
+    "second": "fecha de la firma del acta de inicio"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El plazo de ejecución se iniciará el día siguiente al de la firma del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "será de tres (3) años a partir de la fecha de la firma del acta de inicio del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the five years, with the two extensions",
+   "data": {
+    "points": "50",
+    "formula": "50 * (100 - 50 * (1 - (budget - bid) / (budget - lowest)) ^ n) / 100, where n is 1 if the largest discount is 5 % or less, and the largest discount / 5 if it is more",
+    "abnormal": "with fewer than five bids, a discount more than 4 points over the average discount; with five or more, more than 4 points over the average of the discounts that are within one standard deviation of the average",
+    "minimum": "more than 50 of the 100 points of the technical part"
+   },
+   "note": "The budget of the formula is the estimated value, 231,500 €. The formula gives up to 100 points, which count one half, so no bid gets less than 25. A single bid gets them all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Y = Ponderación de criterios de carácter cuantitativo (Y=50)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "PEi = 100 - 50x(1-Bi/Bmáx)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "n = 1 si Bmáx≤5"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "n = Bmáx/5 si Bmáx>5"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "BO > BR + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "BO > BM +4"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Se entiende por baja de una oferta (BOj) la diferencia entre el valor estimado del contrato y el presupuesto de la oferta correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "aquellas cuya puntuación técnica no sea superior a 50 puntos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I, or DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The model already says if the company belongs to a group and has the sentence on Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE “A”. DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "las proposiciones deberán ir acompañadas de declaración responsable a cumplimentar según Modelo en Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Sworn declaration with the profile and name of the team, all on the payroll",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "REQUISITOS DE SOLVENCIA TÉCNICA Y PROFESIONAL (SOBRE A)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "dicha evidencia se realizará mediante declaración jurada, en ella se relacionará el perfil y nombre de las personas que se incorporarán al proyecto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Blind CVs of the team",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "REQUISITOS DE SOLVENCIA TÉCNICA Y PROFESIONAL (SOBRE A)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Es condición indispensable para la aceptación de las ofertas la presentación de los currículos ciegos del personal asignado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of similar work in ports",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "REQUISITOS DE SOLVENCIA TÉCNICA Y PROFESIONAL (SOBRE A)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se deberá presentar relación de los principales servicios o trabajos similares"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 9001, ISO 27001 and ENS certificates",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "REQUISITOS DE SOLVENCIA TÉCNICA Y PROFESIONAL (SOBRE A)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Solvencia técnica y profesional de acuerdo a lo establecido en la cláusula octava del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La adjudicataria debe disponer de las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "El licitador deberá acreditar la Certificación de Conformidad con el Esquema Nacional de Seguridad"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación es causa de inadmisión"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ISO 9001 Sistemas de Gestión de la Calidad"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ISO 27001 Gestión de la seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, with the share of each company",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE “A”. DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "los empresarios que deseen concurrir integrados en una unión temporal deberán indicar los nombres y circunstancias de los que la constituyan y la participación de cada uno, así como que asumen el compromiso de constituirse formalmente en unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "With the installation plan, the table of what the product meets, the security document and the training, maintenance, continuity and hand-over plans. Each part has a limit of pages",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE “B”. DOCUMENTACIÓN TÉCNICA (CRITERIOS CUALITATIVOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Memoria Técnica (A- Hasta 60 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Documento de Seguridad del Servicio (Apartado 8.2), Plan de Formación, Plan de Mantenimiento y Soporte"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Tabla de cumplimiento de requisitos del capítulo 9 del presente pliego"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Las licitadoras incluirán en su Memoria Técnica un Documento de Seguridad del Servicio"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the data centres (TIER)",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE “B”. DOCUMENTACIÓN TÉCNICA (CRITERIOS CUALITATIVOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Clasificación de los CPDs de servicio de la plataforma, acompañar certificación de los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Sworn declaration with the port authorities where it has been installed",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE “B”. DOCUMENTACIÓN TÉCNICA (CRITERIOS CUALITATIVOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "declaración jurada con relación de Autoridades Portuarias"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Sworn declaration of the data moves done from the current tools",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE “B”. DOCUMENTACIÓN TÉCNICA (CRITERIOS CUALITATIVOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Experiencia en migraciones e importaciones de herramientas actualmente implantadas en la APMarin, declaración jurada con relación de implantaciones"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE “C”. PROPOSICIÓN ECONÓMICA (CRITERIOS CUANTITATIVOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Las proposiciones deberán formularse en número y letra"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "ANEXO II: MODELO DE PROPOSICIÓN ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Modelo en Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "The confidential information, apart from the rest",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "note": "The document itself has to say that it is confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La información confidencial deberá figurar en documento separado del resto de información"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE “A”. DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cada una de las que la componen deberá acreditar su personalidad, capacidad y solvencia, presentando todas y cada una la correspondiente declaración responsable"
+    }
+   ]
+  }
+ ]
+}

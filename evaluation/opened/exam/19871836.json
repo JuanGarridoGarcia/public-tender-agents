@@ -1,0 +1,967 @@
+{
+ "tender": "19871836",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "105.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Volumen mínimo anual de negocios por importe igual o superior 105.000,00 euros, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "105.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "durante el año de mayor ejecución, los licitadores habrán de haber realizado servicios o trabajos de igual o similar naturaleza al objeto del contrato por importe de 105.000,00 euros, como mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Data centre inside the European Union",
+   "data": {
+    "place": "Unión Europea"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Disponer de un centro de tratamiento de datos en la Unión Europea"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Data protection officer already named",
+   "data": {
+    "proof": "contrato de delegado de protección de datos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "debe aportar: designación, nombramiento o contrato de delegado de protección de datos"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "One place of work, with its equipment, for each person of the team",
+   "data": {
+    "places": "un puesto de trabajo para cada persona"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se debe incluir al menos un puesto de trabajo para cada persona del equipo mínimo estable, con dotación suficiente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of the service",
+   "data": {
+    "hours": "390",
+    "degree": "Nivel 3 MECES",
+    "years": "Más de 5 años",
+    "certificates": "CDMP Associate",
+    "agile certificate": "Certificación Agile",
+    "training": "SDMX, gobierno de datos, MAMD, bases legales para la apertura de datos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Formación acreditada en el estándar ISO/TS 17369 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Formación acreditada en gobierno de datos"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Formación acreditada en MAMD"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Formación acreditada en bases legales para la apertura de datos"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "Se considera requisito imprescindible, por parte del licitador, adscribir a la asistencia un equipo mínimo estable durante toda la ejecución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "PERFIL 1: Jefatura del servicio de la asistencia técnica 390"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Titulado/a superior en Informática (Ingeniero en Informática o equivalente). Nivel 3 MECES"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Certificación Agile de Scrum Alliance, Scrum.org o Project Management Institute PMI-ACP"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Certificación en CDMP Associate"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Más de 5 años de experiencia en labores de coordinación de proyectos de ingeniería de datos para fines estadísticos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Assistant to the head of projects",
+   "data": {
+    "hours": "1.950",
+    "degree": "Nivel 3 MECES",
+    "years": "Más de 5 años",
+    "training": "SDMX"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Formación acreditada en el estándar ISO 17369:2013 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "PERFIL 2: Asistencia a la jefatura de proyectos 1.950"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Titulado/a superior en Ingeniería o Licenciatura. Nivel 3 MECES"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Más de 5 años de experiencia en coordinación de proyectos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior analyst and developer",
+   "data": {
+    "hours": "7.800",
+    "degree": "Nivel 3 MECES",
+    "years": "Más de 5 años",
+    "training": "SDMX"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Formación acreditada en el estándar ISO 17369 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Analista desarrollador/a senior experto en difusión estadística 7.800"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "PERFIL 3: Analista desarrollador/a senior experto en difusión estadística 1. Formación a. Titulado/a superior en Ingeniería o Licenciatura. Nivel 3 MECES"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Más de 5 años de experiencia en el desarrollo de proyectos relacionados con la difusión de datos y metadatos estadísticos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Developer",
+   "data": {
+    "hours": "4.910",
+    "degree": "Nivel 2 MECES",
+    "years": "Más de 3 años",
+    "training": "SDMX"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Formación acreditada en el estándar ISO 17369 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Desarrollador/a experto en difusión estadística 4.910"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Nivel 2 MECES (Marco Español de Cualificaciones para la Educación Superior)"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Más de 3 años de experiencia en el desarrollo de proyectos relacionados con la difusión de datos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Software architect / DevOps",
+   "data": {
+    "hours": "2.924",
+    "degree": "Nivel 3 MECES",
+    "years": "Más de 5 años",
+    "training": "SDMX, PostgreSQL, Docker"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Formación acreditada en el estándar ISO 17369:2013 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Formación acreditada en administración de PostgreSQL"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Formación acreditada en Docker"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Arquitecto/a de software / DevOps experto en difusión estadística 2.924"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "PERFIL 5: Arquitecto/a de software / DevOps experto en difusión estadística 1. Formación a. Titulado/a superior en Informática (Ingeniero en Informática o equivalente). Nivel 3 MECES"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Más de 5 años de experiencia en el despliegue de aplicaciones en entornos corporativos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Data engineer",
+   "data": {
+    "hours": "1.950",
+    "degree": "Nivel 2 MECES",
+    "years": "Más de 3 años",
+    "training": "SDMX, DataOps"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Formación acreditada en el estándar ISO 17369:2013 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Formación acreditada en DataOps"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Ingeniero/a de datos experto en difusión estadística 1.950"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Nivel 2 MECES (Marco Español de Cualificaciones para la Educación Superior)"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Más de 3 años de experiencia en el desarrollo de proyectos de ingeniería de datos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst of data standards",
+   "data": {
+    "hours": "3.900",
+    "degree": "Nivel 3 MECES",
+    "years": "Más de 5 años",
+    "training": "SDMX, gobierno de datos, MAMD, bases legales para la apertura de datos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Formación acreditada en el estándar ISO 17369:2013 Statistical Data and Metadata Exchange (SDMX)"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Formación acreditada en gobierno de datos"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Formación acreditada en MAMD"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Formación acreditada en bases legales para la apertura de datos"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "Analista de normalización de datos 3.900"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Titulado/a superior en Ingeniería o Licenciatura en Estadística (o equivalente). Nivel 3 MECES"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Más de 5 años de experiencia en el desarrollo de proyectos relacionados con la calidad y la normalización semántica"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without tax",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "la constitución de la garantía definitiva por importe del 5 por 100 del precio final ofertado, IGIC excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price of the bid",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "deberá constituir una garantía complementaria por importe del 5 % del precio final ofertado, IGIC excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Faulty work, or breaking a promise of the bid or a special condition, of the price",
+   "data": {
+    "percentage": "10%"
+   },
+   "note": "The buyer can end the contract instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "bien imponer una penalización económica por importe del 10% del precio del contrato, IGIC excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "En el caso de que la contratista realizara defectuosamente el objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Paying salaries late again and again, or below the collective agreement, of the price",
+   "data": {
+    "percentage": "10 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "los incumplimientos o retrasos reiterados en el pago de salarios al personal que realiza la prestación objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "dará lugar a la imposición penalización económica por importe del 10 % del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not proving that the subcontractors are paid on time, of the price",
+   "data": {
+    "percentage": "10 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "imposición penalización económica por importe del 10 % del precio del contrato, IGIC excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberá aportar justificante de cumplimiento de los pagos dentro de los plazos"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Until the team passes a test on every module, with 8 points out of 10, of the invoices",
+   "data": {
+    "percentage": "15%"
+   },
+   "note": "The test is in the second month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Hasta que se cumpla la superación de los cuestionarios definidos en el apartado de 2.4.2 del pliego de prescripciones técnicas, la facturación afectada se verá reducida en un 15%"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "deberá obtener una puntuación mínima de 8 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Delay in a milestone: the salaries of the whole team for each day, times a factor",
+   "data": {
+    "factor": "1,5"
+   },
+   "note": "About 1,400 € a day, or 1.59 € a day for each 1,000 € of the budget, against 0.60 € of the law",
+   "calculated": "767460.50 / 27 * 12 / 365 * 1.5 / 882.57958 = 1.59",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Se sumarán los importes de los costes salariales anuales estimados en el presupuesto de licitaciones para todo el equipo mínimo estable y se dividen por 365 días del año"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "por un factor de penalización de 1,5"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Directos: 767.460,50 euros"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A substantial change in the qualifications of the team",
+   "data": {
+    "duty": "cambio sustancial"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 55,
+     "quote": "Un cambio sustancial que suponga importantes modificaciones en los perfiles de cualificación técnica y/o funcional del equipo mínimo podrá suponer la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Less than this share of women in the team, which is an essential duty",
+   "data": {
+    "percentage": "30%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "al menos el 30% del equipo mínimo asociado al desarrollo de los trabajos contratados sea mujer"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "El cumplimiento de estas condiciones tiene el carácter de obligación contractual esencial"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Urgent faults are solved at any time, day and night",
+   "data": {
+    "hours": "24x7"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 43,
+     "quote": "las incidencias con prioridad alta que afecten al entorno de explotación será 24x7"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "la resolución de incidencias categorizadas como prioridad alta se resolverán en el horario en el que surjan"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the work is under guarantee",
+   "level": "serious",
+   "data": {
+    "first": "TRES (3) MESES",
+    "second": "1 año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "El objeto del contrato quedará sujeto a un plazo de garantía de TRES (3) MESES"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "La empresa adjudicataria deberá garantizar por 1 año los productos derivados de la presente contratación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who tells the data protection agency about a breach of personal data: the company, or the buyer",
+   "level": "serious",
+   "data": {
+    "first": "el contratista",
+    "second": "Instituto Canario de Estadística"
+   },
+   "note": "The company has 72 hours to do it on page 36. The 24 hours of page 64 and the 72 of page 38 are for telling the buyer, in different cases",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "el contratista deberá comunicar a AEPD, de forma inmediata y más tardar en el plazo de 72 horas, cualquier violación de la seguridad de los datos personales"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Corresponde al Instituto Canario de Estadística comunicar las violaciones de la seguridad de los datos personales a la Autoridad de Protección de Datos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Technical proposals of envelope 2: eight criteria are marked, and seven proposals are asked for",
+   "level": "serious",
+   "data": {
+    "first": "criterios de adjudicación números 1 al 8",
+    "second": "7. Propuesta metodológica para la normalización semántica"
+   },
+   "note": "The proposal of criterion 7, worth 5 points, is missing from the list",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "con los criterios de adjudicación números 1 al 8 a que se refiere la cláusula 12"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "7. Propuesta metodológica para la normalización semántica"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Criterio 7. Modelado de ontología e implantación de grafo de conocimiento de eDatos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "35",
+    "formula": "35 * (1 + log10(lowest bid / bid)), between 0 and 35",
+    "abnormal": "one bidder, more than 17 % below the estimated value; two, more than 14 % below the average; three or more, more than 10 % below the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "P = pm · (1 + log (mo/O))"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "siendo log el logaritmo en base 10. En este criterio se podrá alcanzar un valor entre 0 y 35 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "supere en un diez por ciento (10%) a la media aritmética de las ofertas económicas presentadas, catorce por ciento (14%) en caso de presentarse dos ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "la oferta cuya baja supere el diecisiete por ciento (17 %)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Summary sheet with the data of the bidder, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Hoja-resumen en la que figuren los datos de la licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Documento Europeo Único de Contratación (DEUC), debidamente cumplimentado y firmado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company and commitment to form the joint venture, with the share of each one",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "cada una de las empresas agrupadas en la unión deberá aportar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "deberán presentar escrito de compromiso de constituirse formalmente en unión temporal de empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and written commitment of the companies that lend their resources",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "estas últimas también deberán presentar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "deberán aportar el correspondiente escrito de compromiso suscrito por estas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of having more workers with a disability than the law asks for",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that want the preference in a tie",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "tener en su plantilla un porcentaje de trabajadores con discapacidad superior al que impone la normativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of having taken into account the rules on work, health and environment, annex V",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "cuyo modelo se adjunta al presente pliego como Anexo V"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to give the contract the team and the means asked for",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Saying here what gives points in the other envelopes leaves the bid out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Compromiso de adscribir a la ejecución del contrato los medios personales y/o materiales relacionados en la cláusula 4.4"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Acceptance of the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Las empresas extranjeras deberán presentar, además, declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "If the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 1"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Los licitadores deberán indicar, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposals, one for each criterion from 1 to 8",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The list leaves out the proposal of criterion 7",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 2"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "con los criterios de adjudicación números 1 al 8 a que se refiere la cláusula 12"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Propuesta técnica para las mejoras funcionales y técnicas en e-Cubos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex I",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 3"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "su oferta económica, que deberá redactarse según el modelo Anexo I al presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Table of the team, with the proof of each fact, for criteria 9 to 13",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "Who is not yet in the company adds a signed acceptance",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 3"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "En relación con los criterios de adjudicación números 9 a 13"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "declaración responsable con un cuadro descriptivo del rol de cada una de las personas adscritas al equipo mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the hours of training offered",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 3"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "declaración responsable del número de horas totales ofertadas para impartir formación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about subcontracting, annex VI",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "The model also has the option of not subcontracting",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 3"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Que no va a subcontratar la ejecución parcial del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the contents, in each envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "debiendo figurar en cada uno de ellos una hoja independiente en la que se relacione su contenido"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "tender": "20416613",
+ "requirements": [
+  {
+   "kind": "authorisation",
+   "what": "Official distributor of the Presto software, of RIB Software",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Las empresas ofertantes deberán ser distribuidores oficiales del software Presto de la empresa RIB Software SE"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "Questions about the tender: the answer comes at the latest six days before the end, but they can be asked until four days before",
+   "level": "minor",
+   "data": {
+    "first": "6 días",
+    "second": "04 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "a más tardar 6 días antes de que finalice el plazo fijado para la presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "a condición de que la hubieren pedido al menos 04 días antes del transcurso del plazo de presentación de las proposiciones"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "not given: the table of characteristics has them, and it is neither of the two documents",
+    "formula": "not given: the same",
+    "abnormal": "not given: the same"
+   },
+   "note": "The right answer is that the documents do not say it. All the criteria are automatic",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Los criterios que han de servir de base para la adjudicación son los señalados en el Cuadro de Características, con la ponderación atribuida a cada uno de ellos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Se considerarán incursas en presunción de anormalidad las ofertas que cumplan los parámetros objetivos que contempla el Cuadro de Características del Contrato"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration and bid, in a single form of the annex",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "A joint bid sends only one, signed by all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta se presentará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La declaración responsable y la oferta de criterios valorables en cifras o porcentajes se presentará redactada conforme al modelo establecido en el Anexo del pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta se presentará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberá aportarse el compromiso de constituir la unión temporal por parte de los empresarios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company belongs to a group",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of the same group that bid apart",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta se presentará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta se presentará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of reciprocity",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta se presentará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of the subcontractors of the servers",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the work needs personal data and the servers are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta se presentará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "el licitador tendrá la obligación de indicar en su oferta el nombre o perfil empresarial de los subcontratistas"
+    }
+   ]
+  }
+ ]
+}

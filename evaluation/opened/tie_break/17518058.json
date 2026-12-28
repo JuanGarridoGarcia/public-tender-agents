@@ -1,0 +1,368 @@
+{
+ "tender": "17518058",
+ "requirements": [
+  {
+   "kind": "certificate",
+   "what": "Information security certificate of the system offered",
+   "data": {
+    "certificate": "ISO/IEC 27001 o equivalente"
+   },
+   "note": "It is asked of the system, as a special condition of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "El sistema ofertado debe cumplir con la certificación ISO/IEC 27001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El cumplimiento de esta condición será verificado, antes de la entrada en funcionamiento del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Entry in the register of bidders (ROLECE) or in that of Andalucía",
+   "data": {
+    "registry": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público ó de la Junta de Andalucía"
+   },
+   "note": "Having applied before the deadline for bids is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "deberán estar inscritas en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público ó de la Junta de Andalucía o haber presentado la solicitud de inscripción"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "se producirá la INADMISION de la oferta presentada en el procedimiento"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious fault, such as bad work with a very serious damage, of the award price",
+   "data": {
+    "amount": "10 por 100",
+    "from": "6 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Faltas muy graves: multa desde el 6 por 100 hasta un 10 por 100 del precio del contrato, entendido como importe de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special condition, the certificate of the system, of the price",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El incumplimiento de esta condición supondrá la imposición de una penalidad del 10% del importe del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "su incumplimiento podrá llevar aparejada una penalidad del 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the environmental, social or labour duties, or paying wages or suppliers late, of the price",
+   "data": {
+    "amount": "10%"
+   },
+   "note": "Three penalties with the same limit",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Incumplimiento de las obligaciones aplicables en materia medioambiental, social o laboral"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Los incumplimientos o los retrasos reiterados en el pago de los salarios"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "con una penalidad aparejada de hasta el 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Incumplimiento de las condiciones de pago a subcontratista y suministradores"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract if the system does not have the ISO 27001 certificate or an equivalent",
+   "data": {
+    "certificate": "ISO/IEC 27001 o equivalente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "El sistema ofertado debe cumplir con la certificación ISO/IEC 27001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "considerado causa de resolución del contrato a los efectos señalados en el artículo"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "La citada condición tienen el carácter de obligación contractual esencial, por lo que, al amparo de lo previsto en el artículo 201 de la LCSP, su incumplimiento podrá ser"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends, with no compensation, if there is no budget for the following years",
+   "data": {
+    "compensation": "sin derecho a indemnización alguna"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "En caso de que no exista la indicada consignación presupuestaria, el contrato quedará resuelto sin derecho a indemnización alguna por parte del Contratista"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the contract is invoiced",
+   "level": "minor",
+   "data": {
+    "first": "una factura anual por cada año de contrato",
+    "second": "tras la entrega de cada pedido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Pago único: NO Pagos parciales: SÍ, una factura anual por cada año de contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "El adjudicatario tras la entrega de cada pedido, del material descrito en el presente pliego, presentará factura electrónica"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the warranty is about",
+   "level": "minor",
+   "data": {
+    "first": "SUMINISTRO DE LICENCIAS",
+    "second": "producto en botes sellados"
+   },
+   "note": "The warranty is copied from another contract, and the technical document does not give one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "SUMINISTRO DE LICENCIAS PARA EL CONTROL, GESTIÓN Y MONITORIZACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "adicional al establecido en el PPT de 12 meses de al-macenamiento del producto en botes sellados"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "El único criterio de adjudicación del contrato será el precio más bajo ofertado por los licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "se estará a lo establecido en el artículo 85 del Reglamento General de la Ley de Contrato de las Administraciones Públicas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II.A",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that bid alone",
+   "note": "It is not a DEUC. It has the register, the group of companies and the Spanish courts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "ANEXO -II.A: Modelo de Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration for joint bids, annex II.B",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "note": "It has the promise to form the joint venture",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "ANEXO -II.B: Modelo de Declaración Responsable, sólo y exclusivamente en caso de constitución en UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "ANEXO -III: Modelo de Oferta Económica y demás criterios de valoración automática"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom, annex IV",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The model can also say that nothing is going to be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "(Si procede) ANEXO IV: Modelo de declaración de subcontratación"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Los licitadores deberán indicar en la oferta la parte del contrato a subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on human rights and taxes, annex V",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "ANEXO -V: Modelo de Declaración Responsable referente a los Derechos Humanos"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what is confidential, with the reason, annex VI",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The model also has the option of saying that nothing is",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "ANEXO- VI: Modelo de Declaración de información confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "no presente justificante de haber solicitado la inscripción en alguno de los mencionados registros"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "SOBRE ÚNICO ELECTRÓNICO: Los documentos para incorporar en el sobre electrónico único se detallan a continuación"
+    }
+   ]
+  }
+ ]
+}

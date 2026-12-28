@@ -1,0 +1,1164 @@
+{
+ "tender": "18926162",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance shown before the award",
+   "data": {
+    "insurance": "seguro de responsabilidad civil y daños a terceros"
+   },
+   "note": "No amount is given. It has to last the whole contract. The solvency itself does not have to be proved in this short procedure.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Póliza o recibo de seguro de responsabilidad civil y daños a terceros"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "en donde queden cubiertos tanto su personal como el de la administración contratante que intervenga en los trabajos de suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "La cobertura habrá se comprender todo el período de duración del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "More than one centre in Spain for the service",
+   "data": {
+    "minimum": "más de un centro físico en territorio español"
+   },
+   "note": "The bid gives how many there are and their addresses, or it is thrown out. The security centre also needs its own crisis room.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "El licitador debe disponer de más de un centro físico en territorio español para la prestación del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "En caso DE AUSENCIA de dicha información, LA PLICA PRESENTADA SE DESCARTARÁ DEL PROCEDIMIENTO DE CONTRATACIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Experience with the SIEM offered",
+   "data": {
+    "period": "cinco (5) años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "El licitador debe acreditar un mínimo de cinco (5) años de experiencia en la implantación, gestión, explotación y operación de la solución SIEM propuesta"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Specialist in systems and cybersecurity",
+   "data": {
+    "number": "3 personas",
+    "degree": "Grado Superior en Informática/Telecomunicaciones o similar",
+    "experience": "3 años de experiencia en servicio SOC",
+    "certificates": "certificaciones profesionales en soluciones SIEM"
+   },
+   "note": "Full time on this contract. Their CV and authentic copies of degree, experience and certificates go in the bid. Between both kinds of technicians there are Associate Analyst and SIEM Administrator certificates of the SIEM offered.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "el número mínimo de personas y perfiles que la adjudicataria debe asignar a este contrato con dedicación completa es"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "Perfil de Técnico Especialista en Sistemas y Ciberseguridad o Formación académica técnica mínima requerida: Grado Superior en Informática/Telecomunicaciones o similar. o Experiencia profesional mínima requerida: 3 años de experiencia en servicio SOC. o Certificaciones profesionales mínimas: certificaciones profesionales en soluciones SIEM"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "infraestructura TIC del Ayuntamiento con el software objeto de este contrato y tareas similares. o Número: 3 personas"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificados: Associate Analyst del SIEM ofertado (Técnicos especialistas en sistemas y ciberseguridad o Técnicos de soporte y asistencia); y o Certificados: SIEM Administrator del SIEM ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technician",
+   "data": {
+    "number": "3 personas",
+    "degree": "Grado Superior en Informática/Telecomunicaciones o similar",
+    "experience": "3 años en trabajos de asistencia y soporte SOC",
+    "certificates": "certificaciones profesionales en soluciones SIEM"
+   },
+   "note": "Full time on this contract. Their CV and authentic copies of degree, experience and certificates go in the bid.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "el número mínimo de personas y perfiles que la adjudicataria debe asignar a este contrato con dedicación completa es"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "Perfil de Técnico de Soporte y Asistencia o Formación académica técnica mínima requerida: Grado Superior en Informática/Telecomunicaciones o similar. o Experiencia profesional mínima requerida: 3 años en trabajos de asistencia y soporte SOC. o Certificaciones profesionales mínimas: certificaciones profesionales en soluciones SIEM"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "primer nivel y tareas similares. o Número: 3 personas"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificados: Associate Analyst del SIEM ofertado (Técnicos especialistas en sistemas y ciberseguridad o Técnicos de soporte y asistencia); y o Certificados: SIEM Administrator del SIEM ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "number": "1 persona",
+    "degree": "Ingeniero Superior en Informática/Telecomunicaciones, Grado Universitario en Informática/Telecomunicaciones con master",
+    "experience": "5 años en proyectos de similares características, incluyendo 5 años de experiencia en servicio SOC",
+    "certificates": "certificaciones profesionales en gestión de servicios/proyectos"
+   },
+   "note": "Full time on this contract. Their CV and authentic copies of degree, experience and certificates go in the bid. The management certificate is ITIL Expert or ITIL V4 MP.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "el número mínimo de personas y perfiles que la adjudicataria debe asignar a este contrato con dedicación completa es"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "Perfil de Director de Proyecto o Formación académica técnica mínima requerida: Ingeniero Superior en Informática/Telecomunicaciones, Grado Universitario en Informática/Telecomunicaciones con master (Informática/Telecomunicaciones) o similar. o Experiencia profesional mínima requerida: 5 años en proyectos de similares características, incluyendo 5 años de experiencia en servicio SOC. o Certificaciones profesionales mínimas: certificaciones profesionales en gestión de servicios/proyectos"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "así como trabajos similares. o Número: 1 persona"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificación profesional en gestión de servicios, ITIL EXPERT/ITIL V4 MP"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Certificates that the team has to hold",
+   "data": {
+    "certificates": "ITIL EXPERT/ITIL V4 MP, ISACA CISM, ISACA CISA, Associate Analyst, SIEM Administrator"
+   },
+   "note": "The last two are of the maker of the SIEM, and are for the specialists or the support technicians",
+   "where": [
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "el equipo debe tener las siguientes certificaciones profesionales"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "ITIL EXPERT/ITIL V4 MP"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificación ISACA CISM"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificación ISACA CISA"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificados: Associate Analyst del SIEM ofertado"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Certificados: SIEM Administrator del SIEM ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technicians of the security centre",
+   "data": {
+    "number": "veinticinco (25) técnicos",
+    "dedication": "dedicación 100%"
+   },
+   "note": "They work for the security centre as a whole, not only for this contract.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "El servicio SOC propuesto debe disponer, como mínimo, de veinticinco (25) técnicos distribuidos por línea de servicio y con dedicación 100% para prestar los servicios de SOC"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "disponer de un Director de Operaciones con dedicación completa al servicio SOC"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Al menos dos (2) componentes del personal del SOC estarán certificados por la tecnología SIEM propuesta"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Operations director of the security centre",
+   "data": {
+    "dedication": "dedicación completa al servicio SOC"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "El servicio SOC propuesto debe disponer de un Director de Operaciones con dedicación completa al servicio SOC"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Staff certified in the SIEM offered",
+   "data": {
+    "number": "dos (2) componentes del personal del SOC"
+   },
+   "note": "Those who look after the warranty also need the maker's accreditations (pages 12 and 13).",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Al menos dos (2) componentes del personal del SOC estarán certificados por la tecnología SIEM propuesta para prestar apoyo al personal encargado de la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Member of FIRST",
+   "data": {
+    "certificate": "miembro del FIRST"
+   },
+   "note": "The proof goes in the bid, as an original or an authentic copy.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "El licitador debe ser miembro del FIRST. Se deberá aportar documentación (original, o copia auténtica) que certifique la membresía"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Member of CSIRT.es",
+   "data": {
+    "certificate": "miembro del CSIRT.es"
+   },
+   "note": "The proof goes in the bid, as an original or an authentic copy.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "El licitador debe ser miembro del CSIRT.es. Se deberá aportar documentación (original, o copia auténtica) que certifique la membresía"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Member of TF-CSIRT",
+   "data": {
+    "certificate": "miembro del TF-CSIRT"
+   },
+   "note": "The proof goes in the bid, as an original or an authentic copy.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "El licitador debe ser miembro del TF-CSIRT. Se deberá aportar documentación (original, o copia auténtica) que certifique la membresía"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Member of ISMS Forum",
+   "data": {
+    "certificate": "miembro del ISMS Forum"
+   },
+   "note": "The proof goes in the bid, as an original or an authentic copy.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "El licitador debe ser miembro del ISMS Forum. Se deberá aportar documentación (original, o copia auténtica) que certifique la membresía"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ENS",
+   "data": {
+    "certificate": "ENS (Esquema Nacional de Seguridad)",
+    "level": "Alto"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "es requisito que la empresa cuente con las siguientes certificaciones: o ENS (Esquema Nacional de Seguridad) nivel Alto"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación sobre las certificaciones a las empresas (ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301) será en el momento procedimental de presentación de las plicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "ISO27001",
+    "scope": "servicios de ciberseguridad operativa"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Asimismo, es requisito que la empresa cuente con las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "ISO27001 con alcance a los servicios de ciberseguridad operativa"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación sobre las certificaciones a las empresas (ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301) será en el momento procedimental de presentación de las plicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 20000-1",
+   "data": {
+    "certificate": "ISO20000-1"
+   },
+   "note": "The next sentence writes ISO20001 by mistake.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Asimismo, es requisito que la empresa cuente con las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Certificado ISO20000-1 – Gestión de servicios"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación sobre las certificaciones a las empresas (ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301) será en el momento procedimental de presentación de las plicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001",
+   "data": {
+    "certificate": "ISO9001"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Asimismo, es requisito que la empresa cuente con las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Certificado ISO9001 – Gestión de calidad"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación sobre las certificaciones a las empresas (ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301) será en el momento procedimental de presentación de las plicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 14001",
+   "data": {
+    "certificate": "ISO14001"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Asimismo, es requisito que la empresa cuente con las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Certificado ISO14001 – Gestión del medio ambiente"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación sobre las certificaciones a las empresas (ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301) será en el momento procedimental de presentación de las plicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 22301",
+   "data": {
+    "certificate": "ISO22301"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Asimismo, es requisito que la empresa cuente con las siguientes certificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "Certificado ISO22301 – Continuidad de negocio"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación sobre las certificaciones a las empresas (ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301) será en el momento procedimental de presentación de las plicas"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Highest partner level of the maker of the SIEM",
+   "data": {
+    "authorisation": "nivel de partnership con el fabricante",
+    "level": "la más avanzada de las que disponga el fabricante"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "El licitador debe acreditar un nivel de partnership con el fabricante de la tecnología SIEM propuesta. El nivel o categoría de partnership debe ser la más avanzada de las que disponga el fabricante"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "registration": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having applied before the closing date, with all the papers, is enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través del procedimiento simplificado sumario deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious faults",
+   "data": {
+    "amount": "desde el 5% y hasta el 10% del importe total del contrato"
+   },
+   "note": "Minor faults, up to 2 % (one day late is already one), and serious ones, 2 % to 5 %. The very serious ones are being over 10 days late, missing service times, breaking secrecy, not keeping the bid, and repeating serious faults.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Las faltas muy graves se penalizarán con una sanción económica comprendida desde el 5% y hasta el 10% del importe total del contrato, o con su resolución"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Retraso de más de 0 días y hasta 5 días en la entrega del suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Las faltas graves se penalizarán con una sanción económica comprendida desde el 2% y hasta el 5% del importe de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Retraso de más de 10 días en la entrega del suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "con prioridad alta, muy alta o crítica en más de una ocasión en el mes en curso"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Delivery late",
+   "data": {
+    "cause": "tardara en entregarse más de los 30 días establecidos"
+   },
+   "note": "Being over 10 days late is also a very serious fault. The first stage lasts one month at most.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Se procederá a rescindir el contrato si el suministro tardara en entregarse más de los 30 días establecidos para su entrega, pudiendo en este caso el Ayuntamiento de Torrevieja solicitar los daños y perjuicios"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Retraso de más de 10 días en la entrega del suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "faltas muy graves se penalizarán con una sanción económica comprendida desde el 5% y hasta el 10% del importe total del contrato, o con su resolución"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "La duración máxima de la primera fase será de un mes desde la firma del acta de inicio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A very serious fault, such as more than ten days late, or an urgent service time missed twice in a month",
+   "data": {
+    "limit": "más de 10 días"
+   },
+   "note": "Also breaking what was offered to win points, breaking an essential duty, or missing low priority times more than five times in a month.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Las faltas muy graves se penalizarán con una sanción económica comprendida desde el 5% y hasta el 10% del importe total del contrato, o con su resolución"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Retraso de más de 10 días en la entrega del suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "con prioridad baja o media en más de 5 ocasiones en el mes en curso"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "El incumplimiento de cualquiera de las condiciones contenidas en la oferta del licitador y que hayan sido objeto de valoración para su adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "para incidentes o peticiones de servicio con prioridad alta, muy alta o crítica en más de una ocasión en el mes en curso"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Security centre with people at any hour, all the year",
+   "data": {
+    "hours": "24x7x365"
+   },
+   "note": "It answers a critical incident in 15 minutes and contains it in one hour (pages 35 and 36)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Debe disponer del servicio de monitorización, gestión y respuesta ante incidentes en formato 24x7x365 real"
+    },
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "éstos son aplicables a lo largo de las 24 horas de los 365 días del año"
+    },
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "mediante la prestación de servicios por personal especializado de un Centro de Operaciones de Ciberseguridad con sede y respaldo en el Reino de España durante la duración del contrato (modalidad 24x7x365, 24 horas al día durante todos los días del año)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Length of the warranty",
+   "level": "serious",
+   "data": {
+    "first": "TRES AÑOS",
+    "second": "duración total de un año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "La garantía del material suministrado será de TRES AÑOS"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "La garantía del objeto del contrato abarcará el periodo durante el contrato se esté ejecutando, siendo su duración total de un año"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "La garantía del objeto del contrato abarcará el periodo durante el contrato se esté ejecutando, siendo su duración total de un año"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What happens with a late delivery",
+   "level": "serious",
+   "data": {
+    "first": "0,60 euros por cada 1.000 euros del precio del contrato",
+    "second": "hasta el 2% del importe de adjudicación"
+   },
+   "note": "Page 32 also ends the contract as soon as the 30 days are passed, while page 33 treats the first days as a minor fault.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "penalidades diarias en la proporción de 0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Retraso de más de 0 días y hasta 5 días en la entrega del suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Las faltas leves se penalizarán con una sanción económica de hasta el 2% del importe de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Se procederá a rescindir el contrato si el suministro tardara en entregarse más de los 30 días establecidos para su entrega"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the papers of the team are given",
+   "level": "serious",
+   "data": {
+    "first": "será suficiente la incorporación, en la plica, de una declaración responsable",
+    "second": "se deben acreditar en el momento procedimental de presentación de las plicas"
+   },
+   "note": "The administrative document (pages 10 to 15) doesn't ask for the CVs in the envelope and page 23 asks the winner for the list of people. Without the CVs the technical document throws the bid out.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 43,
+     "quote": "en el momento de presentación de ofertas será suficiente la incorporación, en la plica, de una declaración responsable, quedando diferida la presentación de la documentación acreditativa completa"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "Las exigencias sobre titulación, experiencia y certificaciones profesionales que se atribuyen a cada perfil se deben acreditar en el momento procedimental de presentación de las plicas"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "es el que se ha descrito anteriormente. La NO incorporación de los CVs del personal propuesto para la ejecución de este contrato en la plica que se presente, significa que se descartará la plica presentada"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Variations on what is asked",
+   "level": "serious",
+   "data": {
+    "first": "No se admitirán otras variantes que las establecidas en el presente pliego",
+    "second": "tiene capacidad para hacerlo"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "es un contrato de suministro. No se admitirán otras variantes que las establecidas en el presente pliego"
+    },
+    {
+     "document": "technical",
+     "page": 56,
+     "quote": "si el licitador cree conveniente la introducción de variaciones en alguna de ellas siempre y cuando puedan justificarse en aras a la consecución de un mejor resultado, tiene capacidad para hacerlo, a su cargo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether others can do part of the service",
+   "level": "serious",
+   "data": {
+    "first": "todo el personal que ejecute la prestación de los servicios objeto de este contrato sean recursos propios del adjudicatario",
+    "second": "podrá concertar con terceros la realización parcial de la prestación"
+   },
+   "note": "It can be read as own staff for the security centre, and others only for the supply",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Se requiere que todo el personal que ejecute la prestación de los servicios objeto de este contrato sean recursos propios del adjudicatario"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "éste podrá concertar con terceros la realización parcial de la prestación"
+    },
+    {
+     "document": "technical",
+     "page": 55,
+     "quote": "Visto que en este contrato se prevé subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the bid is corrected",
+   "level": "serious",
+   "data": {
+    "first": "a través de la Plataforma",
+    "second": "en el Registro General"
+   },
+   "note": "There are only three working days to correct it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "presenten obligatoriamente también por medios electrónicos, y a través de la Plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "como los trámites de subsanación de deficiencias"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "para que los licitadores corrijan o subsanen las deficiencias, mediante escrito que deberán presentar en el Registro General"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Access to the systems of the buyer",
+   "level": "minor",
+   "data": {
+    "first": "no requiere acceso a los sistemas/recursos de información",
+    "second": "facilitará medios seguros de conexión remota"
+   },
+   "note": "The clause on personal data is written for a contract without access; if there is access later, another contract on data is signed.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "El prestador de servicios no requiere acceso a los sistemas/recursos de información (automatizado o en papel) del Responsable"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "facilitará medios seguros de conexión remota, a los que el adjudicatario deberá acomodarse, para la instalación, configuración, gestión, explotación"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Se deberán instalar, en la infraestructura TIC del Ayuntamiento, tantos agentes como sean necesarios"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the seven working days for the papers of the winner start",
+   "level": "minor",
+   "data": {
+    "first": "a contar desde el envío de la comunicación",
+    "second": "a contar desde el siguiente a aquél en que hubiera recibido el requerimiento"
+   },
+   "note": "Page 21 says from the sending too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "en el plazo de siete días hábiles a contar desde el envío de la comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "dentro del plazo de siete días hábiles, a contar desde el siguiente a aquél en que hubiera recibido el requerimiento"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "10",
+    "formula": "10 * (budget - bid) / (budget - lowest)",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The budget is 59,999 €, without tax",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "CRITERIO NÚMERO 1.1 (hasta un máximo de 10 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "POi = 10*((59.999-Oi)/(59.999-MO))"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "una oferta es anormal cuando se aprecien los parámetros objetivos recogidos en el artículo 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "se considera que el precio es el único criterio cuantitativamente relevante para determinar la viabilidad de la oferta"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration with the model of the document",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable del licitador, de conformidad con lo que dispone el artículo 140.1 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Companies without a group also send it, saying so.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración expresa relativa al grupo empresarial al que pertenece la empresa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Oferta económica: El licitador podrá mejorar a la baja el precio de licitación del contrato, ajustándose al modelo siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promises for the scored criteria",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To win those points",
+   "note": "They go in the model of the price bid.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Compromiso/s, en su caso, de implementar los siguientes criterios cualitativos, (especificando cantidad y con las características establecidas en los pliegos)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the staff will be fully available from the security centre",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable de que el personal adscrito requerido, estará disponible plenamente desde el Centro de Operaciones de Ciberseguridad"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 43,
+     "quote": "Igualmente deberá aportarse una declaración responsable de que el personal adscrito estará disponible plenamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the company (ENS and ISO)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Certificaciones a la empresa: ENS, ISO27001, ISO20001, ISO9001, ISO14001 e ISO22301"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 45,
+     "quote": "La acreditación se realizará mediante aporte de copia auténtica de los certificados correspondientes como parte de la documentación que se incluya en la plica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being a member of FIRST, CSIRT.es, TF-CSIRT and ISMS Forum",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Se deberá aportar documentación (original, o copia auténtica) que certifique la membresía. Dicha documentación se incluirá en la plica"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Dicha documentación se incluirá en la plica (apartado 2º sobre documentación a presentar en la plica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only the technical document asks for it. Without the addresses of the centres or the list of security measures the bid is thrown out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "la documentación a presentar en la plica debe organizarse siguiendo el siguiente índice de contenidos"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "DETALLE DE REQUISITOS Y CARACTERÍSTICAS TÉCNICAS DE SUMINISTRO Y SERVICIOS PROPUESTOS PARA SATISFACER EL OBJETO DEL CONTRATO"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "En la plica que se presente se debe especificar el número de centros físicos y la dirección postal de cada uno de ellos"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "En la plica presentada se debe enumerar dichas medidas de seguridad, tanto lógicas como físicas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Schedule",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only the technical document asks for it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "la documentación a presentar en la plica debe organizarse siguiendo el siguiente índice de contenidos"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "CRONOGRAMA PROPUESTO PARA LA EJECUCIÓN DEL CONTRATO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the subcontractors, what they do and where",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If something is subcontracted",
+   "note": "It includes where the systems and the data are.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 54,
+     "quote": "Es necesario que la entidad adjudicataria identifique a todas las entidades subcontratadas que participarán en la ejecución de los servicios objeto de la licitación, tanto en la oferta presentada como durante la vigencia del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register, or receipt of the application, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has its own model",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Certificación o acreditación de la solicitud de la correspondiente inscripción del licitador en el Registro Oficial de Licitadores y Empresas Clasificadas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Junto a la misma se incluirá una declaración responsable en los términos que siguen"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Que las circunstancias reflejadas en el certificado de inscripción o solicitud al que acompaña esta declaración"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Project manager and team, with their CVs and copies of their certificates",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Without the CVs the bid is left out (technical, page 42)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro del SOBRE/ARCHIVO ÚNICO se incluirá la siguiente documentación"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "DESIGNACIÓN DE LA PERSONA QUE ASUMIRÁ LA DIRECCIÓN Y COORDINACIÓN DEL PROYECTO, ASÍ COMO PERSONAS ADSCRITAS A LA EJECUCIÓN DEL CONTRATO"
+    },
+    {
+     "document": "technical",
+     "page": 43,
+     "quote": "Cada plica que se presente debe incluir, como anexo a los CVs del personal que ejecutará el contrato, copia de los certificados"
+    },
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "se deberá aportar en la plica que se presente el curriculum vitae (CV) de los mismos"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "la documentación a presentar en la plica debe organizarse siguiendo el siguiente índice de contenidos"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "tender": "16658087",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the activity of the contract, in one of the last three years, lot 1",
+   "lot": "1",
+   "data": {
+    "amount": "superior al valor anual medio estimado del contrato"
+   },
+   "note": "122.000 € in five years are 24.400 € a year. Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "haber tenido en alguno de los tres últimos ejercicios concluidos una cifra de negocio en la actividad objeto de la presente licitación superior al valor anual medio estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the activity of the contract, in one of the last three years, lot 2",
+   "lot": "2",
+   "data": {
+    "amount": "superior al valor anual medio estimado del contrato"
+   },
+   "note": "143.300 € in five years are 28.660 € a year. Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "haber tenido en alguno de los tres últimos ejercicios concluidos una cifra de negocio en la actividad objeto de la presente licitación superior al valor anual medio estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, shown before the award",
+   "data": {
+    "amount": "De cuantía suficiente"
+   },
+   "note": "No minimum amount",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "De cuantía suficiente para cubrir las eventuales responsabilidades que se deriven de la actividad profesional prestada"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Acreditación de tener concertada una póliza de responsabilidad civil que cubra los riesgos derivados de su actividad"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "UiPath licences supplied in the last three years",
+   "lot": "1",
+   "data": {
+    "amount": "24.000 €",
+    "years": "2022, 2023 y 2024"
+   },
+   "note": "Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Relación de los principales suministros celebrados en los tres últimos años (2022, 2023 y 2024) del mismo tipo al que corresponde el objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "cuyo importe en total sea igual o superior a 24.000 € (IVA excluido) por suministro de licencias Uipath"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years, one certificate for each year",
+   "lot": "2",
+   "data": {
+    "amount": "igual o superior al presupuesto de licitación",
+    "certificates": "tres certificados de buena ejecución, uno para cada año"
+   },
+   "note": "The budget of lot 2 is 57.320 €. Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "avalada al menos, por tres certificados de buena ejecución, uno para cada año, la suma de los cuales deberá ser de importe igual o superior al presupuesto de licitación (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Lote 2: 57.320,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Coordinator of the service",
+   "lot": "2",
+   "data": {
+    "degree": "Ingeniería Técnica o Grado en Informática, Telecomunicaciones, Matemáticas, Física",
+    "years as project manager": "más de 4 años",
+    "years in RPA": "más de 2 años"
+   },
+   "note": "Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Un Coordinador/a del Servicio, con formación en Ingeniería Técnica o Grado en Informática, Telecomunicaciones, Matemáticas, Física. Experiencia en más de 4 años como jefe de proyectos TIC. Experiencia de más de 2 años en proyectos RPA"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Los tres perfiles tendrán que ser ocupados por tres personas diferentes"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior consultant of processes",
+   "lot": "2",
+   "data": {
+    "degree": "Ingeniería Técnica o Grado en Informática, Telecomunicaciones, Matemáticas, Física o afín",
+    "years in RPA": "más de 3 años",
+    "years as functional analyst": "más de 2 años"
+   },
+   "note": "Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Un Consultor/a Senior Procesos/Negocio con formación en ingeniería Técnica o Grado en Informática, Telecomunicaciones, Matemáticas, Física o afín. Experiencia de más de 3 años en proyectos RPA. Experiencia de más de 2 años en analista funcional"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Los tres perfiles tendrán que ser ocupados por tres personas diferentes"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Developer of robots",
+   "lot": "2",
+   "data": {
+    "degree": "formación Profesional – Grado Superior",
+    "years in RPA": "más de 2 años",
+    "years in web automation": "más de 2 años"
+   },
+   "note": "Only the winner proves it (pages 50 and 53)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Un Desarrollador/a de robots con titulación profesional superior, formación Profesional – Grado Superior del ámbito de competencias de las Tecnologías de la Información. Experiencia de más de 2 años en proyectos RPA. Experiencia de más de 2 años en librerías de automatización web"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Los tres perfiles tendrán que ser ocupados por tres personas diferentes"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Signing up in the bidding portal of the buyer",
+   "data": {
+    "portal": "Portal de Licitación Electrónica de EGARSAT"
+   },
+   "note": "It is not the State platform",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se realizará mediante el Portal de Licitación Electrónica de EGARSAT"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "por medio de los apoderados dados de alta por la empresa en el Portal"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the award",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Winner only",
+   "note": "One for each lot",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "☒ SI ☐ NO Importe: 5% del importe de adjudicación del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not replacing a person that the buyer does not want: 20 % of each monthly payment",
+   "data": {
+    "penalty": "20% en cada uno de los abonos",
+    "time": "15 días"
+   },
+   "note": "The buyer may choose to end the contract instead, and keep the guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "El contratista deberá atender esta exigencia en el plazo de 15 días desde la petición"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "imposición de una penalidad del 20% en cada uno de los abonos correspondientes a los meses en que se mantenga esa situación"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Incidents solved late: up to 20 % of the month for the critical ones",
+   "lot": "2",
+   "data": {
+    "critical": "0,20",
+    "serious": "0,10",
+    "minor": "0,05"
+   },
+   "note": "The share of late incidents, times the amount of the month, times 0.20, 0.10 or 0.05. The three can be added",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "CO = 0,20 por incidencia critica CO = 0,10 por incidencia grave CO = 0,05 por incidencia leve"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "IMD = (NAO - NAR) x IMS x CO"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Changing the people of the team: the same percentage of the month",
+   "lot": "2",
+   "data": {
+    "limit": "10% trimestral",
+    "penalty": "igual al porcentaje de rotación multiplicado por el importe mensual del servicio"
+   },
+   "note": "With a team of three, any change is over the limit",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "índice de rotación del equipo no podrá ser superior al 10% trimestral"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "por importe igual al porcentaje de rotación multiplicado por el importe mensual del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not changing a person of the team when the buyer asks, with the guarantee lost",
+   "data": {
+    "cause": "La ignorancia de cualquiera de estas peticiones",
+    "days": "15 días"
+   },
+   "note": "Or the fine of 20 % of each month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "El contratista deberá atender esta exigencia en el plazo de 15 días desde la petición"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "La ignorancia de cualquiera de estas peticiones dará derecho a rescindir el contrato con pérdida de la fianza"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the three people of the team",
+   "lot": "2",
+   "data": {
+    "cause": "deberá ser mantenido por la empresa adjudicataria durante toda la vigencia"
+   },
+   "note": "Any change also needs the approval of the buyer (page 6 of the technical document)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Este personal se integrará en el contrato, atribuyéndole el carácter de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "deberá ser mantenido por la empresa adjudicataria durante toda la vigencia del concierto"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what was offered to win points",
+   "data": {
+    "cause": "criterios de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Se atribuye carácter de obligación contractual esencial a los efectos del art. 211.1.f de la LCSP a los criterios de adjudicación definidos en el Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not having a plan of training and showing it at the start",
+   "data": {
+    "cause": "plan de formación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "el adjudicatario deberá presentar el plan de formación del personal asignado al contrato una vez iniciados los servicios"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The Ministry asks for it, or a new rule prevents it: the contract ends without any compensation",
+   "data": {
+    "cause": "requerimiento del Ministerio de Inclusión, Seguridad Social y Migraciones",
+    "compensation": "no dará lugar a derecho de indemnización"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Por requerimiento del Ministerio de Inclusión, Seguridad Social y Migraciones, o por dictarse normativa, incluso presupuestaria, que impida el desarrollo del presente contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "La resolución del contrato por este motivo no dará lugar a derecho de indemnización"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends early if its amount runs out",
+   "data": {
+    "limit": "importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Por haberse alcanzado el importe de adjudicación antes del vencimiento del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Nothing can be subcontracted, and the contract cannot pass to another company",
+   "data": {
+    "subcontracting": "NO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Posibilidad de subcontratar: ☐ SI ☒ NO"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "La cesión parcial o subcontratación a terceros sin la autorización expresa de EGARSAT"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences have to be there the day after signing",
+   "lot": "1",
+   "data": {
+    "time": "al día siguiente de la firma del contrato"
+   },
+   "note": "Never before 26 May 2025",
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "El primer año del contrato deberá poner a disposición de EGARSAT las licencias al día siguiente de la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Taking over the service, with its meetings, in the first 15 days",
+   "lot": "2",
+   "data": {
+    "days": "los 15 días naturales a partir de la formalización"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "La planificación detallada de reuniones durante los 15 días naturales a partir de la formalización del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "en este período de recepción del servicio al inicio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Degrees accepted for the coordinator: a closed list, or also similar ones",
+   "level": "serious",
+   "lot": "2",
+   "data": {
+    "first": "Informática, Telecomunicaciones, Matemáticas, Física",
+    "second": "Informática, Telecomunicaciones, Matemáticas, Física o afín"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Un Coordinador/a del Servicio, con formación en Ingeniería Técnica o Grado en Informática, Telecomunicaciones, Matemáticas, Física. Experiencia"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Ingeniería Técnica o Grado en Informática, Telecomunicaciones, Matemáticas, Física o afín"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the change of people is measured: each quarter or each year",
+   "level": "minor",
+   "lot": "2",
+   "data": {
+    "first": "trimestral",
+    "second": "anual"
+   },
+   "note": "With three people any change is over the limit in both ways",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "el índice de rotación trimestral del equipo de trabajo presencial sea superior al establecido en el Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Para calcular el índice de rotación anual se utilizará la siguiente regla"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points of what is scored with a formula in lot 2",
+   "level": "minor",
+   "lot": "2",
+   "data": {
+    "first": "80 puntos",
+    "second": "100 puntos"
+   },
+   "note": "The parts add up to 80: 60 for the price and 20 for the team",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "CRITERIOS VALORABLES AUTOMÁTICAMENTE (SOBRE C): Máximo 80 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "OFERTA VALORABLE MEDIANTE FÓRMULAS (Máximo 100 puntos)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the meetings to hand the service back take place: after signing, or when the contract ends",
+   "level": "minor",
+   "lot": "2",
+   "data": {
+    "first": "15 días naturales a partir de la formalización del contrato",
+    "second": "al finalizar el contrato"
+   },
+   "note": "A plan worth up to 10 points. The same paragraph makes clear that it is the end",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "La planificación detallada de reuniones durante los 15 días naturales a partir de la formalización del contrato, así como los asistentes a estas reuniones"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "en este período de devolución del servicio al finalizar el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The points of each unit price in lot 2: 7.5, or 1 with the formula",
+   "level": "minor",
+   "data": {
+    "first": "máximo 7.5 puntos",
+    "second": "Importe de la oferta más económica / Importe de la oferta a valorar"
+   },
+   "note": "The formula does not say that it is multiplied by the points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "puntos proceso complejidad Trivial (máximo 7.5 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Puntos servicio objeto de valoración = Importe de la oferta más económica / Importe de la oferta a valorar"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether work with personal data can be subcontracted in lot 2",
+   "level": "serious",
+   "data": {
+    "first": "Posibilidad de subcontratar: ☐ SI ☒ NO",
+    "second": "Si fuera necesario subcontratar algún tratamiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Posibilidad de subcontratar: ☐ SI ☒ NO"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Si fuera necesario subcontratar algún tratamiento, este hecho se deberá comunicar previamente y por escrito al responsable"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "1",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bidder, 20 % below the budget; two, more than 20 % below the other bid; three or more, more than 10 % below the average of all the bids"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "1.1. OFERTA ECONÓMICA (Máximo 100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Si concurre un solo licitador, se considerará anormalmente baja cuando la oferta económica sea un 20% más baja que el presupuesto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "cuando la oferta económica sea inferior en más de 20% a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "cuando la oferta económica sea inferior en más de un 10% a la media aritmética de todas las ofertas económicas presentadas"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "2",
+   "data": {
+    "points": "60 of 100",
+    "formula": "for each of the eight unit prices, 7.5 * lowest / bid, and then added up",
+    "abnormal": "on the average of the unit prices: one bidder, 20 % below the average of the highest prices allowed; two, 20 % below the other bid; three or more, 10 % below the average of all the bids"
+   },
+   "note": "Seven prices by how hard the process is, and the hour of maintenance",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "1.1. OFERTA ECONÓMICA (Máximo 60 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "puntos mantenimiento (máximo 7.5 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Puntos servicio objeto de valoración = Importe de la oferta más económica / Importe de la oferta a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "TOTAL: Máximo 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "cuando la media de los importes unitarios ofertados por el licitador sea un 20% más baja que la media de los importes unitarios máximos establecidos en el pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "cuando la media de los importes unitarios ofertados por un licitador sea un 20% más baja que la media de los importes unitarios ofertados por el otro licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "cuando la media de los importes unitarios ofertados por un licitador sea un 10% más baja que la media de los importes unitarios ofertados por todos los licitadores"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Application form, annex 1",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "1º Anexo nº 1 (Modelo de Solicitud de participación)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "One for each lot, because their solvency is not the same",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Declaración responsable conforme el formulario de “Documento Europeo Único de Contratación”"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "el DEUC deberá cumplimentarse para cada lote o grupo de lotes"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "deberá presentar su propio DEUC junto con otro DEUC separado"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "deberá presentarse un DEUC separado en el que figure la información requerida por cada uno de los integrantes de la UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Compromiso de constitución de Unión Temporal de Empresas (UTE), en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Also the companies without a group, which say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Declaración expresa responsable relativa al grupo empresarial al que pertenece"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report with the plans to receive the service and to hand it back",
+   "lot": "2",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE B: CRITERIOS VALORABLES MEDIANTE JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Los licitadores deberán aportar una memoria donde detallarán la información necesaria"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Los licitadores deberán indicar qué documentos, o parte de los mismos, o datos de los incluidos en las proposiciones tienen la consideración de confidenciales, señalando los motivos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price of lot 1, annex 2",
+   "lot": "1",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE C: CRITERIOS VALORABLES AUTOMÁTICAMENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA LOTE 1 (SOBRE C)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Prices of lot 2, annex 2",
+   "lot": "2",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE C: CRITERIOS VALORABLES AUTOMÁTICAMENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA LOTE 2 (SOBRE C)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates and experience of the team that give points, annex 3",
+   "lot": "2",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "SOBRE C: CRITERIOS VALORABLES AUTOMÁTICAMENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "MODELO DE OFERTA TÉCNICA VALORABLE AUTOMÁTICAMENTE LOTE 2 (SOBRE C)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,829 @@
+{
+ "tender": "16722768",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Equity (own funds)",
+   "data": {
+    "amount": "5.829,40 €",
+    "percentage": "20%"
+   },
+   "note": "Of the last year with approved accounts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "los recursos propios vinculados al neto patrimonial, deberán ser como mínimo el 20% del valor anual medio estimado del contrato. El 20% del valor anual medio estimado del contrato es de 5.829,40 €"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "correspondiente al cierre del último ejercicio económico, para el que esté vencida la obligación de aprobación de cuentas anuales"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance",
+   "data": {
+    "amount": "87.441,00 €"
+   },
+   "condition": "Self-employed professionals, in place of the equity",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "En el caso de profesionales, se deberá aportar justificante de la existencia de un seguro de responsabilidad civil por riesgos profesionales, por importe igual o superior al valor estimado del contrato, cuyo importe es 87.441,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Supplies of PRESTO licences and their support",
+   "data": {
+    "amount": "20.402,90 €",
+    "years": "tres últimos años",
+    "one certificate of at least": "10.000,00 €"
+   },
+   "note": "In the best of the three years, which has to be a calendar year. Companies less than five years old give a commitment of means instead (page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "una relación de los suministros efectuados en el curso de los tres últimos años, que sean del mismo tipo,naturaleza y características"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "o superior al 70% del valor medio anual del contrato, esto es, igual o superior a 20.402,90 €"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Se considerarán trabajos de similares características el suministro de licencias PRESTO y servicios asociados de instalación, actualización, soporte y mantenimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Al menos un certificado por importe anual igual o superior a 10.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium category or higher",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "level": "categoría media o superior"
+   },
+   "note": "The bidder promises it and the winner proves it before the award. It has to be kept during the whole contract (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "resulten conformes con el RD 311/2022, por el que se regula el Esquema Nacional de Seguridad, mediante emisión de las correspondientes certificaciones de conformidad con el ENS, de categoría media o superior"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se solicitará al momento de la presentación de la documentación acreditativa del cumplimiento de los criterios de solvencia"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Mi compromiso a mantener la vigencia de las Certificaciones de Conformidad ENS durante la totalidad del plazo de ejecución del expediente"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "PRESTO partner allowed to sell its products, or maker",
+   "data": {
+    "what": "certificación de partner PRESTO"
+   },
+   "note": "The bidder promises it and the winner proves it with the technical solvency",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El licitador que resulte propuesto como adjudicatario deberá estar en disposición de la certificación de partner PRESTO y, estar autorizado a comercializar sus productos o, ser el fabricante de los mismas"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "todos los licitadores deberán presentar declaración responsable firmada por el represente legal de la empresa donde se indique el compromiso de que, en caso de resultar propuesto como adjudicatario, obtendrá las certificaciones indicadas"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "registry": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Or in the register of the region",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "todos los licitadores que se presenten deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "los licitadores interesados en el presente procedimiento de licitación deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El 5% del precio final ofertado por el licitador, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "se exigirá, además de la garantía definitiva que figura en este apartado, una garantía complementaria del 5% del precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "En el caso de que una de estas ofertas económicas consideradas anormalmente bajas"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "una garantía complementaria de hasta un máximo del 5% del importe de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Paying wages late or below the collective agreement",
+   "data": {
+    "penalty": "10% del precio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Por incumplimientos o retrasos reiterados en el pago de los salarios o la aplicación de condiciones salariales inferiores a las derivadas de los Convenios Colectivos de aplicación que sea grave y dolosa, correspondiente al 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not meeting the cybersecurity duties",
+   "data": {
+    "penalty": "del 8% al 10% del precio de adjudicación"
+   },
+   "note": "Two minor breaches in six months make a serious one, and two serious ones a very serious one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 144,
+     "quote": "MUY GRAVES: del 8% al 10% del precio de adjudicación del contrato o resolución del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 144,
+     "quote": "GRAVES: del 4% al 7% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 144,
+     "quote": "LEVES: apercibimiento o penalización económica de 3% del precio de adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Very serious breach of airport security",
+   "data": {
+    "penalty": "de 8.001 a 18.000 euros"
+   },
+   "note": "Up to a fifth of the 87.441 euros of the contract. Serious breaches: 1.200 to 8.000 euros. It matters only if people go to the airports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 97,
+     "quote": "Muy Graves: penalización económica de 8.001 a 18.000 euros, que podrá llevar aparejada la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se tendrán en cuenta las incluidas en las cláusulas 41"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Very serious breach of the environmental duties",
+   "data": {
+    "penalty": "de 5.001 euros a 10.000 euros"
+   },
+   "note": "More than a tenth of the 87.441 euros of the contract. Serious breaches: 1.501 to 5.000 euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "MUY GRAVES: de 5.001 euros a 10.000 euros o rescisión del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se tendrán en cuenta las incluidas en las cláusulas 41"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Putting a solution into service late",
+   "data": {
+    "penalty": "4% por cada 5 DIAS_DE_RETRASO",
+    "maximum": "100%"
+   },
+   "condition": "If projects or changes of the software are ordered",
+   "note": "4% if the project is critical and 2,5% if it is standard. A project that causes serious trouble can lose 25% (page 47)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Se aplicará una penalización del 4% por cada 5 DIAS_DE_RETRASO aplicado a la facturación total de la solución considerado, hasta un máximo del 100%"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Se aplicará una penalización del 2,5% por cada 5 DIAS_DE_RETRASO"
+    },
+    {
+     "document": "technical",
+     "page": 47,
+     "quote": "la penalización sería del 100%, es decir, no procedería el pago de la Solución"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work, or breaking the special condition about using no paper, when it is very serious, of the price of the contract",
+   "data": {
+    "amount": "hasta el máximo legal del 10%"
+   },
+   "note": "As a rule 0.5 % for the special condition and 1 % for bad work",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La cuantía de penalización será un 0,5% del precio del contrato, salvo que, motivadamente, el órgano de contratación estime que el incumplimiento es grave o muy grave, en cuyo caso podrán alcanzar hasta un 5% o hasta el máximo legal del 10%, respectivamente"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Como regla general, su cuantía será un 1% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la eliminación del papel como soporte en cualquiera de las acciones que conlleve la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Missing the service levels, with a very serious fault, of what is billed in the period",
+   "data": {
+    "amount": "hasta un 40%"
+   },
+   "note": "Up to 20 % for the indicators, and 20 % more for a very serious fault, which is choosing the penalty instead of solving the problem",
+   "where": [
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "no podrán superar el 20% de la cantidad total a certificar en el periodo considerado"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "resultando en un importe máximo de penalización cunado se dé una situación de falta muy grave de hasta un 40%"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "En dicho se aplicará una penalización del 20% de la certificación del periodo"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "El tiempo de resolución para considerar que se ha cumplido, debe ser ≤ 120minutos"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "aplicar el (1,1 * %_NO_RESOLUCION_URGENTES) a la facturación del periodo del Área"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract without a cause",
+   "data": {
+    "compensation": "1% del precio de adjudicación del contrato de las prestaciones dejadas de realizar"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 104,
+     "quote": "En caso de desistimiento por parte de Aena el contratista tendrá únicamente derecho a un 1% del precio de adjudicación del contrato de las prestaciones dejadas de realizar"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not putting the guarantee back to its amount in time",
+   "data": {
+    "deadline": "diez días naturales"
+   },
+   "note": "After a penalty taken from it, or after a change of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "la empresa repondrá dicha garantía en la cantidad incautada en el plazo de diez días naturales desde que se produzca la incautación. De no producirse la reposición de la garantía en su cuantía original en la forma expuesta, Aena podrá declarar resuelto el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "De no producirse la reposición de la fianza en su cuantía original en la forma expuesta, AENA S.M.E., S.A. podrá declarar resuelto el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 144,
+     "quote": "De no producirse la reposición de la garantía en su cuantía original en la forma expuesta, Aena podrá declarar resuelto el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "en el plazo de diez (10) días contados desde que se le notifique la modificación del contrato, la constitución de la fianza correspondiente. De no cumplirse este requisito por causas imputables al mismo, la contratante podrá declarar resuelto el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends when its budget runs out",
+   "data": {
+    "cause": "hasta el agotamiento del presupuesto del contrato"
+   },
+   "note": "The buyer can also buy less than the budget without paying for it (page 28)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "a contar desde la fecha de formalización del contrato o hasta el agotamiento del presupuesto del contrato, lo que antes ocurra"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Aena se reserva la facultad de no ejecutar el presupuesto en su totalidad"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Reaching the highest penalty of the service levels in three periods in a row",
+   "data": {
+    "limit": "tres periodos consecutivos"
+   },
+   "note": "Preferring the penalty to solving the problem and hindering the handover to the next company are also very serious faults that can end the contract (pages 40 and 41).",
+   "where": [
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "Si en tres periodos consecutivos la penalización aplicada al adjudicatario alcanzara el valor máximo establecido, automáticamente dicho escenario se considerará como falta muy grave"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "pudiendo además ser causa de rescisión unilateral del contrato por parte de Aena"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "que condujera a preferir la aplicación de una penalización a la resolución de un incumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 143,
+     "quote": "Cualquier medida conducente a preferir la penalización frente a la resolución del problema, puede ser causa de rescisión unilateral del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Support all day, every day of the year",
+   "data": {
+    "hours": "00:00 h a 23:59 h de lunes a domingo durante los 365 días al año"
+   },
+   "note": "The rest of the service: 8:00 to 18:00 from Monday to Friday, and 9:00 to 15:00 on holidays and weekends. More hours if needed, at no extra price. The service is given from the company's own offices",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "El adjudicatario deberá proporcionar un soporte técnico en horario de 00:00 h a 23:59 h de lunes a domingo durante los 365 días al año para que las incidencias se resuelvan a la mayor brevedad"
+    },
+    {
+     "document": "technical",
+     "page": 35,
+     "quote": "El horario correspondiente al Servicio Técnico requerido al adjudicatario por defecto será de 00:00 h a 23:59 h de lunes a domingo durante los 365 días al año"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "con una disponibilidad de localización y actuación inmediatas"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Professional liability insurance",
+   "data": {
+    "amount": "3.000.000 €"
+   },
+   "note": "Almost 35 times the price of the contract. The table also asks for product liability insurance (RC Productos), but clause 21 gives no amount for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Póliza de Responsabilidad Civil Profesional TECH Póliza Responsabilidad Civil Profesional en la que se garantice la responsabilidad del adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "con un límite mínimo de indemnización de 3.000.000 €, por siniestro y en agregado anual"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Póliza de Responsabilidad Civil Profesional TECH"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Antes del inicio de la prestación del suministro y durante el plazo de ejecución, el contratista deberá tener suscritos los siguientes seguros"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the new guarantee period is after replacing a product",
+   "level": "serious",
+   "data": {
+    "first": "3 AÑOS",
+    "second": "veinticuatro meses"
+   },
+   "note": "It says that the whole period starts again, and the whole period is three years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "tendrá una duración de 3 AÑOS computado de acuerdo con las reglas que se recogen a continuación"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se iniciará de nuevo de forma íntegra (esto es, otorgará derecho a un plazo adicional de garantía de veinticuatro meses)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the minutes of a meeting have to be sent",
+   "level": "minor",
+   "data": {
+    "first": "en un plazo no superior a 24 horas",
+    "second": "en un plazo máximo de 2 días laborales"
+   },
+   "note": "The second one is in the service level annex, which says that the body of the document goes first",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Una vez celebrada la reunión, en un plazo no superior a 24 horas, el adjudicatario enviará el acta del Comité"
+    },
+    {
+     "document": "technical",
+     "page": 44,
+     "quote": "Las actas deberán enviarse en un plazo máximo de 2 días laborales"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "more than 30 % below the average of the bids, worked out without those that are more than 10 % above the average of all of them"
+   },
+   "note": "The price is the only criterion and the lowest bid wins, so no points are given. Saying 100 points is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "La Mesa de Contratación realizará la propuesta de adjudicación a favor del candidato que haya realizado la mejor oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "toda proposición cuyo valor sea inferior en más de un 30% a la media corregida de las ofertas económicas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "no se tendrán en consideración las ofertas cuyo valor sea superior en más de un 10% a la media aritmética MO del punto anterior"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration, annex I",
+   "data": {
+    "envelope": "DA"
+   },
+   "note": "It includes the Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre DA. Sobre de Documentación Administrativa”: fichero DA"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Los licitadores deberán aportar una declaración responsable que se ajustará al modelo del Anexo I del presente Pliego, que deberá estar firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "En el “Sobre DA: Sobre de Documentación Administrativa” debe incluirse el fichero que contenga la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about confidential data and documents, annex XVII",
+   "data": {
+    "envelope": "DA"
+   },
+   "note": "Compulsory for everybody. Page 44 calls it annex XVI by mistake",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre DA. Sobre de Documentación Administrativa”: fichero DA"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "ANEXO XVII RELATIVO A LA DECLARACIÓN DE CONFIDENCIALIDAD DE DATOS E INCLUIRLO EN EL FICHERO DA"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Declaración de confidencialidad de datos y documentos. Anexo XVI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the company that lends its means",
+   "data": {
+    "envelope": "DA"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre DA. Sobre de Documentación Administrativa”: fichero DA"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "los empresarios a cuyas capacidades se acuda quedarán solidariamente obligados al cumplimiento del contrato, debiendo aportar el compromiso documental en las ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 123,
+     "quote": "COMPROMISO DE INTEGRACIÓN DE LA SOLVENCIA ECONÓMICA Y FINANCIERA CON MEDIOS EXTERNOS"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "la presentación a tal efecto del compromiso responsable por escrito de dichas entidades (Anexo XV)"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "En el “Sobre DA: Sobre de Documentación Administrativa” debe incluirse el fichero que contenga la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "DA"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre DA. Sobre de Documentación Administrativa”: fichero DA"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "En el “Sobre DA: Sobre de Documentación Administrativa” debe incluirse el fichero que contenga la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on reciprocity from the Spanish trade office abroad",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Dicho informe será elaborado por la correspondiente Oficina Económica y Comercial de España en el exterior y se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of meeting the technical document",
+   "data": {
+    "envelope": "DT"
+   },
+   "note": "Without it the bid is out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Esta documentación se incluirá en el fichero de documentación técnica “DT”"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se deberá entregar una declaración responsable firmada por representante legal de la empresa en España"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of having the PRESTO partner certificate if chosen",
+   "data": {
+    "envelope": "DT"
+   },
+   "note": "Without it the bid is out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Esta documentación se incluirá en el fichero de documentación técnica “DT”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "todos los licitadores deberán presentar declaración responsable firmada por el represente legal de la empresa donde se indique el compromiso de que, en caso de resultar propuesto como adjudicatario, obtendrá las certificaciones indicadas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the National Security Scheme (ENS)",
+   "data": {
+    "envelope": "DT"
+   },
+   "note": "Without it the bid is out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Esta documentación se incluirá en el fichero de documentación técnica “DT”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "todos los licitadores deberán proporcionar declaración responsable firmada por el represente legal de la empresa donde se indique el compromiso de que, en caso de resultar propuesto como adjudicatario, proporcionará la certificación indicada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "OE"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre OE. Sobre de Oferta Económica”: fichero OE"
+    },
+    {
+     "document": "administrative",
+     "page": 109,
+     "quote": "La proposición económica deberá ser cumplimentada de acuerdo con este modelo. El incumplimiento de este requisito será causa automática de exclusión"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "El fichero correspondiente se presentará en la forma prevista en el Anexo correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "En el “Sobre OE: Sobre de Oferta Económica” debe incluirse el fichero que contenga la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 109,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company whose means are used, annex I",
+   "data": {
+    "envelope": "DA"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre DA. Sobre de Documentación Administrativa”: fichero DA"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable de conformidad con el Anexo I al presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint venture, annex I",
+   "data": {
+    "envelope": "DA"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Sobre DA. Sobre de Documentación Administrativa”: fichero DA"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "se aportará una declaración responsable por cada empresa participante en la que figurará la información requerida en estos casos en el Anexo I"
+    }
+   ]
+  }
+ ]
+}

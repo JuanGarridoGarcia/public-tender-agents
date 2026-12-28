@@ -1,0 +1,377 @@
+{
+ "tender": "19291079",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "lot": "1",
+   "data": {
+    "minimum": "12.688,43 €",
+    "period": "tres últimos"
+   },
+   "note": "100 % of the yearly value of the lot. Another company that lends its accounts answers together with the bidder (page 67)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Volumen anual de negocios de la persona licitadora que referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "de virtualización 12 12.688,43 € 12.688,43 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "lot": "2",
+   "data": {
+    "minimum": "15.803,03 €",
+    "period": "tres últimos"
+   },
+   "note": "100 % of the yearly value of the lot. Another company that lends its accounts answers together with the bidder (page 67)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Volumen anual de negocios de la persona licitadora que referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "gestor de bases de datos 36 47.409,09 € 15.803,03 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "lot": "1",
+   "data": {
+    "minimum": "12.688,43 €",
+    "period": "Últimos 3 años"
+   },
+   "note": "Companies less than five years old can show instead that the maker has authorised them, with a partner certificate or a letter (page 67)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Se exige que el importe anual acumulado sin incluir impuestos en el año de mayor ejecución sea igual o superior al 100% del valor anual medio"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "12 12.688,43 € 12.688,43 €"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "a efectos de justificar la solvencia técnica19: Últimos 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "lot": "2",
+   "data": {
+    "minimum": "15.803,03 €",
+    "period": "Últimos 3 años"
+   },
+   "note": "Companies less than five years old can show instead that the maker has authorised them, with a partner certificate or a letter (page 67)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Se exige que el importe anual acumulado sin incluir impuestos en el año de mayor ejecución sea igual o superior al 100% del valor anual medio"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "gestor de bases de datos 36 47.409,09 € 15.803,03 €"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "a efectos de justificar la solvencia técnica19: Últimos 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Maker of the software, or partner authorised by it",
+   "data": {
+    "authorisation": "partners autorizados"
+   },
+   "note": "VMware in lot 1 and Oracle in lot 2. The winner has to prove it, but the documents do not say when. It is not in the solvency, except for new companies (administrative document, page 67)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "son proporcionadas por el fabricante o por entidades autorizadas de su red de distribución y/o partners autorizados"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "ni aquellas adquiridas fuera de los canales de distribución autorizados"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders (ROLECE), or the one of Andalusia",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "On the last day to bid. Having asked for it before that day is enough (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberán estar inscritas en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Excepción a la obligación de inscripción en el Registro de licitadores: no"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5 %"
+   },
+   "note": "In 7 working days, or kept from the invoice if the winner asks for it. There is no extra guarantee (page 68)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "En caso afirmativo: 5 % del precio final ofertado (excluido el IVA)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "una garantía del 5% del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "Whether the special appeal can be used",
+   "level": "minor",
+   "data": {
+    "first": "Contrato susceptible de recurso especial en materia de contratación: Sí",
+    "second": "inferior o igual a cien mil euros"
+   },
+   "note": "The estimated value is 60.097,52 €, so page 56 sends to the ordinary appeals",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Contrato susceptible de recurso especial en materia de contratación: Sí"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "24.1. Contratos cuyo valor estimado sea inferior o igual a cien mil euros. Los actos que se dicten en los procedimientos de adjudicación podrán ser objeto de recurso de conformidad con lo dispuesto en la Ley 39/2015"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Valor estimado del contrato: 60.097,52 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "One price bid for each lot, or a single one for the whole supply",
+   "level": "serious",
+   "data": {
+    "first": "Deberá cumplimentarse una proposición económica por cada lote",
+    "second": "un documento de oferta económica para la totalidad del suministro"
+   },
+   "note": "Page 70 also asks for one bid for each lot, with only the price of that lot",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "Deberá cumplimentarse una proposición económica por cada lote al que se licite"
+    },
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "Los licitadores deberán presentar un documento de oferta económica para la totalidad del suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "Cada persona licitadora solamente podrá presentar una proposición económica"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "1",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "1 Oferta económica Automática 100"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Único criterio de adjudicación relacionado con los costes: Sí"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "IEmin: importe económico de la oferta económica más baja (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "conforme a los supuestos previstos en el art. 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Lote 1. Mantenimiento del software de virtualización"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "2",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "1 Oferta económica Automática 100"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Único criterio de adjudicación relacionado con los costes: Sí"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "IEmin: importe económico de la oferta económica más baja (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "conforme a los supuestos previstos en el art. 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Lote 2. Mantenimiento del sistema gestor de bases de datos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has the group of companies, what is going to be subcontracted, the servers and the Spanish courts inside",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "conforme al modelo de declaración responsable unificada para procedimiento abierto simplificado contenido en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "únicamente se presentará el sobre electrónico nº 1, que pasará a denominarse “sobre electrónico único”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "El modelo para dicha declaración se encuentra en el Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "únicamente se presentará el sobre electrónico nº 1, que pasará a denominarse “sobre electrónico único”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "deberán presentar una declaración de compromiso de constitución en unión temporal, conforme al modelo establecido en el Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "únicamente se presentará el sobre electrónico nº 1, que pasará a denominarse “sobre electrónico único”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex V",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "One for each lot",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "La proposición, debidamente firmada y fechada, deberá ajustarse al modelo que figura en el Anexo V del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "únicamente se presentará el sobre electrónico nº 1, que pasará a denominarse “sobre electrónico único”"
+    }
+   ]
+  }
+ ]
+}

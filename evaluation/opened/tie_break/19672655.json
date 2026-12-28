@@ -1,0 +1,542 @@
+{
+ "tender": "19672655",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years",
+   "data": {
+    "minimum": "22.350,00 euros"
+   },
+   "note": "The company has to have it, but does not have to prove it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "deberá ser al menos una vez y media el valor anual medio del contrato (22.350,00 euros IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "deberán poseer la solvencia mínima exigida en el presente anexo, aunque estén exentos de su acreditación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "One supply of FLOW-3D licences in the last three years",
+   "data": {
+    "minimum": "UN (1) suministro",
+    "product": "software Flow 3D"
+   },
+   "note": "The company has to have it, but does not have to prove it. A company of less than five years needs technical people trained in Flow 3D instead (pages 43 and 44)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "La realización durante los tres últimos años de al menos UN (1) suministro del mismo tipo o naturaleza al objeto del contrato que se licita"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "se entiende suministro de licencias de software técnico del software Flow 3D"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "deberán poseer la solvencia mínima exigida en el presente anexo, aunque estén exentos de su acreditación"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Official or authorised distributor of the maker, with its certificate, before signing",
+   "data": {
+    "certificate": "Certificado oficial del fabricante"
+   },
+   "condition": "Winner only",
+   "note": "It is only in the technical document; the list of papers of the winner does not name it (administrative document, pages 18 to 20)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "deberá acreditar, antes de la formalización del contrato, ser distribuidor oficial o distribuidor autorizado por el fabricante"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Certificado oficial del fabricante acreditando al licitador como distribuidor oficial"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the register of bidders of Aragón or in the official one of the State (ROLECE) before the last day for bids",
+   "data": {
+    "register": "REGISTRO LICITADORES DE LA COMUNIDAD AUTÓNOMA DE ARAGÓN"
+   },
+   "note": "Having applied for it before that day, with all the papers, is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "DECLARACIÓN DE INSCRIPCIÓN EN EL REGISTRO LICITADORES DE LA COMUNIDAD AUTÓNOMA DE ARAGÓN La inscripción tiene carácter obligatorio para licitar en el procedimiento abierto simplificado abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Registro de Licitadores de la Comunidad Autonomía de Aragón o en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defective work that is not put right in five days, of the price for each day, up to 10 %",
+   "data": {
+    "penalty": "1 % del precio del contrato"
+   },
+   "note": "It is 10 € a day for each 1.000 €. Breaking a promise of the bid also costs from 1 % up to 10 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "no fuera subsanado en un plazo máximo de (5) cinco días naturales a contar desde la comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "se aplicará una penalidad diaria equivalentes al 1 % del precio del contrato hasta el máximo al 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not keeping what the bid promised, of the price",
+   "data": {
+    "amount": "1 %",
+    "most": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Se aplicará una penalidad de un 1 % del precio del contrato hasta el máximo al 10% del precio del contrato (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Incumplimiento de los compromisos manifestados en la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end after 30 days of delay",
+   "data": {
+    "limit": "30 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Si el retraso supera el plazo de 30 días, el ITA podrá resolver el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the award criteria, an essential duty",
+   "data": {
+    "condition": "Criterios de adjudicación de las ofertas"
+   },
+   "note": "The mark is seen in the image of page 53",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Criterios de adjudicación de las ofertas (artículo 122.3 LCSP)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "serán causas de resolución las señaladas por el Órgano de Contratación en el ANEXO XI como obligaciones esenciales del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether it is invoiced once or in three yearly parts",
+   "level": "minor",
+   "data": {
+    "first": "una única factura por el importe total del contrato",
+    "second": "18.029,00 €"
+   },
+   "note": "The yearly parts are 2026, 2027 and 2028",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "emitirá una única factura por el importe total del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "2026 18.029,00 € 18.029,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "TOTAL 54.087,00 € 54.087,00 €"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El abono se efectuará a la entrega del objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the solvency has to be proved",
+   "level": "serious",
+   "data": {
+    "first": "se eximirá a los licitadores de la acreditación",
+    "second": "NO"
+   },
+   "note": "In page 44 the box marked is NO. The short procedure (article 159.6) has no proof of solvency",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "se eximirá a los licitadores de la acreditación de la solvencia económica y financiera y técnica y profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "S E E X I M E A L O S L I C I T A D O R E S D E L A A C R E D I T A C I Ó N D E L A S O L V E N C I A E C O N Ó M I C A Y F I N A N C I E R A Y T É C N I C A Y P R O F E S I O N A L : SI NO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether breaking the special condition ends the contract",
+   "level": "serious",
+   "data": {
+    "first": "Infracción grave a los efectos de imposición de penalidades",
+    "second": "serán causas de resolución las señaladas por el Órgano de Contratación en el ANEXO XI"
+   },
+   "note": "Annex IX marks only the penalty, and annex XI marks it as an essential duty. The marks are seen in the images of pages 51 and 53",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Causa de resolución del contrato de acuerdo con el artículo 202 Y 211 LCSP Infracción grave a los efectos de imposición de penalidades"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Condiciones especiales de ejecución del contrato (artículo 202 LCSP)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "serán causas de resolución las señaladas por el Órgano de Contratación en el ANEXO XI"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the software is delivered",
+   "level": "serious",
+   "data": {
+    "first": "mediante descarga electrónica",
+    "second": "en el soporte físico original"
+   },
+   "note": "The technical document lets the company choose, and the special condition only allows the download",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "se realicen mediante descarga electrónica de productos"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El adjudicatario deberá suministrar al INSTITUTO el software en el soporte físico original en las instalaciones del Instituto Tecnológico de Aragón, o habilitar su descarga online"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "100 * (budget - bid) / (budget - lowest)",
+    "abnormal": "one bid: more than 25 % under the budget; two: more than 20 % under the other; three or more: more than 10 % under the average"
+   },
+   "note": "The fraction is a picture. The averages leave out the bids that are too high, and with three bids a drop of more than 25 % is always too low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Se concederán 100 puntos a la oferta más económica y se asignará 0 puntos a las propuestas que sean iguales al presupuesto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Pmin = Precio de la oferta más baja de las presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "su oferta sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "la oferta que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "las ofertas que ofrezcan un precio inferior en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Single responsible declaration (DRU), which has the DEUC",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also has the group of companies, the promise to form the joint venture and the register (annex III). The bid is sent through the tender manager of the Government of Aragón, not the platform of the State",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "DECLARACIÓN RESPONSABLE UNICA (DRU)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DRU of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En estos casos cada una de las empresas deberá presentar su DRU"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DRU of each company that lends its means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "deberá presentarse una DRU por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales Españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "presentación de la solicitud de inscripción en algunos de estos Registros, con su documentación pertinente junto a la solicitud"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy on the capacity of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Informe que acredite la capacidad de obrar expedido por la Misión Diplomática Permanente u Oficina Consular de España"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex V",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The price is also written in the tender manager",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "La oferta económica será formulada conforme al modelo que se adjunta como ANEXO V"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical offer",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It gets no points. It says what modules are in and who gives the support",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Los licitadores deberán aportar, en su caso, oferta técnica conforme a lo dispuesto en el Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "En la oferta técnica presentada por el licitador figurarán detalladamente todas y cada una de las características generales del software a alquilar"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Separate file with the confidential information",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La información que los licitadores hayan considerado confidencial deberá presentarse de forma individualizada en un archivo electrónico diferenciado del resto"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof that the company does not pay VAT",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that do not have to pay VAT",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Esta justificación deberá acompañar a la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC)"
+    }
+   ]
+  }
+ ]
+}

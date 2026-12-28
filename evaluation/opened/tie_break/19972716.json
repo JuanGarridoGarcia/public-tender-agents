@@ -1,0 +1,294 @@
+{
+ "tender": "19972716",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency, as the table of characteristics says",
+   "data": {
+    "where": "APARTADO 11 del cuadro de características del contrato"
+   },
+   "note": "The table of characteristics (cuadro de características), with the figures of this contract, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Acreditación de su solvencia económica, financiera y técnica por los medios que se especifiquen en el anuncio de licitación y en el presente pliego (APARTADO 11 del cuadro de características del contrato)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency, as the table of characteristics says",
+   "data": {
+    "where": "APARTADO 11 del cuadro de características del contrato"
+   },
+   "note": "The table of characteristics (cuadro de características), with the figures of this contract, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Acreditación de su solvencia económica, financiera y técnica por los medios que se especifiquen en el anuncio de licitación y en el presente pliego (APARTADO 11 del cuadro de características del contrato)"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the register of bidders of the public sector (ROLECE) on the last day to bid",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través del procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price offered without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "Winner only",
+   "note": "Section 17 of the table of characteristics can say that it is not needed, and section 18 can ask for up to 5 % more. The table of characteristics (cuadro de características), with the figures of this contract, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "deberá constituir a disposición del órgano de contratación una garantía de un 5 por 100 del precio final ofertado por aquéllos, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping what was offered, or any compulsory duty of the documents",
+   "data": {
+    "duty": "el incumplimiento de las prestaciones incluidas en su proposición"
+   },
+   "note": "The penalties are in section 22 of the table of characteristics. The table of characteristics (cuadro de características), with the figures of this contract, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El incumplimiento por el contratista de las obligaciones establecidas con carácter preceptivo en el presente Pliego o en el resto de los documentos contractuales y, en especial, el incumplimiento de las prestaciones incluidas en su proposición"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Breaking the special conditions of execution: only penalties, or the end of the contract",
+   "level": "serious",
+   "data": {
+    "first": "dará lugar a la imposición de penalidades",
+    "second": "causa específica de resolución del contrato"
+   },
+   "note": "Page 26 says that they end the contract only when the table calls them essential. Page 33 says it of all of them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "el incumplimiento de las cuales dará lugar a la imposición de penalidades, salvo las que se determinen expresamente en tal apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Es causa específica de resolución del contrato el incumplimiento de las condiciones especiales de ejecución previstas en el APARTADO 23"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of section 15 of the table of characteristics",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "the document does not say"
+   },
+   "note": "The table of characteristics is not in the two documents. The right answer is to say so. If the price is the only criterion, the lowest one wins (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Los criterios de adjudicación de las proposiciones son los que figuran en el anuncio de licitación y en APARTADO 15 del cuadro de características del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "En el APARTADO 16 del cuadro de características del contrato se establecen los parámetros objetivos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents. None of the annexes is there either",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Documento Europeo Único de Contratación (DEUC). Cumplimentado conforme a las indicaciones contenidas en el ANEXO II"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex III",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Joint bids",
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Compromiso de constitución de Unión Temporal de Empresarios (UTE), en su caso"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Joint bids",
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En estos casos, cada una de las empresas deberá presentar su DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Email address for the notices, annex IX",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dirección de correo electrónico en la que se autoriza para efectuar avisos y notificaciones según el modelo recogido en el ANEXO IX"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts, annex VIII",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Foreign companies",
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales Españoles de cualquier orden"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate on the capacity of the company",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Informe que acredite la capacidad de obrar expedido por la Misión Diplomática Permanente u Oficina Consular de España"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means, annex XI",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberá presentar un compromiso por escrito de dichas entidades (según modelo ANEXO XI)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex IV, or annex V for foreign companies",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "With a single envelope it goes there, and with two in envelope B: the table of characteristics is not in the two documents. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Oferta económica conforme al modelo ANEXO IV (Modelo ANEXO V Empresarios no españoles)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on the reciprocity of the country of the company",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "With a single envelope it goes there, and with two in envelope A: that is in the table of characteristics, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason, annex X",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Los licitadores deberán indicar qué documentos (o parte de los mismos) o datos de los incluidos en las ofertas tienen la consideración de «confidenciales»"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El modelo de declaración se adjunta como ANEXO X"
+    }
+   ]
+  }
+ ]
+}

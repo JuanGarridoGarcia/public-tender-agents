@@ -1,0 +1,1514 @@
+{
+ "tender": "19198161",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "lot": "1",
+   "data": {
+    "minimum": "1.000.000 euros/año"
+   },
+   "note": "Being classified does not replace it (page 8). Another company's means can cover it (page 22)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al que se refiera el contrato, en los tres últimos ejercicios concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Lote nº 1: 1.000.000 euros/año"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "lot": "2",
+   "data": {
+    "minimum": "680.000 euros/año"
+   },
+   "note": "Being classified does not replace it (page 8). Another company's means can cover it (page 22)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al que se refiera el contrato, en los tres últimos ejercicios concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Lote nº 2: 680.000 euros/año"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, or the insurer's promise to give it",
+   "data": {
+    "minimum": "1.000.000 €"
+   },
+   "note": "For each lot. The best bidder shows it before the award, with the model of annex 5",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Salvo que se señale una cantidad distinta, la cobertura mínima asegurada será de 1.000.000 €"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Carta de garantía o certificado expedido por la correspondiente compañía de seguros donde se acredite el compromiso de cobertura o la cobertura de los seguros"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "la cobertura mínima asegurada será por el importe de 1.000.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Finished projects of port community systems or single windows in the last five years",
+   "lot": "1",
+   "data": {
+    "projects": "ocho (8)",
+    "minimum": "375.000 euros/año",
+    "maritime single window projects": "dos (2)",
+    "period": "últimos cinco años"
+   },
+   "note": "The amount is that of the best year. A company less than five years old may prove it in another way (footnote 11, page 6). Being classified does not replace it (page 8). Another company's means can cover it (page 22)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "disponer de al menos ocho (8) proyectos finalizados de PCS y/o ventanilla única en los últimos cinco años, debiendo ser el importe total de los servicios ejecutados referido al año de mayor ejecución, dentro del citado intervalo de tiempo de al menos 375.000 euros/año"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "De los 8 proyectos anteriores, al menos dos (2) deben ser de desarrollo e implementación de la EMSWe (Ventanilla Única Marítima Europea) en alguno de los Estados miembros de la UE, o Ventanillas únicas"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Finished projects of port management systems (PMS) in the last five years",
+   "lot": "2",
+   "data": {
+    "projects": "cinco (5)",
+    "minimum": "298.000 euros/año",
+    "period": "últimos cinco años"
+   },
+   "note": "The amount is that of the best year. A company less than five years old may prove it in another way (footnote 11, page 6). Being classified does not replace it (page 8). Another company's means can cover it (page 22)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "disponer de al menos cinco (5) proyectos finalizados de PMS en los últimos cinco años, debiendo ser el importe total de los servicios ejecutados referido al año de mayor ejecución, dentro del citado intervalo de tiempo de al menos 298.000 euros/año"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "experience": "superior a quince (15) años",
+    "projects": "al menos 3 proyectos",
+    "minimum of each project": "superior a un millón y medio de euros",
+    "method": "PMP® (Project Management Professional) o equivalente"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Un (1) Director/a de Proyecto -Titulación universitaria nivel MECES 3 (Máster) o superior, en ámbitos de Informática/Telecomunicaciones/Tecnologías de la información, o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Experiencia acreditada en dirección de proyectos bajo metodología PMP® (Project Management Professional) o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Experiencia acreditada superior a quince (15) años en la gestión del"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "desarrollo e implementación de PCS o Ventanillas Únicas, en proyectos de importe superior a un millón y medio de euros (al menos 3 proyectos)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "experience in ports and shipping": "superior a doce (12) años",
+    "experience in large projects": "superior a tres (3) años"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Jefe/a de Proyecto -Titulación universitaria nivel MECES 3 (Máster) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a doce (12) años de experiencia en la implementación de proyectos del sector marítimo-portuario"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a tres (3) años en la gestión en grandes proyectos, como PCS o Ventanillas Únicas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Expert in the maritime single window",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 2 (Grado) o superior",
+    "experience": "superior a doce (12) años"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Experto/a en Ventanilla Única Marítima -Titulación universitaria nivel MECES 2 (Grado) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a doce (12) años en el sector TIC de gestión portuaria/logística"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Cybersecurity expert",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "experience": "mínima de ocho (8) años",
+    "experience in ISO 27001 or ENS": "mínima de cuatro (4) años"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Experto/a en Ciberseguridad -Titulación universitaria nivel MECES 3 (Máster) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada mínima de ocho (8) años en el ámbito de la ciberseguridad, seguridad de la información o gestión de sistemas críticos"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada mínima de cuatro (4) años en proyectos de implantación de sistemas de gestión de seguridad de la información bajo normativas ISO 27001 y/o ENS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Architect",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "experience": "superior a quince (15) años"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Arquitecto/a -Titulación universitaria nivel MECES 3 (Máster) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a quince (15) años en arquitecturas software de proyectos vinculados a la logística"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Consultant",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 2 (Grado) o superior",
+    "experience": "superior a cinco (5) años"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Consultor/a -Titulación universitaria nivel MECES 2 (Grado) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a cinco (5) años como consultor de negocio y funcional en sistemas logísticos y portuarios"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst programmer",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 2 (Grado) o superior",
+    "experience": "superior a ocho (8) años"
+   },
+   "note": "At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Analista Programador/a -Titulación universitaria nivel MECES 2 (Grado) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a ocho (8) años en proyectos vinculados al sector de la logística y transporte"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Programmer",
+   "lot": "1",
+   "data": {
+    "people": "Un (1)",
+    "degree": "nivel MECES 2 (Grado) o superior",
+    "experience": "superior a doce ocho (8)"
+   },
+   "note": "The document writes two figures together, twelve and eight, and it does not say which one counts. At least eight people. The company promises them in annex 8, and cannot subcontract the project director, the project manager and the experts in cybersecurity and in the single window (page 31 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Un (1) Programador/a -Titulación universitaria nivel MECES 2 (Grado) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a doce ocho (8) en el desarrollo y análisis"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "aplicaciones para el transporte multimodal y la logística"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director",
+   "lot": "2",
+   "data": {
+    "people": "Un",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "experience": "mínimo quince (15) años",
+    "method": "PMP® (Project Management Professional) o equivalente"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Perfil 1: Un Director/a de proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Titulación universitaria nivel MECES 3 (Máster) o superior, en ámbitos de Informática"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Experiencia acreditada de mínimo quince (15) años como jefe/director de proyecto en gestión de proyectos TIC de gestión portuaria, proyectos SIG y en tecnologías de software libre"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Experiencia acreditada en dirección de proyectos bajo metodología PMP® (Project Management Professional) o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "lot": "2",
+   "data": {
+    "people": "Un",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "second degree": "Máster en Gestión Portuaria e Intermodal",
+    "certificate": "Certificación Scrum Master o equivalente",
+    "experience": "mínimo diez (10) años"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Perfil 2: Un Jefe/a de proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Titulación universitaria nivel MECES 3 (Máster) o superior en ámbitos de Informática"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Máster en Gestión Portuaria e Intermodal"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Certificación Scrum Master o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Experiencia acreditada de mínimo diez (10) años de experiencia como jefe de proyecto"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior consultant",
+   "lot": "2",
+   "data": {
+    "people": "Mínimo 2 personas",
+    "degree": "nivel MECES 3 (Máster) o superior",
+    "certificate": "Certificación Scrum Master o equivalente",
+    "experience": "al menos siete (7) años"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Perfil 3: Consultor/a senior. Mínimo 2 personas"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Todos ellos, titulación universitaria nivel MECES 3 (Máster) o superior"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Certificación Scrum Master o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "experiencia acreditada de al menos siete (7) años como consultor en proyectos TIC de gestión portuaria"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst programmer",
+   "lot": "2",
+   "data": {
+    "people": "Mínimo 3 personas",
+    "degree": "nivel MECES 2 (Grado) o superior",
+    "experience": "mínimo cinco (5) años"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Perfil 4: Analista programador/a. Mínimo 3 personas"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Todos ellos, titulación universitaria nivel MECES 2 (Grado) o superior en ámbitos de Informática"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "experiencia acreditada de mínimo cinco (5) años como analista programador en proyectos TIC de gestión portuaria"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "experiencia acreditada en desarrollo de proyectos de software libre, experiencia en entorno de desarrollo Eclipse y uso de tecnologías J2EE"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Engineer in geodesy and cartography",
+   "lot": "2",
+   "data": {
+    "people": "Mínimo 1 persona",
+    "degree": "2 (Grado) o superior",
+    "experience in geographic systems in ports": "mínimo cinco (5) años",
+    "experience in open source geographic systems": "mínima de 3 años",
+    "experience as analyst programmer": "cinco (5) años"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Perfil 5: Ingeniero/a en Geodesia y Cartografía. Mínimo 1 persona"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "titulación universitaria nivelMECES 2 (Grado) o superior en ámbitos de informática"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "experiencia acreditada de mínimo cinco (5) años en sistemas de información"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "en ámbitos portuarios y experiencia mínima de 3 años en proyectos GIS de software libre"
+    },
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "cinco (5) años como analista programador"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst programmer expert in EDI",
+   "lot": "2",
+   "data": {
+    "people": "Mínimo 1 persona",
+    "degree": "nivel MECES 2 (Grado) o superior",
+    "experience": "mínimo cinco (5) años"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "Perfil 6. Analista programador experto/a en EDI. Mínimo 1 persona"
+    },
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "Todos ellos, titulación universitaria nivel MECES 2 (Grado) o superior en ámbitos"
+    },
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "experiencia acreditada de mínimo cinco (5) años como analista programador"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support staff",
+   "lot": "2",
+   "data": {
+    "people": "Mínimo 3 personas",
+    "degree": "nivel MECES 2 (Grado) o superior o Formación Profesional de grado superior",
+    "experience": "mínimo tres (3) años"
+   },
+   "note": "At least twelve people. The company promises them in annex 8, and cannot subcontract the project director, the project manager, the senior consultants, the engineer in geodesy and the EDI expert (page 67 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "Perfil 7: Equipo de soporte. Mínimo 3 personas"
+    },
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "nivel MECES 2 (Grado) o superior o Formación Profesional de grado superior"
+    },
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "Experiencia acreditada de mínimo tres (3) años de experiencia como soporte"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS)",
+   "lot": "1",
+   "data": {
+    "level": "ALTO"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración o Certificación de conformidad con el Esquema Nacional de Seguridad (ENS), nivel mínimo ALTO, o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, ISO 27001",
+   "lot": "1",
+   "data": {
+    "standard": "UNE-EN-ISO/IEC 27001"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificación de Sistema de Gestión de Seguridad de la Información, de conformidad con la normativa UNE-EN-ISO/IEC 27001"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "IT service management, ISO 20000",
+   "lot": "1",
+   "data": {
+    "standard": "UNE-EN-ISO/IEC 20000"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificación de Sistemas de Gestión Calidad de Servicios de TI, de conformidad con la normativa UNE-EN-ISO/IEC 20000"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality management, ISO 9001",
+   "lot": "1",
+   "data": {
+    "standard": "UNE-EN-ISO/IEC 9001"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de Sistemas de Gestión de la Calidad, de conformidad con la normativa UNE-EN-ISO/IEC 9001"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Software development, CMMI",
+   "lot": "1",
+   "data": {
+    "standard": "CMMI DEV",
+    "level": "ML3"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación CMMI DEV - ML3 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS)",
+   "lot": "2",
+   "data": {
+    "level": "MEDIO"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración o Certificación de conformidad con el Esquema Nacional de Seguridad (ENS), nivel mínimo MEDIO, o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, ISO 27001",
+   "lot": "2",
+   "data": {
+    "standard": "UNE-EN-ISO/IEC 27001"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de Sistema de Gestión de Seguridad de la Información, de conformidad con la normativa UNE-EN-ISO/IEC 27001"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "IT service management, ISO 20000",
+   "lot": "2",
+   "data": {
+    "standard": "UNE-EN-ISO/IEC 20000"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de Sistemas de Gestión Calidad de Servicios de TI, de conformidad con la normativa UNE-EN-ISO/IEC 20000"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality management, ISO 9001",
+   "lot": "2",
+   "data": {
+    "standard": "UNE-EN-ISO/IEC 9001"
+   },
+   "note": "Or an equivalent one. Another company's certificate does not count (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de Sistemas de Gestión de la Calidad, de conformidad con la normativa UNE-EN-ISO/IEC 9001"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Estas certificaciones no podrán ser integradas por medio de la solvencia o capacidades de terceras entidades"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "GARANTÍA DEFINITIVA: SI □ NO 5% del importe adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "la cual deberá corresponderse con el 5% del importe adjudicación de cada lote I.V.A. excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "percentage": "hasta el 5%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "GARANTÍA COMPLEMENTARIA: Se exigirá al adjudicatario siempre que su propuesta económica haya estado incursa en presunción de baja por su bajo importe"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "sin que pueda superar en todo caso el importe máximo de hasta el 5% del importe de adjudicación de cada lote"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution, such as keeping the people promised or paying the wages on time",
+   "data": {
+    "amount": "diez por ciento (10%)",
+    "serious": "cinco por ciento (5%)",
+    "normal": "uno por ciento (1%)"
+   },
+   "note": "Of the budget. At most half of the price in all. The same scale applies to breaking what won points in the award, only if annex 1 says so (page 74)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Por incumplimiento de las condiciones especiales de ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "como regla general, su cuantía será un uno por ciento (1%) del presupuesto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "podrán alcanzar hasta un cinco por ciento (5%) o hasta el máximo del diez por ciento (10%)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "se configura como condición especial de ejecución"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work found when the service is received",
+   "data": {
+    "amount": "diez por ciento (10%)",
+    "serious": "cinco por ciento (5%)",
+    "normal": "uno por ciento (1%)"
+   },
+   "note": "Of the budget",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Por cumplimiento defectuoso: en el caso de que, al tiempo de la recepción"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "como regla general, su cuantía será un uno por ciento (1%) del presupuesto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "podrán alcanzar hasta un cinco por ciento (5%) o hasta el máximo del diez por ciento (10%)"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each hour late in solving an incident",
+   "data": {
+    "critical": "50€/hora retraso",
+    "serious": "25€/hora retraso",
+    "normal": "10€/hora retraso"
+   },
+   "note": "For each incident. A critical one costs 1,200 € for each whole day: 0.65 € for each 1,000 € of the budget of lot 1 and 0.75 in lot 2. The late start of the modules costs less than the legal scale: 0.20 € for each 1,000 € and working day (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Antes de 6 horas 50€/hora retraso"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "25€/hora retraso"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "10€/hora retraso, o por día laborable"
+    },
+    {
+     "document": "technical",
+     "page": 61,
+     "quote": "Antes de 6 horas 50€/hora retraso"
+    },
+    {
+     "document": "technical",
+     "page": 61,
+     "quote": "La penalización se refiere a cada incidencia cuyos tiempos no se cumplan"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Changing somebody of the team without the written agreement of the buyer",
+   "data": {},
+   "note": "The new person has to come within 15 working days (pages 31 and 67 of the technical document)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Cualquier sustitución del personal técnico o administrativo incluido en la oferta adjudicataria o adscrito con posterioridad al contrato deberá ser aceptada, expresamente por escrito, por la APB"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "El incumplimiento de esta obligación será considerado como causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Taking away the technical means without the agreement of the buyer",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "quedarán adscritos a la ejecución del contrato durante el curso de las partes del mismo en que han de utilizarse, no pudiendo retirarse sin consentimiento expreso del Responsable del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "El incumplimiento de esta obligación será considerado como causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "People who do not know what the bid said, or who do not work as the profile asks",
+   "data": {},
+   "note": "The work done is not paid either",
+   "where": [
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "La falsedad en el nivel de conocimientos técnicos de los perfiles que se incorporen"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "Cualquier discrepancia entre el perfil ofertado, lo requerido en el Pliego de Prescripciones Técnicas, y el desempeño real podrá suponer la no facturación de los trabajos, la sustitución del recurso y, en su caso, la resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 67,
+     "quote": "implicará la no facturación de los trabajos realizados en estas condiciones y la sustitución del mismo y, en su caso, la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Work without the regularity, the people or the means it needs counts as abandoned",
+   "data": {
+    "deadline": "quince (15) días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "entendiéndose producido tal, cuando las prestaciones no se desarrollen con la regularidad adecuada o con los medios humanos o materiales precisos para la normal ejecución del contrato en plazo"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "requerirá al Contratista para que regularice la situación en el plazo de quince (15) días a contar desde el requerimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping up the insurance and the other duties, or not handing in the papers that prove it",
+   "data": {
+    "cause": "incumplimiento sobrevenido de alguno de estos documentos"
+   },
+   "note": "A fine or the end of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "de las pólizas de seguros exigidas, de mantenimiento de la clasificación"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "el incumplimiento sobrevenido de alguno de estos documentos podrán, en su caso, dar lugar"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "ser causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Merger, split or sale of the company without telling the buyer or without replacing the guarantee",
+   "data": {
+    "deadline": "quince (15) días naturales"
+   },
+   "note": "Also if the new company does not have the solvency asked",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "el Contratista deberá notificar a la APB la circunstancia que se hubiera producido"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "De lo contrario, la APB podrá resolver el contrato, considerándose a todos los efectos como un supuesto de resolución por culpa del adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "en el plazo de quince (15) días naturales, incurriendo en caso contrario en causa de resolución"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Telephone support at any hour of any day",
+   "lot": "1",
+   "data": {
+    "hours": "24x7x365"
+   },
+   "note": "A table pasted as an image (page 27) also says 24x7 for critical incidents. The first level of support is given by the port authority (page 26). A critical incident has 30 minutes for the answer and 6 hours for the solution",
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "número de teléfono de soporte sin coste adicional asociado a la llamada con un horario 24x7x365 para dar soporte a los usuarios"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The person in charge of the project can be reached at any moment",
+   "data": {
+    "availability": "en todo momento"
+   },
+   "note": "In lot 2 the telephone of the project manager is asked only for working hours, from 8:00 to 20:00 (page 61)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Facilitar a la APB las formas de contacto permanente del Responsable del proyecto o Coordinador/a Técnico, y asegurarse de que está en disposición de atender en todo momento los requerimientos de la APB"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Telephone support on Saturdays",
+   "lot": "2",
+   "data": {
+    "hours": "sábados de 8:00 a 14:00"
+   },
+   "note": "For the port community",
+   "where": [
+    {
+     "document": "technical",
+     "page": 60,
+     "quote": "con un horario mínimo de lunes a viernes de 8:00 a 20:00 y sábados de 8:00 a 14:00"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The tender is urgent",
+   "data": {
+    "procedure": "URGENTE"
+   },
+   "note": "The published record gives until 24 March 2026, sixteen days after the notice",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "CLASE DE EXPEDIENTE: □ORDINARIO URGENTE"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Date for the modules of the second phase of lot 2",
+   "level": "serious",
+   "lot": "2",
+   "data": {
+    "first": "1-1-2028",
+    "second": "1-1-2027"
+   },
+   "note": "The table of penalties gives a single date for all the modules of the section before, which has two phases",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Segunda implantación de otros módulos: Se producirá en el año 2027 (Desde el 1-1-2027 a 1-1-2028)"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "los módulos a instalar definidos en el apartado anterior, conformidad con lo dispuesto en el Anexo nº 2 para el LOTE nº 2 1-1-2027 0,20 € por cada 1000 € de contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Years of experience of the programmer",
+   "level": "serious",
+   "lot": "1",
+   "data": {
+    "first": "doce",
+    "second": "ocho (8)"
+   },
+   "note": "The two figures are in the same sentence. The analyst programmer needs more than eight",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia acreditada superior a doce ocho (8) en el desarrollo y análisis"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "1",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "with five or more bids, a discount more than 4 points above the reference discount, which is the average of the discounts that are within one standard deviation of the average; with fewer than five, more than 4 points above the average discount; also a price that may break the wage agreements"
+   },
+   "note": "Annex 1 of the administrative document, with the specific rules of each lot, is not in the PDF. All the criteria with a formula add up to 30 points at most, and those that depend on a judgement to 70. There is a level of quality that is not acceptable (page 35), but its figure is in that annex too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Los criterios específicos que han de servir de base para la adjudicación se determinan en el Anexo nº1 de Normas Específicas"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Criterios de adjudicación cuantificables mediante la aplicación de fórmulas (Y) = 30"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "mayor o igual que cinco (5): BO > BR + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "menor que cinco (5): BO > BM + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "pudiera vulnerar los convenios colectivos sectoriales vigentes"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "2",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "with five or more bids, a discount more than 4 points above the reference discount, which is the average of the discounts that are within one standard deviation of the average; with fewer than five, more than 4 points above the average discount; also a price that may break the wage agreements"
+   },
+   "note": "Annex 1 of the administrative document, with the specific rules of each lot, is not in the PDF. All the criteria with a formula add up to 30 points at most, and those that depend on a judgement to 70. There is a level of quality that is not acceptable (page 35), but its figure is in that annex too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Los criterios específicos que han de servir de base para la adjudicación se determinan en el Anexo nº1 de Normas Específicas"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Criterios de adjudicación cuantificables mediante la aplicación de fórmulas (Y) = 30"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "mayor o igual que cinco (5): BO > BR + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "menor que cinco (5): BO > BM + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "pudiera vulnerar los convenios colectivos sectoriales vigentes"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex 2. It says what will be subcontracted (page 11). Each company of a joint bid, and each one that lends its means, hands in its own (pages 22 and 30)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Los licitadores deberán presentar una declaración responsable que se ajustará al ANEXO Nº 2"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also says what will be subcontracted, and whether the servers will (part II, section D, page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "junto con el formulario de Documento Europeo Único de Contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "los licitadores deberán cumplimentar TODAS las Secciones de dicha parte IV"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "se aportará una declaración responsable y un Documento Europeo Único de Contratación por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "cada una de estas empresas a cuyas capacidades se recurre deberá presentar el formulario normalizado"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Those companies answer together with the bidder for the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Presentación de compromiso (firmado electrónicamente) vinculante"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "se deberá presentar en el archivo electrónico nº 1 la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the European measures against Russia",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The document does not say if annex 2 includes it, and the annex is not available",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Declaración responsable relativa a no estar incurso en las prohibiciones para contratar recogidas en el artículo 5 duodecíes del Reglamento (UE) nº 833/2014"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "En su caso, declaración jurada por parte de las empresas extranjeras de expresa sumisión a los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "note": "Annex 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "deberá aportarse el compromiso de constitución indicado en la cláusula 6.2"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people of the team",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex 8. If the team gives points, the proofs go in file 2 (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "compromiso del licitador relativo a la adscripción a la ejecución del contrato de medios humanos y materiales"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Los licitadores deberán presentar una declaración responsable que se ajustará al ANEXO Nº 8"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of security and quality (ENS, ISO 27001, ISO 20000 and ISO 9001, and CMMI in lot 1)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La referida documentación se incluirá en el archivo electrónico nº1 de cada lote"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "UNE-EN-ISO/IEC 27001, o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "UNE-EN-ISO/IEC 20000 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "UNE-EN-ISO/IEC 9001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación CMMI DEV - ML3 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "Not needed for the countries of the World Trade Organization agreement",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Dicho informe será elaborado por la correspondiente Oficina Económica y Comercial de España en el exterior y se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Annex 1 of the administrative document, with the specific rules of each lot, is not in the PDF. It includes the rules for safe programming (technical document, page 13), the service levels and safety measures of the cloud (pages 23 and 33), and the training sessions",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Las ofertas a presentar deberán incluir una Oferta Técnica que describa en detalle los servicios a desarrollar"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "previsto para cada uno de los lotes, se determinará la concreta documentación a aportar"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 2: CRITERIOS DE ADJUDICACIÓN SUJETOS A JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "Annex 4. The papers of any other criterion with a formula go here too, if annex 1 has one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberá formularse estrictamente conforme al modelo que se adjunta como ANEXO Nº 4"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 3: CRITERIOS DE ADJUDICACIÓN EVALUABLES DE FORMA AUTOMÁTICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reasons for keeping parts of the bid confidential",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "el licitador motivará la consideración como confidencial de los documentos o datos concretos de su oferta, de forma expresa y justificada"
+    }
+   ]
+  }
+ ]
+}

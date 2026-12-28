@@ -1,0 +1,806 @@
+{
+ "tender": "19656250",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three finished years: one and a half times the yearly value of the contract",
+   "data": {
+    "minimum": "una vez y media el valor anual del contrato"
+   },
+   "note": "The document does not give the figure. The budget for two years is 164.035,60 € in lot 1 and 6.320,00 € in lot 2 (page 3)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Volumen anual de negocios, que referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser al menos una vez y media el valor anual del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance, for each claim and year",
+   "data": {
+    "amount": "300.000,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "póliza en vigor de responsabilidad civil por importe al menos de 300.000,00€ por siniestro y año"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Work like this in the best of the last three years: 70 % of the average year of the contract",
+   "data": {
+    "minimum": "70% de la anualidad media del contrato",
+    "years": "tres últimos años"
+   },
+   "note": "Only with certificates of work done for at least a whole year",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Deberá acreditarse una facturación de, al menos, el 70% de la anualidad media del contrato en el año de mejor ejecución dentro de los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Some of that work done in health or care centres",
+   "data": {
+    "place": "centros sanitarios y/o asistenciales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se deberán acreditar servicios prestados en centros sanitarios y/o asistenciales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Team with seven certificates among all its people",
+   "lot": "2",
+   "data": {
+    "certificates": "Microsoft 365 Fundamentals, Teams Meetings and Meeting Rooms technical assessment (18819), Azure Virtual Desktop Specialty, Azure Network Engineer Associate, Microsoft Azure Solutions Architect Expert, Microsoft Azure Administrator Associate, Itil Foundations V4"
+   },
+   "note": "One person does not need them all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El personal que se adscribirá al contrato deberá estar necesariamente en posesión de las siguientes certificaciones en vigor: • Microsoft 365 Fundamentals • Teams Meetings and Meeting Rooms technical assessment (18819) • Azure Virtual Desktop Specialty • Azure Network Engineer Associate • Microsoft Azure Solutions Architect Expert • Microsoft Azure Administrator Associate • Itil Foundations V4"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "entre todos los componentes del equipo de trabajo estén acreditados en todas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security certificate",
+   "lot": "2",
+   "data": {
+    "certificate": "ISO 27001"
+   },
+   "note": "The technical document does not limit it to lot 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa adjudicataria deberá contar al menos con las siguientes certificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificados ISO 27001"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "(ÚNICAMENTE LOTE 2)"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La licitadora deberá estar certificada al menos en grado medio en el Esquema Nacional de Seguridad (ENS) y en la ISO 27001"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS)",
+   "lot": "2",
+   "data": {
+    "level": "nivel medio"
+   },
+   "note": "The technical document does not limit it to lot 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa adjudicataria deberá contar al menos con las siguientes certificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación nivel medio en el ENS"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "(ÚNICAMENTE LOTE 2)"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La licitadora deberá estar certificada al menos en grado medio en el Esquema Nacional de Seguridad (ENS) y en la ISO 27001"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Microsoft partner for modern work",
+   "lot": "2",
+   "data": {
+    "level": "Partner de Soluciones en Trabajo Moderno"
+   },
+   "note": "The technical document does not limit it to lot 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa adjudicataria deberá contar al menos con las siguientes certificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Partner de Soluciones en Trabajo Moderno"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "(ÚNICAMENTE LOTE 2)"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "La licitadora debe contar al menos con la certificación Partner de Soluciones en Trabajo Moderno"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Late deliveries, or incomplete or faulty ones, over 10 % in three months: of their whole cost",
+   "data": {
+    "penalty": "10%",
+    "limit": "supere el 10%",
+    "period": "3 meses"
+   },
+   "note": "Also, 5 % of the billing for three breaches in two months (page 52)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se aplicará una penalización equivalente al 10% del coste total de los envíos retrasados"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "en un periodo de 3 meses, el porcentaje de envíos realizadas excediendo los plazos máximos sobre el total de los mismos supere el 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Se aplicará una penalización equivalente al 10% del coste total de los envíos incompletos o defectuosos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends at once, with no compensation, if the buyer runs short of budget",
+   "data": {
+    "compensation": "sin indemnización alguna"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "causa de resolución de mutuo acuerdo entre la Mutua y el contratista, prevista en el artículo 211 c) LCSP, sin indemnización alguna"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "La limitación presupuestaria en la partida con cargo a la que se hace frente la obligación de pago de este contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "inmediata del contrato, bastando para ello una comunicación fehaciente"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Company computers that do not keep the security rules",
+   "data": {
+    "condition": "directrices de seguridad"
+   },
+   "note": "They need a protection program certified for the high level of the ENS",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "En el caso de que, del resultado de estas revisiones, se identifiquen incumplimientos de las directrices de seguridad"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "además de promover la adopción de otras medidas, tales como la finalización inmediata del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Start of the licences, on a fixed date",
+   "lot": "1",
+   "data": {
+    "date": "20/07/2026"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Fecha de inicio licencias: 20/07/2026"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which licences are supplied",
+   "level": "serious",
+   "lot": "1",
+   "data": {
+    "first": "BUSINESS STANDARD",
+    "second": "Business Premium"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "SUMINISTRO DE LICENCIAS MICROSOFT 365 BUSINESS STANDARD"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "SUMINISTRO DE LICENCIAS MICROSOFT 365 BUSINESS STANDARD"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "será Microsoft 365 Business Premium para un total de 290 usuarios"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Microsoft 365 Business Premium: 290"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "In which envelope the proof of the automatic criteria goes",
+   "level": "serious",
+   "lot": "2",
+   "data": {
+    "first": "SOBRE C",
+    "second": "Sobre B"
+   },
+   "note": "Whoever puts in envelope B what is valued in envelope C is out (page 41)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE C (zip): Criterios cuantificables automáticamente incluida la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Oferta valorable automáticamente 35"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "18.2 Documentación técnica o sujeta a juicio de valor (Sobre B) LOTE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En caso de que se oferte al criterio 15.a) 2. (Equipo de trabajo), se deberá aportar certificación ITIL Expert"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the licences are billed",
+   "level": "minor",
+   "data": {
+    "first": "Al inicio del contrato",
+    "second": "carácter anual"
+   },
+   "note": "In the table only the box of the start of the contract is marked",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Mensual Trimestral Semestral Anual Al inicio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "las licencias de los nuevos módulos se facturarán con carácter anual previa entrega e instalación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the invoices are sent",
+   "level": "minor",
+   "data": {
+    "first": "correo electrónico",
+    "second": "sede central"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "al correo electrónico facturasproveedores@mutuacesma.com"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Dichas facturas se presentarán en la sede central de CESMA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can be longer than two years",
+   "level": "minor",
+   "data": {
+    "first": "Número de Prórrogas: NO PROCEDE",
+    "second": "tras su finalización durante el tiempo que resulte imprescindible hasta la adjudicación del servicio a un nuevo adjudicatario"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Número de Prórrogas: NO PROCEDE"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "tras su finalización durante el tiempo que resulte imprescindible hasta la adjudicación del servicio a un nuevo adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who fills in the annex on subcontracting",
+   "level": "minor",
+   "data": {
+    "first": "ANEXO X COMUNICACIÓN DE SUBCONTRATACIÓN",
+    "second": "El adjudicatario deberá cumplimentar el ANEXO X"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Documentación administrativa (Sobre A)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO X COMUNICACIÓN DE SUBCONTRATACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El adjudicatario deberá cumplimentar el ANEXO X SUBCONTRATACIÓN en el caso de que haga uso de la subcontratación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "1",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bid: more than 25 % under the budget; two: more than 20 % under the other; three: more than 15 % under the average; four or more: more than 12.5 % under the average"
+   },
+   "note": "The averages leave out the bids that are too high. The cover says licences Business Standard, and the technical document asks for 290 Business Premium",
+   "calculated": {
+    "abnormal": "12.5 is 12,5"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Oferta valorable automáticamente 0 - Oferta económica 100"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Mín.Pof es la oferta más económica respecto al presupuesto máximo de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades de porcentaje"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la que sea inferior en más de 20 unidades de porcentaje a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la que sea inferior en más de 15 unidades de porcentaje a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "las que sean inferiores en más de 12,5 unidades de porcentaje a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "2",
+   "data": {
+    "points": "65 of 100",
+    "formula": "65 * lowest / bid",
+    "abnormal": "one bid: more than 25 % under the budget; two: more than 20 % under the other; three: more than 15 % under the average; four or more: more than 12.5 % under the average"
+   },
+   "note": "The averages leave out the bids that are too high",
+   "calculated": {
+    "points": "100 is 65 + 35",
+    "abnormal": "12.5 is 12,5"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Oferta valorable automáticamente 35 - Oferta económica 65"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Mín. Pof es la oferta más económica respecto al presupuesto máximo de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades de porcentaje"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la que sea inferior en más de 20 unidades de porcentaje a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la que sea inferior en más de 15 unidades de porcentaje a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "las que sean inferiores en más de 12,5 unidades de porcentaje a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The PDF does not have the annexes. The bid is sent through the portal of the buyer, not the one of the State",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO II DECLARACIÓN RESPONSABLE"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex III",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO III DECLARACIÓN UTE (Si procede)"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información pertinente"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "las empresas extranjeras, en los casos en que el contrato vaya a ejecutarse en España, deberán aportar una declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason, annex VII",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO VII DOCUMENTACIÓN DECLARADA CONFIDENCIAL"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that there is no conflict of interest, annex IX",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO IX DECLARACIÓN AUSENCIA CONFLICTO INTERESES"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted and to whom, annex X",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO X COMUNICACIÓN DE SUBCONTRATACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE A (zip): documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal, annex VIII",
+   "lot": "2",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "It has to give the ways to ask for support, the hours and the service levels (technical document, page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "18.2 Documentación técnica o sujeta a juicio de valor (Sobre B) LOTE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO VIII OFERTA TÉCNICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "People for the contract, annex IV",
+   "lot": "2",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "18.2 Documentación técnica o sujeta a juicio de valor (Sobre B) LOTE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO IV ADSCRIPCIÓN DE MEDIOS PERSONALES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ITIL Expert certificate of the project director",
+   "lot": "2",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "To win those points",
+   "note": "It is an automatic criterion, which by clause 20 goes in envelope C: see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "18.2 Documentación técnica o sujeta a juicio de valor (Sobre B) LOTE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se deberá aportar certificación ITIL Expert, del director del proyecto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex I",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "ANEXO I MODELO PROPOSICIÓN ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "SOBRE C (zip): Criterios cuantificables automáticamente incluida la oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of a SharePoint portal set up before",
+   "lot": "2",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "To win those points",
+   "note": "It is an automatic criterion, which by clause 20 goes in envelope C: see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "18.2 Documentación técnica o sujeta a juicio de valor (Sobre B) LOTE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "(Experiencia implantación proyectos similares), se deberá aportar certificados expedidos o visados por el órgano competente"
+    }
+   ]
+  }
+ ]
+}

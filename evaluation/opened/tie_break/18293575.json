@@ -1,0 +1,398 @@
+{
+ "tender": "18293575",
+ "requirements": [
+  {
+   "kind": "team",
+   "what": "Consultant in charge of the contract",
+   "data": {
+    "number": "un consultor",
+    "knowledge": "deberá conocer los productos a suministrar"
+   },
+   "note": "The bid gives the name. The rest of the people only need the skills for the work, and they have to be the company's own.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "pondrá a disposición de FFES un consultor asignado que será el encargado de la gestión con la entidad durante todo el periodo contractual y que deberá conocer los productos a suministrar"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "siendo el consultor responsable de este contrato"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of Microsoft",
+   "data": {
+    "authorisation": "partner de Microsoft en la gestión de licencias"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "además de reunir los requisitos para estar certificada como partner de Microsoft en la gestión de licencias"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Se acompañará del certificado de Microsoft que acredite al licitador como partnet de MICROSOFT en la gestión de licencias"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "adquiridas y puestas a nuestra disposición a través de un partner oficial (CSP) de Microsoft"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "registration": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having applied before the closing date is enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través del procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means promised",
+   "data": {
+    "cause": "Tal compromiso tiene el carácter de obligación esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Tal compromiso tiene el carácter de obligación esencial a los efectos previstos en el artículo 211 f) de la LCSP relativo a las causas de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "el licitador deberá comprometerse a dedicar o adscribir a la ejecución del contrato los medios personales y materiales suficientes para ello"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the seven working days for the papers of the winner start",
+   "level": "minor",
+   "data": {
+    "first": "a contar desde el siguiente a aquél en que hubiera recibido el requerimiento",
+    "second": "a contar desde el envío de la comunicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "dentro del plazo de SIETE DÍAS HÁBILES, a contar desde el siguiente a aquél en que hubiera recibido el requerimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en el plazo de siete días hábiles a contar desde el envío de la comunicación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "70",
+    "formula": "70 * lowest / bid",
+    "abnormal": "one bid: 25 % under the budget; two: 20 % under the other one; three or more: 10 % under the average"
+   },
+   "note": "The bid gives the price of a licence for a month, at most 17.50 €, and of the backup, at most 12.50 €, for up to 6 licences",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Criterios económicos: hasta 70 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Puntuación = 70 x (precio oferta más baja/ precio ofertado a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Cuando concurriendo un solo licitador sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Si concurrieran dos licitadores, cuando una oferta fuera inferior en más de 20 unidades porcentuales respecto a la otra"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Anexo II: declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Joint ventures send only one, signed by all the companies, with the names and shares and the promise to set up the joint venture.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El SOBRE único de la licitación contendrá los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "DECLARACIÓN RESPONSABLE (Cumplimentar Anexo ll)"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo III: promise of people and means",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El SOBRE único de la licitación contendrá los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "COMPROMISO DE MEDIOS PERSONALES Y MATERIALES (Cumplimentar Anexo III), y adjuntando certificación Microsoft tal y como se solicita en el anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of partner of Microsoft",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El SOBRE único de la licitación contendrá los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "y adjuntando certificación Microsoft tal y como se solicita en el anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Se acompañará del certificado de Microsoft que acredite al licitador como partnet de MICROSOFT en la gestión de licencias"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo IV: price bid",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El SOBRE único de la licitación contendrá los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "OFERTA ECONÓMICA (Cumplimentar Anexo IV)"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo V: bid for the other criteria",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El SOBRE único de la licitación contendrá los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "PROPOSICIÓN RELATIVA A LOS CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA (Cumplimentar Anexo V), adjuntando en su caso la propuesta indicada en dicho anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed proposal that proves the backup improvements",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To win those points",
+   "note": "Section X of the table says that no technical document applies.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El SOBRE único de la licitación contendrá los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "adjuntando en su caso la propuesta indicada en dicho anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Para valorar la oferta de elementos objetivos se deberá acompañar, en su caso, de una propuesta firmada por el licitador en cuyo contenido se detalle la justificación de los elementos a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Para valorar la oferta de elementos objetivos se deberá acompañar, en su caso, de una propuesta firmada por el licitador en cuyo contenido se detalle la justificación de los elementos a valorar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the group of companies",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of a group that send several bids",
+   "note": "There is only one envelope.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las ofertas se presentarán en formato electrónico, en un único sobre remitido a través del enlace electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "y que presenten distintas proposiciones para concurrir individualmente a la adjudicación, deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "note": "Anexo II only says that it has to be sent. There is only one envelope.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las ofertas se presentarán en formato electrónico, en un único sobre remitido a través del enlace electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Que en caso de empresa extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the ROLECE application and declaration on it",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that have applied but are not registered yet",
+   "note": "There is only one envelope.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las ofertas se presentarán en formato electrónico, en un único sobre remitido a través del enlace electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Las proposiciones deberán presentarse en formato electrónico en un único sobre"
+    }
+   ]
+  }
+ ]
+}

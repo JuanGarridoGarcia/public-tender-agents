@@ -1,0 +1,506 @@
+{
+ "tender": "16981899",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover, best of the last three years",
+   "data": {
+    "amount": "126.555 €",
+    "years": "últimos tres ejercicios disponibles"
+   },
+   "note": "The company has to have it, but does not have to prove it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Haber alcanzado, en alguno de los últimos tres ejercicios disponibles, un volumen de negocios anual igual o superior a una vez y media el valor estimado del contrato, es decir, ciento veintiséis mil quinientos cincuenta y cinco euros (126.555 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberán poseer la solvencia mínima exigida en el presente anexo, aunque estén exentos de su acreditación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the best of the last three years, with software for the handling of files in public bodies",
+   "data": {
+    "amount": "59.059 €",
+    "years": "tres últimos años",
+    "experience": "al menos 3 años"
+   },
+   "note": "The company has to have it, but does not have to prove it. New companies can show their technical staff instead. Similar means the same first three figures of the CPV code",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "con una experiencia acreditada, de al menos 3 años, en la realización de trabajos de desarrollo informático en procedimientos para la administración en la tramitación de expedientes, por un importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 % del Valor estimado del contrato, esto es cincuenta y nueve mil cincuenta y nueve euros (59.059 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberán poseer la solvencia mínima exigida en el presente anexo, aunque estén exentos de su acreditación"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ENS certificate, low level or higher",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "level": "como mínimo en el nivel bajo"
+   },
+   "note": "It is a special condition of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "La empresa adjudicataria deberá estar en posesión del Esquema Nacional de Seguridad como mínimo en el nivel bajo, o certificación a nivel europeo equivalente o superior"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "estar en posesión del Esquema Nacional de Seguridad como mínimo en el nivel bajo, o certificación a nivel europeo equivalente o superior"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE) or that of Aragón",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked for it before the closing date is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "La inscripción tiene carácter obligatorio para licitar en el procedimiento abierto simplificado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "en la fecha final de presentación de ofertas siempre que no se vea limitada la concurrencia"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition (ENS), changing the work or subcontracting without permission, or not following the instructions",
+   "data": {
+    "penalty": "hasta un máximo del 10 por ciento del precio del contrato"
+   },
+   "note": "For each breach. The same for work badly done or different from the bid. The tests of the software have to be passed at 100%",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Penalización de hasta un máximo del 10 por ciento del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "SARGA aplicará, por cada incumplimiento, una penalización de hasta un máximo del 10 por ciento del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Por no atender las instrucciones del responsable del contrato de SARGA"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Infracción grave a los efectos de imposición de penalidades"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Por introducir modificaciones en el servicio realizado sin la previa aprobación por parte de SARGA"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The regional government ends its order to the buyer",
+   "data": {
+    "cause": "se resuelva el/los Encargos encomendado a SARGA por parte del Gobierno de Aragón"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Se considera causa de resolución del presente contrato el hecho de que por cualquier circunstancia se resuelva el/los Encargos encomendado a SARGA por parte del Gobierno de Aragón"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "In a joint venture, most of the work done by its least qualified company",
+   "data": {
+    "cause": "lo estuviera realizando en su mayoría el miembro de dicha unión temporal menos cualificado"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "La constatación por parte de SARGA de que el servicio contratado en U.T.E. lo estuviera realizando en su mayoría el miembro de dicha unión temporal menos cualificado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the penalties for delay let the buyer end the contract: each 5 % of the price, or each 50 %",
+   "level": "serious",
+   "data": {
+    "first": "múltiplo del 5 por 100",
+    "second": "múltiplo del 50 por ciento"
+   },
+   "note": "5 % is the figure of the law",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Cada vez que las penalidades por demora alcancen un múltiplo del 5 por 100 del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Penalidades por incumplimiento de plazos o cumplimiento defectuoso de la prestación objeto del contrato que alcancen un múltiplo del 50 por ciento del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The name of the envelope of the bid: the single one, called AC, or envelope C",
+   "level": "minor",
+   "data": {
+    "first": "sobre ÚNICO (sobre AC)",
+    "second": "SOBRE C"
+   },
+   "note": "Page 10 puts the bid in the single envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "CRITERIOS DE ADJUDICACIÓN OBJETIVOS SUJETOS A VALORACIÓN AUTOMÁTICA (SOBRE C)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which plan against fraud the company has to follow: the one of the buyer, or the one of the Aragonese Water Institute",
+   "level": "minor",
+   "data": {
+    "first": "Plan antifraude del órgano de contratación",
+    "second": "Instituto Aragonés del Agua"
+   },
+   "note": "The buyer is SARGA, and it has its own plan (page 2)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "las medidas de específicas incluidas en el Plan antifraude del órgano de contratación a que se refiere el apartado A del cuadro-resumen"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "le es de aplicación el “Plan de medidas antifraude para la gestión de los fondos Next Generation UE”, aprobado por Resolución de la Directora del Instituto Aragonés del Agua"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Unit price of each procedure",
+   "data": {
+    "points": "100",
+    "formula": "100 * (budget - bid) / (budget - lowest)",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three or more, more than 10 points below the average. With three bidders, also any discount over 25 points"
+   },
+   "note": "The price is the only criterion. The highest price is 5,900 € for each of the 13 procedures, 76,700 € in all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Puntuación de la oferta = (Baja ofertada / Baja de la mejor oferta económica) x 100"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "a la oferta global que coincida con el importe máximo de licitación se le otorgarán 0 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "si la oferta formulada es inferior al presupuesto de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "las que sean inferiores en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "las ofertas que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Puntuación de la oferta = (Baja ofertada Baja de la mejor oferta económica) x 100 A la oferta máxima o más barata se le otorgarán 100"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Single responsible declaration (DRU), with the DEUC",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It includes the group of companies, the commitment of a joint venture and the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "DECLARACIÓN RESPONSABLE ÚNICA (DRU). A cumplimentar conforme a las indicaciones incluidas en el Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DRU of each company that lends its means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the solvency is met with the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "deberá presentarse una DRU por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration that nothing is missing",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not yet in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "APORTACIÓN DEL ACUSE DE RECIBO DE LA SOLICITUD EMITIDO POR EL CORRESPONDIENTE REGISTRO Y DE UNA DECLARACIÓN RESPONSABLE DE HABER APORTADO LA DOCUMENTACIÓN PRECEPTIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales Españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on reciprocity",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex VII",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La oferta económica será formulada conforme al modelo que se adjunta como Anexo VII de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "MODELO DE OFERTA ECONÓMICA (Precios unitarios)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre ÚNICO (sobre AC), en formato electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Confidential information in a file of its own, with the reasons",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La información que los licitadores hayan considerado confidencial deberá presentarse de forma individualizada en un archivo electrónico diferenciado del resto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DRU of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dentro del SOBRE ÚNICO (SOBRE AC) se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "cada una de las que la componen deberá acreditar su personalidad, capacidad y solvencia, presentando todas y cada una de ellas un formulario normalizado de la DRU"
+    }
+   ]
+  }
+ ]
+}

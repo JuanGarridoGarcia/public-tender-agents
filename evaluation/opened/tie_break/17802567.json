@@ -1,0 +1,437 @@
+{
+ "tender": "17802567",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE), or in the regional one, on the last day for bids",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having applied before that day is enough, with the proof of it (page 8). There is no proof of solvency (page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda en de la correspondiente Comunidad Autónoma, en la fecha final del presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious breach, of the budget of the contract without VAT",
+   "data": {
+    "amount": "entre el 6 % y el 10 % del presupuesto base de licitación"
+   },
+   "note": "It covers, among others, not answering the person in charge of the contract, people without the right training, telling secrets, and four serious breaches in a year",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Multa de entre el 6 % y el 10 % del presupuesto base de licitación del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "No atender los requerimientos de la persona Responsable del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Incurrir en 4 o más faltas graves en el plazo de un año"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends if the company subcontracts anything but the accessory tasks",
+   "data": {
+    "limit": "prestaciones no accesorias"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "d) La subcontratación de prestaciones no accesorias al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "La empresa adjudicataria sólo podrá subcontratar las prestaciones accesorias al contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and resources promised during the whole contract",
+   "data": {
+    "duty": "los medios personales y materiales que se incluyen en el proyecto presentado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "los medios personales y materiales que se incluyen en el proyecto presentado, comprometiéndose a mantenerlos durante todo el período contractual, que tendrán la consideración de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "estará obligado a dedicar o adscribir a la ejecución del contrato los medios materiales y personales adecuados"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing during the contract a licence or permit needed for the work",
+   "data": {
+    "duty": "mantenerlas en vigor durante toda la vigencia del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Obtener todas las licencias y autorizaciones que sean necesarias para la correcta ejecución del contrato y mantenerlas en vigor durante toda la vigencia del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las señaladas como esenciales en el presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The updates are delivered in ten working days from the signing",
+   "data": {
+    "deadline": "10 días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La actualización será suministrada en un plazo no superior a 10 días hábiles desde la firma del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "en un plazo máximo de 10 días hábiles a contar desde la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the contract lasts: 10 days or two years",
+   "level": "minor",
+   "data": {
+    "first": "una duración de 10 DIAS",
+    "second": "DOS AÑOS"
+   },
+   "note": "The ten days are the time to deliver, but page 2 calls them the duration, and there they are not working days",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "se ha establecido una duración de 10 DIAS a contar a partir del día siguiente de la formalización"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "se establece un plazo de DOS AÑOS, prorrogables anualmente, hasta un máximo de DOS años adicionales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The estimated value counts five years, and the contract lasts four at most",
+   "level": "minor",
+   "data": {
+    "first": "16.590,00 €",
+    "second": "por 2 años prorrogable anualmente hasta 2 años más"
+   },
+   "note": "Each year costs 1.890,00 € and 1.428,00 € without VAT: four years are 13.272,00 €, and 16.590,00 € are five",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "El valor estimado del contrato asciende a 16.590,00 € IVA EXCLUIDO"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "por 2 años prorrogable anualmente hasta 2 años más"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "2027 1.890,00 €"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "2028 1.428,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The fine for delivering late: 0.60 € a day per 1,000 €, or a serious breach",
+   "level": "serious",
+   "data": {
+    "first": "penalidades diarias en proporción a 0,60 Euros por cada 1.000 euros",
+    "second": "entre el 0,6 % y el 5 %"
+   },
+   "note": "It does not say that one takes the place of the other",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "penalidades diarias en proporción a 0,60 Euros por cada 1.000 euros del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Graves: Multa de entre el 0,6 % y el 5 % del presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Incumplimiento de los plazos de entrega establecidos en el Pliego de Prescripciones Técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The certificate of the register: with the bid, or only from the winner",
+   "level": "minor",
+   "data": {
+    "first": "CERTIFICADO DE INSCRIPCION EN EL REGISTRO OFICIAL DE LICITADORES",
+    "second": "Sólo la/s empresa/s licitadora/s a cuyo favor se efectúe propuesta de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "CERTIFICADO DE INSCRIPCION EN EL REGISTRO OFICIAL DE LICITADORES Y EMPRESAS CLASIFICADAS DEL SECTOR PUBLICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Sólo la/s empresa/s licitadora/s a cuyo favor se efectúe propuesta de adjudicación deberá acreditar ante el órgano de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Se acreditará con la presentación del Certificado de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the lot",
+   "lot": "2",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "Two years, without VAT. A price of zero is left out, and so is one over the maximum: annex 2 should say it and does not, but it comes from the technical document (page 2)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Se otorgarán 100 puntos a la oferta económica más ventajosa"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "100 x oferta económica más baja Pi = Oferta económica a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "se estará a lo dispuesto en el Artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "LOTE 2: soporte técnico y actualizaciones durante dos años"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price of the lot",
+   "lot": "1",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "Two years, without VAT. A price of zero is left out, and so is one over the maximum: annex 2 should say it and does not, but it comes from the technical document (page 2)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Se otorgarán 100 puntos a la oferta económica más ventajosa"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "100 x oferta económica más baja Pi = Oferta económica a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "se estará a lo dispuesto en el Artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "LOTE 1: soporte técnico y actualizaciones durante dos años"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration of annex 1, or DEUC",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has inside the promise of the joint venture, the group of companies (also asked for on page 9), the ties and the Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "DECLARACIÓN RESPONSABLE: Declaración responsable cumplimentando el ANEXO 1 del presente Pliego o documento DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex 1 of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "se aportará el presente formulario ANEXO 1 del Pliego de Cláusulas Administrativas Particulares debidamente cumplimentado por cada una de las empresas participantes"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the official register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "CERTIFICADO DE INSCRIPCION EN EL REGISTRO OFICIAL DE LICITADORES Y EMPRESAS CLASIFICADAS DEL SECTOR PUBLICO (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "en su defecto, resguardo o comprobante de la solicitud de inscripción en el citado Registro"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical sheets of the products, without prices",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "FICHAS TÉCNICAS DE LOS PRODUCTOS OFERTADOS"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex 2",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "PROPOSICIÓN ECONÓMICA: conforme al modelo establecido en el ANEXO 2"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people and resources for the contract, annex 3",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "COMPROMISO DE ADSCRIPCIÓN DE MEDIOS HUMANOS Y MATERIALES: conforme al modelo establecido en el ANEXO 3"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las proposiciones constarán de UN sobre electrónico, denominado SOBRE ÚNICO"
+    }
+   ]
+  }
+ ]
+}

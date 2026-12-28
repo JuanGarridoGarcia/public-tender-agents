@@ -1,0 +1,754 @@
+{
+ "tender": "20658936",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "37.177,50 €",
+    "period": "tres (3) últimos ejercicios"
+   },
+   "note": "Or a report of the bank on the last three years, saying that the loans were paid back and a general judgement of the company.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "El volumen anual de negocios de los tres (3) últimos ejercicios de los cuales, al menos, uno deberá ser por importe igual o superior a 37.177,50 €, IVA no incluido"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Informe de instituciones financieras donde se hayan mantenidos posiciones de activo o de pasivo significativas en los tres (3) últimos ejercicios"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "A elección del licitador, éste podrá elegir presentar alguno o algunos de los siguientes medios"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance",
+   "data": {
+    "amount": "300.000 € por siniestro y anualidad de seguro"
+   },
+   "note": "A company with less cover sends a promise to take it out, or a certificate of the insurer, before the work starts. In force for the whole contract.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "De forma obligatoria deberá presentar los siguientes medios: ☒ Seguro de Responsabilidad Civil que cubra los posibles siniestros asociados a las actividades a desarrollar"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Suma asegurada: ☒ 300.000 € por siniestro y anualidad de seguro"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Supplies of IBM licences done",
+   "data": {
+    "amount": "24.785,00 €",
+    "period": "últimos tres (3) años",
+    "quantity": "TRES (3) certificados de buena ejecución"
+   },
+   "note": "Since September 2023. The amount can be reached by one certificate or by adding them up.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Relación de suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato (Suministro licencias de IBM) realizados en el curso de los últimos tres (3) años"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "se presentarán, al menos, TRES (3) certificados de buena ejecución"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "deberán ser de importe igual o superior al presupuesto máximo de licitación, IVA no incluido, del objeto del contrato, es decir, VEINTICUATRO MIL SETECIENTOS OCHENTA Y CINCO EUROS (24.785,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Official IBM partner",
+   "data": {
+    "authorisation": "partner oficial de IBM",
+    "certificate": "antigüedad de tres (3) meses"
+   },
+   "note": "The certificate can be at most three months old. The winner also declares that it has the legal right to sell the software.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Se requiere habilitación empresarial: Habilitación: El licitador deberá acreditar ser partner oficial de IBM"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Certificado de partner IBM actualizado expedido por el fabricante del software o el titular de los derechos de explotación con una antigüedad de tres (3) meses"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "CINCO (5%) del importe de adjudicación, IVA no incluido"
+   },
+   "note": "Deposited in the Caja General de Depósitos within 15 calendar days after the award.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Sí se exige. Importe: CINCO (5%) del importe de adjudicación, IVA no incluido"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "de forma previa a la firma del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defective work",
+   "data": {
+    "amount": "DIEZ POR CIENTO (10%) del importe de adjudicación"
+   },
+   "note": "The box of the same section says 5 %: see the contradiction.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "aplicará una penalidad del DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, por la ejecución defectuosa de los trabajos"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "☐ No. Se aplicará una penalidad correspondiente al DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, por el incumplimiento de cualquiera de las tareas descritas en el Cuadro de Características"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Delivery late",
+   "data": {
+    "amount": "CINCO POR CIENTO (5%) del importe de adjudicación"
+   },
+   "note": "The 5 % is due for any delay, however short: far over 0.60 € per day for each 1,000 €.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "aplicará una penalidad del CINCO POR CIENTO (5%) del importe de adjudicación, IVA no incluido, cuando se produzca, por causas imputables a la empresa adjudicataria, un retraso en la entrega de los trabajos en base a las fechas consensuadas inicialmente"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the rules on personal data",
+   "data": {
+    "amount": "DIEZ POR CIENTO (10%) del importe de adjudicación"
+   },
+   "note": "It can also end the contract if it is serious.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "aplicará una penalidad del DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, por incumplir la normativa en materia de protección de datos de carácter personal"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Any task not done",
+   "data": {
+    "amount": "DIEZ POR CIENTO (10%) del importe de adjudicación"
+   },
+   "note": "If a penalty can't be taken from the guarantee or the invoice, the buyer keeps double its amount from the last invoice.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "aplicará una penalidad correspondiente al DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, por el incumplimiento de cualquiera de las tareas descritas en el Cuadro de Características"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the conditions on subcontracting",
+   "data": {
+    "amount": "DIEZ POR CIENTO (10%) del importe de adjudicación"
+   },
+   "note": "Subcontracting is not allowed at all in this tender.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "aplicará una penalidad del DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, por incumplir las condiciones para la subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties reach 10 % of the award",
+   "data": {
+    "cause": "alcanzar el DIEZ POR CIENTO (10%) del importe de adjudicación"
+   },
+   "note": "The same for defective work, award criteria, delays and subcontracting. One single task not done already costs 10 %.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Las penalidades por incumplimiento de los trabajos, en caso de alcanzar el DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, habilitarán a Ineco para proceder a la resolución anticipada del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Las penalidades por retraso en la entrega, en caso de alcanzar DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, habilitarán a Ineco para proceder a la resolución anticipada del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer decides to end it",
+   "data": {
+    "cause": "La decisión unilateral de Ineco"
+   },
+   "note": "It pays only the work done until then and gives back the guarantee.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "La decisión unilateral de Ineco, siempre de manera justificada"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Ineco abonará las cantidades debidas por los trabajos efectivamente realizados por el adjudicatario hasta la fecha de terminación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The budget runs out",
+   "data": {
+    "cause": "La finalización del presupuesto"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La finalización del presupuesto supondrá también la finalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Penalty for defective work",
+   "level": "serious",
+   "data": {
+    "first": "5%",
+    "second": "DIEZ POR CIENTO (10%) del importe de adjudicación"
+   },
+   "note": "At 10 % the buyer can also end the contract.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "17.2. POR EJECUCIÓN DEFECTUOSA ☒ Sí. En caso afirmativo: 5%"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "aplicará una penalidad del DIEZ POR CIENTO (10%) del importe de adjudicación, IVA no incluido, por la ejecución defectuosa de los trabajos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Penalty for not keeping the award criteria",
+   "level": "serious",
+   "data": {
+    "first": "10%",
+    "second": "CINCO POR CIENTO (5%) del importe de adjudicación"
+   },
+   "note": "The general clauses give a third scale: 1 %, 5 % or 10 %.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "17.3. POR INCUMPLIR LOS CRITERIOS DE ADJUDICACIÓN ☒ Sí. En caso afirmativo: 10%"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "aplicará una penalidad del CINCO POR CIENTO (5%) del importe de adjudicación, IVA no incluido, por incumplimiento de los criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Como regla general, su cuantía será un 1% del precio del contrato, salvo que, motivadamente, el Órgano de Contratación estime que el incumplimiento es grave o muy grave, en cuyo caso podrán alcanzar hasta un 5% o hasta el máximo legal del 10%"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the team has to keep the secret",
+   "level": "serious",
+   "data": {
+    "first": "una anualidad adicional",
+    "second": "durante su duración"
+   },
+   "note": "The table leaves the time blank (technical, page 18). Breaking the secrecy lets the buyer end the contract with no payment (page 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "quedarán comprometidos a no divulgar información relacionada con el mismo, durante el periodo de duración del contrato y una anualidad adicional"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "se comprometerán expresamente mediante documento escrito a no divulgar información relacionada con el mismo durante su duración"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "100",
+    "formula": "(70 * (budget - bid) / (budget - lowest) + 30) * points / 100",
+    "abnormal": "one bid: 30 % under the budget; two: discount 25 points over the other one; three or more: 10 points over the average discount; always if the discount is over 30 %"
+   },
+   "note": "It is the only criterion. The formula is on page 13 of the clauses, in mathematical letters, and does not say that the result is a percentage: as it is written, the best bid would get 10,000. No unit price can go over its own limit (technical, page 7)",
+   "calculated": {
+    "formula": "70 is written in the drawn formula of page 13"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Precio (PEMAX) Puntación máxima 100 puntos"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "La fórmula utilizada para la valoración económica del contrato será la establecida en la cláusula 11 del Clausulado"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La valoración económica se realizará en función del presupuesto ofertado por cada licitador, de acuerdo con la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto máximo de licitación en más de 30 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 25 unidades porcentuales sobre la baja de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando concurran tres o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de la baja de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "se considerará desproporcionada la baja superior a 30 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Anexo DR General (general declaration)",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "note": "It holds the declarations on bans, joint venture, solvency of others (signed by them too), group of companies, final guarantee, insurance and subcontracting.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "\"Anexo DR General” (Declaración responsable por parte del licitador en el marco de la presentación de oferta al expediente de contratación de Ineco)"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El licitador deberá remitirlo firmado e incluirlo en su apartado correspondiente dentro del Sobre “Documentación administrativa y solvencia”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "facilitado al efecto, debidamente cumplimentado y firmado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Papers of the capacity: deed, statutes, powers and identity document, or the buyer's form (Anexo Capacidad de obrar), or the register certificate",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "note": "Any of the three is enough. The DEUC, in its own line, is worth too.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Para acreditar la capacidad de obrar también se podrá presentar"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "“Anexo Capacidad de obrar” debidamente cumplimentado y firmado por el representante legal de la empresa licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Escrituras de constitución: la válida constitución mediante escritura de constitución inscrita en el Registro Mercantil"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "estando la actividad objeto de la licitación contemplada en su objeto social. • Estatutos sociales"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Poderes de representación: poderes de la persona física que represente a la sociedad"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Documento que identifique a la persona física que represente a la sociedad: fotocopia del documento nacional de identidad (DNI) o pasaporte"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies that use it instead of the papers of capacity and solvency",
+   "note": "It is optional. It is sent once in each section that it proves.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Formulario DEUC para la acreditación de documentación administrativa y de solvencia"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "se deberá subir el DEUC en cada apartado criterio de la Plataforma que se quiera acreditar dentro del Sobre “Documentación administrativa y solvencia”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Tax certificate",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificado de estar al corriente de las obligaciones tributarias Certificado expedido por la Agencia Tributaria (máximo 2 meses de antigüedad)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en ambos casos se deberá también aportar la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Social Security certificate",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "ninguna reclamación por deudas ya vencidas con la Seguridad Social Certificado expedido por la Tesorería General de la Seguridad Social (máximo 2 meses de antigüedad)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en ambos casos se deberá también aportar la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Yearly accounts or bank report",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies that don't declare the turnover in the Anexo DR General or the DEUC",
+   "note": "The ROLECE certificate also does.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Cuentas anuales aprobadas y debidamente depositadas en el Registro Mercantil"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe actualizado expedido por la entidad bancaria del licitador"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Insurance policy or its certificate",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies that don't declare it in the Anexo DR General or the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Póliza o certificado de la póliza dónde consten las coberturas y sumas aseguradas de los seguros de responsabilidad civil requeridos"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Toda la documentación de este apartado deberá incluirse dentro del Sobre “Documentación administrativa y solvencia”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to take out the insurance",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies whose insurance covers less than what is asked",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "es necesario presentar compromiso de contratación por parte de la empresa licitadora y/o certificado de la compañía de seguros o corredor de seguros"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo Trabajos realizados (list of supplies)",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies that don't prove it with the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Para el cumplimiento de este requisito se proporciona una plantilla al efecto denominada como “Anexo Trabajos realizados”"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Toda la documentación de este apartado deberá incluirse dentro del Sobre “Documentación administrativa y solvencia”"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Toda la documentación de este apartado deberá incluirse dentro del Sobre “Documentación administrativa y solvencia”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of good performance",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies that don't prove it with the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "se presentarán, al menos, TRES (3) certificados de buena ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificados expedidos por los clientes receptores de los trabajos, Anexo DEUC"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Toda la documentación de este apartado deberá incluirse dentro del Sobre “Documentación administrativa y solvencia”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "IBM partner certificate",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Documento acreditativo de que cuenta con dicha habilitación"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Certificado de partner IBM actualizado expedido por el fabricante del software"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Joint venture: promise to form it, with the part of each company, and document accepting the shared liability",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "deberán presentar un documento de compromiso de su constitución, donde se indique el porcentaje de participación de cada empresa en la UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En caso de que concurra en Uniones Temporales de Empresas, se deberá aportar un documento donde se acepte formalmente dicho régimen de responsabilidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Solvency papers or DEUC of the companies that lend their means",
+   "data": {
+    "envelope": "DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their commitment is signed inside the Anexo DR General.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "la/s entidad/es con la que integra solvencia o medios deberá presentar la documentación de solvencia o medios que se pretenda integrar de conformidad con lo dispuesto en este pliego o bien el DEUC correctamente cumplimentado"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "11.1 SOBRE: DOCUMENTACIÓN ADMINISTRATIVA Y SOLVENCIA Este sobre deberá contener los documentos detallados en el siguiente apartado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid (Excel and PDF)",
+   "data": {
+    "envelope": "OFERTA ECONÓMICA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "11.4 SOBRE: OFERTA ECONÓMICA Este sobre deberá contener la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La oferta económica deberá presentarse tanto en formato Excel como PDF"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "para la presentación de la oferta económica se facilita al efecto el “Anexo Oferta económica”"
+    }
+   ]
+  }
+ ]
+}

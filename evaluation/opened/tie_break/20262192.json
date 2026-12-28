@@ -1,0 +1,537 @@
+{
+ "tender": "20262192",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years: the estimated value of the contract",
+   "data": {
+    "minimum": "3.600,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Umbral una vez el valor estimado del contrato: 3.600,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Services like these in the best of the last three years: 70 % of the average year of the contract",
+   "data": {
+    "minimum": "762,30 €",
+    "years": "tres últimos años"
+   },
+   "note": "The figure is worked out on the year with VAT. New companies can prove it by other means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "sea igual o superior al 70 por ciento de la anualidad media del contrato: 762,30 €"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en el curso de como máximo los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Be in the official register of bidders of the State or of Castilla-La Mancha",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas clasificadas del Sector Público"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Al tratarse de un procedimiento simplificado todos los licitadores deben aportar una declaración de estar inscritos en el Registro Oficial de Licitadores y Empresas clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the award price",
+   "data": {
+    "amount": "5%"
+   },
+   "condition": "Winner only",
+   "note": "It cannot be taken out of the invoices, and it is returned three months after the end",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "5% del importe de adjudicación (IVA excluido)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends for not keeping what was offered and scored, or the means of the contract",
+   "data": {
+    "duties": "Cumplimiento de los criterios de adjudicación a lo largo de todo el contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "por lo que su omisión será causa de resolución del contrato, las siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Cumplimiento de la obligación principal del contrato y de la propuesta presentada"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Cumplimiento de los criterios de adjudicación a lo largo de todo el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Liability insurance for at least the estimated value of the contract, in force all along",
+   "data": {
+    "minimum": "valor estimado del contrato",
+    "amount": "3.600,00 €"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "El adjudicatario se compromete a contratar y mantener en vigor un seguro de responsabilidad civil por un importe igual o superior al valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "TOTAL VALOR ESTIMADO 3.600,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "In which envelopes the technical proposal and the price go",
+   "level": "serious",
+   "data": {
+    "first": "UNO y DOS",
+    "second": "Sobre 2 y Sobre 3"
+   },
+   "note": "By the administrative document, who puts papers of envelope two in envelope one is out (page 33)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "las proposiciones se presentarán en DOS SOBRES"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor”"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "En el sobre nº DOS, denominado “Oferta económica y criterios dependientes de fórmulas” deberá introducirse la oferta económica"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "11.1. DOCUMENTACIÓN A INCLUIR EN EL SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "11.2. DOCUMENTACIÓN A INCLUIR EN EL SOBRE 3 Oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the service is billed",
+   "level": "minor",
+   "data": {
+    "first": "cada trimestre",
+    "second": "mes vencido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Una vez transcurrido cada trimestre en el que hayan sido efectivamente realizados los trabajos de mantenimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El contratista presentará la factura a mes vencido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the company keeps the secret",
+   "level": "serious",
+   "data": {
+    "first": "cinco años",
+    "second": "doce (12) meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "que se mantendrá durante un plazo de cinco años desde el conocimiento de la información"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "seguirán vigentes durante los doce (12) meses siguientes a la resolución de este Contrato por cualquier causa"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether some means are compulsory",
+   "level": "serious",
+   "data": {
+    "first": "NO, Anexo IV",
+    "second": "Adscripción obligatoria de medios al contrato, indicados en el Anexo IV"
+   },
+   "note": "The mark of annex IV in the index is empty, seen in the image of page 6",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "ADSCRIPCIÓN OBLIGATORIA DE MEDIOS NO, Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Adscripción obligatoria de medios al contrato, indicados en el Anexo IV del cuadro resumen"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "75 of 100",
+    "formula": "75 * lowest / bid",
+    "abnormal": "one bid: over 25 % below the budget; two: over 20 % below the other; three or more: over 10 % below the average",
+    "minimum": "12.5 of the 25 points of the criteria by judgement"
+   },
+   "note": "The averages leave out the bids over 10 % above them. A company with less than 65 % of the points by judgement also has to justify its bid (page 12)",
+   "calculated": {
+    "points": "100 is 75 + 25",
+    "minimum": "12.5 is 12,5"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "PEi = M * (Pk / Pi)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "en este caso 75 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "es de 25 Puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Pk : Precio de la oferta más económica de las presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales, a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "es del 50 % de la puntuación asignada (mínimo 12,5 puntos)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It has the register, the subcontracting, the group of companies and the Spanish courts inside",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "DECLARACIÓN RESPONSABLE. Cumplimentada conforme a las indicaciones contenidas en el Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "En estos casos cada una de las empresas deberá presentar su declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "COMPROMISO DE CONSTITUCIÓN DE UNIÓN TEMPORAL DE EMPRESARIOS (UTE)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "deberá incluir en este sobre una declaración responsable de cada una de ellas"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Only the model of the declaration asks for it",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "una declaración responsable de cada una de las empresas que integran la solvencia y el compromiso al que se refiere el art.75.2 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy on the capacity of the company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Informe que acredite la capacidad de obrar expedido por la Misión Diplomática Permanente"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "note": "In the envelope that holds them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "deberán incorporar, si lo consideraran oportuno, en los sobres/archivos electrónicos la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Report of 100 pages at most, plan of the project, training plan and support plan. The technical document says envelope 2",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Se incluirá la propuesta técnica incluyendo"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "junto con la documentación cuya valoración dependa de los juicios de valor relacionados en el Anexo VIII del cuadro-resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y criterios dependientes de juicio de valor” contendrá los documentos 1º a 4º y 6º del apartado A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex II",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "With the price of one year, P1 (technical document, page 12, which says envelope 3)",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "La oferta económica será formulada conforme al modelo que se adjunta como Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "En el sobre nº DOS, denominado “Oferta económica y criterios dependientes de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Los licitadores deberán indicar en su oferta, si tienen previsto contratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "How the data will be kept secret and whole",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only annex V asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "El/los licitador/es aportarán en el proceso de contratación las medidas que adoptarán para asegurar la confidencialidad e integridad de los datos manejados"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "tender": "20379267",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, compared with the average yearly value of the tender",
+   "data": {
+    "times": "una vez y media"
+   },
+   "note": "The document gives no figure in euros. The value of the contract, of six months, is 77,600 €",
+   "calculated": "1.5 * 77600 = 116400",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "volumen anual de negocios, referido al mejor ejercicio dentro de los tres (3) últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "de al menos una vez y media del valor anual medio de esta licitación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years, all of them web applications with SQL Server, SSIS and Azure DevOps",
+   "data": {
+    "percentage": "70 por ciento"
+   },
+   "note": "Companies younger than five years prove it with the experience of the team",
+   "calculated": "0.7 * 77600 = 54320",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "un importe anual acumulado en el año de mayor ejecución igual o superior al 70 por ciento de la anualidad media del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Todos los proyectos deberán estar desarrollados bajo arquitectura de aplicaciones WEB, con bases de datos SQL Server y ETLs sobre SSIS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Two functional analysts or analyst programmers; one of them leads the team",
+   "data": {
+    "people": "Dos recursos (2)",
+    "years": "5 años",
+    "agile": "3 años",
+    "SQL Server and SSIS": "3 años",
+    "Azure DevOps": "2 años",
+    "sector": "3 años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Dos recursos (2) con rol/perfil de Analista Funcional / Analista Programador"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Experiencia mínima de 5 años desempeñando este perfil"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Experiencia mínima de 5 años en el desarrollo de aplicaciones Web bajo arquitectura Visual C#"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "al menos 3 años serán en proyectos con metodología Agile / SCRUM"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Experiencia mínima de 3 años en el desarrollo de procedimientos almacenados de SQL Server"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Experiencia mínima de 2 años en el uso de Azure Devops"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Experiencia mínima de 3 años en proyectos de algunos de los siguientes ámbitos: sector financiero"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberá desempeñar, además, el rol de jefe de equipo"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition, such as keeping the team or the confidentiality, of the price",
+   "data": {
+    "percentage": "10%"
+   },
+   "note": "1 % as a rule, up to 5 % if it is serious and up to 10 % if it is very serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Cuando en el apartado IV.3 del Cuadro de características se hayan calificado como condición especial de ejecución alguna o algunas de las obligaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Su cuantía será un 1% del precio del contrato, salvo que, motivadamente, el órgano de contratación estime que el incumplimiento es grave o muy grave, en cuyo caso podrán alcanzar hasta un 5% o hasta un 10%, respectivamente"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Faulty work, such as work that is not ready to be accepted at the end, of the price",
+   "data": {
+    "percentage": "10%"
+   },
+   "note": "1 % as a rule, up to 5 % if it is serious and up to 10 % if it is very serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "los trabajos no se encuentran en estado de ser recibidos"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "podrán alcanzar hasta un 5% o hasta un 10%, respectivamente"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Using people or resources other than those of the bid without permission",
+   "data": {
+    "duty": "sin la expresa y previa aprobación de SAREB"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "sin la expresa y previa aprobación de SAREB, de otras personas físicas o jurídicas, distintas de las propuestas en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "se considerarán incumplimientos de obligaciones contractuales esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the security measures of annex 6",
+   "data": {
+    "duty": "cumplimiento de las Medidas de Seguridad"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El cumplimiento de las Medidas de Seguridad por parte del Contratista (y sus empleados) tiene carácter de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "su incumplimiento se considera suficiente para instar la resolución inmediata del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not telling at once about a conflict of interest with other clients",
+   "data": {
+    "duty": "informar inmediatamente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "deberá informar inmediatamente a Sareb de cualquier circunstancia que pueda implicar un conflicto de intereses"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Esta estipulación tiene carácter de obligación esencial, por lo que su incumplimiento se considera suficiente para instar la resolución inmediata"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the meetings are: at the offices of the buyer in Madrid, or at a distance as a rule",
+   "level": "minor",
+   "data": {
+    "first": "en las instalaciones de Sareb",
+    "second": "preferentemente en remoto"
+   },
+   "note": "The company must be able to get there in less than eight working hours (technical, page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Dichas reuniones tendrán lugar en las instalaciones de Sareb en Costa Brava, 12, Madrid o mediante medios telemáticos si fuera imposible desarrollarse presencialmente"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "estas reuniones se llevarán a cabo preferentemente en remoto"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The notice to change people of the team: 15 days, or one sprint, which is three weeks",
+   "level": "serious",
+   "data": {
+    "first": "15 días de antelación",
+    "second": "un sprint de antelación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Incumplimiento del preaviso a Sareb por cambio del personal en el proyecto (plazo de 15 días de antelación)"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "siempre con un margen de tiempo máximo de un sprint de antelación"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Los desarrollos se dividirán en sprints de 3 semanas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the faults are fixed for free after the end: four months, or three weeks",
+   "level": "serious",
+   "data": {
+    "first": "4 meses",
+    "second": "3 semanas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "4 meses a partir de la recepción o conformidad del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "tendrá derecho a reclamar al contratista la subsanación de los mismos, siendo por cuenta del contratista todos los gastos"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "hasta 3 semanas después de la fecha en que se puso en producción el código causante de la incidencia"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price per day, for 194 days",
+   "data": {
+    "points": "70",
+    "formula": "70 * (1 - (bid - lowest) / budget)",
+    "abnormal": "two bidders, more than 20 % below the other bid; three, more than 20 % below the average, and always over 25 %; four or more, more than 20 % below the average. With three or more, the bids that are more than 10 % above the average are left out of it",
+    "minimum": "15 points in the criteria that depend on a judgement"
+   },
+   "note": "The formula is not readable in the text of the page and is seen in its picture. Saying so, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Precio SI 70 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Px = Puntuación oferta licitador “X” - Ofx = Oferta licitador “X” - Ofb = Oferta más baja - PL = Presupuesto de licitación - Pc = Puntos criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "de acuerdo con el modelo incluido como Anexo 1 a este PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Precio total = 194 Jornadas del perfil"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "la oferta que sea más de un 20% inferior a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "las que sean inferiores en más de un 20% a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "una baja superior a un 25% de la media aritmética considerada de los precios ofertados"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "cuando éste sea superior en más de un 10% a dicha media"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Umbral mínimo de puntuación que debe obtenerse en los criterios cualitativos sujetos a juicio de valor es de 15 puntos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC), with only section alpha of part IV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En el sobre nº 1 se presentarán los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Declaración responsable mediante el formulario documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "los licitadores únicamente deberán cumplimentar la Sección α"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Complementary declaration, annex 2: group of companies, part in writing the documents, personal data, place of the servers and use of artificial intelligence",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Foreign companies accept the Spanish courts in it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En el sobre nº 1 se presentarán los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración responsable complementaria al DEUC (Anexo nº 2)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Los licitadores incluirán en el anexo 2 de este pliego declaración, sobre dónde van a estar ubicados los servidores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and annex 2 of each company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En el sobre nº 1 se presentarán los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "será igualmente presentada y suscrita por cada uno de los representantes de las empresas que concurran en compromiso de UTE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex 4",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En el sobre nº 1 se presentarán los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración de Compromiso de constitución de Unión Temporal de Empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "(Modelo Anexo Nº4)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their resources",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En el sobre nº 1 se presentarán los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "cada entidad deberá presentar, asimismo, una declaración responsable separada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex 1",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El archivo electrónico o sobre nº 2, deberá incluir"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El Anexo Nº 1 del Pliego: en el que el licitador indicará el importe del perfil ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid, 40 pages at most",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "ARCHIVO ELECTRÓNICO Nº 3. CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La oferta técnica tendrá máximo de 40 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that subcontract and already know it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "El contratista estará obligado a comunicar a SAREB en su oferta, la parte del contrato que prevé subcontratar"
+    }
+   ]
+  }
+ ]
+}

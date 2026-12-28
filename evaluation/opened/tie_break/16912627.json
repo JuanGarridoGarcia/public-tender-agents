@@ -1,0 +1,623 @@
+{
+ "tender": "16912627",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the field of the contract",
+   "data": {
+    "minimum": "216.381,00 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "note": "The net worth and the liability insurance are printed on the same page in very pale grey and without a tick: the buyer switched them off",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiere el objeto del presente contrato, referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y por importe igual o superior al valor estimado. (216.381,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services of the last three years",
+   "data": {
+    "number": "3",
+    "period": "como máximo los tres últimos años",
+    "minimum": "70 por ciento de la anualidad media del contrato"
+   },
+   "note": "Similar means the same first three digits of the CPV code. The yearly average is 72.127 euros, so it is about 50.489 euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Será necesario que el licitante presente una relación (3) de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "Nivel alto"
+   },
+   "note": "Either the maker or the company can have it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Estar en posesión, el fabricante o el adjudicatario, de las siguientes certificaciones asociadas al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Esquema nacional de seguridad, Nivel alto"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "standard": "ISO 27001"
+   },
+   "note": "Either the maker or the company can have it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Estar en posesión, el fabricante o el adjudicatario, de las siguientes certificaciones asociadas al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "ISO 27001, Gestión de seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Official partner of the maker of the software",
+   "data": {
+    "proof": "certificado o declaración firmada del fabricante"
+   },
+   "condition": "If the bidder is not the maker",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Certificación del fabricante como distribuidor autorizado del paquete de software expedido a la empresa licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "en el caso de que el licitador no sea el fabricante de la solución ofertada, deberá presentar un certificado o declaración firmada del fabricante del paquete de software que le acredite como partner oficial para su venta"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 % del importe adjudicado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Porcentaje: 5 % del importe adjudicado (únicamente se le exigirá garantía al licitador mejor valorado)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Missing the service levels for three months in a row",
+   "data": {
+    "cause": "incumplimiento continuado o durante tres (3) meses consecutivos"
+   },
+   "note": "Each miss also takes money off the invoice: the part missed, divided by what was reached, by 3 % of the amount of the period",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El incumplimiento continuado o durante tres (3) meses consecutivos podrá ser causa objetiva de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Incumplimiento de las obligaciones de las partes"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "KPI Disponibilidad Disponibilidad del servicio >= 99,9% 100%"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "KPI Interacción Tiempos máximos de resolución 90,00% 100%"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Subcontracting anything, which is totally forbidden",
+   "data": {
+    "rule": "No se permite la subcontratación total o parcial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "No se admite la subcontratación total o parcial de la prestación del servicio dada la naturaleza del servicio que demanda la Agencia EFE"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "No se permite la subcontratación total o parcial"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "incluyendo la cesión parcial o subcontratación por el contratista a terceros"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Technical support day and night, every day",
+   "data": {
+    "hours": "24x7x365"
+   },
+   "note": "Critical incidents have to be solved in 2 hours and the rest in 8",
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Soporte técnico vía email 24x7x365 por técnicos certificados en la solución implementada"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "El servicio a contratar se ejecutará en modo 24x7x365"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many extra licences the variable part covers: 100 at most, or 100 at least",
+   "level": "serious",
+   "data": {
+    "first": "hasta un máximo de 100 licencias",
+    "second": "al menos, cien (100) licencias"
+   },
+   "note": "The model of the offer has 100. The same happens with the 1,100 extended ones",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "en modalidad de “pago por uso”, hasta un máximo de 100 licencias de uso general a partir del segundo año de contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El presupuesto máximo establecido para el coste variable en concepto de licencias de uso general para los dos años restantes de contrato permitirá adquirir, al menos, cien (100) licencias"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the fixed part is paid",
+   "level": "minor",
+   "data": {
+    "first": "pago único al inicio del contrato",
+    "second": "anualmente"
+   },
+   "note": "The fixed part is up to 166.320 euros for three years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "requiere un modelo de facturación fija (coste fijo), que se corresponde con el pago único al inicio del contrato correspondiente a la renovación de la suscripción"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "La facturación de la parte fija se realizará anualmente a partir de la fecha de inicio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the extended licences can be ordered: the second year, or after 18 months",
+   "level": "minor",
+   "data": {
+    "first": "a partir del segundo año de contrato",
+    "second": "No se solicitarán licencias de nuevas funcionalidades a coste variable durante los primeros 18 meses de contrato"
+   },
+   "note": "The budget and the model of the offer are for the last 18 months (administrative document, pages 22 and 34)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Coste variable en función de licencias para nuevas funcionalidades extendidas que se pudieran requerir a partir del segundo año de contrato"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "No se solicitarán licencias de nuevas funcionalidades a coste variable durante los primeros 18 meses de contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, in three parts",
+   "data": {
+    "points": "94",
+    "formula": "points * lowest / bid",
+    "abnormal": "several criteria: one bid, 25 % under the budget and over 90 % of the other points; two bids, more than 20 % under the other one and the other points more than 20 % over the lowest; three or more, more than 10 % under the average and the other points over the average plus the mean deviation"
+   },
+   "note": "Three prices with the same formula: the fixed cost 72 points, the general licences 3 and the extended ones 19. The other 6 points are for extra licences for free, 0.12 each. A general licence of the variable part cannot cost more than one of the fixed part, nor zero (page 34)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Proposición Económica: Máximo: 94 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Coste fijo (72 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Coste variable para ampliación de licencias generales (3 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Coste variable para nuevas funcionalidades extendidas (19 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Puntuación máxima * Oferta más ventajosa Oferta del licitador que se evalúa"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Que la oferta económica que sea un 25 % más baja que el presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "superior al 90 % de la puntuación total establecida para éstos"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Que la oferta económica sea inferior en más de un 20 por ciento a la de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Que la oferta económica sea inferior en más de un 10 por ciento a la media aritmética de todas las ofertas económicas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European declaration (DEUC), annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración responsable formulada conforme al Documento Europeo Único de Contratación (DEUC)que se acompaña como Anexo I a este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Also for companies that belong to no group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración expresa responsable conforme al Anexo II relativa al grupo empresarial al que pertenece"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "People who receive the electronic notices, annex VIII",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The text calls it annex XI, but the model is annex VIII",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Designación de las personas autorizadas a efectos de recibir notificaciones electrónicas cumplimentando el Anexo XI de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "ANEXO VIII NOTIFICACIONES ELECTRÓNICAS"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "PERSONAS AUTORIZADAS A RECIBIR LAS NOTIFICACIONES (máximo dos)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid with the extra licences, annex VI",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "The text calls it annex VIII, but the model is annex VI",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 3: Se incluirá la documentación valorable de forma automática exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "MODELO DE OFERTA ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En este sobre, se deberá incluir la OFERTA ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE Nº 3"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se deberá incluir la OFERTA ECONÓMICA y el resto de documentos relativos a la propuesta ofertada por el licitador"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the contents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el interior de cada sobre se hará constar en hoja independiente un índice de su contenido, ordenado numéricamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of confidential documents, annex IX",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Deberá presentarse, en su caso, una declaración por cada sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los licitadores, en caso en que proceda, deberán indicar qué documentos (o parte de los mismos) o datos de los incluidos en las proposiciones tienen la consideración de «confidenciales»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture and of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE) or the bidder uses the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "en todos los supuestos en que varios empresarios concurran agrupados en una unión temporal, se aportará un DEUC por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "cada una de ellas también deberá presentar su propio DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En los casos en que el empresario recurra a la solvencia y medios de otras empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Compromiso de constitución de Unión Temporal de Empresarios (UTE), en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se aportará un DEUC por cada empresa participante"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Submission to the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "compromiso de someterse a la jurisdicción de los Juzgados y Tribunales Españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Registration or special permit of the home country",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of the European Union or the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La inscripción en los registros o certificaciones exigibles según el artículo 67 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en caso de no necesitarla, deberán presentar una declaración responsable en la que hagan constar dicha circunstancia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reports of the Spanish embassy and on reciprocity",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre nº 1: Se incluirá la documentación administrativa exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Informe de reciprocidad al que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  }
+ ]
+}

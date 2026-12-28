@@ -1,0 +1,485 @@
+{
+ "tender": "19846834",
+ "requirements": [
+  {
+   "kind": "team",
+   "what": "Expert in data protection, with experience in health",
+   "data": {
+    "people": "un experto o experta",
+    "years": "5 años",
+    "hours": "10 hora semanales"
+   },
+   "note": "The only profile that the two documents ask for. The table of the team in annex I is empty (page 50)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "el adjudicatario deberá aportar en el equipo de trabajo a un experto o experta en materia de protección de datos"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "al menos, 10 hora semanales durante la duración del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "como mínimo 5 años de experiencia en el asesoramiento en materia de protección de datos en el ámbito sanitario"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "una garantía de un 5 por 100 del precio final ofertado, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A security incident caused by the company, of what is billed in that period",
+   "data": {
+    "high": "10%",
+    "very high": "15%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "una penalidad económica sobre el total de la facturación del periodo en que se produzca un ciberincidente"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "de un 10% para ciberincidentes de nivel ALTO, y de un 15% para ciberincidentes de nivel MUY ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day late in naming the contact person for security, of the price of the contract",
+   "data": {
+    "percentage": "0,10 %"
+   },
+   "note": "The company has 15 days from signing to name that person (page 57)",
+   "calculated": "0.10 % a day = 1 € a day for each 1,000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "por cada día de retraso en aportar los datos de identificación y contacto del POC, tendrá una penalidad de un 0,10 % del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Two very serious security incidents, or one very serious and two serious, in the whole contract",
+   "data": {
+    "incidents": "dos ciberincidentes de nivel MUY ALTO",
+    "or": "un ciberincidente de nivel MUY ALTO y dos ciberincidentes de nivel ALTO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "bien dos ciberincidentes de nivel MUY ALTO, bien un ciberincidente de nivel MUY ALTO y dos ciberincidentes de nivel ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contact person for security cannot be reached after a serious incident",
+   "data": {
+    "hours": "24 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "no sea posible localizar y contactar con el POC dentro de un plazo máximo de 24 horas"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Work in shifts, at weekends, on holidays or at night when needed, without extra cost",
+   "data": {
+    "when": "en sábados, festivos o en régimen de nocturnidad"
+   },
+   "note": "The usual hours are from 8 to 19, Monday to Friday (technical, page 31)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "la realización de tareas en régimen de turnos, en sábados, festivos o en régimen de nocturnidad, la CS no aceptará sobrecoste adicional por estas circunstancias"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The plan of the project and the plan of quality",
+   "data": {
+    "weeks": "dos primeras semanas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Elaboración del Plan director. Se realizará durante las dos primeras semanas del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Elaboración del Plan de aseguramiento de la calidad. Se realizará durante las dos primeras semanas del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The time to report a security breach of personal data",
+   "level": "serious",
+   "data": {
+    "first": "48 horas",
+    "second": "72 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "en cualquier caso antes del plazo máximo de 48 horas, las violaciones de la seguridad de los datos personales a su cargo"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "a más tardar en el plazo de 72 horas, cualquier violación de la seguridad de los Datos Personales a su cargo"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "the document does not say"
+   },
+   "note": "Annex I is an empty form in the published document. The published record gives 26 points to the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "CRITERIOS DE ADJUDICACIÓN. Indicarlos con su ponderación, forma o formula/s de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "PARÁMETROS OBJETIVOS PARA IDENTIFICAR UNA OFERTA COMO ANORMAL"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "de acuerdo con los parámetros objetivos que permiten considerar una oferta como anormal establecidos en el Apartado M del Anexo I del pliego"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la declaración responsable que se ajustará al formulario de documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The company is validly formed, workers with a disability, equality plan and no part in preparing the contract. It also has a place for the data of the register (page 61)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se ajustará al Anexo II del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "17.4. Los licitadores deberán incluir una Declaración responsable de la empresa de cumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "17.5. Los licitadores deberán incluir una Declaración responsable de no haber participado en la elaboración de las especificaciones técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the number of workers and basic copy of the contracts of the workers with a disability",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company marks that box of annex II",
+   "note": "Only annex II asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "aportando certificado de la empresa en el que conste el número de trabajadores de plantilla y copia básica de los contratos celebrados con trabajadores discapacitados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the declaration of exception and the measures taken instead",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company does not keep the quota of workers with a disability because it has an exception",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "una copia de la declaración de excepcionalidad y una declaración del licitador con las concretas medidas a tal efecto aplicadas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the companies of the same group that also bid, in annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of a group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Relacionar las empresas del grupo que se presenta a esta licitación sea individualmente o en compromiso de UTE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company and the commitment to form the joint venture, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the other companies",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the solvency of other companies is used",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "cada una de tales empresas deberá presentar una declaración responsable con arreglo al formulario normalizado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of the companies that will provide the servers, in annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the servers are subcontracted",
+   "note": "Page 35 also asks for the DEUC of the subcontractor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "17. PRESENTACIÓN DEL SOBRE ELECTRÓNICO Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "TENGA LA PREVISIÓN DE SUBCONTRATAR LOS SERVIDORES ASOCIADOS A LOS MISMOS Nombre de la empresa subcontratista"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "La obligación de los licitadores de indicar en su oferta si tienen previsto subcontratar los servidores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical documents for the criteria that depend on a judgement",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The list of criteria in annex I is empty (page 50)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "18.1. Sobre electrónico número 2: 18.1.1. Los licitadores incluirán en este sobre la documentación relacionada con los criterios de adjudicación ponderables mediante un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proposed plan for handing the service back",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Number 2 is also right: it is not measured with a formula. The published record gives 8 points to the plan for starting and handing back, by judgement",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "En la oferta, el licitador deberá incluir una Propuesta de plan de devolución"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Procedure for managing quality",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Number 2 is also right: it is not measured with a formula. The published record gives 7 points to the quality plan, by judgement",
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "En la oferta técnica, el adjudicatario debe indicar cuál es el procedimiento propuesto para la gestión de calidad del proyecto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex VIII",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "18.2. Sobre electrónico número 3"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En este sobre se incluirá la oferta económica, que deberá ser redactada según el modelo Anexo VIII"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Documents for the criteria measured with a formula",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "The list of criteria in annex I is empty (page 50)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "18.2. Sobre electrónico número 3"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "toda la documentación técnica relativa a los criterios de adjudicación cuantificables mediante la mera aplicación de fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what is confidential, annex IV",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If part of the bid is confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "el licitador deberá indicar la documentación que considere confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En el Anexo IV del presente pliego figura modelo de declaración de confidencialidad"
+    }
+   ]
+  }
+ ]
+}

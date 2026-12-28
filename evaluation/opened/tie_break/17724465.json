@@ -1,0 +1,756 @@
+{
+ "tender": "17724465",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance, with the proof of the last payment",
+   "data": {
+    "minimum": "150.000,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "un seguro de indemnización por riesgos profesionales subscrito por la parte licitadora y justificando del pago de la última prima anual del dicho seguro que cubra un mínimo de 150.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "póliza de seguro de responsabilidad civil por importe de 150.000 euros para hacer frente a las responsabilidades surgidas durante la ejecución del contrato. El justificante de la existencia de la misma deberá entregarse antes de la adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency by two of three ways: similar work in the last three years, the technical people, or the equipment",
+   "data": {
+    "options": "dos de los siguientes criterios"
+   },
+   "note": "No minimum amount is given. A company of less than three years proves it with its technical people (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "artículo 89 y 90 de la LCSP, de dos de los siguientes criterios que a continuación se enumeran"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Una relación de los principales suministros o trabajos realizados en los últimos tres años"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Indicación del personal técnico o de las unidades técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Security certificate (ENS), medium level: being able to get it",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad (nivel MEDIO)"
+   },
+   "note": "The buyer may ask for it; it does not say when",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "podrá exigir a los proveedores que concurran a la licitación de que se trate, que deberán estar en condiciones de obtener la correspondiente Certificación de Conformidad con el Esquema Nacional de Seguridad (nivel MEDIO)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "sin perjuicio de los requisitos SAAS establecido en la cláusula 5.3 del pliego de prescripciones técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Signed up in the bidding platform of the Diputación de Badajoz before bidding",
+   "data": {
+    "platform": "Plataforma de Licitación Electrónica LOCAL de la Diputación"
+   },
+   "note": "It is not the platform of the State",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "a través de la Plataforma de Licitación Electrónica LOCAL de la Diputación"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "con carácter previo a la presentación de una oferta, deberán estar dados de alta en la Plataforma"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberá acreditar la constitución de la garantía de un 5% del precio final ofertado, excluido el IVA"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defective work, or breaking the commitments or the special conditions, of the price of the contract",
+   "data": {
+    "penalty": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "una penalización económica por importe del 10% del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "realizara defectuosamente el objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Very serious breach, such as missing people again and again, or three serious breaches",
+   "data": {
+    "penalty": "3.000,00€"
+   },
+   "note": "It is up to 19 % of the first year. Serving something not asked, or false data in the invoice, also loses the whole invoice of the month (page 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Los incumplimientos muy graves podrán sancionarse desde los 1.500,01€ hasta los 3.000,00€"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La falta de personal, de forma reiterativa, para la correcta ejecución del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "asciende a la cantidad de 15.545,64 euros, sin incluir el IVA"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each hour late in answering or solving a critical incident, of the invoice of the month",
+   "data": {
+    "penalty": "0.5% de la facturación mensual por cada hora"
+   },
+   "note": "0,3 % for each hour in the normal ones",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Se aplica una penalidad del 0.5% de la facturación mensual por cada hora de incumplimiento del tiempo de respuesta y resolución de las incidencias tipificadas como críticas"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Different services from the ones asked for, or false data in the invoice: the invoice is not paid",
+   "data": {
+    "amount": "el importe de la factura"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Presentar datos falsos en la factura. Además de la sanción correspondiente, no procederá el abono del importe de la factura"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Prestar servicios diferentes a la demanda contratada"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end at the second very serious fault of service in a year, or at the third serious one",
+   "data": {
+    "limit": "La segunda falta muy grave anual"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "La segunda falta muy grave anual podrá ser causa de resolución de contrato por incumplimiento contractual imputable al contratista"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "La tercera falta grave anual podrá ser causa de resolución de contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A very serious breach, such as three serious ones",
+   "data": {
+    "cause": "falta muy grave",
+    "serious ones": "tres"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "con motivo de una falta muy grave, también podrá imponerse como penalidad la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La realización de tres incumplimientos graves"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La falta de personal, de forma reiterativa, para la correcta ejecución del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not giving what the bid offered for the points",
+   "data": {
+    "cause": "alguna de las ofertas aceptadas"
+   },
+   "note": "Such as the help with the start, 20 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "de alguna de las ofertas aceptadas por esta Administración en relación a los criterios de valoración arriba reseñados, supondrá el incumplimiento de las obligaciones esenciales del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "tiene las siguientes obligaciones, que tienen el carácter de obligaciones contractuales esenciales: - Cumplir todas las condiciones ofertadas en su proposición"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means promised",
+   "data": {
+    "cause": "La efectiva adscripción de tales medios"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "La efectiva adscripción de tales medios a la ejecución del contrato se considera obligación esencial"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the civil liability insurance",
+   "data": {
+    "cause": "póliza de seguro de responsabilidad civil"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "tiene las siguientes obligaciones, que tienen el carácter de obligaciones contractuales esenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Deberá contar con una póliza de seguro de responsabilidad civil por importe de 150.000 euros para hacer frente a las responsabilidades surgidas durante la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The coordinator of the company has to be available at any moment to solve incidents",
+   "data": {
+    "availability": "disponible en todo momento"
+   },
+   "note": "The service itself is guaranteed from 08:00 to 15:00 (page 13 of the technical document)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "estar disponible en todo momento para la solución de las incidencias"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many envelopes the bid has",
+   "level": "serious",
+   "data": {
+    "first": "1",
+    "second": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "Número de sobres 1"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO “DOCUMENTACIÓN ADMINISTRATIVA”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO “CRITERIOS CUANTIFICABLES MEDIANTE APLICACIÓN DE FÓRMULAS MATEMÁTICAS”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se efectuará el acto de apertura del SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "Número de sobres 1"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time to answer and solve a critical incident",
+   "level": "serious",
+   "data": {
+    "first": "1 hora laboral",
+    "second": "<= 2 horas"
+   },
+   "note": "The other kinds of incident do not match either: 2 and 3 hours, against 48 hours and 5 days. The penalties depend on it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Incidencia crítica: (1 hora laboral)"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Crítica <= 2 horas <= 1 día"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bid carries only the declaration and the price",
+   "level": "serious",
+   "data": {
+    "first": "ÚNICAMENTE",
+    "second": "deberán aportar en sus ofertas"
+   },
+   "note": "The technical document asks for the plan of the migration, and the solvency for the list of people and equipment",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las empresas licitadoras ÚNICAMENTE deberán presentar la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En este sobre se incluirá únicamente la proposición relativa a criterios cuantificables de forma automática"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "las empresas concurrentes deberán aportar en sus ofertas los trabajos, la manera en que va a llevarse a cabo el proceso y el tiempo estimado para su ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "tendrán que incluirla en la documentación que tiene que acompañar a la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points of all that is scored by formula",
+   "level": "minor",
+   "data": {
+    "first": "80 puntos",
+    "second": "20 puntos"
+   },
+   "note": "The price has 80 and the assistance 20, so they add up to 100",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Criterios dependientes de valoración mediante la aplicación de fórmulas (80 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Mejor oferta económica (80 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Asistencia técnica continuada durante la implantación del nuevo aplicativo (20 puntos)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Kind of procedure",
+   "level": "minor",
+   "data": {
+    "first": "procedimiento abierto ordinario",
+    "second": "ABIERTO SIMPLIFICADO ABREVIADO"
+   },
+   "note": "The published record says open",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El contrato se adjudicará por procedimiento abierto ordinario"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "PROCEDIMIENTO ABIERTO SIMPLIFICADO ABREVIADO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Estimated value and the sum of its years",
+   "level": "minor",
+   "data": {
+    "first": "42.333,64 euros",
+    "second": "42.358,44 €"
+   },
+   "calculated": {
+    "second": "15.545,64 € of the first year and four extensions of 6.703,20 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "42.333,64 euros, sin incluir el IVA ni el IPC anual general"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "TOTAL 1ª ANUALIDAD 15.545,64"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Suscripción a SAAS nóminas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the three months for the migration start",
+   "level": "serious",
+   "data": {
+    "first": "aceptación de la adjudicación",
+    "second": "firma del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "contados a partir del día siguiente al de la aceptación de la adjudicación por parte del contratista"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Migración, parametrización, análisis e implantación: 3 meses"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "3 meses desde la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the guarantee is given back if there is no formal acceptance",
+   "level": "minor",
+   "data": {
+    "first": "6 meses",
+    "second": "UN (1) AÑO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "transcurrido 6 meses desde la fecha de terminación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Transcurrido UN (1) AÑO desde la fecha de terminación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the subscription is paid",
+   "level": "minor",
+   "data": {
+    "first": "previa la presentación de las facturas correspondientes a los servicios efectivamente realizados",
+    "second": "de manera anual, al inicio de la prestación del servicio"
+   },
+   "note": "The penalties are worked out on the invoice of the month, and there is only one a year",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "El pago se efectuará previa la presentación de las facturas correspondientes a los servicios efectivamente realizados"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "se abonará de manera anual, al inicio de la prestación del servicio y de sus prórrogas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "80 of 100",
+    "formula": "80 * lowest / bid",
+    "abnormal": "the document does not say"
+   },
+   "note": "The price is the total of the first year with VAT. An unjustified breakdown can leave the bid out",
+   "calculated": {
+    "points": "100 is 80 + 20"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Mejor oferta económica (80 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "P = Omax / O * 80"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Omax = Importe de la oferta más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Asistencia técnica continuada durante la implantación del nuevo aplicativo (20 puntos)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Una DECLARACIÓN RESPONSABLE DEL LICITADOR, ajustada al formulario de Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO “DOCUMENTACIÓN ADMINISTRATIVA”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "calificará previamente los documentos presentados en tiempo y forma contenidos en el SOBRE 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada uno de los integrantes deberá aportar su propia Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO “DOCUMENTACIÓN ADMINISTRATIVA”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "calificará previamente los documentos presentados en tiempo y forma contenidos en el SOBRE 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their written promise is sent only by the company with the best bid (pages 13 and 14)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada una de ellas también deberá presentar una Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO “DOCUMENTACIÓN ADMINISTRATIVA”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "calificará previamente los documentos presentados en tiempo y forma contenidos en el SOBRE 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Igualmente deberán aportar el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CONTENIDO SOBRE ELECTRÓNICO “DOCUMENTACIÓN ADMINISTRATIVA”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "calificará previamente los documentos presentados en tiempo y forma contenidos en el SOBRE 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the people and means for the contract",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "tendrán que incluirla en la documentación que tiene que acompañar a la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La relación de los cuales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex III, in PDF",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It also says whether the company promises the help with the start, 20 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Oferta en formato PDF, conforme al modelo previsto en el presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se efectuará el acto de apertura del SOBRE 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "How the migration will be done, and how long it will take",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "las empresas concurrentes deberán aportar en sus ofertas los trabajos, la manera en que va a llevarse a cabo el proceso y el tiempo estimado para su ejecución"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Las personas licitadoras deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    }
+   ]
+  }
+ ]
+}

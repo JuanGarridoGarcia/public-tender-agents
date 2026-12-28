@@ -1,0 +1,827 @@
+{
+ "tender": "20303151",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, in the best of the last three years",
+   "data": {
+    "amount": "614.593,50€"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiere el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "por importe igual o superior a 614.593,50€"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, shown before the award, with the port authority among the insured",
+   "data": {
+    "amount": "300.000,00 €"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "It has to be kept during the contract and the guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Cobertura con un mínimo de 300.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Certificados acreditativos de la constitución de los seguros exigidos"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "deberán suscribirse con carácter previo a la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Migrations or upgrades of Business Central to the cloud in the last three years, of similar size",
+   "data": {
+    "contracts": "al menos dos (2) servicios"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "Migrations of other critical management programs to the cloud are also accepted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Realización en los últimos 3 años, de al menos dos (2) servicios de migración o actualización de Microsoft Dynamics 365 Business Central a entornos SaaS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager, with experience in moving management programs to the cloud",
+   "data": {
+    "people": "Un Jefe/Director de Proyecto"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Un Jefe/Director de Proyecto con experiencia demostrable en migraciones de ERP a entornos cloud"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional consultant of Business Central, who knows the port processes and PBS",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Perfil(es) de Consultor funcional de Business Central con conocimiento de los procesos portuarios y de la suite PBS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Developer in AL, for Business Central",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Perfil(es) de Desarrollador AL (Business Central) para adaptación de las extensiones"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Specialist in cloud infrastructure",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Especialista(s) en infraestructura cloud (por ejemplo, Azure o equivalente)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of the support service, who knows the whole solution",
+   "data": {
+    "people": "Un responsable"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Un responsable de servicio de soporte con conocimientos integrales de la solución implantada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technicians of level 2 and 3, with experience in Business Central in the cloud and PBS",
+   "data": {
+    "level": "nivel 2/3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Personal técnico de nivel 2/3 con experiencia en Business Central SaaS y PBS"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Team for the improvements",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Un equipo de apoyo (de desarrollo o consultoría) para actuar en mantenimientos evolutivos o adaptativos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SI los de la cláusula 8.1 del Pliego de prescripciones técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001",
+   "data": {},
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Norma ISO 9001 (gestión de la calidad)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificado ISO 9001"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {},
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Norma ISO/IEC 27001 (gestión de la seguridad de la información)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificado ISO/IEC 27001"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), or proof of having equivalent measures in place",
+   "data": {
+    "level": "Nivel Medio"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Esquema Nacional de Seguridad (ENS) Nivel Medio, o implantación efectiva de un SGSI y de medidas ENS nivel medio equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificado Esquema Nacional de Seguridad (ENS) Nivel Medio o medios de prueba que acrediten garantías comparables"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised by Microsoft to develop and maintain Dynamics NAV or Business Central",
+   "data": {},
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El licitador debe contar con autorización por MICROSOFT para el desarrollo y mantenimiento de MS DYNAMICS NAV y/o MS DYNAMICS 365 BUSINESS CENTRAL"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "DEFINITIVA: EXIGENCIA: SI NO. 5% del importe de adjudicación, IVA Excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Su cuantía será igual al 5% del importe del precio final ofertado por el licitador"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price without VAT",
+   "data": {
+    "percentage": "3%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "3% importe de adjudicación en el caso que la adjudicataria resulte inicialmente incursa en presunción de anormalidad"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "por importe del 3% del precio de adjudicación, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious fault in the service, in the conditions of execution or in what was offered",
+   "data": {
+    "percentage": "hasta un 10%"
+   },
+   "note": "Of the price of the contract. Breaking the rules of subcontracting costs up to 50 % of the subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "en cuyo caso podrá alcanzar hasta un 5%, en el primer caso, y hasta un 10% en el segundo"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "hasta un 50% del importe del subcontrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Fewer people or means than the minimum, if it is not put right in time",
+   "data": {
+    "days": "cinco días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Expirado el plazo de cinco días sin que se hubiesen adecuados los medios personales o materiales al mínimo que establece el PPT, será causa de resolución contractual"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the insurance during the contract (essential condition)",
+   "data": {
+    "cause": "Seguro de responsabilidad civil"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Constitución y mantenimiento en vigor durante la ejecución del contrato de un Seguro de responsabilidad civil para riesgos profesionales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Constitución de un Seguro de responsabilidad civil por riesgos profesionales (artículo 202 LCSP)"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The team works at the port, in person",
+   "data": {
+    "place": "presencia física dentro de la zona de servicio del Puerto"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "deberán tener presencia física dentro de la zona de servicio del Puerto"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Critical incidents can also be reported out of office hours",
+   "data": {
+    "hours": "24x7"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "con la posibilidad de escalado de incidencias críticas fuera de dicho horario (por ejemplo, facilitando un contacto de guardia 24x7 para emergencias que paralicen la operativa)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the support lasts: three years after the start in the cloud, or until the end of the three years of the contract",
+   "level": "serious",
+   "data": {
+    "first": "tres (3) años tras la puesta en producción",
+    "second": "TRES AÑOS"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "la prestación del servicio de soporte y mantenimiento durante tres (3) años tras la puesta en producción"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "con la cual se dará inicio al cómputo del plazo contractual de soporte"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "D.1 PLAZO EJECUCIÓN: TRES AÑOS"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "prestará un servicio continuado de soporte durante el periodo de duración del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How much data there is to move",
+   "level": "serious",
+   "data": {
+    "first": "50 GB",
+    "second": "100 GB"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "con un volumen de datos aproximado de 50 GB"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "la extracción y carga de la totalidad de los datos (alrededor de 100 GB)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The highest price: the budget, or the estimated value, which is 10 % more",
+   "level": "serious",
+   "data": {
+    "first": "presupuesto de licitación",
+    "second": "Valor Estimado del Contrato"
+   },
+   "note": "409,729 € without VAT, or 450,701.90 € (page 6)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Serán rechazadas aquellas proposiciones cuya oferta económica exceda del presupuesto de licitación que figure en el Cuadro de Características"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "El precio máximo del contrato será el Valor Estimado del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The Microsoft licences of the second and third years: the total leaves out one of its three parts",
+   "level": "serious",
+   "data": {
+    "first": "62.796,00 €",
+    "second": "68.256,00 €"
+   },
+   "note": "5,460 € less in each of the two years, so the budget is 10,920 € short",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "MS Busines Central Premium (50 usuarios) 57.180,00 € 57.180,00 € 57.180,00 € Ampliación 100GB Suscripción BC 5.616,00 € 5.616,00 € 5.616,00 € MS CRM Sales Enterprise (5 usuarios) 5.460,00 € 5.460,00 € 5.460,00 € Licencias Microsoft 68.256,00 € 62.796,00 € 62.796,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the winner sends its documents: through the platform, or by e-mail",
+   "level": "serious",
+   "data": {
+    "first": "Plataforma",
+    "second": "correo electrónico"
+   },
+   "note": "If they do not arrive in time, the bid is taken as withdrawn, with a penalty of 3 % of the budget",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "todas las comunicaciones y resto de actuaciones trámites que procedan con los interesados, se efectuará a través de la citada Plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "La documentación requerida deberá ser presentada por los licitadores por medio de correo electrónico a: contratacion@puertomalaga.com"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether a suspension of the contract is paid",
+   "level": "serious",
+   "data": {
+    "first": "no generará derecho a formular reclamación alguna",
+    "second": "sin perjuicio del abono al contratista de los daños y perjuicios"
+   },
+   "note": "The first one is for suspensions under six months before the start, or eight during the work",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "no generará derecho a formular reclamación alguna por parte del Contratista"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "La suspensión será automática, sin perjuicio del abono al contratista de los daños y perjuicios efectivamente sufridos por éste"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who can be a subcontractor",
+   "level": "minor",
+   "data": {
+    "first": "PROCEDE: ☒ SI",
+    "second": "organización representativa del sector pesquero extractivo"
+   },
+   "note": "The condition on fishing seems left from another contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SUBCONTRATACIÓN PROCEDE: ☒ SI"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "El contratista sólo podrá subcontratar con las entidades que cumplan con el requisito de ser organización representativa del sector pesquero extractivo"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60 of 100",
+    "formula": "60 * lowest / bid",
+    "abnormal": "with five bids or more, a discount over the reference discount plus 4 points; the reference is the average of the discounts that are not further from the average of all than one standard deviation. With fewer than five, a discount over the average discount plus 4 points",
+    "minimum": "20 of the 40 points that depend on a judgement"
+   },
+   "note": "Part of the rule for abnormal bids is a picture",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "La puntuación máxima (60 puntos) la obtendrá la oferta económica más baja de las admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "iguales a 60 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "obteniendo una puntuación máxima de 100"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "≥ cinco (5) BO > BR + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "< cinco (5) BO > BM + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "llamado \"Baja de Referencia\""
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberá obtener un mínimo de 50 puntos, ( 20 una vez ponderados)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Criterios cualitativos evaluables mediante juicio de valor 40%"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The model asks for proof that the e-mail is the one of the State platform (page 72). It has the Spanish courts, the group and the subcontracting",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Una declaración responsable que se ajustará al formulario de documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Si se concurre en UTE, el DEUC se presentará por cada una de las empresas participantes"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de esta de conformidad, conforme al Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The promise of annex X is only for the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información pertinente para estos casos"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy on the capacity of the company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Papers to be preferred if there is a tie",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that want that preference",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "en el caso de que la empresa interesada en contratar desee que, si se dan las circunstancias precisas, se le apliquen las preferencias de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "deberá incluir en este sobre la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 1: Será el de la documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people and means, annex III",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "The list of what goes in each envelope does not name it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Para esta licitación es obligado presentar un compromiso de adscripción de medios (ANEXO III)"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "presentados en su oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "deberá también indicar si tiene previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid, of 20 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el archivo nº DOS deberá introducirse la oferta técnica sujeta a juicios de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Extensión conjunta máxima: 20 PÁGINAS"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 2: Será el de la oferta técnica evaluable mediante juicios de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex IV",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "La oferta económica será formulada conforme al modelo que se adjunta como Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "deberá introducirse la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Archivo electrónico o sobre n.º 3. Será el de la oferta económica y otros criterios evaluables mediante fórmulas"
+    }
+   ]
+  }
+ ]
+}

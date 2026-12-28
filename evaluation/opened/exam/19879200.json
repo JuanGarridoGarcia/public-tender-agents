@@ -1,0 +1,747 @@
+{
+ "tender": "19879200",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "170.000,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "referido al año de mayor volumen de negocio de los tres últimos ejercicios disponibles, deberá ser igual o superior a ciento setenta mil euros (170.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional risk insurance, with its policy and last receipt",
+   "data": {
+    "amount": "170.000,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Seguro de indemnización por riesgos profesionales igual o superior a ciento setenta mil euros (170.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "280.000,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "servicios de igual o similar naturaleza por un importe igual o superior a doscientos ochenta mil euros (280.000,00€)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director: a degree, or ten years directing similar projects",
+   "data": {
+    "people": "Un (1) director de proyecto",
+    "degree": "título universitario oficial",
+    "years": "10 años"
+   },
+   "note": "The four people must be different (page 60)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Un (1) director de proyecto:El director del proyecto deberá estar en posesión de título universitario oficial de Grado, Licenciatura o Ingeniería"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "experiencia profesional demostrable de al menos 10 años en dirección de proyectos de implantación de soluciones ERP"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "deberá acreditar experiencia profesional demostrable de al menos 10 años en dirección de proyectos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior consultant: a degree, or six years in similar projects",
+   "data": {
+    "people": "Un (1) consultor senior",
+    "degree": "título universitario oficial",
+    "years": "6 años"
+   },
+   "note": "The four people must be different (page 60)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Un (1) consultor senior:El consultor senior deberá estar en posesión de título universitario oficial de Grado, Licenciatura o Ingeniería"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "experiencia profesional demostrable de al menos 6 años en implantación de soluciones ERP"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional consultant: a degree, or three years in similar projects",
+   "data": {
+    "people": "Un (1) consultor funcional",
+    "degree": "título universitario oficial",
+    "years": "3 años"
+   },
+   "note": "The four people must be different (page 60)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Un (1) consultor funcional:El consultor funcional deberá estar en posesión de título universitario oficial de Grado, Licenciatura o Ingeniería"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "experiencia profesional demostrable de al menos 3 años en implantación de soluciones ERP"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst programmer: a degree, or higher vocational training with three years",
+   "data": {
+    "people": "Un (1) analista programador",
+    "degree": "título universitario oficial",
+    "alternative": "Ciclo Formativo de Grado Superior",
+    "years": "3 año"
+   },
+   "note": "The four people must be different (page 60)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Un (1) analista programador:El analista programador deberá estar en posesión de título universitario oficial"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "podrá acreditar un Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Web (DAW)"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "acompañado de experiencia profesional demostrable de al menos 3 año en desarrollo sobre la plataforma objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, ISO/IEC 27001 or equivalent",
+   "data": {
+    "standard": "ISO/IEC 27001"
+   },
+   "condition": "If the platform is offered as a service in the cloud (SaaS)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "también deberá presentar certificado de norma ISO/IEC 27001 o norma equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "también deberá presentar certificado de norma ISO/IEC 27001 o norma equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "standard": "Esquema Nacional de Seguridad (ENS)"
+   },
+   "condition": "If the platform is offered as a service in the cloud (SaaS)",
+   "note": "The documents ask to comply with it and do not name a level",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "se presente con la modalidad SaaS deberá cumplir con el Esquema Nacional de Seguridad (ENS)"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "se presente con la modalidad SaaS deberá cumplir con el Esquema Nacional de Seguridad (ENS)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the contract without extensions",
+   "data": {
+    "percentage": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "5% del importe del contrato (excluido importe de prórroga)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Additional guarantee, of the price",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "If the bid was abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "se podrá exigir la prestación una garantía complementaria del 5 por 100 del precio final ofertado por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "se podrá exigir la prestación de garantía complementaria del 5 por 100 del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious breach, such as fifteen days of delay or breaking a promise of the bid, of the price",
+   "data": {
+    "percentage": "10%"
+   },
+   "note": "Minor breaches are from 1 % to 3 % and serious ones up to 5 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "La falta muy grave será sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "El retraso o suspensión en la prestación del contrato igual o superior a quince días"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and resources promised for the whole contract",
+   "data": {
+    "duty": "mantenidos por la empresa adjudicataria durante todo el tiempo de ejecución"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "deberán ser mantenidos por la empresa adjudicataria durante todo el tiempo de ejecución de este contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Resolución del contrato. Imposición de penalidades según Anexo XIII"
+    },
+    {
+     "document": "technical",
+     "page": 54,
+     "quote": "las posibles personas candidatas propuestas no tengan cualificación técnica y experiencia igual o superior"
+    },
+    {
+     "document": "technical",
+     "page": 54,
+     "quote": "En esta última situación, CACT podrá resolver el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Breaking a promise of the bid that gave points",
+   "data": {
+    "duty": "mejoras, compromisos o elementos técnicos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "desatienda las mejoras, compromisos o elementos técnicos que motivaron la adjudicación a su favor"
+    },
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "en caso de afectar a aspectos fundamentales de la adjudicación, la resolución del vínculo contractual"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer has no money in its budget for the contract",
+   "data": {
+    "cause": "falta de existencia de crédito adecuado y suficiente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "La falta de existencia de crédito adecuado y suficiente para financiar las obligaciones derivadas del contrato en el ejercicio correspondiente también será causa de resolución"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Critical faults are attended day and night, every day of the year",
+   "data": {
+    "hours": "24x7, los 365 días del año"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 57,
+     "quote": "incidencias críticas: 24x7, los 365 días del año, con independencia de la modalidad de despliegue"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the time to solve a fault starts to count: when it is reported, or when the team attends it",
+   "level": "serious",
+   "data": {
+    "first": "desde la efectiva notificación",
+    "second": "desde que una incidencia/petición es atendida"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "el tiempo de resolución comprenderá el lapso de tiempo transcurrido desde la efectiva notificación por parte de la EPEL-CACT"
+    },
+    {
+     "document": "technical",
+     "page": 60,
+     "quote": "Tiempo transcurrido desde que una incidencia/petición es atendida por el equipo de trabajo hasta que es resuelta"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The longest time to answer a minor fault or a request: two days in the table of points, seven days in the technical document",
+   "level": "serious",
+   "data": {
+    "first": "≤ 2 días",
+    "second": "7 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "≤ 2 días ≤ 24 horas ≤ 12 horas ≤ 6 horas"
+    },
+    {
+     "document": "technical",
+     "page": 61,
+     "quote": "7 días 15 días Gravedad 5"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The days that the company has to answer before a penalty: working days, or calendar days",
+   "level": "minor",
+   "data": {
+    "first": "cinco (5) días hábiles",
+    "second": "CINCO (5) DÍAS NATURALES"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Previamente se dará audiencia al contratista por un plazo de cinco (5) días hábiles"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "una vez ofrecida audiencia del interesado durante un plazo mínimo de CINCO (5) DÍAS NATURALES"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "30",
+    "formula": "30 * (1 - log10(bid / lowest))",
+    "abnormal": "one bidder, more than 25 percentage points below the budget; two, more than 20 below the other bid; three, more than 10 below the average of the bids, and always over 25; four or more, more than 10 below the average. With three or more, the bids that are more than 10 above the average are left out of it"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "MEJOR OFERTA ECONÓMICA (HASTA 30 PUNTOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Pn=Pmax (1-log(ln/lmejor))"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "es el logaritmo en base 10"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "se considerara desproporcionada la baja superior a 25 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC), annex II, saying whether the company is an SME",
+   "data": {
+    "envelope": "UNO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº UNO. TÍTULO DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "formulario de documento europeo único de contratación que se adjunta como ANEXO II"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Indicar en la declaración responsable si es o no una PYME"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Multiple declaration, annex I, with the group of companies it belongs to, if any",
+   "data": {
+    "envelope": "UNO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº UNO. TÍTULO DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "múltiple que se adjunta como ANEXO I, que deberán estar firmadas electrónicamente"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Señalar una de las opciones, relativa al grupo empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends its resources",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº UNO. TÍTULO DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "cada una de ellas deberá presentar una declaración responsable en la que figure la información pertinente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Multiple declaration of each company, with the commitment to form the joint venture",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº UNO. TÍTULO DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "deberá presentarse una declaración responsable por cada una de las empresas componentes de la UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "a constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof that the company can sign contracts: a register, or a report of the embassy",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº UNO. TÍTULO DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "mediante certificación de inscripción en uno de los registros profesionales o comerciales"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Informe que acredite la capacidad de obrar expedido por la Misión Diplomática Permanente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 50 sheets at most, with the CVs of the team",
+   "data": {
+    "envelope": "DOS"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "SOBRE DOS. TÍTULO: DOCUMENTACIÓN RELATIVA A CRITERIOS EVALUABLES MEDIANTE JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El licitador deberá elaborar una Memoria Técnica en un máximo de 50 folios A4"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se deben incluir los curriculum de estos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and the criteria with a formula, annex VIII",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "SOBRE N.º TRES. TÍTULO: OFERTA ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se incluirá la proposición económica modelo ANEXO VIII"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA (SOBRE 3)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Unit prices, annex IX",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "El presente modelo deberá acompañarse necesariamente del anexo IX del presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA (SOBRE 3)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of similar projects, to get the points of experience",
+   "data": {
+    "envelope": "TRES"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "La falta de acreditación al momento de presentar la oferta derivará necesariamente en la no valoración de este criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "los criterios objetivos evaluables mediante fórmulas se realizarán conforme al Anexo X"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "SOBRE N.º TRES. TÍTULO: OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, in annex VIII",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "SI LA EMPRESA LICITADORA TIENE PREVISTO SUBCONTRATAR, deberá indicar el importe subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA (SOBRE 3)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Provisional description of the people and resources to be assigned",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "sin perjuicio de la inclusión obligatoria para todos los licitadores de una descripción provisional de los medios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical documents and hardware needed to install the platform on Debian",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the platform is installed on the buyer's own machines (on-premise)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "El licitador deberá aportar la documentación técnica y requisitos de hardware necesarios para el despliegue sobre Debian"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitments of availability, return of the data and servers in Europe",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the platform is offered as a service in the cloud (SaaS)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "en caso de que el licitador proponga exclusivamente la modalidad SaaS, deberá acreditar obligatoriamente los siguientes compromisos de salvaguarda"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents, annex XVIII",
+   "data": {
+    "envelope": "DOS and TRES"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En su caso, incluir en este sobre, el modelo ANEXO XVIII"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "En su caso, incluir en este sobre, el modelo ANEXO XVIII"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of information security, ISO/IEC 27001 or equivalent",
+   "data": {
+    "envelope": "TRES"
+   },
+   "condition": "If the platform is offered as a service in the cloud (SaaS)",
+   "note": "Page 71 does not name the envelope. It is in a criterion with a formula",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "SOBRE N.º TRES. TÍTULO: OFERTA ECONÓMICA Y DOCUMENTACIÓN RELATIVA A CRITERIOS EVALUABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "también deberá presentar certificado de norma ISO/IEC 27001 o norma equivalente"
+    }
+   ]
+  }
+ ]
+}

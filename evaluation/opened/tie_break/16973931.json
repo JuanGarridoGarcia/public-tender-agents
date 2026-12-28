@@ -1,0 +1,380 @@
+{
+ "tender": "16973931",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, in one of the last three years",
+   "data": {
+    "amount": "1,5 veces del valor estimado anual del contrato",
+    "years": "tres últimos ejercicios disponibles"
+   },
+   "note": "The value is 5,000 € for three years, so it is about 2,500 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Declaración sobre el volumen anual de negocios en el ámbito de actividades correspondiente al objeto del contrato, referido a los tres últimos ejercicios disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "un mínimo de 1,5 veces del valor estimado anual del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "CINCO MIL EUROS (5.000,00.-€) IVA EXCLUIDO para la duración de 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, before the award",
+   "data": {
+    "insurance": "Póliza del Seguro de Responsabilidad Civil"
+   },
+   "note": "The document gives no minimum amount",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Póliza del Seguro de Responsabilidad Civil, así como el recibo y el justificante del pago del periodo vigente"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "el adjudicatario tendrá contratada y en vigor una Póliza de Seguro de Responsabilidad Civil, durante toda la vigencia del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the last three years",
+   "data": {
+    "years": "3 últimos años"
+   },
+   "note": "The document gives no minimum amount or number",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Relación de los principales suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de los 3 últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "La ausencia de acreditación de la solvencia técnica exigida dará lugar a la inadmisión de la oferta"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can stop needing the supply and pays nothing",
+   "data": {
+    "compensation": "no supondrá derecho del adjudicatario a indemnización alguna"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Si por cualquier causa ACOSOL, S.A. dejara de precisar la prestación del suministro, ello no supondrá derecho del adjudicatario a indemnización alguna"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the 5,000 € include VAT",
+   "level": "serious",
+   "data": {
+    "first": "CINCO MIL EUROS (5.000,00.-€) IVA EXCLUIDO",
+    "second": "CINCO MIL EUROS (5.000,00.-€) IVA INCLUIDO"
+   },
+   "note": "One place leaves out the bids over the value and another those over the budget",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "asciende a la cantidad de CINCO MIL EUROS (5.000,00.-€) IVA EXCLUIDO para la duración de 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El Presupuesto Base de Licitación asciende a la cantidad de CINCO MIL EUROS (5.000,00.-€) IVA INCLUIDO, para la duración de 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "las ofertas económicas por encima del valor estimado del contrato indicado en la cláusula 5"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "excediesen del presupuesto base de licitación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many licences the bid is for",
+   "level": "serious",
+   "data": {
+    "first": "6 UNIDADES DE LICENCIA",
+    "second": "Estándar (3 años) 5.2.01 1"
+   },
+   "note": "The tables of the technical document and of the model of the bid add up to 4 licences",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se indicará el precio total ofertado (IVA EXCLUIDO) PARA 6 UNIDADES DE LICENCIA"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Mantenimiento Tcp MDT Estándar (3 años) 5.2.01 1"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Mantenimiento Tcp MDT Estándar + Topografía (3 años) 5.2.02 1"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Mantenimiento Tcp MDT Profesional + Topografía (3 años) 5.2.04 2"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the tender is processed: ordinary, or urgent with half the time to hand in the documents",
+   "level": "serious",
+   "data": {
+    "first": "TRAMITACIÓN ORDINARIA",
+    "second": "tramitación de urgencia"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "PROCEDIMIENTO ABIERTO CON TRAMITACIÓN ORDINARIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "para que dentro del plazo de CINCO (5) días hábiles, (tramitación de urgencia)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "dentro de los tres (3) días hábiles (tramitación de urgencia)"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "tramitación ordinaria y un único criterio de adjudicación, el precio"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is invoiced: half each year for two years, or each year for three years",
+   "level": "minor",
+   "data": {
+    "first": "2 anualidades",
+    "second": "período de 3 años"
+   },
+   "note": "The total price does not change",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Correspondiendo la presente licitación a 2 anualidades, la emisión de factura se realizará con periodicidad anual, por el importe del 50% del precio total de adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "5.000€ para el período de 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La duración del contrato, será de TRES (3.-) AÑOS"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "La facturación será de carácter anual"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "It is the only criterion. The technical bid only has to be declared fit (APTA)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "A la oferta económica de menor importe le corresponderán 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Pi= 100 x (Ob / Oi)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "siendo el parámetro objetivo para identificarlas, el indicado en el art. 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Pi= 100 x (Ob Oi)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "el indicado en el art. 85 del Real Decreto 1098/2001, de 12 de octubre"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En el sobre “A” (Documentación Administrativa) se adjuntará la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración Responsable ajustada al formulario de Documento europeo único de contratación (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the licences offered",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Contenido SOBRE “B”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Descripción del Licenciamiento ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company meets the legal and technical requirements",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Contenido SOBRE “B”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración Responsable de que la empresa cumple con todos los requisitos legales para la ejecución del objeto del contrato y con las prescripciones establecidas en el PPTP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, on the model of annex I",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Contenido SOBRE “C”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Según el modelo de Propuesta Económica que se acompaña como ANEXO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Numbered index of the documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Dentro de cada sobre se incluirá en documento separado el índice de la documentación contenida en el mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Dentro de cada sobre, se incluirán, además de un índice numerado de la documentación contenida en los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, with the share of each company",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberán indicar los nombres y circunstancias de los que la constituyan, la participación de cada uno de ellos y que asumen el compromiso de constituirse formalmente en unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberán presentar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    }
+   ]
+  }
+ ]
+}

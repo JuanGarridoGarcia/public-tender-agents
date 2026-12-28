@@ -1,0 +1,1168 @@
+{
+ "tender": "19607426",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "350.000 €",
+    "period": "tres últimos"
+   },
+   "note": "The same sentence also speaks of the estimated value, 249.361,06 €, but it fixes 350.000 € as the least. Instead of this, the company can show the classification group V, subgroup 3, category 2 (page 70)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Se deberá disponer de un volumen anual de negocios, referido al mejor ejercicio de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "igual o superior, al valor estimado del contrato/lote al que se licite. Deberá ser al menos de: 350.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years",
+   "data": {
+    "minimum": "249.361€",
+    "period": "últimos tres años"
+   },
+   "note": "Similar means the same first four figures of the CPV code. New companies have no other way, because the contract is over the European threshold. Instead of this, the company can show the classification group V, subgroup 3, category 2 (page 70)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Relación de los principales servicios realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en los últimos tres años"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Los servicios deberán avalarse por certificados de buena ejecución, por importe igual o superior al presupuesto de : 249.361€"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Promise of the material means: computers for the two technicians, tools and software",
+   "data": {
+    "means": "medios materiales, técnicos, ofimáticos, informáticos"
+   },
+   "note": "The least that is asked is in annex 1 of the technical document, pages 20 and 21",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "adscribir a la ejecución del contrato los medios materiales, técnicos, ofimáticos, informáticos y humanos suficientes para realizar la prestación del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 102,
+     "quote": "Que dotaré a los técnicos designados “in situ”, con EQUIPOS INFORMÁTICOS con unas características técnicas mínimas de acuerdo con el ppt"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "El adjudicatario deberá disponer y adscribir al contrato equipos informáticos de gama empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of the service and systems manager",
+   "data": {
+    "people": "Un (1)",
+    "years": "cinco (5) años",
+    "degree": "Ciclo Formativo de Grado Superior en sistemas informáticos o titulación equivalente",
+    "time": "dedicación 100%"
+   },
+   "note": "Promised means. The years have to be in networks of campus type, with certificates of good work. More years give up to 10 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Experiencia mínima acreditada de cinco (5) años en servicios de administración de sistemas, redes y seguridad TIC"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Formación reglada del nivel Ciclo Formativo de Grado Superior en sistemas informáticos o titulación equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Un (1) técnico Jefe del Servicio designado “in situ” se dedicará en exclusiva (dedicación 100%)"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "en ámbito de red tipo campus"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technician",
+   "data": {
+    "people": "Un (1)",
+    "years": "dos (2) años",
+    "time": "dedicación 100%"
+   },
+   "note": "Promised means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Experiencia mínima acreditada de dos (2) años en servicios de soporte y mantenimiento informático"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Formación reglada acorde a funciones"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Un (1) Técnico de apoyo designado “in situ” se dedicará en exclusiva (dedicación 100%)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Chief information security officer (CISO)",
+   "data": {
+    "degree": "Titulación universitaria de grado o equivalente",
+    "years": "5 años",
+    "certificates": "CISM (ISACA) CISSP (ISC2) ISO 27001 Lead Implementer o Lead Auditor",
+    "how many": "al menos una",
+    "time": "2 horas a la semana"
+   },
+   "note": "Promised means. A person other than the head of the service (page 55). The technical document accepts projects of medium category too (see the contradiction)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Titulación universitaria de grado o equivalente en Informática, Telecomunicaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Mínimo 5 años de experiencia en puestos de responsabilidad en ciberseguridad"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Experiencia demostrable en proyectos alineados con el ENS (categoría Alta)"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Deberá de disponer de al menos una de las siguientes certificaciones: • CISM (ISACA) • CISSP (ISC2) • ISO 27001 Lead Implementer o Lead Auditor"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "2 horas a la semana"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support centre of the company's own staff, 24x7",
+   "data": {
+    "hours": "24x7"
+   },
+   "note": "Promised means, in the declaration of annex II",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Un (1) Centro de Gestión de Apoyo (CGA) en horario 24x7, como segunda línea de atención"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Dicho CGA estará formado por personal perteneciente al adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 102,
+     "quote": "Un (1) Centro de Gestión de Apoyo (CGA) en horario 24x7"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001 certificate, or equivalent",
+   "data": {
+    "certificate": "ISO/IEC 27001_2022"
+   },
+   "note": "It has to cover the work of the contract. It is declared in annex II and shown by the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "El licitador deberá disponer de un Sistema de Gestión de la Seguridad de la información (SGSI) certificado conforme a la norma ISO/IEC 27001_2022, o norma equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "certificado conforme a la norma ISO/IEC 27001_2022, o norma equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the national security scheme (ENS), high category",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad (ENS)",
+    "level": "ALTA"
+   },
+   "note": "It is needed on the day of the signing, but every company has to declare in annex II that it will have it (page 102). Subcontractors that reach the systems need it too (page 98)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "de certificación vigente de conformidad con el Esquema Nacional de Seguridad (ENS) en categoría ALTA"
+    },
+    {
+     "document": "administrative",
+     "page": 97,
+     "quote": "La empresa licitadora deberá disponer, en el momento de la formalización del contrato, de certificación vigente"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "certificación vigente de conformidad con el Esquema Nacional de Seguridad (ENS) en categoría ALTA"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders (ROLECE), or the one of the Valencian region",
+   "data": {
+    "register": "ROLECE"
+   },
+   "note": "Page 59 puts the ROLECE among the documents of the first envelope and annex II takes for granted that the company is registered, but no page says that it is compulsory, and page 11 speaks only of the companies that are registered",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "El licitador realizará la correspondiente declaración en el DOUE y aportando ROLECE"
+    },
+    {
+     "document": "administrative",
+     "page": 103,
+     "quote": "la certificación del Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "note": "In 10 working days. The general clauses take it from the budget when the price is by units (page 25), and the table says that it is (page 66). There is no provisional guarantee (page 68)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "GARANTÍA DEFINITIVA: Cinco (5%) por ciento del valor adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "una garantía de un 5 por 100 del precio final ofertado, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Bigger guarantee",
+   "data": {
+    "percentage": "10%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "10 % in all, the 5 % included",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "Si la oferta adjudicataria fuera anormalmente baja la garantía definitiva será del diez (10%) por ciento del valor de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Doing only a part of the work",
+   "data": {
+    "amount": "15 por ciento del contrato"
+   },
+   "note": "Or the end of the contract, as the buyer chooses. Other lines of the same page say 10 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "penalidades económicas proporcionales a la gravedad del incumplimiento, por importes máximos del 15 por ciento del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking an essential duty, the promised people and means, the special conditions or the rules about subcontracting",
+   "data": {
+    "amount": "10 por 100 del precio del contrato"
+   },
+   "note": "All the penalties together cannot be more than 50 %. Refusing to give the data of the staff that another company has to take on also costs up to 10 %, and giving them wrong up to 5 % (page 91)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Se podrán imponer penalizaciones de hasta el 10 por 100 del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Incumplimiento del compromiso de adscripción de medios"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Incumplimiento obligaciones en materia de subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "A security incident caused by the company",
+   "data": {
+    "medium": "5 % para ciberincidentes de nivel MEDIO",
+    "high": "10% para ciberincidentes de nivel ALTO",
+    "very high": "15% para ciberincidentes de nivel MUY ALTO",
+    "on": "el total de la facturación del periodo"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 94,
+     "quote": "imponer una penalidad económica sobre el total de la facturación del periodo en que se produzca un ciberincidente"
+    },
+    {
+     "document": "administrative",
+     "page": 94,
+     "quote": "un 5 % para ciberincidentes de nivel MEDIO, de un 10% para ciberincidentes de nivel ALTO, y de un 15% para ciberincidentes de nivel MUY ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day late in giving the name of the contact person for security (POC)",
+   "data": {
+    "amount": "0,10 % del precio del contrato"
+   },
+   "note": "It is 1 € a day for each 1.000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 94,
+     "quote": "por cada día de retraso en aportar los datos de identificación y contacto del POC, tendrá una penalidad de un 0,10 % del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Several serious security incidents",
+   "data": {
+    "cause": "dos ciber incidentes de nivel MUY ALTO",
+    "other cause": "un Ciber incidente de nivel MUY ALTO y dos ciber incidentes de nivel ALTO"
+   },
+   "note": "Counted over the whole contract, when the contractor is to blame",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "bien dos ciber incidentes de nivel MUY ALTO, bien un Ciber incidente de nivel MUY ALTO y dos ciber incidentes de nivel ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not being able to reach the contact person for security after a serious incident",
+   "data": {
+    "period": "24 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "localizar y contactar con el POC dentro del plazo máximo de 24 horas"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "también será causa de resolución contractual cuando ante un Ciber incidente ALTO o MUY ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the certificate of the national security scheme",
+   "data": {
+    "cause": "mantener la certificación ENS en categoría ALTA"
+   },
+   "note": "It can also be a penalty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "El incumplimiento de la obligación de mantener la certificación ENS en categoría ALTA durante toda la vigencia del contrato constituirá causa de"
+    },
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "Resolución del contrato, conforme a lo previsto en los pliegos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means that were promised",
+   "data": {
+    "cause": "adscripción de medios"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Estos compromisos de adscripción de medios tienen el carácter de obligaciones esenciales en caso de que se incumplan por el adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 101,
+     "quote": "los siguientes medios cuyo mantenimiento tendrá el carácter de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Incumplimiento de cualquier obligación esencial, lo que dará lugar también a la resolución"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Two technicians full time at the offices of the buyer",
+   "data": {
+    "where": "oficinas de SPTD en Alicante",
+    "time": "dedicación 100%",
+    "people": "dos (2) técnicos",
+    "hours": "de Lunes a Viernes de 07:00 a 15:00"
+   },
+   "note": "They also travel to the other sites, at least twice a month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "se dedicará en exclusiva (dedicación 100%) a la prestación del servicio durante el plazo de ejecución del contrato y deberá ubicarse en las oficinas de SPTD en Alicante"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Un (1) Técnico de apoyo designado “in situ” se dedicará en exclusiva"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El servicio se realizará mediante la asignación de dos (2) técnicos"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "de Lunes a Viernes de 07:00 a 15:00"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Support centre and watch of the network all day, every day",
+   "data": {
+    "hours": "24x7"
+   },
+   "note": "The watching tool has to work within one month from the start",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Un (1) Centro de Gestión de Apoyo (CGA) en horario 24x7, como segunda línea de atención"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "se encargará de monitorizar en horario 24x7 y debiendo realizar en este horario el protocolo de actuación"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El CGA proporcionado por el adjudicatario actuará como segunda línea de atención"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The security officer (CISO) available at any hour for incidents",
+   "data": {
+    "hours": "24x7"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Disponibilidad para asistencia en incidentes 24x7 según criticidad"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Disponibilidad para asistencia en incidentes 24x7 según criticidad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The points of the parts of the technical proposal",
+   "level": "serious",
+   "data": {
+    "first": "10,00",
+    "second": "Máx. 12 Puntos"
+   },
+   "note": "The titles of the table of page 85 give 12, 8, 8, 4 and 2 points, 34 in all, and the table of page 84 gives 10, 7, 6, 5 and 2, 30 in all, as the scale and the published record do. The document also speaks of six parts and there are only five",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "Justificación de tecnologías, arquitectura, escalabilidad y seguridad. 10,00"
+    },
+    {
+     "document": "administrative",
+     "page": 85,
+     "quote": "OFT1: Calidad de la propuesta técnica Máx. 12 Puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 85,
+     "quote": "PUNTUACIÓN MÁXIMA TOTAL 30,0"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The projects that the security officer (CISO) needs: high category of the national security scheme, or medium or high",
+   "level": "serious",
+   "data": {
+    "first": "ENS (categoría Alta)",
+    "second": "categorías Media / o Alta"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Experiencia demostrable en proyectos alineados con el ENS (categoría Alta)"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Experiencia demostrable en proyectos alineados con el ENS (categorías Media o Alta)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The most that doing only a part of the work can cost",
+   "level": "serious",
+   "data": {
+    "first": "15 por ciento del contrato",
+    "second": "superior al 10 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "por importes máximos del 15 por ciento del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Penalidades por incumplimiento parcial de la ejecución de la cláusula 34.2: no difiere"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Penalidades de la cláusula 34: no podrán ser superiores al 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "superior al 10 por 100 del precio del contrato, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the new company has to take on staff of the one before",
+   "level": "serious",
+   "data": {
+    "first": "Indicar si procede o no SI",
+    "second": "no contiene ninguna cláusula de subrogación"
+   },
+   "note": "No list of staff is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "LA CLÁUSULA 13 DE ESTE PLIEGO: Indicar si procede o no SI"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "no contiene ninguna cláusula de subrogación ni de sucesión de contratas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many sections the technical proposal has",
+   "level": "minor",
+   "data": {
+    "first": "seis (6) apartados",
+    "second": "OFT5. Sostenibilidad digital"
+   },
+   "note": "Only five sections are listed. The table of page 85 skips OFT4 and calls the last one OFT6",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Este documento incluirá los seis (6) apartados siguientes (de OFT1 a OFT6)"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "OFT5. Sostenibilidad digital"
+    },
+    {
+     "document": "administrative",
+     "page": 85,
+     "quote": "OFT6: Sostenibilidad digital"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can be extended",
+   "level": "serious",
+   "data": {
+    "first": "XSI",
+    "second": "sin opción a prórroga"
+   },
+   "note": "The estimated value counts no extension, and pages 66 and 88 only foresee the one of the law until the next contract starts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "POSIBILIDAD DE PRORROGAR EL CONTRATO: □ NO □ XSI"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "El plazo de vigencia del contrato será de dos (2) años, sin opción a prórroga"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "durante 2 años, sin posibilidad de prórroga"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The address that the invoices need",
+   "level": "minor",
+   "data": {
+    "first": "Calle Antoñita Moreno nº22",
+    "second": "Avenida Jean Claude Combaldieu s/n"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "siendo el domicilio fiscal que deberá constar en la misma: Calle Antoñita Moreno nº22, 03008 Alicante"
+    },
+    {
+     "document": "administrative",
+     "page": 95,
+     "quote": "siendo el domicilio fiscal que deberá constar en la misma: Avenida Jean Claude Combaldieu s/n, 03008 Alicante"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The last day to ask questions",
+   "level": "minor",
+   "data": {
+    "first": "al menos 12 días antes",
+    "second": "durante todo el plazo"
+   },
+   "note": "Page 62 also marks that the period to ask is not changed",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "hubieren pedido al menos 12 días antes"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Se podrá solicitar información adicional o documentación complementaria durante todo el plazo del transcurso del plazo de presentación de proposiciones"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company handles personal data for the buyer",
+   "level": "minor",
+   "data": {
+    "first": "□x NO",
+    "second": "realiza tratamiento de datos de carácter personal por cuenta del Responsable SPTD"
+   },
+   "note": "Annex VIII has to be filled in and handed in by the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "LA EJECUCIÓN DEL CONTRATO REQUIERE EL TRATAMIENTO DE DATOS PERSONALES: □x NO"
+    },
+    {
+     "document": "administrative",
+     "page": 113,
+     "quote": "Que para la prestación del servicio el Encargado realiza tratamiento de datos de carácter personal por cuenta del Responsable SPTD"
+    },
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "Acceso a información sensible y/o datos personales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The number of technicians",
+   "level": "serious",
+   "data": {
+    "first": "dos (2) técnicos",
+    "second": "tres (3) técnicos"
+   },
+   "note": "The budget pays for two technicians and, apart, for the security officer, who may be the third one (administrative document, page 65)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El servicio se realizará mediante la asignación de dos (2) técnicos"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "en la duración total del contrato con tres (3) técnicos Informáticos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is worked out",
+   "level": "minor",
+   "data": {
+    "first": "Precios unitarios",
+    "second": "prorrateado en meses"
+   },
+   "note": "The bid gives only one total price, with no unit prices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "□ x Precios unitarios"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "A las unidades de la prestación que se entreguen o ejecuten"
+    },
+    {
+     "document": "administrative",
+     "page": 95,
+     "quote": "El importe anual se abonará prorrateado en meses"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price for the two years",
+   "data": {
+    "points": "40",
+    "formula": "points * (1 - (bid - lowest)^2 / (budget - lowest)^2)",
+    "abnormal": "one bidder: more than 25 percentage points below the budget; two: more than 20 below the other bid; three: more than 10 below the average, without the highest bid if it is more than 10 above it, and always any cut over 25; four or more: more than 10 below the average, worked out again without the bids more than 10 above it, or with the three lowest if fewer than three are left"
+   },
+   "note": "The formula is an image, page 81: the text that a program reads has its letters repeated. Without VAT, on a budget of 249.361,06 €. The other 60 points: 30 for the technical proposal, 10 for more years of the head of the service and 20 for certificates, one point each, though the list has only 13. No part has a minimum of points (page 87)",
+   "calculated": {
+    "formula": "The formula is an image on page 81: Pe = Pmax * (1 - (OF - OFB)^2 / (LIC - OFB)^2)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "Se valorará de 0 a 40 puntos, realizándose el reparto de puntos en base a la fórmula siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "Pmax es la Puntuación Máxima que puede obtener un Licitador en el apartado económico, en este caso 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "el licitador que presente una oferta económica sin baja sobre el presupuesto de licitación obtendrá cero puntos en este apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 87,
+     "quote": "Cuando concurriendo un único licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 87,
+     "quote": "las que sean inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 87,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "la nueva media se calculará sobre las tres ofertas presentadas de menor cuantía"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Declaración responsable que se ajustará al formulario de documento europeo único de contratación, modelo DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En los casos en que varios empresarios concurran agrupados en una unión temporal, se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The promise of those companies is handed in only by the winner (page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "cada una de tales empresas deberá presentar una declaración responsable con arreglo al formulario normalizado"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The document does not say that being in the register is compulsory",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Rolece • Declaración responsable, según Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "El licitador realizará la correspondiente declaración en el DOUE y aportando ROLECE"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex II: promised means, group of companies, workers with a disability, equality plan, Spanish courts, servers, tax havens",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Declaración responsable, según Anexo II, conforme al modelo"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "MODELO DE DECLARACIÓN RESPONSABLE"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "note": "Annex III",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Compromiso UTE, según Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Confidentiality declaration, with the list of the confidential documents",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex IV. It also has a promise to keep the secrets of the buyer for five years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Declaración confidencialidad, según Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on conflicts of interest and good practice (DACI)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Anexo IX DACI"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "Annex XI. It can also be handed in later by the winner, before signing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Anexo XI Modelo Subcontratación, en caso de que se vaya a subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Sobre nº 1: documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "Not for the States of the agreement of the World Trade Organization",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "deberán justificar mediante informe que el Estado de procedencia de la empresa extranjera admite a su vez la participación de empresas españolas"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "10 pages at most, or 0 points. Drawings and the CVs of the staff can be added outside that limit",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El licitador podrá obtener un máximo de 30 puntos si presenta una Propuesta Técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "su tamaño no podrá exceder de 10 páginas con tipo de letra ‘arial 10’"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Sobre nº 2: documentación relativa a los criterios de adjudicación ponderables mediante un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and declaration",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "Annex V. A clause of the template names annex VIII, and the technical document has another model with the price with VAT (page 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Oferta económica y declaración responsable según Anexo V CONFORME AL MODELO"
+    },
+    {
+     "document": "administrative",
+     "page": 107,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Sobre nº 3: proposición económica y documentación relativa a los criterios de adjudicación cuantificables"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the extra years of the head of the service",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Documentación acreditativa mayor experiencia jefe de proyecto ( cv, vida laboral, certificación de funciones)"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Sobre nº 3: proposición económica y documentación relativa a los criterios de adjudicación cuantificables"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the certificates that give points",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Copia de las certificaciones de que se disponga"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Sobre nº 3: proposición económica y documentación relativa a los criterios de adjudicación cuantificables"
+    }
+   ]
+  }
+ ]
+}

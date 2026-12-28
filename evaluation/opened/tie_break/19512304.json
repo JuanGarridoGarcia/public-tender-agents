@@ -1,0 +1,913 @@
+{
+ "tender": "19512304",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover, or professional liability insurance",
+   "data": {
+    "turnover": "una vez y media el valor anual medio del contrato (30.000,00 euros)",
+    "period": "los tres últimos concluidos",
+    "insurance": "no inferior al valor estimado del contrato"
+   },
+   "note": "One of the two is enough. The insurance can also be a draft that becomes a policy before signing. The classification V-2, V-3, V-4, V-5 or V-8, category 2, is enough for the whole solvency (page 15). The estimated value is 80,000 euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Volumen anual de negocios del licitador que, referido al año de mayor volumen de negocio de los tres últimos concluidos, deberá ser al menos una vez y media el valor anual medio del contrato (30.000,00 euros)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Bien una póliza de seguro de responsabilidad civil por riesgos profesionales ya otorgada, vigente hasta el fin del plazo de presentación de ofertas y por un importe (cobertura por siniestro) no inferior al valor estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, handed over within 10 calendar days of the award being published",
+   "data": {
+    "minimum": "300.000,00 euros",
+    "per victim": "150.000,00 euros",
+    "deadline": "10 días naturales"
+   },
+   "note": "It must cover the claims of the 24 months after the end. Changing it without the buyer's consent can end the contract (page 39)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Límite de indemnización por siniestro: 300.000,00 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Sublímite por víctima patronal: 150.000,00 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El adjudicatario deberá entregar a la institución, en el plazo máximo de 10 días naturales contados desde el día siguiente a aquel en que se publique la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar ticketing services in the last three years; the best year reaches 70 % of the yearly value",
+   "data": {
+    "minimum": "14.000 euros",
+    "percentage": "70%"
+   },
+   "note": "Being classified in group V, subgroups 2, 3, 4, 5 or 8, category 2, replaces it (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "el importe anual acumulado en el año de mayor ejecución sea al menos del setenta por ciento (70%) del valor estimado anual del contrato (14.000 euros)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Relación de los principales servicios efectuados durante los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical staff who take part in the contract, above all those in charge of quality control",
+   "data": {},
+   "note": "The document gives no minimum",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "b) Indicación del personal técnico o de las unidades técnicas, integradas o no en la empresa, participantes en el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Declaration of the control measures applied while the service is given",
+   "data": {},
+   "note": "The document gives no minimum",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "c) Declaración de medidas adoptadas para controlar la cantidad durante la ejecución"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, ISO/IEC 27001 or equivalent",
+   "data": {
+    "standard": "ISO/IEC 27001"
+   },
+   "note": "Asked of the winner. The system must also meet the rules of the national security scheme (ENS), with no certificate asked (page 22)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "el adjudicatario deberá acreditar la implantación de un Sistema de Gestión de Seguridad de la Información conforme a la norma ISO/IEC 27001 o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Sistema de Gestión de Seguridad de la Información (SGSI) conforme a la norma ISO/IEC 27001 o estándar equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Being the owner of the ticketing software, with the certificate of the property register",
+   "data": {
+    "certificate": "Certificado de propiedad del software propuesto del Registro correspondiente"
+   },
+   "note": "The bid is rejected without it. Another clause accepts a licence (page 36), see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "f.) Certificado de propiedad del software propuesto del Registro correspondiente son pena de rechazo de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "El licitador deberá ser propietario y desarrollador director de la solución tecnológica propuesta"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "note": "It can be kept back from the payments",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "5% del presupuesto base de licitación (en caso de adjudicación por precios unitarios)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "la constitución de una garantía definitiva por importe del 5 por 100 del presupuesto base de licitación, IGIC excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends for not keeping the people and means promised",
+   "data": {
+    "cause": "compromiso de adscripción"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El citado compromiso de adscripción se integrará en el contrato y tendrá carácter de obligación esencial cuyo incumplimiento por parte del contratista durante la ejecución del contrato, será por sí solo causa de resolución unilateral del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "La falta de adscripción o mantenimiento de los medios personales o materiales comprometidos en la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end if the availability of the system stays under 99 %, or for failing the essential technical duties",
+   "data": {
+    "availability": "99 %"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "El adjudicatario deberá garantizar una disponibilidad mínima anual del sistema del 99 %"
+    },
+    {
+     "document": "technical",
+     "page": 25,
+     "quote": "El incumplimiento reiterado de los niveles mínimos de disponibilidad establecidos en este apartado tendrá la consideración de incumplimiento de una obligación esencial del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "El incumplimiento, por el contratista, de alguna obligación que tenga carácter esencial conforme a los Pliegos"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "en particular aquellas relativas al funcionamiento del sistema de ticketing, control de accesos, interoperabilidad, seguridad y disponibilidad del sistema"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the rights over the software, or limits on its use",
+   "data": {
+    "duty": "acreditar la titularidad, licencia de uso o cualquier otro título jurídico válido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "debiendo acreditar la titularidad, licencia de uso o cualquier otro título jurídico válido que garantice la disponibilidad efectiva del sistema durante toda la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Esta condición tendrá carácter esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "de alguna obligación que tenga carácter esencial conforme a los Pliegos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not following the money rules: income straight to the buyer, tracing of each operation and matching of accounts",
+   "data": {
+    "duty": "modelo de gestión de ingresos, trazabilidad de operaciones y conciliación económica"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "especialmente las relativas al modelo de gestión de ingresos, trazabilidad de operaciones y conciliación económica con la Fundación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Changing the insurance without telling the buyer and without its permission",
+   "data": {
+    "duty": "comunicada y aceptada expresamente por la institución"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Cualquier modificación que pudiera afectar a elementos esenciales de la reseñada póliza de seguro deberá ser comunicada y aceptada expresamente por la institución, pudiendo dar lugar, en caso contrario, a la resolución de este contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Technical help at any hour, every day",
+   "data": {
+    "hours": "24",
+    "days": "7"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "El adjudicatario deberá prestar servicio de asistencia técnica permanente disponible las veinticuatro (24) horas del día durante los siete (7) días de la semana"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Telephone service for the public from 10:00 to 22:00, seven days a week",
+   "data": {
+    "hours": "10:00 a 22:00",
+    "days": "siete (7) días a la semana"
+   },
+   "note": "For sales, information and refunds",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "adscribiendo un servicio de atención a clientes en horario de 10:00 a 22:00, siete (7) días a la semana"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The document that starts the service is signed within 15 calendar days of the contract",
+   "data": {
+    "deadline": "quince días naturales"
+   },
+   "note": "The two years count from that document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El acta de inicio de la prestación deberá formalizarse en el plazo máximo de quince días naturales a contar desde la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether part of the service can be subcontracted",
+   "level": "serious",
+   "data": {
+    "first": "SUBCONTRATACIÓN / □ Sí ⊠ No",
+    "second": "no supere el 50 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "SUBCONTRATACIÓN □ Sí ⊠ No □ Condiciones"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "podrá subcontratar con terceros la ejecución parcial del contrato siempre que el importe total de las partes subcontratadas no supere el 50 por 100 del importe de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "pudiendo únicamente subcontratar aquellas prestaciones accesorias o complementarias"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bidder must own the software or a licence is enough",
+   "level": "serious",
+   "data": {
+    "first": "ser propietario",
+    "second": "licencia de uso o cualquier otro título jurídico válido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "El licitador deberá ser propietario y desarrollador director de la solución tecnológica propuesta"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "debiendo acreditar la titularidad, licencia de uso o cualquier otro título jurídico válido que garantice la disponibilidad efectiva del sistema"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "La empresa adjudicataria deberá ser titular, disponer y suministrar el software necesario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the ISO 27001 system is compulsory or equal measures are enough",
+   "level": "serious",
+   "data": {
+    "first": "conforme a la norma ISO/IEC 27001 o equivalente",
+    "second": "en su defecto demostrar la aplicación de medidas organizativas y técnicas equivalentes"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "el adjudicatario deberá acreditar la implantación de un Sistema de Gestión de Seguridad de la Información conforme a la norma ISO/IEC 27001 o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "o en su defecto demostrar la aplicación de medidas organizativas y técnicas equivalentes que garanticen un nivel adecuado de protección de la información"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who pays the publication of the tender",
+   "level": "serious",
+   "data": {
+    "first": "Corren por cuenta del adjudicatario",
+    "second": "No procederá repercutir al adjudicatario"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Corren por cuenta del adjudicatario los eventuales gastos de anuncio de la licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "No procederá repercutir al adjudicatario los gastos de publicación de la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the buyer can ask for changes in the service",
+   "level": "serious",
+   "data": {
+    "first": "podrá exigir al adjudicatario la modificación, ampliación o reducción de los servicios contratados",
+    "second": "No se contemplan"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "podrá exigir al adjudicatario la modificación, ampliación o reducción de los servicios contratados"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Ampliaciones o reducciones y eventuales modificaciones del servicio. - No se contemplan para el servicio objeto del presente procedimiento"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which appeal can be used against the award",
+   "level": "minor",
+   "data": {
+    "first": "sometido a recurso especial en materia de contratación",
+    "second": "recurso impropio de alzada"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Contrato sometido a recurso especial en materia de contratación ante el Tribunal Administrativo del Cabildo de Gran Canaria"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "será admisible recurso impropio de alzada de los previstos y regulados en la Ley 39/2015"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many points each part of the technical report can get",
+   "level": "serious",
+   "data": {
+    "first": "hasta 20 puntos",
+    "second": "40,1 a 45 puntos"
+   },
+   "note": "The parts are worth 20, 15 and 10 points, but the scale for each part goes from 0 to 45",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Adecuación a los requisitos esenciales dispuestos en el PPTP (hasta 20 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "MUY ADECUADO (40,1 a 45 puntos): El subcriterio está muy bien tratado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company receives the money of the tickets",
+   "level": "minor",
+   "data": {
+    "first": "no podrá en ningún caso intervenir como perceptor directo",
+    "second": "traspaso de los fondos por ventas de entradas"
+   },
+   "note": "The penalties seem to come from an older contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "En consecuencia, el adjudicatario no podrá en ningún caso intervenir como perceptor directo de dichos ingresos"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Retraso injustificado en el traspaso de los fondos por ventas de entradas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can be passed to another company",
+   "level": "minor",
+   "data": {
+    "first": "Q. CESIÓN DEL CONTRATO No",
+    "second": "a no ser que se den las especiales circunstancias contempladas en el art. 214.2"
+   },
+   "note": "The mark on 'No' is seen in the picture of the page",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Q. CESIÓN DEL CONTRATO □ Sí ⊠ No □ Condiciones"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "no podrán ser cedidos a terceros, a no ser que se den las especiales circunstancias contempladas en el art. 214.2 de la LCSP"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Fee for each ticket",
+   "data": {
+    "points": "40 of 100",
+    "formula": "points * lowest / bid",
+    "abnormal": "the document does not say",
+    "minimum": "22.5 of 45 in the technical report"
+   },
+   "note": "A fee under 1.00 or over 1.20 euros is out. Page 33 only names article 149 of the law for the low bids. The other 15 points are for free invitations over the first 20,000. The winner pays the outside consultants, if there are any (page 17)",
+   "calculated": {
+    "minimum": "22.5 is 22,50 and 45 is the maximum of the technical report"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Comisión de servicio por venta de entradas a asumir por cada usuario (hasta 40"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Px= 40 x (Mo / Ox)"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "TOTAL CRITERIOS 100 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Aquellas ofertas que propongan una comisión inferior a 1,00€ o superior a 1,20€"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "es decir, 22,50 puntos) para continuar en el procedimiento"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC), conforme al modelo que se publicará como formulario normalizado"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of means, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El ANEXO I relativo al compromiso de adscripción a la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Also the companies that are in no group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El ANEXO II de declaración responsable de pertenencia a grupo empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register that the company owns the software",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Certificado de propiedad del software propuesto del Registro correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración de confidencialidad en los términos indicados en la cláusula 6.5 del presente Pliego (ANEXO III)"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means, annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "En caso de recurrir a la solvencia de medios de otras empresas de conformidad con el art. 75 de la LCSP, los correspondientes ANEXOS IV cada una de ellas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En estos casos cada una de las empresas deberá presentar su DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "asumen el compromiso de constituirse formalmente en Unión Temporal, caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to renew the insurance during the whole contract",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that prove the economic solvency with an insurance",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "debiendo unirse a la misma, en el ARCHIVO ELECTRÓNICO 1, un compromiso"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "expreso de su renovación o prórroga que garantice el mantenimiento de su cobertura durante toda la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The table on page 4 does not allow it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "qué parte del contrato tienen previsto subcontratar, señalando su importe y el nombre o el perfil empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración solemne de someterse a la Jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the register of its country",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from other countries of the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se acreditará mediante la inscripción en los Registros o presentación de los certificados correspondientes"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of its country on taxes and social security, translated",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from other countries of the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "cumplimenta sus obligaciones relativas al pago de sus impuestos y a las cuotas de la Seguridad Social"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy on the capacity of the company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union",
+   "note": "They also need an open branch in Spain",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Su capacidad mediante certificación expedida por la respectiva representación diplomática española"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "o, en caso contrario, el informe de reciprocidad"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Índice del contenido, enunciado numéricamente en escala ascendente en el interior de cada sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "With the description of the system and its proofs, the work plan and the training plan",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La memora no podrá exceder de cuarenta (40) hojas en formato A4 a una sola cara, so pena de exclusión de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 2: Documentación de los criterios de adjudicación que dependen de juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and free invitations, annex V",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "la proposición económica constituida por la OFERTA según ANEXO V"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ARCHIVO ELECTRÓNICO 3: Documentación de los criterios económicos y otros de evaluación automática por aplicación de fórmulas"
+    }
+   ]
+  }
+ ]
+}

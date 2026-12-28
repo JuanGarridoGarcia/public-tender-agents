@@ -1,0 +1,631 @@
+{
+ "tender": "19035005",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "152.892,56 €",
+    "period": "tres últimos"
+   },
+   "note": "Shown by the winner with the certificate of the tax agency or the yearly VAT summary (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Volumen anual de negocios, referido al mejor ejercicio dentro de los tres últimos disponibles por importe igual o superior a 152.892,56 € (IVA excluido)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the best of the last three years",
+   "data": {
+    "minimum": "107.024,79 €",
+    "period": "tres últimos años"
+   },
+   "note": "With a certificate of good work of the biggest one. Companies less than five years old can show instead a project director with similar projects of technology and audiovisual means in the last three years, and a graduate in History, Art, Architecture or Archaeology with experience in listed heritage (pages 4 and 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Haber realizado trabajos de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "el importe anual acumulado de estos contratos en el año de mayor ejecución sea igual o superior al 107.024,79 € (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "efectuados en el año de mayor volumen de los tres últimos años, que deberá ser igual o superior a 107.024,79 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Own equipment: camera, 360 camera, drone, 3D and photo software and an online platform",
+   "data": {
+    "camera": "mínimo 45 Mpx",
+    "drone": "Resolución mínima 4K",
+    "360 camera": "8K y 12K"
+   },
+   "note": "Also LED lights, scale bars, a pole of up to 7 metres and a colour card. The winner proves it before the award (page 52)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se requiere que el adjudicatario disponga del siguiente equipamiento mínimo"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cámara full frame de mínimo 45 Mpx"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "UAV multirrotor (dron). Resolución mínima 4K"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "grabación de vídeo en calidad 8K y 12K (súper alta resolución) en fotografía"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "se requiere que el adjudicatario disponga del siguiente equipamiento mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Team of at least five people with experience in managing projects of cultural and tourist digitalisation",
+   "data": {
+    "number": "cinco personas"
+   },
+   "note": "Three of the five profiles are described, one line each. The company also names one person in charge, without degree or experience asked. A better team than this one wins up to 6 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "un equipo mínimo de cinco personas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Este equipo deberá contar con experiencia demostrable en la dirección, planificación y gestión de proyectos"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "un equipo mínimo de cinco personas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graduate in History, Art History, Architecture or Archaeology for the museum work",
+   "data": {
+    "number": "Una (1) persona",
+    "degree": "Licenciado/Grado en Historia, Geografía e Historia, Historia del Arte, Arquitectura, Arqueología"
+   },
+   "note": "With proven experience in creating museum projects. No number of years is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Una (1) persona con Titulación Superior [Licenciado/Grado en Historia, Geografía e Historia, Historia del Arte, Arquitectura, Arqueología o equivalente], con conocimientos teóricos y experiencia práctica acreditada en la creación y desarrollo de proyectos museográficos"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Una (1) persona con Titulación Superior [Licenciado/Grado en Historia, Geografía e Historia, Historia del Arte, Arquitectura, Arqueología o equivalente]"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graduate with experience in 3D models of cultural heritage",
+   "data": {
+    "number": "Una (1) persona",
+    "degree": "Titulación Superior",
+    "experience": "modelos 3D fotorrealistas, con experiencia en el campo del Patrimonio Cultural"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Una (1) persona con Titulación Superior, con conocimientos teóricos y experiencia práctica en la creación de modelos 3D y animación de modelos 3D fotorrealistas, con experiencia en el campo del Patrimonio Cultural"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "experiencia práctica en la creación de modelos 3D y animación de modelos 3D fotorrealistas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Drone pilot with the permits and the radio operator title",
+   "data": {
+    "number": "Una (1) persona",
+    "certificate": "título de piloto de dron y permisos para escenarios STS-ES-01 y STS02, así como título de radiofonista"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Una (1) persona con título de piloto de dron y permisos para escenarios STS-ES-01 y STS02, así como título de radiofonista"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Una (1) persona con título de piloto de dron y permisos para escenarios STS-ES-01 y STS02, así como título de radiofonista"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "note": "In 10 working days. It cannot be kept from the invoices, because that box is ticked NO (page 7, the ticks are seen only in the image). There is no provisional guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Importe: 5% del precio final ofertado, excluido el IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "una garantía de un 5 por 100 del precio final ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "percentage": "5 por ciento"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "The buyer may ask for it: 10 % in all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "podrá exigir al mismo una garantía complementaria de un 5 por ciento del importe de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Changing the work without the approval of the buyer",
+   "data": {
+    "amount": "50 por 100 del importe del modificado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Si el contrato se modificase de facto sin la previa aprobación por el órgano de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "una penalidad de hasta un 50 por 100 del importe del modificado"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Serious or repeated delays in paying the wages, or paying less than the agreement",
+   "data": {
+    "amount": "10 por 100 del presupuesto del contrato"
+   },
+   "note": "It is also a cause to end the contract (page 74)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "penalidades en cuantía que podrá alcanzar el 10 por 100 del presupuesto del contrato para el caso de incumplimientos o retrasos reiterados en el pago de los salarios"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means that were promised",
+   "data": {
+    "cause": "obligación esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Dichos compromisos tendrán carácter de obligación esencial, por lo que su incumplimiento será considerado causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "MEDIOS DETERMINADOS QUE SE EXIGEN ADSCRIBIR A LA EJECUCIÓN DEL CONTRATO"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The service passes to another administration, without any compensation",
+   "data": {
+    "cause": "asunción por otra Administración de las competencias",
+    "compensation": "sin que el adjudicatario tenga derecho a indemnización alguna"
+   },
+   "note": "The list also has the subsidy that does not arrive, but only for contracts of several years, and this one is three months",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "La asunción por otra Administración de las competencias que atribuyen actualmente la gestión del Servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "ésta podrá resolver el contrato sin que el adjudicatario tenga derecho a indemnización alguna"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The hours of the support during the guarantee: eight a day, or from 8:00 to 15:00, which are seven",
+   "level": "serious",
+   "data": {
+    "first": "8x5",
+    "second": "8:00 a 15:00"
+   },
+   "note": "The support lasts for the two years of the guarantee, with an answer in 4 hours and a solution in 48 for the serious faults",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "las mismas con disponibilidad 8x5 (de lunes a viernes de 8:00 a 15:00)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The year of the money",
+   "level": "minor",
+   "data": {
+    "first": "2025",
+    "second": "12/2026"
+   },
+   "note": "The tender is of 2026 and lasts three months, but the budget lines are of 2025",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "2025 5350.43201.64101.114 120.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "2025 5350.43201.65007.114 65.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "(CÓDIGO PLACSP: 12/2026"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "51 of 100",
+    "formula": "points * lowest / bid. A bid equal to the budget gets 0",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "No minimum score: the box NO of the phases is marked on page 10, seen in the image, and the 50 % is only for tenders with phases",
+   "calculated": {
+    "points": "100 is 51 + 49",
+    "formula": "0 is cero"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El precio de la oferta: (hasta 51 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La máxima puntuación se otorgará a la oferta económica más baja, y disminuirá proporcionalmente para el resto más caras"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Oferta económica más baja X 51 Oferta económica a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se otorgará cero puntos a las ofertas que igualen el presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "CRITERIOS CUYA EVALUACIÓN DEPENDE DE JUICIO DE VALOR (49 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "se utilizarán los parámetros objetivos establecidos en el artículo 85 del RGLCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "en todos los procedimientos se incluirá en el sobre correspondiente una Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "los licitadores deberán presentar el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration and DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "cada empresa participante deberá presentar una Declaración Responsable conforme al Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Adicionalmente se aportará un documento firmado por los representantes de todos los integrantes"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "que asumen el compromiso de constituirse formalmente en unión temporal, caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration and DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The written promise of those companies is only for the winner (page 40)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "En los casos en que el empresario recurra a la solvencia y medios de otras empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "también deberá presentar una declaración responsable que deberá ajustarse al modelo que figura como Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies of the same group that bid separately",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "en el caso de que participen en la licitación empresas del mismo grupo"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "deberá aportarse declaración responsable sobre estos extremos"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE A (Anexo I: Declaración responsable + DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "En cada uno de los sobres presentados los licitadores podrán incluir una declaración en la que indiquen qué documentos administrativos y técnicos y datos contenidos en dicho sobre son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 20 pages at most",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Five parts: organisation, component 2, component 3, team and means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "los licitadores deberán aportar una Memoria única en la que consten los siguientes apartados"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La memoria presentada tendrá una extensión máxima de 20 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE B (Documentación técnica)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Degrees, CVs and work history of the whole team",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá presentarse documentación acreditativa de la titulación, así como de la experiencia, tales como titulaciones académicas, currículum vitae y vida laboral, de todos los miembros del equipo de trabajo"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE B (Documentación técnica)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "note": "Only if the contract needs personal data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "si los licitadores tienen previsto subcontratar los servidores o los servicios asociados a los mismos, junto a la documentación técnica deberán incluir una declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE B (Documentación técnica)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Oferta económica conforme al anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SOBRE C (Anexo II: Oferta económica)"
+    }
+   ]
+  }
+ ]
+}

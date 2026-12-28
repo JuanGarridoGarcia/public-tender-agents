@@ -1,0 +1,569 @@
+{
+ "tender": "20120434",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "35.880,30 euros",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "note": "It may be proved instead with net assets of the same amount. The figure is not one and a half times the estimated value of the document (47.840,40 €), which would be 71.760,60 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "por importe igual o superior al menos una vez y media el valor estimado del contrato, es decir, 35.880,30 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Patrimonio neto, o bien ratio entre activos y pasivos, al cierre del último ejercicio económico para el que esté vencida la obligación de aprobación de cuentas anuales por importe igual o superior al menos una vez y media el valor estimado del contrato, es decir, 35.880,30 euros"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies done",
+   "data": {
+    "amount": "11.162,76 euros",
+    "period": "los tres últimos años"
+   },
+   "note": "Similar means the same first three digits of the CPV code.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Una relación de los principales SUMINISTRO trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Se entenderá cumplida la solvencia cuando se acredite una facturación anual igual o superior al 70 por ciento de la anualidad media del contrato es decir 11.162,76 euros"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "ISO 27001 o equivalente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El licitador deberá contar con un sistema de gestión de seguridad de la información basado en la norma ISO 27001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN OBLIGATORIA A PRESENTAR CON LA OFERTA: • Certificado Partner documento fabricante • Certificado ISO 27001 o equivalente • Oferta económica • Listado de licencias ofertadas, especificando nombre de licencia y cantidad"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised by the maker to sell Autodesk licences",
+   "data": {
+    "authorisation": "autorizado para la comercialización de licencias Autodesk o equivalentes"
+   },
+   "note": "The partner certificate, or a document of the maker, is sent with the bid.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El licitador deberá estar autorizado para la comercialización de licencias Autodesk o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN OBLIGATORIA A PRESENTAR CON LA OFERTA: • Certificado Partner documento fabricante • Certificado ISO 27001 o equivalente • Oferta económica • Listado de licencias ofertadas, especificando nombre de licencia y cantidad"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificado Partner / documento fabricante"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Signed up in the electronic office of the city council",
+   "data": {
+    "register": "Sede Electrónica del Ayuntamiento de Torrejón de Ardoz"
+   },
+   "note": "A company that is not signed up is left out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los licitadores deberán darse de alta en la Sede Electrónica del Ayuntamiento de Torrejón de Ardoz a través de la página web: www.ayto-torrejon.es. Si no lo hicieran se les excluirá de la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del precio de adjudicación"
+   },
+   "note": "Page 9 counts the 5 % on the maximum amount of the contract.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Constitución de la garantía definitiva en la Caja del Excmo. Ayuntamiento, por importe del 5% del precio de adjudicación, excluido el I.V.A."
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "presentar la documentación justificativa de haber constituido la garantía definitiva por importe del 5% del importe máximo del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Mistakes in the licences",
+   "data": {
+    "amount": "Error crítico (afecta servicio) 10%"
+   },
+   "note": "2 % for a mistake with one user and 5 % if it reaches more than 10 % of the users.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Error puntual usuario 2% Error generalizado (>10% usuarios) 5% Error crítico (afecta servicio) 10%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Wrong or invalid licences",
+   "data": {
+    "amount": "15% del importe afectado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Licencias incorrectas o no válidas Sustitución inmediata obligatoria Penalización adicional del 15% del importe afectado"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Starting late",
+   "data": {
+    "amount": "0,90 € (noventa céntimos de euro) por cada 1.000,-€"
+   },
+   "note": "A day. The legal figure is 0,60 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "en mora respecto al cumplimiento del plazo de puesta en marcha, la Administración podrá optar indistintamente por la resolución del contrato o por la imposición de las penalidades diarias en la proporción de 0,90 € (noventa céntimos de euro) por cada 1.000,-€ (mil euros) del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Delivering the licences more than 72 hours late, of the amount of what is late",
+   "data": {
+    "amount": "15%"
+   },
+   "note": "5 % from 24 to 48 hours and 10 % from 48 to 72. Two serious breaches add another 5 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "> 72 horas 15% del importe del lote afectado"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Las penalizaciones acumuladas no podrán superar el 30% del importe total del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties over the limit",
+   "data": {
+    "cause": "30% del importe total del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Las penalizaciones acumuladas no podrán superar el 30% del importe total del contrato. Superado dicho límite, el órgano de contratación podrá acordar la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Two very serious breaches",
+   "data": {
+    "cause": "2 incumplimientos muy graves"
+   },
+   "note": "Late licences, missing or invalid licences and renewals that leave users without cover are very serious.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "2 incumplimientos muy graves → propuesta de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Late again and again with the licences, critical licences missing or licences that are not valid",
+   "data": {
+    "cause": "Retrasos reiterados en la entrega de licencias"
+   },
+   "note": "Page 20 gives no number. The same list has breaking the licence rules of the maker and losing software through the company's fault.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Serán causa de resolución: Retrasos reiterados en la entrega de licencias. Falta de disponibilidad de licencias críticas. Incumplimiento del licenciamiento legal del fabricante. Pérdida de Software por negligencia del adjudicatario. Entrega de licencias inválidas o no oficiales"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Handing over the licences",
+   "data": {
+    "deadline": "superior a 24 horas"
+   },
+   "note": "The current licences end on 07/11/2026 and there can be no gap.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "los plazos de entrega deberán ser prácticamente inmediatos, no admitiéndose demoras injustificadas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Retraso en la entrega de licencias superior a 24 horas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "≤ 24 horas Sin penalización (periodo de margen técnico)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Turnover asked for",
+   "level": "serious",
+   "data": {
+    "first": "al menos una vez y media el valor estimado del contrato",
+    "second": "35.880,30 euros"
+   },
+   "note": "One and a half times 47.840,40 € is 71.760,60 €. The same happens with the net assets on page 5.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "por importe igual o superior al menos una vez y media el valor estimado del contrato, es decir, 35.880,30 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El valor estimado del contrato, conforme a lo establecido en el artículo 101 de la LCSP, será de 47.840,40 euros"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When being late is a very serious breach",
+   "level": "serious",
+   "data": {
+    "first": "Retraso superior a 48 horas",
+    "second": "A partir de 72 horas"
+   },
+   "note": "Two very serious breaches can end the contract.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Muy graves Retraso superior a 48 horas en la entrega de licencias"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "A partir de 72 horas se considerará incumplimiento muy grave"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for being late: a sum for each day, or a part of what is late",
+   "level": "serious",
+   "data": {
+    "first": "0,90 € (noventa céntimos de euro) por cada 1.000,-€ (mil euros) del precio del contrato",
+    "second": "5% del importe del lote afectado"
+   },
+   "note": "The first one speaks of the time to put it into service and the second one of the delivery of the licences. Here both are the same thing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "las penalidades diarias en la proporción de 0,90 € (noventa céntimos de euro) por cada 1.000,-€ (mil euros) del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "24 – 48 horas 5% del importe del lote afectado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the 5 % of the final guarantee is worked out on",
+   "level": "minor",
+   "data": {
+    "first": "importe máximo del contrato",
+    "second": "precio de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "garantía definitiva por importe del 5% del importe máximo del contrato, excluido el I.V.A."
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "por importe del 5% del precio de adjudicación, excluido el I.V.A."
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "garantía definitiva en la Caja del Excmo. Ayuntamiento, por importe del 5% del precio de adjudicación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "100",
+    "formula": "points * lowest / bid",
+    "abnormal": "20 points or more over the average discount; with one bid, more than 25 points below the budget"
+   },
+   "note": "It is the only criterion. The formula is a picture in page 10: 100 * the cheapest bid / the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "PRECIO: Valoración de la oferta económica (hasta 100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "mediante único criterio, el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "toda oferta cuyo porcentaje excede en al menos VEINTE (20) unidades enteras a dicha media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se considerara oferta anormalmente baja cuando sea inferior en mas de 25 unidades porcentuales al presupuesto base de licitación"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration, Annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It also holds the list of confidential documents, the group of companies, the promise of the joint venture and the declaration of foreign companies about the Spanish courts. Page 27 asks as well to say if the company is an SME.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A.- \"DOCUMENTACION ADMINISTRATIVA PARA TOMAR PARTE EN LA LICITACION"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración responsable ajustada al modelo del anexo I de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A.- \"DOCUMENTACION ADMINISTRATIVA PARA TOMAR PARTE EN LA LICITACION"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración responsable ajustada al formulario de Documento Europeo Único de Contratación (DEUC, art. 59 Directiva 2014/24/UE), que deberá estar firmada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A.- \"DOCUMENTACION ADMINISTRATIVA PARA TOMAR PARTE EN LA LICITACION"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se aportará una declaración responsable por cada empresa participante en la que figurará la información requerida en estos casos en el formulario del documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A.- \"DOCUMENTACION ADMINISTRATIVA PARA TOMAR PARTE EN LA LICITACION"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "deberá presentarse un DEUC por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, Annex II",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B.- “CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN OBLIGATORIA A PRESENTAR CON LA OFERTA: • Certificado Partner documento fabricante • Certificado ISO 27001 o equivalente • Oferta económica • Listado de licencias ofertadas, especificando nombre de licencia y cantidad"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "el modelo de oferta económica es el del Anexo II de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Partner certificate or document of the maker",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B.- “CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN OBLIGATORIA A PRESENTAR CON LA OFERTA: • Certificado Partner documento fabricante • Certificado ISO 27001 o equivalente • Oferta económica • Listado de licencias ofertadas, especificando nombre de licencia y cantidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 27001 certificate",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B.- “CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN OBLIGATORIA A PRESENTAR CON LA OFERTA: • Certificado Partner documento fabricante • Certificado ISO 27001 o equivalente • Oferta económica • Listado de licencias ofertadas, especificando nombre de licencia y cantidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the licences offered",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B.- “CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN OBLIGATORIA A PRESENTAR CON LA OFERTA: • Certificado Partner documento fabricante • Certificado ISO 27001 o equivalente • Oferta económica • Listado de licencias ofertadas, especificando nombre de licencia y cantidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of being or not a small company and part of a group",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Annex I has the group, but not the size of the company",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "en el “Sobre A” deberá incluirse la declaración de los licitadores de su pertenencia o no a un grupo empresarial y si se trata de una PYME"
+    }
+   ]
+  }
+ ]
+}

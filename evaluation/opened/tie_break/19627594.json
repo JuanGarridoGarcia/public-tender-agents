@@ -1,0 +1,955 @@
+{
+ "tender": "19627594",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the field of the contract, best of the last three years",
+   "data": {
+    "amount": "470.000,00 €",
+    "years": "tres últimos"
+   },
+   "note": "A company less than five years old without accounts can bring a report of a bank",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Volumen anual de negocios del licitador, en el ámbito al que se refiera el contrato, que, referido al año de mayor volumen de negocio de los tres últimos concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Importe: cuatrocientos setenta mil euros (470.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the best of the last three years",
+   "data": {
+    "amount": "290.000,00 €",
+    "years": "tres últimos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Importe mínimo: doscientos noventa mil euros (290.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Architect",
+   "data": {
+    "number": "1",
+    "experience": "72 meses de experiencia como desarrollador de DRUPAL",
+    "other": "48 meses como arquitecto de DRUPAL; 36 meses de experiencia de desarrollo con PHP, JavaScript, Ajax, CSS y SQL"
+   },
+   "note": "7.200 hours. It is shown with the CV and a declaration of the projects done",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Arquitecto Arquitecto 1"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "72 meses de experiencia como desarrollador de DRUPAL 48 meses como arquitecto de DRUPAL, diseñando portales Web complejos dentro de la AGE con integraciones"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "36 meses de experiencia de desarrollo con PHP, JavaScript, Ajax, CSS y SQL"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Compromiso de adscripción al contrato de medios personales o materiales ✓ SÍ"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Programmer analyst",
+   "data": {
+    "number": "1",
+    "experience": "36 meses experiencia como desarrollador de DRUPAL",
+    "other": "36 meses de experiencia de desarrollo con PHP, JavaScript, Ajax, CSS y SQL"
+   },
+   "note": "7.200 hours. It is shown with the CV and a declaration of the projects done",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Analista Programador Analista Programador 1"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Experiencia 36 meses experiencia como desarrollador de DRUPAL 36 meses de experiencia de desarrollo con PHP, JavaScript, Ajax, CSS y SQL"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Compromiso de adscripción al contrato de medios personales o materiales ✓ SÍ"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 20000-1",
+   "data": {
+    "certificate": "UNE-ISO/IEC 20000-1:2018"
+   },
+   "note": "The company can prove instead that it works as the certificate asks",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "El adjudicatario habrá de poseer los siguientes certificados emitidos por organismo de evaluación u organismo equivalente, o bien, deberá acreditar que los servicios se gestionan de conformidad con los requisitos de las certificaciones exigidas"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Certificado UNE-ISO/IEC 20000-1:2018"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), high level",
+   "data": {
+    "certificate": "ENS",
+    "level": "Nivel Alto"
+   },
+   "note": "The company can prove instead that it works as the certificate asks. The technical document speaks of the medium level for the rules of the buyer that the winner has to follow",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "El adjudicatario habrá de poseer los siguientes certificados emitidos por organismo de evaluación u organismo equivalente, o bien, deberá acreditar que los servicios se gestionan de conformidad con los requisitos de las certificaciones exigidas"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Certificado ENS Nivel Alto"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "se requiere un Certificado ENS de Nivel Alto"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "DORA, digital resilience of the financial sector",
+   "data": {
+    "certificate": "DORA"
+   },
+   "note": "The company can prove instead that it works as the certificate asks",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "El adjudicatario habrá de poseer los siguientes certificados emitidos por organismo de evaluación u organismo equivalente, o bien, deberá acreditar que los servicios se gestionan de conformidad con los requisitos de las certificaciones exigidas"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "las empresas deben acreditar el Certificado DORA o mediante medidas equivalentes el cumplimiento del Reglamento (UE) 2022/2554 para cumplir el requisito"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Accessibility, UNE-EN 301 549",
+   "data": {
+    "certificate": "UNE-EN 301 549:2022"
+   },
+   "note": "The company can prove instead that it works as the certificate asks",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "El adjudicatario habrá de poseer los siguientes certificados emitidos por organismo de evaluación u organismo equivalente, o bien, deberá acreditar que los servicios se gestionan de conformidad con los requisitos de las certificaciones exigidas"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "La empresa adjudicataria debe tener capacidad, mediante la acreditación del certificado UNE-EN 301 549:2022 para realizar las auditorías de accesibilidad web de todos los portales"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "La empresa adjudicataria deberá estar certificada para poder realizar la revisión de la accesibilidad de los sitios web y aplicaciones móviles"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% precio de adjudicación, sin IVA"
+   },
+   "note": "Only a bank guarantee signed before a notary",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "DEFINITIVA: SÍ (AVAL BANCARIO INTERVENIDO POR NOTARIO) ✓ Importe: 5% precio de adjudicación, sin IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Dicha garantía deberá constituirse mediante aval bancario intervenido notarialmente"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious fault",
+   "data": {
+    "penalty": "10% del importe de adjudicación"
+   },
+   "note": "Minor faults cost 1% and serious faults 5%. Papers not given in time are a very serious fault",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Por incumplimiento muy grave un 10% del importe de adjudicación, sin perjuicio de acordar la resolución del contrato con incautación de la garantía definitiva"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "podrá alcanzar hasta un 5% o hasta un máximo del 10%, respectivamente"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "La existencia de tres incumplimientos calificados como graves durante la vigencia del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the secrecy",
+   "data": {
+    "penalty": "hasta el precio total del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Si se produjera un incumplimiento de la confidencialidad prevista en esta cláusula, se podrá imponer al adjudicatario una sanción en concepto de indemnización al CDTI por un importe de hasta el precio total del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties that reach 10% of the price",
+   "data": {
+    "cause": "múltiplo del 10% del importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Cada vez que las penalidades alcancen un importe que sea múltiplo del 10% del importe de adjudicación del contrato, IVA excluido, el órgano de contratación estará facultado para proceder a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the team asked for",
+   "data": {
+    "cause": "La adscripción de los medios personales solicitados en este pliego"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "La adscripción de los medios personales solicitados en este pliego durante toda la ejecución del contrato con la formación y experiencia que se exige"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "El incumplimiento de cualquiera de las anteriores obligaciones esenciales podrá ser causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "por la falta o insuficiente aportación de medios materiales o personales"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Repeated faults, or any fault after the third warning",
+   "data": {
+    "cause": "incumplimiento reiterado de las prescripciones o instrucciones técnicas",
+    "number": "tercero de los apercibimientos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "La Administración podrá resolver el contrato por incumplimiento reiterado de las prescripciones o instrucciones técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Se asimila expresamente a este supuesto cualquier incumplimiento contractual que se produzca después de que la Administración hubiera cursado el tercero de los apercibimientos previstos en la cláusula"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Billing work that was not done or was done with less means",
+   "data": {
+    "cause": "la facturación de servicios o trabajos no prestados",
+    "amount": "1 por ciento del importe del contrato"
+   },
+   "note": "It is enough if it happens twice",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "será causa de resolución del contrato la facturación de servicios o trabajos no prestados o el cargo íntegro de trabajos prestados con medios personales o materiales inferiores a los contratados, cuando esta práctica se repita o el importe de lo indebidamente facturado alcance el 1 por ciento del importe del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Facturación de ejecuciones no realizadas o medios no utilizados"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Three serious faults, stopping the service or false work reports",
+   "data": {
+    "cause": "La existencia de tres incumplimientos calificados como graves durante la vigencia del contrato"
+   },
+   "note": "If the contract ends by fault of the company, the buyer keeps the guarantee and does not pay what is pending (page 43)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Son incumplimientos muy graves: 1. El incumplimiento grave de las condiciones contractuales en materia laboral, de seguridad e higiene o ambientales. 2. La existencia de tres incumplimientos calificados como graves durante la vigencia del contrato. 3. La falsedad o falsificación de las actividades realmente desarrolladas"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "La interrupción temporal en la prestación del servicio sin mediar causa justificada"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "sin perjuicio de acordar la resolución del contrato con incautación de la garantía definitiva"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Support for faults every day of the week, until ten at night",
+   "data": {
+    "hours": "07:00 a 22:00 de lunes a domingo"
+   },
+   "note": "The hours are paid like the others",
+   "where": [
+    {
+     "document": "technical",
+     "page": 25,
+     "quote": "Se deberá facilitar un teléfono de contacto para atender las incidencias con capacidad de resolverlas durante el horario de 07:00 a 22:00 de lunes a domingo"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "El horario del servicio de soporte correctivo, para atender la resolución de incidencias o problemas de funcionamiento en los portales será de 07:00 a 22:00 de lunes a domingo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the architect has to have worked",
+   "level": "serious",
+   "data": {
+    "first": "dentro de la AGE",
+    "second": "dentro de la Administraciones públicas"
+   },
+   "note": "AGE is only the central administration",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "diseñando portales Web complejos dentro de la AGE con integraciones"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "diseñando portales Web complejos dentro de la Administraciones públicas con integraciones"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is fixed",
+   "level": "serious",
+   "data": {
+    "first": "Tanto alzado",
+    "second": "multiplicando las horas dedicadas, por el importe ofertado"
+   },
+   "note": "With a lump sum the whole price is paid; by the hour, only the hours asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Precios unitarios. ✓ Tanto alzado. Descripción Método"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "se facturarán una vez finalizados, multiplicando las horas dedicadas, por el importe ofertado por el licitador"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "se incluyen como máximo las siguientes horas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the service levels are measured",
+   "level": "serious",
+   "data": {
+    "first": "por periodos mensuales",
+    "second": "trimestralmente"
+   },
+   "note": "The fines are from 600 to 2.500 € each time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Los ANS se medirán por periodos mensuales"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Estos indicadores se medirán trimestralmente, y en caso de incumplimiento se sumarán los importes de penalización"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the service level fines are worked out",
+   "level": "serious",
+   "data": {
+    "first": "se sumarán los importes de penalización",
+    "second": "dicho porcentaje sobre la facturación del periodo evaluado"
+   },
+   "note": "The table only has fixed amounts in euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "se sumarán los importes de penalización y se descontará el importe de penalización de la siguiente factura"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Una vez calculados los porcentajes de penalización para cada categoría, se sumarán y se aplicará dicho porcentaje sobre la facturación del periodo evaluado IVA incluido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who does the translations",
+   "level": "serious",
+   "data": {
+    "first": "Prestación del servicio de traducción de contenidos",
+    "second": "adjudicatario del Lote 2, encargado de realizar las traducciones"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Prestación del servicio de traducción de contenidos de los portales corporativos del CDTI en los siguientes idiomas"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Los textos en los idiomas diferentes al español serán facilitados por el adjudicatario del Lote 2, encargado de realizar las traducciones"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Este contrato no se divide en lotes"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company has to accept the extension",
+   "level": "serious",
+   "data": {
+    "first": "obligatoria para el empresario",
+    "second": "mutuo acuerdo"
+   },
+   "note": "It is of 12 months",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "La prórroga se acordará por el órgano de contratación y será obligatoria para el empresario"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Esta prórroga, que en todo caso deberá ser expresa, se realizará de mutuo acuerdo, con una antelación mínima de 2 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The minimum of similar services does not match its own calculation",
+   "level": "serious",
+   "data": {
+    "first": "70 por ciento de la anualidad media del contrato",
+    "second": "290.000,00 €"
+   },
+   "note": "An average year is 216,133 € (313,393 € with the extension and the changes), and 70 % is 151,293 € or 219,375 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "El importe anual acumulado en el año de mayor ejecución será igual o superior al 70 por ciento de la anualidad media del contrato. Importe mínimo: doscientos noventa mil euros (290.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How serious it is not to send the documents asked for: very serious (10 %), or serious (5 %)",
+   "level": "serious",
+   "data": {
+    "first": "La no presentación dentro del plazo de la documentación exigida en los pliegos",
+    "second": "No facilitar al CDTI los informes, datos o cualquier otra documentación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Incumplimientos muy graves"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "La no presentación dentro del plazo de la documentación exigida en los pliegos o por requerimiento de CDTI"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "No facilitar al CDTI los informes, datos o cualquier otra documentación a que viene obligada contractualmente"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Son incumplimientos graves"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the total of the bid includes",
+   "level": "serious",
+   "data": {
+    "first": "Servicio de envío de correo y notificaciones push",
+    "second": "Arquitecto 7.200"
+   },
+   "note": "The budget has 14.000 € for the mail service, but the model of the bid only has rows for the hours",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Servicio de envío de correo y notificaciones push, hasta 100.000 emails, notificaciones/mes con IP dedicada: 14.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Descripción Horas (1) Importe por hora (2) Importe Total (1)*(2) (SIN IVA) Arquitecto 7.200"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company handles personal data for the buyer",
+   "level": "minor",
+   "data": {
+    "first": "deberá acceder a datos de carácter personal",
+    "second": "✓ NO"
+   },
+   "note": "Page 34 says that the duties only apply if the company handles data for the buyer",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "El adjudicatario, para poder prestar el servicio, deberá acceder a datos de carácter personal responsabilidad del CDTI"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "El contrato requiere el tratamiento de datos personales por cuenta del CDTI:  SÍ ✓ NO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the follow-up meetings are",
+   "level": "minor",
+   "data": {
+    "first": "reunión de seguimiento del periodo evaluado",
+    "second": "periodicidad anual para las reuniones de seguimiento"
+   },
+   "note": "The service levels are reviewed each month and the invoice each two months, both in that meeting",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "serán revisados en la reunión de seguimiento del periodo evaluado"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Bimensualmente se realizará una factura definiendo las horas y entregables que se van a facturar, previo acuerdo con CDTI en la reunión de seguimiento del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Durante la fase de prestación del servicio, se establece una periodicidad anual para las reuniones de seguimiento"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40",
+    "formula": "points * (1 - (bid - lowest) / lowest)",
+    "abnormal": "one bidder, more than 20 % below the budget; several, more than 20 % below the average",
+    "minimum": "24 of the 48 points of the technical offer"
+   },
+   "note": "Never less than 0. The bid is the price of the hour of each profile times 7.200 hours.",
+   "calculated": {
+    "formula": "the 1 is part of the formula of page 54, written with mathematical letters"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Valoración máxima cuarenta puntos (40 %)"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Pb= Precio más bajo de las ofertas presentadas sin IVA La mínima puntuación en este criterio será de 0 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "si ésta fuera inferior en más de un (20 %) al presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "cuando sea inferior en más de un (20 %) al importe medio de todas las ofertas económicas recibidas"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "MEMORIA TÉCNICA. Valoración máxima 48 % Umbral mínimo: 24 %"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Puntos.of = Puntuación asignada a cada oferta Max. P = Máximo de puntos a asignar Pof = Precio de la oferta sin IVA Pb= Precio más bajo de las ofertas presentadas sin IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "obtenido al menos 24 puntos en los criterios sometidos a juicio de valor"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single document (DEUC)",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable ajustada al formulario de DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán aportar un documento privado en el que asuman el compromiso de constituirse en unión temporal en caso de resultar adjudicatarios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the same group, annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If companies of the same group also bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En el caso de empresas pertenecientes al mismo grupo, de acuerdo con lo establecido en el artículo 42.1 del Código de Comercio, presentando proposiciones de forma individual, deberán aportar declaración responsable, conforme al modelo recogido en el ANEXO I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to assign the team, annex II",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "el licitador deberá incluir compromiso de adscripción a la ejecución del contrato de los medios personales y materiales detallados. ANEXO II"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Compromiso de adscripción al contrato de medios personales o materiales ✓ SÍ"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Names and professional qualification of the team",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The experience is shown with the CV and a declaration of the projects done",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se deberán incluir los nombres y la cualificación profesional del personal responsable de ejecutar la prestación, se deberá aportar dicha documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "cualificación profesional del personal responsable de ejecutar la prestación objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "SÍ  NO Se deberá acreditar la siguiente experiencia mediante CV y declaración responsable indicando los proyectos ejecutados y las funciones en ellos realizadas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Part of the contract to be subcontracted",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If something is subcontracted",
+   "note": "The development and the start-up cannot be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En caso de subcontratación, se incluirá en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe y el nombre o el perfil empresarial de los subcontratistas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Declaración, en caso de empresas extranjeras, de someterse a la jurisdicción de los juzgados y tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "It has to follow the six sections of page 56, with a numbered list of the documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "6.2 SOBRE o archivo electrónico B - PROPOSICIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN PONDERABLES EN FUNCIÓN DE UN JUICIO DE VALOR En el sobre B se incluirá la OFERTA TÉCNICA"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "En el SOBRE o archivo electrónico B se incluirá la OFERTA TÉCNICA (MEMORIA TÉCNICA)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex III",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "6.3 SOBRE o archivo electrónico C - PROPOSICIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN ARITMÉTICOS/AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "La OFERTA ECONÓMICA, conforme al modelo que se adjunta como ANEXO III que deberá estar firmada por el licitador"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid for the other criteria by formula, annex IV",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "It says whether someone of the team has the SCRUM Master certificate (12 points)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "6.3 SOBRE o archivo electrónico C - PROPOSICIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN ARITMÉTICOS/AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Dicha oferta se ajustará al modelo que figura en el ANEXO IV"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Acreditación de estar en posesión, alguno de los medios personales que se adscribirán a la ejecución del contrato, del certificado SCRUM Master"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "OFERTA RELATIVA A “OTROS CRITERIOS DE VALORACIÓN AUTOMÁTICA” (distintos del precio)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "note": "A written commitment is asked for too (page 59), but the document does not say when",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "En los casos en que el empresario recurra a la solvencia y medios de otras empresas, de conformidad con el artículo 75 de la LCSP, cada una de ellas deberá presentar la declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "6.1 SOBRE o archivo electrónico A - DOCUMENTACIÓN ADMINISTRATIVA Los licitadores deberán presentar en el sobre A la documentación con los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberán presentar un DEUC separado por cada operador económico participante"
+    }
+   ]
+  }
+ ]
+}

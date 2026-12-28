@@ -1,0 +1,651 @@
+{
+ "tender": "16577586",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover, best of the last three years",
+   "data": {
+    "amount": "45.000,00 euros",
+    "years": "tres últimos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Volumen anual de negocios, que referido al año de mayor volumen de negocio de los tres últimos años concluidos deberá ser, al menos, una vez el valor anual medio del contrato, equivalente a 45.000,00 euros (IVA excluido)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the best of the last three years",
+   "data": {
+    "amount": "31.500,00 euros",
+    "years": "últimos 3 años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "como máximo en los últimos 3 años, en la que se indique el importe, fecha y el destinatario, público o privado de los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Se debe acreditar que el importe anual acumulado de los servicios del año de mayor ejecución sea igual o superior al 70% de la anualidad media del contrato, equivalente a 31.500,00 euros (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Una relación de los principales servicios o trabajos efectuados de la misma o similar naturaleza que los que constituyen el objeto del contrato en curso de, como máximo en los últimos 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "number": "1 jefe de Proyecto",
+    "experience": "Experiencia mínima de 10 años en proyectos en OpenCms"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "1 jefe de Proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Experiencia mínima de 10 años en proyectos en OpenCms"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberán comprometerse a la adscripción para la ejecución del contrato de los medios personales que se indican en el apartado 6.2 del Pliego de Prescripciones técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior OpenCms consultant",
+   "data": {
+    "number": "1 consultor senior",
+    "experience": "como mínimo de 5 años en ejecución de proyectos similares"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "1 consultor senior OpenCms El consultor debe disponer de experiencia como mínimo de 5 años en ejecución de proyectos similares"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberán comprometerse a la adscripción para la ejecución del contrato de los medios personales que se indican en el apartado 6.2 del Pliego de Prescripciones técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Front-end programmer",
+   "data": {
+    "number": "1 programador de front",
+    "experience": "mas de 3 años de experiencia en proyecto de similar tipología"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "1 programador de front Programador de front experto en OpenCms con mas de 3 años de experiencia en proyecto de similar tipología"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberán comprometerse a la adscripción para la ejecución del contrato de los medios personales que se indican en el apartado 6.2 del Pliego de Prescripciones técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "ROLECSP"
+   },
+   "note": "ROLECSP is the name the document gives to the Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "los licitadores deberán acreditar estar inscritos en el ROLECSP"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Inscripción en el ROLECSP"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract at any moment",
+   "data": {
+    "cause": "ambas partes podrán rescindir el contrato en cualquier momento",
+    "notice": "tres meses de antelación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "ambas partes podrán rescindir el contrato en cualquier momento, comunicando de forma fehaciente a la otra parte su decisión de darlo por terminado con tres meses de antelación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A change of the rules leaves the buyer without money for the contract",
+   "data": {
+    "cause": "cambio normativo posterior a la adjudicación"
+   },
+   "note": "Without compensation",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "cualquier cambio normativo posterior a la adjudicación de la presente licitación mediante disposición normativa de cualquier rango que afecte al presupuesto de Mutua Universal"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "podrá ser causa de resolución del mismo sin que tenga el adjudicatario derecho a reclamar otra cosa que el cobro de los trabajos efectivamente ejecutados"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "en cuyo caso ninguna de las partes podrá exigir a la otra responsabilidad alguna"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The amount of the contract runs out",
+   "data": {
+    "cause": "cuando se agote la totalidad del precio de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "El contrato quedará automáticamente resuelto cuando se agote la totalidad del precio de adjudicación que resulte"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "People who know less than the bid says and are not replaced",
+   "data": {
+    "cause": "la inexactitud en el nivel de conocimientos del personal",
+    "days": "10 días laborables"
+   },
+   "note": "The hours of that time are not paid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Si durante la ejecución del contrato se constatase la inexactitud en el nivel de conocimientos del personal de dicho equipo, la empresa adjudicataria deberá sustituir dicha/s persona/s en el plazo de 10 días laborables. En caso contrario, Mutua Universal podrá resolver el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people promised for the work",
+   "data": {
+    "cause": "El incumplimiento del compromiso de adscripción de medios personales o materiales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "El incumplimiento del compromiso de adscripción de medios personales o materiales previstos en los pliegos"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Dicho compromiso se integrará en el contrato y tendrá el carácter de obligación esencial"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The whole team ready the day after signing",
+   "data": {
+    "days": "desde el siguiente día a la firma del contrato"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "El personal indicado deberá estar dispuesto para la prestación del servicio desde el siguiente día a la firma del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "empezará a contar a partir del día siguiente de su firma"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points of the price",
+   "level": "serious",
+   "data": {
+    "first": "Oferta económica 60",
+    "second": "puntuación máxima de 75 puntos"
+   },
+   "note": "With 75 and the 15 points of the partner certificate the total goes over 100. The published record says 60",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Oferta económica 60 Disponer de la Certificación como Partner oficial de OpenCMS. 15"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Oferta económica1 Se valorará con una puntuación máxima de 75 puntos, aplicando la fórmula siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "P = 75 – {(bmax – b)/7}*100"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is fixed",
+   "level": "serious",
+   "data": {
+    "first": "A tanto alzado",
+    "second": "precios unitarios"
+   },
+   "note": "With a lump sum the whole price is paid by milestones; with unit prices, only the orders placed",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Determinación del precio: ☒ A tanto alzado"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El contrato que regula este Pliego se establece por precios unitarios por lo que el presupuesto de licitación es únicamente estimativo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether changing the templates is part of the work",
+   "level": "serious",
+   "data": {
+    "first": "La actualización de los templates",
+    "second": "no incluye la evolución funcional (modificación de plantillas)"
+   },
+   "note": "It could be read as updating them without new functions",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "La actualización de los templates y adaptación de la Web Publica de Mutua Universal para disponer de accesibilidad AA"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El alcance de esta contratación no incluye la evolución funcional (modificación de plantillas) ni estética"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Estimated value of the contract",
+   "level": "minor",
+   "data": {
+    "first": "Noventa mil euros",
+    "second": "45.000,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Noventa mil euros (45.000,00€), IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Kind of procedure",
+   "level": "minor",
+   "data": {
+    "first": "PROCEDIMIENTO ABIERTO SIMPLIFICADO SEGÚN EL ARTÍCULO 159 LCSP",
+    "second": "PROCEDIMIENTO ABIERTO SEGÚN EL ARTÍCULO 156 LCSP"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "PROCEDIMIENTO ABIERTO SIMPLIFICADO SEGÚN EL ARTÍCULO 159 LCSP"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "PROCEDIMIENTO ABIERTO SEGÚN EL ARTÍCULO 156 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time to tell the buyer about a leak of personal data",
+   "level": "serious",
+   "data": {
+    "first": "plazo máximo de 24 horas",
+    "second": "plazo máximo de 72 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "sin dilaciones indebidas, en el plazo máximo de 24 horas desde que se haya tenido constancia de ella/s"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "deberá notificar en un plazo máximo de 72 horas desde su conocimiento cualquier incidencia que pudiera afectar, potencialmente o de manera confirmada, a datos de carácter personal"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60 or 75, the document gives both",
+    "formula": "75 - 100 * (bid - lowest) / (7 * budget)",
+    "abnormal": "a bid more than 20 % below the budget and more than 10 % below the average; if there is only one bidder, more than 20 % below the budget",
+    "minimum": "20 of the 25 points of the criteria that depend on a judgement"
+   },
+   "note": "The document writes the discount as b = 1 - bid / budget",
+   "calculated": {
+    "formula": "7 divides the difference and 100 multiplies it"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Oferta económica 60"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se valorará con una puntuación máxima de 75 puntos, aplicando la fórmula siguiente para las ofertas admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "b = 1 – O/T P = 75 – {(bmax – b)/7}*100"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "su porcentaje de baja respecto del presupuesto base de licitación sea superior al 20% y además el porcentaje de baja respecto a la media aritmética de las ofertas admitidas sea superior al 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "cuando su porcentaje de baja respecto al presupuesto base de licitación sea superior al 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La puntuación mínima de los criterios sujetos a juicio de valor para ser adjudicatario será de 20 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se valorará con una puntuación máxima de 25 puntos conforme al siguiente desglose"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Numbered index",
+   "data": {
+    "envelope": "Sobre Oferta técnica evaluable mediante criterios sujetos a juicio de valor"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "N. CONTENIDO DEL SOBRE OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Índice numerado de los documentos presentados en este sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre Oferta técnica evaluable mediante criterios sujetos a juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "Sobre Oferta técnica evaluable mediante criterios sujetos a juicio de valor"
+   },
+   "note": "50 pages at most. It has to have the CVs of the team, the method, the calendar, the committees, the security architecture and where the information will be handled.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "N. CONTENIDO DEL SOBRE OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS SUJETOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Documentación requerida para la realización de la valoración técnica de la oferta según lo estipulado en el apartado Q CCC"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La Oferta técnica no podrá superar 50 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre Oferta técnica evaluable mediante criterios sujetos a juicio de valor"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "El licitador incorporará el currículum vitae del equipo de trabajo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Registration in the ROLECE",
+   "data": {
+    "envelope": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "O. CONTENIDO DEL SOBRE DOCUMENTACIÓN ACREDITATIVA DE REQUISITOS PREVIOS; OFERTA ECONÓMICA Y OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Inscripción en el ROLECSP"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of capacity, annex I",
+   "data": {
+    "envelope": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+   },
+   "note": "It already has the sentence on Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "O. CONTENIDO DEL SOBRE DOCUMENTACIÓN ACREDITATIVA DE REQUISITOS PREVIOS; OFERTA ECONÓMICA Y OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Anexo respecto al cumplimiento de la capacidad de contratar, mediante la cumplimentación del modelo Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "ANEXO DECLARACIÓN RESPONSABLE POSESIÓN DE CAPACIDAD DE OBRAR Y HABILITACIÓN EMPRESARIAL"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "O. CONTENIDO DEL SOBRE DOCUMENTACIÓN ACREDITATIVA DE REQUISITOS PREVIOS; OFERTA ECONÓMICA Y OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "en el supuesto de que la oferta se presentase por una Unión Temporal de Empresarios, se deberá acompañar el compromiso de constitución de la unión"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Que en caso de ser una unión temporal de empresarios (UTE) acompañan el compromiso de constitución de la misma"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to assign the team",
+   "data": {
+    "envelope": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "O. CONTENIDO DEL SOBRE DOCUMENTACIÓN ACREDITATIVA DE REQUISITOS PREVIOS; OFERTA ECONÓMICA Y OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Anexo declaración responsable en materia de adscripción de medios"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "ANEXO DECLARACIÓN RESPONSABLE EN MATERIA DE ADSCRIPCIÓN DE MEDIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid and criteria by formula",
+   "data": {
+    "envelope": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+   },
+   "note": "In PDF and in Excel",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "O. CONTENIDO DEL SOBRE DOCUMENTACIÓN ACREDITATIVA DE REQUISITOS PREVIOS; OFERTA ECONÓMICA Y OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Anexo Propuesta Económica y Criterios No sujetos a Juicio de Valor"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "deberán ser presentados también en formato EXCEL"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of official OpenCMS partner",
+   "data": {
+    "envelope": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "O. CONTENIDO DEL SOBRE DOCUMENTACIÓN ACREDITATIVA DE REQUISITOS PREVIOS; OFERTA ECONÓMICA Y OFERTA TÉCNICA EVALUABLE MEDIANTE CRITERIOS AUTOMÁTICOS"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Si no se presenta el documento que acredite la certificación solicitada, no se otorgará puntación para este criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Sobre documentación acreditativa de requisitos previos; oferta económica y oferta técnica evaluable mediante criterios automáticos"
+    }
+   ]
+  }
+ ]
+}

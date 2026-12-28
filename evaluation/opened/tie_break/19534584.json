@@ -1,0 +1,559 @@
+{
+ "tender": "19534584",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "144.900,00 €",
+    "period": "tres últimos"
+   },
+   "note": "Turnover of the whole company or in the field of the contract. It is shown with the annual accounts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de ofertas, por importe igual o superior a 144.900,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "minimum": "144.900,00 €",
+    "period": "tres últimos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior a 144.900,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the availability of the data centre, TIER III or equivalent",
+   "data": {
+    "minimum": "99,982 %"
+   },
+   "note": "The company has to have at least two data centres, and one of them needs this level (technical document, page 9)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Certificación acreditativa del nivel de disponibilidad igual o superior al 99,982 % en alguno de los CPD"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Certificación acreditativa del nivel de disponibilidad igual o superior al 99,982% en alguno de los CPDs"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001 certificate, or equivalent",
+   "data": {
+    "certificate": "seguridad de la Información"
+   },
+   "note": "The document is a scan: the text that a program reads says 1SO instead of ISO",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Certificación de seguridad de la Información (1SO 27001 o equivalente)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the national security scheme (ENS), high category",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad (ENS)",
+    "level": "ALTA"
+   },
+   "note": "It is asked as an authorisation to do the work. In the bid it is only declared, with annex VIII, and the winner has to show it before the award (page 7)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Certificación de conformidad con el Esquema Nacional de Seguridad (ENS) en la categoría ALTA emitido por una Entidad de Certificación acreditada"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "el licitador deberá tener el certificado de conformidad con el Esquema Nacional de Seguridad en su categoría ALTA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5 %"
+   },
+   "note": "Without VAT. There is no provisional guarantee and no extra guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "GARANTÍA DEFINITIVA: 5 % DEL IMPORTE FINAL OFERTADO"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "la constitución de la garantía definitiva por importe del 5 % del importe final ofertado por el licitador"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "One very serious fault can end the contract: three serious ones, stopping the service, or being late with a phase",
+   "data": {
+    "faults": "tres infracciones graves",
+    "delay": "superior a 30 días"
+   },
+   "note": "The fines are 3,000 € at most, about 1 % of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Faltas muy graves: se impondrá una multa de hasta 3.000 euros o la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La comisión de tres infracciones graves"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La demora en la realización de la Fase 2 (Instalación) por un plazo superior a 30 días"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La demora en la realización de la Fase 1 (Asesoramiento y marco jurídico) por un plazo superior a 30 días"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not giving what the bid promised to win points, such as the improvements",
+   "data": {
+    "cause": "El incumplimiento de las mejoras ofertadas"
+   },
+   "note": "A fine of up to 3.000 € or the end of the contract. Page 14 also calls it an essential duty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El incumplimiento de las mejoras ofertadas durante el procedimiento de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Faltas muy graves: se impondrá una multa de hasta 3.000 euros o la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Incumplimiento o cumplimiento defectuoso de la prestación que afecte a características de la misma que se hayan tenido en cuenta para definir los criterios de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the work is done",
+   "level": "serious",
+   "data": {
+    "first": "Instalaciones del Ajuntament de Santanyí",
+    "second": "en las instalaciones de la empresa adjudicataria"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "LUGAR DE ENTREGA O PRESTACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Instalaciones del Ajuntament de Santanyí"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "las actuaciones para las diferentes aplicaciones se llevaran a cabo en las instalaciones de la empresa adjudicataria"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the artificial intelligence module is compulsory or an extra",
+   "level": "serious",
+   "data": {
+    "first": "se otorgará 15 puntos a los licitadores que ofrezcan un módulo de Inteligencia Artificial",
+    "second": "el interesado tendrá a su disposición un módulo de Inteligencia Artificial"
+   },
+   "note": "The minimum of the electronic office already asks for one, for the citizens; the extra one is for the procedures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se otorgará 15 puntos a los licitadores que ofrezcan un módulo de Inteligencia Artificial"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "el interesado tendrá a su disposición un módulo de Inteligencia Artificial"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Las características técnicas y funcionales mínimas de este módulo son"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The hours of the support: eight working hours, or from 8:00 to 15:00, which are seven",
+   "level": "serious",
+   "data": {
+    "first": "8 horas laborables",
+    "second": "8:00 a 15:00"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Horario de 8 horas laborables en la comunicación con el Ayuntamiento de Santanyí"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "deberá ser mínimo de lunes a viernes de 8:00 a 15:00 horas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40 of 100: 30 for the yearly maintenance and 10 for the migration",
+    "formula": "points * lowest / bid, for each one. A bid without any discount gets 0",
+    "abnormal": "article 85 of the general regulation (RGLCAP), on the sum of the prices: one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three or more, more than 10 points below the average, worked out again without the highest ones"
+   },
+   "note": "With three bidders, more than 25 points below the budget is also too low. Annex I leaves out a bid that is over any of the two maximum prices (page 80, seen as an image)",
+   "calculated": {
+    "points": "40 is 30 + 10, and 100 is the sum of the seven maximums of page 19"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Precio mantenimiento anual máximo 30 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Precio migración máximo 10 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "30 x importe de la mejor oferta (precio más bajo) importe de la oferta que se valora"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "10 x importe de la mejor oferta (precio más bajo)"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Las ofertas que no supongan ninguna rebaja respecto al precio de licitación serán valoradas con 0"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se determinará de conformidad con lo previsto en el artículo 85 RD 1098/2001, y se aplicará sobre la suma total de los precios"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "El licitador debe presentar el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "deberá presentar su propio DEUC y tantos DEUC como entidades de que se trate"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex V",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "El compromiso de constitución de unión temporal de empresas, si procede (anexo V)"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "deberán presentarse tantos DEUC como empresas integrantes de la unión"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex IV",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "La declaración expresa relativa al grupo empresarial al cual pertenece la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on taxes, environment and work duties (article 129), annex II",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "La declaración sobre el cumplimiento de las obligaciones a que se refieren el artículo 129"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company has the ENS certificate, annex VIII",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los licitadores deberán presentar en el Sobre A la declaración responsable relativa a la habilitación empresarial o profesional (ANEXO VIII)"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, annex VII",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Una declaración sobre los documentos y datos de carácter confidencial, en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Las empresas extranjeras deben presentar una declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Documentación general (Sobre A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and extras offered, annex I",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "It also asks whether the servers will be subcontracted, and to whom (page 83)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "El licitador debe presentar su oferta económica según el modelo del Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "con el ofrecimiento de las siguientes mejoras"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Proposición económica (Sobre B: Proposición evaluable mediante la aplicación de fórmulas)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom, annex III",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se exige la presentación de la declaración del Anexo III de este pliego, sobre la parte del contrato que el licitador tenga previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Esta declaración debe incluirse dentro del Sobre B"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Proposición económica (Sobre B: Proposición evaluable mediante la aplicación de fórmulas)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the connection with the national network of security centres",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán aportar junto a su oferta la documentación acreditativa de disponer esta integración"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Proposición económica (Sobre B: Proposición evaluable mediante la aplicación de fórmulas)"
+    }
+   ]
+  }
+ ]
+}

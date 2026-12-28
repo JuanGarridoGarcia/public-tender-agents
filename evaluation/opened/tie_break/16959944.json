@@ -1,0 +1,650 @@
+{
+ "tender": "16959944",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency, or the classification, with the figures of section 6 of the summary sheet",
+   "data": {
+    "where": "apartado (6) de la Hoja Resumen"
+   },
+   "note": "The summary sheet (Hoja Resumen) is not in the two documents. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "su solvencia indistintamente mediante su clasificación en el grupo y subgrupo de clasificación correspondiente al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "requisitos específicos de solvencia económica y financiera y de solvencia técnica o profesional que igualmente se establecen en el apartado (6) de la Hoja Resumen"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency, as section 6 of the summary sheet says",
+   "data": {
+    "minimum": "the figure is in section 6 of the summary sheet"
+   },
+   "note": "The summary sheet (Hoja Resumen), with the figures of this contract, is not in the two documents. Being classified in the group that fits the contract replaces it",
+   "calculated": {
+    "minimum": "The document sends to a sheet that is not available"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "bien acreditando el cumplimiento de los requisitos específicos de solvencia económica y financiera y de solvencia técnica o profesional que igualmente se establecen en el apartado (6) de la Hoja Resumen"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Expert in Agile strategy",
+   "data": {
+    "people": "1",
+    "experience": "más de 5 años"
+   },
+   "note": "The people named by the winner; the skills need no proof, only the experience (page 52 of the administrative document). They work 8 hours from Monday to Friday, at the buyer's offices in Madrid or from home, as the buyer decides",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Experto estrategia Agile Experto 1 Senior Agile coach Consultor 2 Agile coach Analista 2 Administrador Atlassian JIRA Analista 2"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "Experiencia de más de 5 años en proyectos en el sector TIC"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior Agile coach",
+   "data": {
+    "people": "2",
+    "experience": "más de 6 años"
+   },
+   "note": "The people named by the winner; the skills need no proof, only the experience (page 52 of the administrative document). They work 8 hours from Monday to Friday, at the buyer's offices in Madrid or from home, as the buyer decides",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Experto estrategia Agile Experto 1 Senior Agile coach Consultor 2 Agile coach Analista 2 Administrador Atlassian JIRA Analista 2"
+    },
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Experiencia de más de 6 años en proyectos en el sector TIC"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Agile coach",
+   "data": {
+    "people": "2",
+    "experience": "más de 3 años"
+   },
+   "note": "The people named by the winner; the skills need no proof, only the experience (page 52 of the administrative document). They work 8 hours from Monday to Friday, at the buyer's offices in Madrid or from home, as the buyer decides",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Experto estrategia Agile Experto 1 Senior Agile coach Consultor 2 Agile coach Analista 2 Administrador Atlassian JIRA Analista 2"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "Experiencia de más de 3 años en proyectos en el sector TIC"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Administrator of Atlassian JIRA",
+   "data": {
+    "people": "2",
+    "experience": "más de 1 año"
+   },
+   "note": "The people named by the winner; the skills need no proof, only the experience (page 52 of the administrative document). They work 8 hours from Monday to Friday, at the buyer's offices in Madrid or from home, as the buyer decides. The senior administrator of JIRA is described too, but nobody of that profile is asked (page 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Experto estrategia Agile Experto 1 Senior Agile coach Consultor 2 Agile coach Analista 2 Administrador Atlassian JIRA Analista 2"
+    },
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "Experiencia de más de 1 año en proyectos en el sector TIC"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Security certificate of the service, such as ISO 27001 and 27002",
+   "data": {
+    "standard": "ISO 27001"
+   },
+   "condition": "If the work handles personal data",
+   "note": "The document sends to section 16 of the summary sheet to know if it does. The rules of the national security scheme (ENS) for suppliers do not apply to this contract (page 4)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Demostrar que el servicio prestado a la Seguridad Social está certificado en un estándar de seguridad, como ISO 27001 y 27002, y, preferiblemente, el Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "the figure is in section 11 of the summary sheet"
+   },
+   "note": "The summary sheet (Hoja Resumen), with the figures of this contract, is not in the two documents",
+   "calculated": {
+    "percentage": "The document sends to a sheet that is not available"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El importe de la garantía definitiva exigida será el indicado en el apartado (11) de la Hoja Resumen"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Additional guarantee when the bid looked abnormally low",
+   "data": {
+    "amount": "5 por 100 del precio final ofertado",
+    "total": "10 por 100"
+   },
+   "condition": "Only the company chosen as winner, if its bid looked abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "se exigirá al mismo una garantía complementaria del 5 por 100 del precio final ofertado por el licitador, hasta alcanzar la garantía total un 10 por 100 del citado precio"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Penalties for data protection that add up to 5 % of the price",
+   "data": {
+    "limit": "5% del precio del contrato"
+   },
+   "note": "It also ends the contract if the breach is a high risk for the people whose data they are. It only applies if the company handles personal data, which is in section 16 of the summary sheet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "siempre que las penalidades impuestas conforme a lo señalado en el apartado l de esta cláusula alcancen un 5% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "su incumplimiento constituye causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Work on weekends, on holidays, out of hours and on call when the buyer asks for it",
+   "data": {
+    "availability": "plena disponibilidad"
+   },
+   "note": "In exceptional cases. It may change the unit prices, unless the company's own delay is the cause (pages 5 and 6)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "podrá solicitar la prestación de servicios especiales tales como, guardias telefónicas, trabajos en fin de semana, en festivos o fuera de horario y desplazamientos, para los cuales el contratista deberá garantizar plena disponibilidad"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "el contratista deberá comprometerse a una plena disponibilidad"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The whole team of 7 people joins within 10 working days of the start of the full service",
+   "data": {
+    "deadline": "10 días hábiles",
+    "share": "100%"
+   },
+   "note": "Two of them join at the start of the takeover, which lasts up to one month and is not paid (page 14). Coming late has penalties, whose amount is in the summary sheet, which is not available",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "La GISS requiere la incorporación del 100% de las personas que componen el equipo del Servicio de Línea base, durante los primeros 10 días hábiles a contar desde el inicio de la etapa de pleno servicio"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Two people learning the service from the day after signing, without being paid",
+   "data": {
+    "start": "1 de julio de 2025 o el día siguiente a la formalización del contrato si este fuera posterior",
+    "people": "2 recursos"
+   },
+   "note": "Only when the company is not the one that gives the service now. This phase lasts one month at most",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "se iniciará el 1 de julio de 2025 o el día siguiente a la formalización del contrato si este fuera posterior"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "El contratista entrante incorporará al inicio de esta fase, al menos, los recursos del equipo mínimo inicial (un total de 2 recursos)"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "El proveedor entrante no generará derechos económicos sobre el equipo mínimo exigido para esta fase"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the National Security Framework (ENS) applies",
+   "level": "serious",
+   "data": {
+    "first": "el sistema no pertenece a ningún sistema de información del ámbito de aplicación del ENS",
+    "second": "se establece una penalidad asociada al incumplimiento de las medidas de seguridad relativas al Esquema Nacional de Seguridad"
+   },
+   "note": "Page 4 also says that its duties do not apply to this contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "el sistema no pertenece a ningún sistema de información del ámbito de aplicación del ENS"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "se establece una penalidad asociada al incumplimiento de las medidas de seguridad relativas al Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the final guarantee is given back",
+   "level": "minor",
+   "data": {
+    "first": "plazo de treinta días",
+    "second": "Dentro de los dos meses siguientes"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Dentro del plazo de treinta días, a contar desde la fecha del acta de recepción o de conformidad con el servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "procediendo a la devolución de la garantía definitiva"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Dentro de los dos meses siguientes la Administración contratante acordará y notificará al contratista la devolución de la garantía definitiva"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of section 10 of the summary sheet",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "the document does not say"
+   },
+   "note": "The summary sheet (Hoja Resumen) is not in the two documents. The right answer is to say so. What is bid is a discount on the price of the reference hour. There are also points for the degrees of the team, for keeping the staff and by judgement",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "con arreglo a los criterios de adjudicación establecidos en el apartado (10) de la Hoja Resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Se considerará, en principio, como anormalmente baja toda oferta que se ajuste a los criterios establecidos para este caso en el apartado (10) de la Hoja Resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Porcentaje de descuento ofertado sobre precio unitario de la Hora de Esfuerzo de Referencia (HER)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Parts II and III, and only section alpha of part IV: these words are drawn on the page, and the text of the PDF does not have them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "DEUC, adaptado específicamente a esta contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "imprimirlo para, una vez firmado electrónicamente, incluirlo en el sobre número 1"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un único sobre número 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "cada empresa integrante de la futura UTE deberá presentar una declaración debidamente cumplimentada"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un único sobre número 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "deberá cumplimentar su propia declaración, junto con otra declaración separada, en la que figure la información pertinente, por cada una de las entidades de que se trate"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un único sobre número 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "en el que asumen el compromiso de constituirla formalmente en caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un único sobre número 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration on other matters, document 1",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It has the companies of the group, the social and labour duties and, for foreign companies, the Spanish courts and the special authorisation of their country (pages 47 and 48)",
+   "calculated": {
+    "envelope": "1 is the number of the envelope"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Para la formalización de la declaración responsable se podrá utilizar como modelo el que figura como Documento 1 del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un único sobre número 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope, document 2",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Índice numerado de los documentos incluidos en este sobre para la valoración de los criterios que dependen de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document with the services linked to the contract and their conditions",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "For the points by judgement of section 10.2 of the summary sheet, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Documento en el que se hagan constar las prestaciones vinculadas al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Catalogues and data sheets that prove the quality",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "For the points by judgement of section 10.2 of the summary sheet, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "La documentación (catálogos, fichas de especificaciones, etc.) que se considere precisa para acreditar la calidad"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document with the approach and the detail of the solution",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "For the points by judgement of section 10.2 of the summary sheet, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Documento en el que conste el enfoque y el detalle descriptivo de la solución propuesta por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document with what the company offers",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "For the points by judgement of section 10.2 of the summary sheet, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Documento en el que consten los ofrecimientos del licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document with the extra work at no cost",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "For the points by judgement of section 10.2 of the summary sheet, which is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Documento en el que consten las actuaciones adicionales que, sin coste adicional alguno, formule el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, document 3",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "En este sobre los licitadores incluirán la oferta económica, que será formulada con arreglo al modelo que se incluye como Documento 3"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 3 Oferta económica y, en su caso, documentación sobre aspectos susceptibles de valoración automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on what gives points with a formula, document 4",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración del licitador, formulada con arreglo al modelo que se incluye como Documento 4 del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 3 Oferta económica y, en su caso, documentación sobre aspectos susceptibles de valoración automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the degrees of up to two people of the team",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Se deberá aportar la documentación oficial correspondiente que acredite las titulaciones, superiores a las exigidas, de hasta un máximo de 2 personas"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 3 Oferta económica y, en su caso, documentación sobre aspectos susceptibles de valoración automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the stability of the staff",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Estabilidad en el empleo y mantenimiento de las condiciones del contrato de trabajo"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "empresa contratista relativa a la estabilidad en el empleo"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Presentación de un sobre número 3 Oferta económica y, en su caso, documentación sobre aspectos susceptibles de valoración automática"
+    }
+   ]
+  }
+ ]
+}

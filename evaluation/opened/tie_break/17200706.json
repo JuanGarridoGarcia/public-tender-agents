@@ -1,0 +1,487 @@
+{
+ "tender": "17200706",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "88.566€"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "referido a mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de las ofertas, deberá ser al menos de 88.566€"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies, in the best of the last three years",
+   "data": {
+    "amount": "41.330,80€"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se requiere que importe anual acumulado en el año de mayor ejecución sea igual o superior a 41.330,80€"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Una relación de los principales suministros realizados de igual o similar naturaleza que los que constituye el objeto del contrato en los últimos tres años"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium category",
+   "data": {
+    "category": "categoría MEDIA"
+   },
+   "note": "All the companies send it with the bid, in envelope 1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Documentación específica a presentar por todos los licitadores: Certificación de Conformidad con el Esquema Nacional de Seguridad de categoría MEDIA"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "deberá estar en condiciones de exhibir la correspondiente Certificación de Conformidad con el Esquema Nacional de Seguridad de categoría MEDIA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the award amount without tax",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "It can be taken from the first invoices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "5 % del importe de adjudicación, IGIC excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El importe de la garantía definitiva será el correspondiente al 5% del importe de adjudicación excluido el IGIC"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each very serious fault, such as fifteen days of delay or not keeping what was offered, of the award price",
+   "data": {
+    "percentage": "entre el 5,01% y el 10%"
+   },
+   "note": "A minor fault, which can be any breach, costs from 1 % to 3 %, and a serious one from 3.01 % to 5 % (page 39)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "La falta muy grave será sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "El retraso o suspensión en la prestación del contrato igual o superior a quince días o el abandono del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution, of the contract price",
+   "data": {
+    "amount": "10%"
+   },
+   "note": "They are about wages, the collective agreement and paying subcontractors. They can also end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "cada una de ellas no podrá ser superior al 10% del precio del contrato, IGIC excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "El incumplimiento de las condiciones especiales de ejecución dará lugar a la incoación de un expediente de imposición de penalidades"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The price of each licence that the budget is worked out with: 13.60 € a year, or 201,600 € for 300 accounts in four years, which is 14 € a month",
+   "level": "minor",
+   "data": {
+    "first": "13,60€",
+    "second": "201.600,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "tomando como base el precio anual por licencia a día de redacción de la presente memoria (13,60€)"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "300 cuentas 2 licencias Meet Posible modif. SUMA Importe 4 años 201.600,00€"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The limit of the changes to the contract: 20 % of the award, or 40,720 €, which is 20 % of the budget",
+   "level": "serious",
+   "data": {
+    "first": "20% del importe de adjudicación",
+    "second": "40.720€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El incremento no será superior al 20% del importe de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "no será superior al 20% del precio del contrato tomando como referencia el de licitación que es de 40.720€"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is worked out",
+   "level": "serious",
+   "data": {
+    "first": "Tanto alzado",
+    "second": "pago por uso, con un importe fijo mensual por cada cuenta de usuario"
+   },
+   "note": "A lump sum, or what is really used each month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "3- Sistema de determinación del precio: Tanto alzado"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "como un suministro de pago por uso, con un importe fijo mensual por cada cuenta de usuario y licencia"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "se abonará el importe de los suministros efectivamente realizados durante el mes en cuestión"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company handles personal data for the buyer",
+   "level": "minor",
+   "data": {
+    "first": "La ejecución del contrato no requiere de la cesión de datos",
+    "second": "El adjudicatario tendrá la consideración de encargado del tratamiento"
+   },
+   "note": "If it does, the company has to say where the servers are and whether it subcontracts them. Annex III is the data contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La ejecución del contrato no requiere de la cesión de datos por parte del IAS al contratista"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El adjudicatario tendrá la consideración de encargado del tratamiento"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se puede acceder a toda la documentación, incluyendo datos personales, que el IAS almacena"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60 of 100",
+    "formula": "60 * (budget - bid) / (budget - lowest)",
+    "abnormal": "one bid: more than 25 % under the budget; two bids: more than 20 % under the other; three or more: more than 10 % under the average, worked out again without the bids over 10 % above it"
+   },
+   "calculated": {
+    "points": "100 is 60 + 40"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CRITERIO N.º 1: Oferta económica.. hasta 60 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Pi = PM * [ (PL - Oi) / (PL - OMV) ]"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "CRITERIO N.º 2: Horas anuales de formación .. hasta 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "No obstante, si entre ellas existen ofertas que sean superiores a dicha media en más de 10 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración responsable realizada conforme al modelo establecido en el DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cada empresa deberá presentar su DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "cumplimentarse por todos los miembros de la unión de empresarios"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el compromiso se indicarán los nombres y circunstancias de los que la constituyan y la participación de cada uno, así como que asumen el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their written promise is sent only by the company with the best bid (page 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "También deberá presentarse un DEUC por las empresas cuya solvencia se integrase"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Also from the companies that belong to no group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración responsable de relación de empresas vinculadas con el oferente ajustada al anexo II PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "note": "It is also marked in the document itself",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración de confidencialidad, en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "mediante una declaración complementaria motivada qué documentos administrativos y técnicos y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ENS certificate, medium category",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Documentación específica a presentar por todos los licitadores: Certificación de Conformidad con el Esquema Nacional de Seguridad de categoría MEDIA"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "1- Sobre Nº 1: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price and the hours of training, annex I",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Oferta de criterios valorables en cifras o porcentajes. (Anexo I )"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "2- Sobre Nº 2: CRITERIOS CUANTIFICABLES POR FÓRMULAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "Only the training can be subcontracted. The account and the console have to be run by the company itself",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En el caso de que el licitador subcontrate el servicio deberá"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "especificarlo en la oferta. - Limitaciones subcontratación"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    }
+   ]
+  }
+ ]
+}

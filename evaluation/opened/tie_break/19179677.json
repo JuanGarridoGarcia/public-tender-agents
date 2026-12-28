@@ -1,0 +1,893 @@
+{
+ "tender": "19179677",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the last three years, of at least three times the estimated value",
+   "data": {
+    "minimum": "triple",
+    "amount": "230.400,00 €"
+   },
+   "note": "The other way is an official classification for the subject of the contract (page 9)",
+   "calculated": {
+    "amount": "3 times the estimated value, 76.800,00 € (page 7 and the published record)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Que, en las cuentas anuales de los tres últimos ejercicios, presentadas en el Registro Mercantil o en el Registro oficial que corresponda, figure un volumen de negocio de al menos el triple del"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "valor estimado del contrato. Las empresarias y empresarios no obligados a presentar las cuentas"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Availability of the data centres: main one like TIER IV, second one like TIER III",
+   "data": {
+    "main": "99,995%",
+    "second": "99,982%"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16). The two centres are in different places",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Documentación acreditativa de los niveles de disponibilidad del servicio mínimo del 99,995% (TIER IV o equivalente) en el CPD principal, e igual o superior al 99,982% (TIER III o equivalente) en el CPD secundario"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "nivel mínimo de disponibilidad de 99,995% en el CPD principal e igual o superior al 99,982% en el CPD secundario"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Connection with two different internet providers, or an own autonomous system with two transit providers",
+   "data": {
+    "providers": "dos (2)"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Documentación acreditativa de la arquitectura de conectividad"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "dos (2) proveedores de Servicios de Internet (ISP) distintos e independientes entre sí"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Contratos en vigor con al menos dos proveedores de telecomunicaciones"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "El adjudicatario podrá alternativamente demostrar que opera como un Sistema Autónomo (AS) propio"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Three certificates of good work for public bodies, of a similar platform integrated with SIA, Cl@ve, Notifica and Apodera",
+   "data": {
+    "minimum": "tres (3)"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Al menos tres (3) Certificados de Buena Ejecución en relación con contratos de servicios prestados a otras Administraciones o entidades públicas con el mismo CPV"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "Certificados de buena ejecución emitidos por al menos 3 entidades públicas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Report that the platform passed the tests with the public procurement platform, or a video that shows it",
+   "data": {
+    "proof": "Informe de evaluación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Informe de evaluación de los servicios técnicos de la Subdirección General de Coordinación de la Contratación Electrónica acreditativo de la superación de las pruebas de integración sistémica"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "en caso de no disponer de este informe, con la presentación de un video"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Proof of the hardware security module (HSM) of the signature",
+   "data": {
+    "means": "Hardware Security Module (HSM)"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Documentación acreditativa del Hardware Security Module (HSM)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), category HIGH, for the platform",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "category": "ALTA"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación de Conformidad con el Esquema Nacional de Seguridad en su categoría ALTA para la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "European data protection certificate Europrivacy, for the platform",
+   "data": {
+    "certificate": "Europrivacy"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación europea de protección de datos “Europrivacy” sobre la plataforma ofertada"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "el licitador deberá acreditar que cuenta con la certificación europea de protección de datos “Europrivacy” para la plataforma ofertada"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27017:2021 or equivalent, security in the cloud",
+   "data": {
+    "certificate": "ISO 27017:2021"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación ISO 27017:2021"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27018:2020 or equivalent, personal data in public clouds",
+   "data": {
+    "certificate": "ISO 27018:2020"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación ISO 27018:2020"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Interoperability Scheme (ENI), for the platform",
+   "data": {
+    "certificate": "Esquema Nacional de Interoperabilidad"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Certificación de Conformidad con el Esquema Nacional de Interoperabilidad para la plataforma de administración electrónica"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Application in the list of the SIR platform, as certified installation of a point of presence (PdP)",
+   "data": {
+    "list": "instalación certificada en SIR de un proveedor Punto de Presencia en la red SARA (PdP)"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Documento acreditativo de que la aplicación figura en el listado de aplicaciones de registro integradas en la plataforma SIR en la modalidad “instalación certificada en SIR de un proveedor Punto de Presencia en la red SARA (PdP)”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Recognised as a point of presence of the SARA network",
+   "data": {
+    "authorisation": "Punto de Presencia de la Red SARA"
+   },
+   "note": "Only the winner proves it, but the bid declares it (page 44) and the technical report must bring evidence of it (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Documento emitido desde la Secretaría General de Administración Digital en la que acredite el reconocimiento de la condición de Punto de Presencia de la Red SARA"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La falta de justificación de alguno de los requisitos mínimos exigidos supondrá la exclusión de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) on the day of the bid",
+   "data": {
+    "register": "ROLECE"
+   },
+   "note": "Or one of the alternatives of article 159.4.a",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "es CAUSA DE EXCLUSIÓN la falta de inscripción el empresario/a en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE) en la fecha de presentación de las ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Que se encuentra inscrito en el Registro de Licitadores y Empresas Clasificadas del Estado (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the final price offered",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "deberá acreditar la constitución de la garantía de un 5% del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each day of delay costs more than four times what the law says",
+   "data": {
+    "penalty": "2,50 euros por cada 1.000 euros del precio del contrato"
+   },
+   "note": "The law says 0,60 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "penalidades diarias en la proporción de 2,50 euros por cada 1.000 euros del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Very serious breach, or any other breach of the contract",
+   "data": {
+    "penalty": "10% del precio de adjudicación"
+   },
+   "note": "Not keeping something of the offer also costs the difference with the next company (page 35)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "penalidades coercitivas de 10% del precio de adjudicación IGIC excluido, por cada infracción y/o día de incumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "obligaciones contractuales o su cumplimiento defectuoso, conllevará igualmente una multa coercitiva de entre el 10 % del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not giving what the bid offered for the points",
+   "data": {
+    "cause": "El cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+   },
+   "note": "Unpaid wages, taxes or social security, and breaking the safety or the data protection rules, end it too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Estos incumplimientos serán causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means promised",
+   "data": {
+    "cause": "la adscripción de medios personales y materiales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Las obligaciones establecidas en el presente pliego de cláusulas"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "administrativas particulares en relación con la adscripción de medios personales y materiales a la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Estos incumplimientos serán causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Emergency telephones that answer at any hour, every day of the year",
+   "data": {
+    "schedule": "24 horas, los 365 días del año"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 42,
+     "quote": "teléfonos específicos de emergencia durante las 24 horas, los 365 días del año"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Moving all the data from the present system in one week",
+   "data": {
+    "deadline": "una semana"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "un plan detallado de la migración de datos del actual sistema al propuesto por el licitador, que deberá culminarse en el plazo máximo de una semana"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many electronic files the bid has",
+   "level": "serious",
+   "data": {
+    "first": "TRES archivos electrónicos",
+    "second": "Archivo electrónico «B»"
+   },
+   "note": "Three files, and then only two are described",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se presentarán en TRES archivos electrónicos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «A»: Documentación administrativa y documentación cuya ponderación depende de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «B»: Proposición económica y documentación cuantificable de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the proofs of the technical solvency are sent",
+   "level": "serious",
+   "data": {
+    "first": "en el momento de presentación de documentación previa a la adjudicación",
+    "second": "Se aportará una memoria descriptiva"
+   },
+   "note": "Without them in the bid the company loses up to 15 points, and under 12.5 it is out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá de acreditar la solvencia económica-financiera, y técnica-profesional en el momento de presentación de documentación previa a la adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Se aportará una memoria descriptiva en la que se expliquen todas las características de la solución ofertada, en relación con la acreditación y evidencias correspondientes al cumplimiento de los requisitos mínimos exigidos en la cláusula 8.2.2"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Acreditación y evidencias presentadas en relación con el cumplimiento de los requisitos mínimos exigidos en la cláusula 8.2.2 de este Pliego y todos los previstos en el Pliego de Prescripciones Técnicas: hasta 15 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for a late day",
+   "level": "serious",
+   "data": {
+    "first": "2,50 euros por cada 1.000 euros",
+    "second": "10% del precio de adjudicación IGIC excluido, por cada infracción y/o día de incumplimiento de plazos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "la imposición de las penalidades diarias en la proporción de 2,50 euros por cada 1.000 euros del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "10% del precio de adjudicación IGIC excluido, por cada infracción y/o día de incumplimiento de plazos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which envelope holds the explanation of how the data will be moved",
+   "level": "serious",
+   "data": {
+    "first": "ARCHIVO ELECTRÓNICO «A»",
+    "second": "Asimismo, será imprescindible incluir un plan detallado de la migración de datos"
+   },
+   "note": "It gives points in the technical report of A, and the text of B asks for a plan too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "ARCHIVO ELECTRÓNICO «A»: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Explicación detallada del procedimiento de migración de datos, conforme a lo previsto al efecto en el Pliego de Prescripciones Técnicas: hasta 5 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Asimismo, será imprescindible incluir un plan detallado de la migración de datos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO «B»: PROPOSICIÓN ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there is a warranty period",
+   "level": "minor",
+   "data": {
+    "first": "Fin del contrato",
+    "second": "no queda sujeto a un plazo de garantía"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Duración máxima: 4 años Fin del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El objeto del contrato no queda sujeto a un plazo de garantía"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company handles personal data",
+   "level": "minor",
+   "data": {
+    "first": "asume la figura de Encargada del Tratamiento de los datos de carácter personal",
+    "second": "se prohíbe expresamente el acceso a este tipo de datos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "asume la figura de Encargada del Tratamiento de los datos de carácter personal"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "En cualquier caso, se prohíbe expresamente el acceso a este tipo de datos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40 of 100",
+    "formula": "40 * (1 + log10(lowest / bid))",
+    "abnormal": "one bid: under 30 % of the budget; two: over 25 % below the other; three or more: over 20 % below the average",
+    "minimum": "12.5 of the 25 points of the technical report"
+   },
+   "note": "The other 35 points by formula are a security centre, 20, electronic certificates, 10, and support to the buyer, 5",
+   "calculated": {
+    "minimum": "12.5 is 12,5"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "P = pm * (1 + log (mo / O))"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Será evaluable con una puntuación de CUARENTA (40) PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "“mo” es el importe de la mejor oferta (la más económica)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "“log” el logaritmo en base 10"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "asciende a un total de 100"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "las ofertas que ofrezcan un precio de adjudicación inferior en más de 20 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "la que sea inferior en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "cuando su oferta sea menor del 30% del presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Aquellas propuestas que no alcancen un mínimo de 12,5 puntos en la valoración de la Memoria Técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Criterio sujeto a juicio de valor 25"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Every box has to be marked. It has the register and the Spanish courts inside",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "La declaración responsable se presentará conforme al modelo incluido en el Anexo I del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «A»: Documentación administrativa y documentación cuya ponderación depende de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "presentando todas y cada una presentar la correspondiente declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «A»: Documentación administrativa y documentación cuya ponderación depende de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their written promise is sent only by the company with the best bid (page 12)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "deberá presentarse una declaración responsable por el licitador y por cada uno de los medios adscritos a la ejecución del"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «A»: Documentación administrativa y documentación cuya ponderación depende de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "así como que asumen el compromiso de constituirse formalmente en unión temporal en caso de resultar adjudicatarias del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "With the evidence of each requirement of clause 8.2.2, the protection against attacks, the connections, how the data will be moved, the API and the training (technical document, pages 10, 14, 27, 33 and 34)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Memoria técnica: Se aportará una memoria descriptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «A»: Documentación administrativa y documentación cuya ponderación depende de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description and video of the service that prints and sends the paper notifications",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "El licitador deberá incluir una descripción detallada y un video que detalle el funcionamiento y su integración con el resto de módulos de la plataforma"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Dentro de cada sobre, se incluirán los siguientes documentos, así como una relación numerada de los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex II",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Oferta económica: Se realizará conforme al modelo incluido en el Anexo II del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «B»: Proposición económica y documentación cuantificable de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the security operations centre (SOC)",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that want those points",
+   "note": "With the contract with the other company, if the centre is not its own",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "como documento independiente la documentación que acredite que el licitador puede proporcionar esta mejora"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "un documento que certifique la relación contractual existente entre ambas partes para la provisión del servicio mencionado"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «B»: Proposición económica y documentación cuantificable de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the electronic certificates and the conformity certificate of their provider",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el licitador deberá incluir una descripción detallada de los certificados ofertados, de las condiciones generales de uso y deberá aportar el certificado de conformidad con el Reglamento UE 910/2014 (eIDAS)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «B»: Proposición económica y documentación cuantificable de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the support to the buyer in its tenders",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El licitador deberá incluir una descripción detallada del servicio de soporte especializado en materia de contratación pública"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «B»: Proposición económica y documentación cuantificable de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Plan of the data migration",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "In the text of the fourth improvement",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Asimismo, será imprescindible incluir un plan detallado de la migración de datos del actual sistema"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Archivo electrónico «B»: Proposición económica y documentación cuantificable de forma automática"
+    }
+   ]
+  }
+ ]
+}

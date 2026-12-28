@@ -1,0 +1,398 @@
+{
+ "tender": "16359617",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency: declarations from banks, the accounts of the last year, or a declaration of the turnover",
+   "data": {
+    "years": "tres (3) últimos ejercicios"
+   },
+   "note": "The document sets no minimum amount. All the conditions of this tender are in the technical document; the administrative one only holds the general buying rules of the company",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "La solvencia económica y financiera del empresario se acreditará por cualquiera de los medios siguientes"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Declaración sobre el volumen global de negocios, referido como máximo a los tres (3) últimos ejercicios disponibles"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the last three years",
+   "data": {
+    "years": "tres últimos años"
+   },
+   "note": "The document sets no minimum amount",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "People with proven training and experience",
+   "data": {
+    "proof": "Certificados"
+   },
+   "note": "It says neither how many people nor how many years",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Certificados que justifiquen que el suministrador dispone de personal con formación y experiencia acreditada"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of Microsoft",
+   "data": {
+    "proof": "Certificado de Microsoft"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Certificado de Microsoft donde conste la condición de ser partner de la sociedad ofertante"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "deadline",
+   "what": "The licences have to work in ten working days from the award",
+   "data": {
+    "time": "10 días hábiles"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "se compromete a activar el servicio (las adaptabilidades en el caso de que sean necesarias) en un plazo máximo de los 10 días hábiles desde la fecha de adjudicación del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The formula can only be read well in the image of the page: 100 x the amount of the lowest bid / the amount of the bid that is scored. The price is the one of a year of licences for 6 users",
+   "calculated": {
+    "points": "the 100 is in the formula, which is written with letters that cannot be copied",
+    "formula": "the same"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "La oferta mejor valorada será aquella que obtenga la mayor puntuación conforme a la siguiente fórmula"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Importe de la oferta valorada: el importe que oferta la empresa"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "valores anormalmente bajos en los términos del artículo 85 del Real Decreto 1098/2001"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration that there is no ban on contracting, on taxes, and on the quality and environment policy, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "se podrá otorgar a través del modelo que figura en el ANEXO I debidamente firmado por el representante legal de la empresa"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Esta declaración se hará a través del modelo que figura en el ANEXO I"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of being up to date with the taxes",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "la aportación de los certificados correspondientes junto con la documentación que se presente será necesaria"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Estar al corriente del cumplimiento de las obligaciones tributarias mediante el certificado vigente"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of being up to date with the social security",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "la aportación de los certificados correspondientes junto con la documentación que se presente será necesaria"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Seguridad Social mediante el certificado vigente correspondiente"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Deed or statutes of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Su capacidad de obrar se acreditará mediante la escritura o documento de constitución, los estatutos o el acta fundacional"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Power of the person who signs",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies, and people who sign for someone else",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "habrá de aportar copia que acredite que el firmante de la proposición económica tiene poder bastante"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the economic solvency: statement of a bank, yearly accounts, or declaration of turnover (annex II)",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The winner shows the yearly accounts in any case",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "La solvencia económica y financiera del empresario se acreditará por cualquiera de los medios siguientes"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "se podrá acreditar a través de la declaración recogida en el ANEXO II"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the training and experience of the staff",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Certificados que justifiquen que el suministrador dispone de personal con formación y experiencia acreditada"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of similar services, annex IV",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "donde se indique importe, la fecha y el destinatario, público o privado de los mismos (ANEXO IV del presente pliego, con formato libre)"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of Microsoft partner",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Certificado de Microsoft donde conste la condición de ser partner de la sociedad ofertante"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "éstas deberán presentarse cumplimentado el ANEXO III (modelo de proposición económica)"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "note": "Annex V, with the place of the servers, is only for the winner, before signing (page 20)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "los licitadores deberán indicar en su oferta si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Private document to form the joint venture, with the share of each company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "debiendo indicar en documento privado los nombres y circunstancias de los empresarios que las suscriban"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name of the coordinator of the contract, annex VI",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Page 17 asks the contractor for it, but the list of documents to send with the bid has it too",
+   "where": [
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "ANEXO VI. DESIGNACIÓN DEL COORDINADOR DEL CONTRATO"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "La empresa ofertante debe presentar los anexos según el formato de los documentos adjuntados en la licitación"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "En la carátula del sobre cerrado se debe hacer mención al número de expediente y al objeto de la contratación"
+    }
+   ]
+  }
+ ]
+}

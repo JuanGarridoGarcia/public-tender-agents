@@ -1,0 +1,409 @@
+{
+ "tender": "19798842",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders, of the State or of Andalucía, on the last day to bid",
+   "data": {},
+   "note": "Having asked for it before the last day to bid is also accepted (page 38)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público o, indistintamente, en el Registro de Licitadores de la Comunidad Autónoma de Andalucía"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro de Licitadores de la Comunidad Autónoma de Andalucía"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised by Everyware Technologies, the maker of the product",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "La empresa adjudicataria deberá estar autorizada y homologada por Everyware Technologies S.L"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "How long the warranty lasts",
+   "level": "serious",
+   "data": {
+    "first": "tres años",
+    "second": "Durante la ejecución del contrato"
+   },
+   "note": "The contract is for one year, with an extension of another",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Mínimo de tres años a contar desde la firma del acta de recepción"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "PLAZO DE GARANTÍA MÍNIMO. Durante la ejecución del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "none: it says that it does not apply"
+   },
+   "note": "The formula is a picture, and the text explains its parts. Saying that it cannot be read, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "PMO= Puntuación máxima obtenible OF= Oferta OM= Menor oferta válidamente emitida 100"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "OFERTAS DESPROPORCIONADAS. No procede"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Data of the company, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando los Anexos I, II, VIII, IX, X y Documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando los Anexos I, II, VIII, IX, X y Documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando los Anexos I, II, VIII, IX, X y Documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with a disability, annex VIII",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando los Anexos I, II, VIII, IX, X y Documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about equality, annex IX",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando los Anexos I, II, VIII, IX, X y Documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the code of ethics, annex X",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando los Anexos I, II, VIII, IX, X y Documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders, or the proof that it has been asked for",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "así como el certificado de inscripción en el ROLECE o Registro de Licitadores de la Comunidad Autónoma de Andalucía"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "el licitador podrá presentar documento que acredite la solicitud de inscripción en el Registro de Licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex III, or annex IV for joint bids",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Anexo III (Anexo IV, si UTE) Modelo de proposición conforme a los criterios cuantificables"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts, annex VI",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Las empresas extranjeras deberán cumplimentar el Anexo VI"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid, annex II-UTE, with a declaration of each company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada empresa participante aportará la declaración responsable conforme al modelo del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "conforme al modelo del Anexo II – UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their resources",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "deberá aportar su propio DEUC junto aquello/s otro/s DEUC separado/s por cada una de las entidades"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Companies of the same group, annex VII",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of the same group that bid apart",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "RELACIÓN DE EMPRESAS PERTENECIENTES AL MISMO GRUPO"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SOBRE ÚNICO: DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS PREVIOS Y CONTENIDO DE PROPOSICIÓN CUANTIFICABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed document with the times of delivery",
+   "data": {
+    "envelope": "additional"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Documento firmado por el licitador en el que se exprese los plazos totales o parciales en que se realizará la entrega"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "deberá presentar la siguiente documentación, en el sobre adicional expresamente creado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report that proves that the product meets the technical conditions",
+   "data": {
+    "envelope": "additional"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "deberán presentar documentación acreditativa de cumplirse las condiciones técnicas que figuren en el Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "La oferta constará de una memoria técnica detallada"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "deberá presentar la siguiente documentación, en el sobre adicional expresamente creado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of technical assistance: the length of the warranty and the means of support",
+   "data": {
+    "envelope": "additional"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE ADICIONAL En cuanto a la proposición, deberá presentar la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "certificado de asistencia técnica, en el que se hará constar la duración del período de garantía y los medios de asistencia técnica con que cuenta el licitador"
+    }
+   ]
+  }
+ ]
+}

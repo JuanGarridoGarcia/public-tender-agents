@@ -1,0 +1,513 @@
+{
+ "tender": "17200340",
+ "requirements": [
+  {
+   "kind": "authorisation",
+   "what": "Permit for the activity",
+   "data": {
+    "permit": "autorización administrativa vigente para el ejercicio de la actividad objeto de este contrato"
+   },
+   "note": "Every bidder declares it in Annex I. The document does not say which permit it is",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Que dispone de la habilitación profesional, consistente en la autorización administrativa vigente para el ejercicio de la actividad objeto de este contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Disponer de la habilitación profesional para el ejercicio de la actividad"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "The register of the region is also valid, and so is having asked for it before the closing date. Without it the company is left out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Todos los licitadores que se presenten a licitaciones realizadas a través de este procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Consecuencia de participar sin estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not giving the service for more than 72 hours, of the yearly price",
+   "data": {
+    "amount": "10% del importe de adjudicación anual del contrato"
+   },
+   "note": "1.5 % at the first notice, 5 % at the second and 10 % at the third",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Por incumplimiento defectuoso de las prestaciones (art 192 LCSP). (No prestar el servicio contratado en un plazo superior a 72 horas)"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Incumplimiento al tercer requerimiento: penalidad del 10% del importe de adjudicación anual del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Incumplimiento al primer requerimiento: penalidad del 1,5 % del importe de adjudicación anual del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Incumplimiento al segundo requerimiento: penalidad del 5 % del importe de adjudicación anual del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not proving the environmental special condition after three requests, of the price",
+   "data": {
+    "amount": "10% del importe de adjudicación del contrato"
+   },
+   "note": "The condition is working without paper, or with recycled paper, and a yearly report (page 64)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Incumplimiento de la condición medioambiental: Primer requerimiento documentación justificativa (amonestación), segundo requerimiento (falta leve, penalidad del 5% del importe de adjudicación del contrato), tercer requerimiento (falta grave- penalidad del 10% del importe de adjudicación del contrato)"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Seguimiento: se realizará un informe anual relativo a las actuaciones llevada a cabo dando cumplimiento a esta condición especial de ejecución"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Paying the wages late again and again, or below the collective agreement, of the price",
+   "data": {
+    "amount": "10%"
+   },
+   "note": "1 % the second time, 5 % the third and 10 % the fourth. From the fifth the contract can end",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Incumplimiento o retrasos reiterados en el pago de los salarios o la aplicación de las condiciones salariales inferiores a las derivadas de los convenios colectivos que sea grave y dolosa"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "tercero: penalidad 5%; cuarto; penalidad del 10%"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Service stopped for more than 72 hours again and again",
+   "data": {
+    "cause": "No prestar el Servicio contratado durante un plazo superior a 72 horas"
+   },
+   "note": "After the three penalties",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "No prestar el Servicio contratado durante un plazo superior a 72 horas. Cuando se excedan de los supuestos establecidos en el apartado 30. A.1.1) del cuadro de características"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "el órgano de contratación estará facultado para proceder a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Environmental condition not proved after four requests",
+   "data": {
+    "cause": "Al cuarto requerimiento se considera como incumplimiento de una obligación esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Al cuarto requerimiento se considera como incumplimiento de una obligación esencial que habilita para la incoación de un expediente de resolución contractual"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Incumplimientos reiterados de las condiciones especiales de ejecución cuando exceden de los supuestos de penalización"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Subcontractors paid late, or the proof of it not sent, eleven times",
+   "data": {
+    "cause": "11 incumplimientos durante toda la ejecución del contrato"
+   },
+   "condition": "If something is subcontracted",
+   "note": "Before that there are penalties from 0,50% to 5% of the yearly price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "11 incumplimientos durante toda la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Undécimo requerimiento incumplido o undécimo incumplimiento del pago en plazo: incumplimiento de una obligación esencial: causa de resolución"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Incumplimiento reiterativo de presentación de los justificantes del cumplimiento del pago en los plazos legalmente establecidos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "incumplimiento de una obligación que este pliego considera esencial"
+   },
+   "note": "Only when without it the bid would not have won. If it would still have won, each time costs 2% of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Incumplimientos en la fase de ejecución de los criterios de adjudicación, pero que implique que la oferta del contratista aun continuaría siendo la mejor oferta en el"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "procedimiento de adjudicación del contrato, ya que en caso contrario, sería un incumplimiento de una obligación que este pliego considera esencial y sería motivo de resolución"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties of any kind that add up to each 5 % of the price",
+   "data": {
+    "cause": "un múltiplo del 5% del precio del contrato"
+   },
+   "note": "The law only says it of the penalties for delay",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "Cuando las penalidades alcancen un múltiplo del 5% del precio del contrato, IVA excluido, el órgano de contratación estará facultado para proceder a la resolución del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the contract starts",
+   "level": "minor",
+   "data": {
+    "first": "desde la formalización del contrato",
+    "second": "27 de febrero de 2025"
+   },
+   "note": "That date is before the closing date of the bids, 15 May 2025",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Plazo duración del contrato original: 3 AÑOS, a contar desde la formalización del contrato correspondiente"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "El presente contrato se iniciará el 27 de febrero de 2025 y tendrá una duración de 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the proof for a tie is sent",
+   "level": "minor",
+   "data": {
+    "first": "en el momento de presentación de ofertas",
+    "second": "a requerimiento de la Administración, en cualquier momento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "La documentación acreditativa deberá presentarse en el momento de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "Así mismo se compromete a aportar, a requerimiento de la Administración, en cualquier momento la documentación justificativa pertinente"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the whole contract",
+   "data": {
+    "points": "80",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bidder: more than 25 % below the budget, or 20 % below it with more than 90 % of the other points. Two or more bidders: a total score more than 10 % above the average of the scores"
+   },
+   "note": "Without VAT. A bid with no discount gets 0 points: it is an exception to the formula. The other 20 points are for more megabits than the 20 asked.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "PRIMER CRITERIO. PRECIO. Ponderación 80 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Precio de la Oferta más económica × 80 Precio de la Oferta que se valora"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Cuando, concurriendo un solo licitador, el precio de su propuesta sea inferior al presupuesto base de licitación en más de 25%, o se cumplan los dos siguientes criterios"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Que la oferta económica sea un 20 % más baja que el presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "sea superior al 90% de la puntuación total establecida para éstos en el pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Cuando concurran dos o más licitadores, las ofertas que obtengan una puntuación superior en más de 10% a la media aritmética de las puntuaciones obtenidas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Annex I: request to take part and declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It includes the Spanish courts for foreign companies, the group of companies, the confidential documents, the data to break a tie and who runs the servers if they are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ANEXO I: Instancia de solicitud Declaración responsable por la que acreditan cumplir los requisitos de participación del Pliego de Cláusulas Administrativas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Los licitadores deberán presentar la proposición de acuerdo con el artículo 159.6.c) de la LCSP 2017 en un único archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ANEXO I: Instancia de solicitud / Declaración responsable por la que acreditan cumplir los requisitos de participación"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ANEXO I: Instancia de solicitud / Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex II: proof of being in the ROLECE",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "If the data of the register have changed, the proof goes attached",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ANEXO II: Certificado de Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público o, en su caso, solicitud de inscripción"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the request to join the register",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the company is not in the register yet",
+   "note": "Annex II then declares that all the papers were handed in and nothing has to be corrected",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitida por el correspondiente Registro"
+    },
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "Acuse de recibo de la solicitud emitida por el correspondiente Registro"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex VI: promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If companies bid as a joint venture (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ANEXO VI. Solo en el caso de concurrir a la licitación en Unión Temporal de Empresas, deberá de indicarse el compromiso de su constitución y el porcentaje de participación de cada una de las empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Índice de la documentación aportada"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "En el interior del archivo se hará constar en hoja independiente su contenido, ordenado numéricamente"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the data that break a tie",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To win a tie",
+   "note": "Annex I says that it is only sent if the buyer asks for it, see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "La documentación acreditativa deberá presentarse en el momento de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Se aplican los criterios de la cláusula 15"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex IV: economic bid and megabits offered",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Spanish companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La oferta económica, así como los criterios evaluables mediante fórmulas se ajustarán al modelo que se adjunta como ANEXO IV y V de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "ANEXO IV. Modelo de proposición económica y criterios cualitativos de valoración automática (para empresarios españoles)"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "También en el archivo electrónico Nº 1 se incluirá la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex V: economic bid and megabits offered",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "note": "The same as Annex IV plus the acceptance of the Spanish courts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "ANEXO V. Modelo de proposición económica empresarios no españoles y criterios cualitativos de valoración automática"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La oferta económica, así como los criterios evaluables mediante fórmulas se ajustarán al modelo que se adjunta como ANEXO IV y V de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "ÚNICO ARCHIVO N.º 1. APORTACIÓN DE DOCUMENTACIÓN OBLIGATORIA PARA LICITAR Y CRITERIOS DE ADJUDICACIÓN EVALUABLES DE MANERA AUTOMATICA"
+    }
+   ]
+  }
+ ]
+}

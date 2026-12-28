@@ -1,0 +1,292 @@
+{
+ "tender": "20269573",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance, shown before signing, without any excess for the buyer",
+   "data": {
+    "cover": "responsabilidad civil"
+   },
+   "note": "No amount is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "en orden a la formalización del contrato objeto de la presente licitación, un seguro de responsabilidad civil"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "no contemplará franquicia alguna que pueda repercutir sobre FREMAP"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Account manager",
+   "data": {},
+   "note": "Nothing else is asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Gestor de cuenta, encargado de la interlocución con FREMAP"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "deberán comprometerse a la adscripción para la ejecución del contrato de los medios que se indican"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Person in charge of the contract, who can be the account manager",
+   "data": {},
+   "note": "Nothing else is asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Responsable del Contrato, que deberá supervisar y coordinar la correcta ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "podrá ser la misma persona designada como \"Responsable del Contrato\""
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "una persona que actúe como interlocutor o responsable único del proyecto"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends early if its amount runs out",
+   "data": {
+    "limit": "importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Por haberse alcanzado el importe de adjudicación antes del vencimiento del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and the means of the contract",
+   "data": {
+    "duty": "adscripción de medios personales o materiales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El incumplimiento del compromiso de adscripción de medios personales o materiales previstos en los pliegos"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "mantendrán durante todo el tiempo de prestación del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends if the budget limits of the buyer for the next years are broken",
+   "data": {
+    "limit": "Art. 47 de la Ley General Presupuestaria"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "límites establecidos en el Art. 47 de la Ley General Presupuestaria, siendo motivo de resolución de los contratos"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El incumplimiento de los límites establecidos en el Art.47 de la Ley General Presupuestaria"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one valid bid, 30 points below the budget; several, more than 20 points below the average"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Puntuación a asignar: 100* (OfrMen)/(OfrAct)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "inferiores en más de 20 unidades porcentuales a la media aritmética de las ofertas admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "aquellas ofertas con un precio inferior en 30 puntos porcentuales respecto al presupuesto del lote"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration that commits the people and the means",
+   "data": {
+    "envelope": "administrative clauses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "conforme a la DECLARACIÓN RESPONSABLE EN MATERIA DE ADSCRIPCIÓN DE MEDIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE DE CLÁUSULAS ADMINISTRATIVAS En relación con la presentación de la información y, en su caso, de documentación acreditativa del cumplimento de los requisitos previos, adscripción de medios y subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about subcontracting, also when there is none",
+   "data": {
+    "envelope": "administrative clauses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Esta declaración se presentará incluso en el caso que no se pretenda subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE DE CLÁUSULAS ADMINISTRATIVAS En relación con la presentación de la información y, en su caso, de documentación acreditativa del cumplimento de los requisitos previos, adscripción de medios y subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, in the spreadsheet of annex I, with the total typed in the portal",
+   "data": {
+    "envelope": "price"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Deberá cumplimentarse el Excel denominado ANEXO I. OFERTA ECONÓMICA LOTE 1"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "SOBRE PROPOSICIÓN ECONÓMICA La proposición económica se registrará en el apartado correspondiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to erase safely the data of any equipment that is replaced",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "El licitador deberá incluir en su oferta el compromiso de realizar el borrado seguro de los datos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical reasons and measures for a component that is not certified",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If a component that keeps data has no security certificate",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Incluir junto a su oferta económica una justificación técnica detallada"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "En caso de no disponer de certificación, el licitador deberá justificar documentalmente la idoneidad del componente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of the subcontractors of the servers",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the servers are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Indicar expresamente en su oferta si tiene previsto subcontratar los servidores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the visit to the hospitals, with the promise of confidentiality",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If there are visits",
+   "note": "There is a form for compulsory visits and one for voluntary ones. The dates are in a note that is neither of the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "deberán cumplimentar y presentar a través de la presentación electrónica de ofertas a través del PLEF, el presente modelo de certificado de confidencialidad"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Tanto si se acude a las visitas voluntarias como si no se acude"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las empresas extranjeras deberán presentar una declaración de someterse a la jurisdicción"
+    }
+   ]
+  }
+ ]
+}

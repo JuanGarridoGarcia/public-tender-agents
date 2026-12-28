@@ -1,0 +1,273 @@
+{
+ "tender": "16967848",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "una vez y media el valor anual del contrato",
+    "period": "tres últimos años concluidos"
+   },
+   "note": "One year of 110,000 euros: 165,000 euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración sobre el volumen global de negocios del licitador que, referido al año de mayor volumen de negocio de los tres últimos años concluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberá ser al menos una vez y media el valor anual del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El valor estimado y máximo del contrato es a 110.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, or a promise to take it out",
+   "data": {
+    "insurance": "Póliza de Seguro de Responsabilidad Civil"
+   },
+   "note": "No minimum amount is given. It has to last the whole contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Disponer de una Póliza de Seguro de Responsabilidad Civil de acuerdo con lo indicado en la condición particular nº 18 de este PCP o compromiso de suscribirlas en caso de resultar adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "el adjudicatario deberá contar con un Seguro de Responsabilidad Civil General"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Allowed to sell the products of the maker",
+   "data": {
+    "document": "permisos y acuerdos necesarios para comercializar los productos solicitados"
+   },
+   "note": "The product is HCL Domino. A signed declaration is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La solvencia técnica del licitador se acreditará aportando una declaración responsable debidamente firmado por el apoderado de la compañía, en la que se declare que la empresa licitadora está en posesión de los permisos y acuerdos necesarios para comercializar los productos solicitados"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Estar en posesión de las licencias, autorizaciones y permisos necesarios para la comercialización de los suministros"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5%",
+    "base": "importe adjudicado"
+   },
+   "note": "It can be kept back from one of the invoices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "será el equivalente al CINCO POR CIENTO (5%) del importe adjudicado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Clearly poor quality of the service",
+   "data": {
+    "amount": "hasta el 10 %",
+    "base": "importe total del contrato"
+   },
+   "note": "For any other breach of the technical offer, up to 2,000 euros each time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "RENFE-Operadora podrá aplicar en este caso una penalización que podrá llegar hasta el 10 % del importe total del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Por falta de calidad de los servicios prestados"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking confidentiality, intellectual property or data protection",
+   "data": {
+    "amount": "hasta el 20 %",
+    "base": "importe total del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Por incumplimiento de cualquiera de las obligaciones indicadas en las Condiciones Particulares de Confidencialidad, Propiedad Intelectual y/o Protección de Datos de Carácter Personal, RENFE-Operadora podrá aplicar una penalización de hasta el 20 % del importe total del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the rules on ethics",
+   "data": {
+    "amount": "hasta el 10%",
+    "base": "precio del Contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "bien imponer una penalidad de hasta el 10% del precio del Contrato (IVA no incluido) por cada incumplimiento (sin que el total de las mismas pueda superar el 20% del precio del Contrato)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "las reglas de conducta definidas en la condición particular Ética y Cumplimiento tienen la consideración de obligaciones esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Fines above 20% of the contract",
+   "data": {
+    "amount": "20% del importe total del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Haber rebasado el 20% del importe total del contrato en aplicación de las penalizaciones, bien de forma acumulativa o individualizada"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not having the liability insurance",
+   "data": {
+    "cause": "El incumplimiento de este apartado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "El incumplimiento de este apartado facultará a RENFE-Operadora para poder resolver el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "mediante póliza de seguro vigente durante el periodo de vigencia del contrato derivado de esta licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "el adjudicatario deberá contar con un Seguro de Responsabilidad Civil General"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "two bids: 20 % or more under the other one. Three or more: 10 % or more under the average, leaving out those 10 % over it"
+   },
+   "note": "Bids more than 10 points above the average are left out of it. With three bids, more than 25 % under is always abnormal. Only the lowest bid is looked at. The published record gives 100 points to the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La adjudicación se apoyará en criterios económicos y recaerá en la oferta válida de menor importe de las presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "sea inferior en 20 unidades porcentuales o más a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "sea inferior en 10 unidades porcentuales o más a la media aritmética de los importes"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration on the requirements, annex II",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Each company of a joint venture sends its own. Any price in this envelope leaves the bidder out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se acreditarán mediante una declaración responsable, firmada por persona con poder suficiente para ello, que deberá ajustarse al “Modelo de Declaración Responsable de acreditación de la documentación administrativa” que se incluye en el ANEXO II"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE A.- DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el caso de presentar oferta una Agrupación de Empresas, deberá aportarse el Compromiso de constitución en U.T.E."
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE A.- DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex III",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Contendrá la oferta económica, que se presentará, obligatoriamente, rellenando el impreso que se adjunta en ANEXO III, sin introducir cambios ni modificaciones en el mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "SOBRE B: OFERTA ECONÓMICA"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,724 @@
+{
+ "tender": "16514078",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in this kind of work in the best of the last three years: more than one year of the budget",
+   "data": {
+    "minimum": "la parte proporcional de un año del presupuesto de licitación"
+   },
+   "note": "The budget is 384.000,00 € for four years (page 31), so 96.000 € a year",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberá ser superior a la parte proporcional de un año del presupuesto de licitación"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance of the company and its people",
+   "data": {
+    "amount": "1.000.000,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Existencia de un seguro de Responsabilidad Civil que cubra la indemnización por riesgos profesionales imputable a la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "hasta un importe mínimo de 1.000.000,00 euros"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Services like these in the best of the last three years: the average value of a year of the contract",
+   "data": {
+    "minimum": "valor anual medio del contrato",
+    "years": "3 años"
+   },
+   "note": "The document does not give the figure. The budget is 384.000,00 € for four years (page 31)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "el importe anual acumulado de dichos trabajos en el año de mayor ejecución igual o superior al valor anual medio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Coordinator of the service",
+   "data": {
+    "people": "un coordinador del servicio",
+    "experience": "5 años",
+    "knowledge": "ITIL en versión 3 o 4"
+   },
+   "note": "No degree is asked. This person cannot be one of the technicians",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Demostrada de 5 años en servicios de jefe de solicitudes, de servicio remoto o de servicios similares"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "ITIL en versión 3 o 4"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "dos personas para técnico de referencia, dos personas para técnico de refuerzo y un coordinador del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "el equipo de trabajo mínimo requerido para el desarrollo del servicio se compondrá de los perfiles indicados en el punto 6 del Pliego de Prescripciones Técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Reference technician",
+   "data": {
+    "people": "dos personas",
+    "degree": "Ciclo Formativo de Grado Superior en Informática o equivalente",
+    "experience": "30 meses",
+    "experience in each tool": "6 meses",
+    "tools": "Ekon Salus, Microsoft Dynamics NAV 2015, Carestream, Docuware, herramientas de gestión de la Seguridad Social"
+   },
+   "note": "The award criteria also ask for at least 10 points for each one, or the bid does not go on. That is 30 months of user support and 6 months with each tool",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Ciclo Formativo de Grado Superior en Informática o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Demostrada de 30 meses en servicios similares"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Experiencia en manejo o configuración de Ekon Salus o Unit4 Health"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Experiencia en manejo o configuración de Microsoft Dynamics NAV 2015"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Experiencia en manejo o configuración de Carestream"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Experiencia en manejo o configuración de Docuware"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Experiencia en manejo o configuración herramientas de gestión de la Seguridad Social"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "dos personas para técnico de referencia, dos personas para técnico de refuerzo y un coordinador del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "correspondiente a un mínimo de 6 meses de experiencia, por cada técnico de referencia para continuar con el proceso de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technicians for the busy hours (técnico de refuerzo)",
+   "data": {
+    "people": "dos personas",
+    "degree": "Ciclo Formativo de Grado Superior en Informática o equivalente",
+    "experience": "18 meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "dos personas para técnico de referencia, dos personas para técnico de refuerzo y un coordinador del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Ciclo Formativo de Grado Superior en Informática o equivalente"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Demostrada de 18 meses en servicios similares"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security certificate",
+   "data": {
+    "certificate": "ISO 27001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "El adjudicatario deberá contar con la certificación en seguridad de la información ISO 27001 en vigor"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the award price",
+   "data": {
+    "amount": "5,00%"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Importe: 5,00% precio de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious breach (for example, not having the people, not keeping what was offered or a delay of three days), of the price, each time",
+   "data": {
+    "penalty": "10%"
+   },
+   "note": "Serious breaches go up to 5 % and minor ones up to 1 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "La falta muy grave podrá será sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "No disponer de los medios personales y materiales suficientes"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Service levels: less than 75 % of the critical and medium incidents in time, of the monthly fee",
+   "data": {
+    "penalty": "10% cuota mensual",
+    "limit": "75%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Menos del 75% de la suma de incidencias de prioridad crítica y media 10% cuota mensual"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution, of the award price",
+   "data": {
+    "amount": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "El incumplimiento de las condiciones éticas, sociales, medioambientales, laborales y de las condiciones especiales de ejecución tendrá la consideración de falta muy grave y será sancionada en su grado máximo por importe del 10% del precio de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Leaving the service unattended without a good reason, of the monthly fee and also the price of those hours",
+   "data": {
+    "penalty": "10% de la cuota mensual"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "se establece una penalización del 10% de la cuota mensual que se sumará el importe, según tarifa, correspondiente al tramo horario en que no haya sido prestado el servicio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract with no pay if the service levels fail in three months out of eighteen",
+   "data": {
+    "months": "tres meses",
+    "period": "18 meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "en tres meses, consecutivos o no, durante un periodo de estudio de 18 meses, facultará a Mutua Navarra para rescindir el contrato sin ningún tipo de contraprestación económica"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends with no compensation if a rule or its supervising ministry changes the budget of the buyer",
+   "data": {
+    "compensation": "ni a la percepción de cualquier otra indemnización"
+   },
+   "note": "The start can also be put off until there is money",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Impedir la continuación, cumplimiento o ejecución del contrato, en cuyo caso podrá ser causa de resolución del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "ni a la percepción de cualquier otra indemnización"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends with no compensation if the Social Security authority asks for it, or a new rule prevents it or advises against it",
+   "data": {
+    "compensation": "no dará lugar al derecho a percibir indemnización"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Por requerimiento de la Dirección General de Ordenación de la Seguridad Social o por dictarse normativa que impida el desarrollo del presente contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "no dará lugar al derecho a percibir indemnización de ningún tipo a favor de ninguna de las partes"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "que impida o desaconseje el desarrollo del presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means that the work needs",
+   "data": {
+    "duty": "carácter esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "El contratista se comprometerá a dedicar o adscribir a la ejecución del contrato los medios personales o materiales suficientes para ello, teniendo esta obligación carácter esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Serán, asimismo causas de resolución del contrato, el incumplimiento de las obligaciones esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "People at the head office of the buyer every working day",
+   "data": {
+    "hours": "10,5 horas",
+    "days": "lunes a viernes"
+   },
+   "note": "From September to June, a second technician for 4,5 hours in the morning",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "el servicio se prestará desde la sede central de Mutua Navarra, con un horario continuo de 10,5 horas, como mínimo, de lunes a viernes"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether a delay of three days or more is a serious or a very serious breach",
+   "level": "serious",
+   "data": {
+    "first": "igual o superior a tres días e inferior a quince días",
+    "second": "igual o superior a tres días"
+   },
+   "note": "A serious breach costs up to 5 % of the price and a very serious one up to 10 % (page 47)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "El retraso o suspensión en la prestación del contrato igual o superior a tres días e inferior a quince días, las faltas repetidas de puntualidad"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "El retraso o suspensión en la prestación del contrato igual o superior a tres días o el abandono del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How much the contract can change",
+   "level": "serious",
+   "data": {
+    "first": "entre el 25% y el 50%",
+    "second": "20,00%"
+   },
+   "note": "A change of 25 % to 50 % of the hours at 0,9 or 1,1 of the price goes over 20 % of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Si la variación es de una ampliación de entre el 25% y el 50%, el precio a aplicar al servicio será el obtenido de multiplicar el nuevo número de horas anuales presenciales por el precio de adjudicación y por 0,9"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Porcentaje máximo de afección sobre el precio inicial: 20,00%"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many monthly bills are paid",
+   "level": "serious",
+   "data": {
+    "first": "Cuota mensual 12 8.000,00 384.000,00",
+    "second": "Este primer mes de servicio, dedicado a la adquisición de conocimiento y lanzamiento del servicio no será facturado"
+   },
+   "note": "The budget pays the 48 months, and the technical document does not pay the first one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Cuota mensual 12 8.000,00 384.000,00"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El contrato tendrá una duración de 48 meses"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Este primer mes de servicio, dedicado a la adquisición de conocimiento y lanzamiento del servicio no será facturado a Mutua Navarra"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the 30 days to pay are counted",
+   "level": "minor",
+   "data": {
+    "first": "recepción de la factura",
+    "second": "aprobación y conformidad"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "dentro de los TREINTA (30) días siguientes a la fecha de recepción de la factura"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "dentro de los treinta días siguientes a la fecha de aprobación y conformidad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company handles personal data",
+   "level": "minor",
+   "data": {
+    "first": "SI facilitará",
+    "second": "NO tratará"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Para la ejecución del contrato MUTUA NAVARRA SI facilitará al adjudicatario el acceso a datos de carácter personal"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "En la ejecución del contrato el adjudicatario NO tratará datos personales por cuenta de Mutua Navarra"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The provisional guarantee",
+   "level": "minor",
+   "data": {
+    "first": "No",
+    "second": "Importe: 3% presupuesto base de licitación"
+   },
+   "note": "It is not asked for, but it has an amount",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Garantía provisional: Procede: No Importe: 3% presupuesto base de licitación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40 of 100",
+    "formula": "40 * (budget - bid) / (budget - lowest)",
+    "abnormal": "one bid: more than 25 % under the budget; two or more: a drop of more than 1.5 times the average drop",
+    "minimum": "50 % of the technical points, or the price is not opened"
+   },
+   "note": "The bid is the monthly price, at most 8,000 €. The technical points are 60, 20 by judgement and 40 for the experience of the team",
+   "calculated": {
+    "points": "100 is 80 + 20",
+    "abnormal": "1.5 is una vez y media"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Oferta económica: Podrán obtenerse un máximo de 40 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Las puntuaciones se asignarán proporcionalmente aplicando la siguiente fórmula: Puntuación = 40"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Criterios cuantificables por fórmulas matemáticas 80"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Criterios cuantificables por juicios de valor 20"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "toda oferta cuya bajada sea superior al 25% del presupuesto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "toda oferta cuya bajada sea mayor a una vez y media la bajada media de los licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "No se procederá a la valoración de la oferta económica de los licitadores si no obtienen al menos un 50 % de la puntuación técnica"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC or responsible declaration (annex II)",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración responsable que se ajustará al formulario europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "o redactada conforme al Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "a. Sobre A: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "se aportará una declaración responsable o DEUC por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "a. Sobre A: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "a. Sobre A: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "a. Sobre A: Documentación General"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "dentro del sobre que corresponda, qué documentos administrativos y técnicos y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal, 50 pages at most",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "The company, the organisation of the service with its launching and training plans, and the AI agent",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "La oferta técnica no deberá superar las 50 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre B: Criterios Cuantificables mediante juicios de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CVs of the technicians",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for them",
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "se entregarán los “currículum vitae” de los técnicos propuestos para la realización de los trabajos objeto de este contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Experience of the team, annex V",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "In Excel",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberá ajustarse al modelo que figura como Anexo V, debidamente firmada y fechada"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre C: Criterios cuantificables mediante fórmulas matemáticas y Oferta Económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex III",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La oferta económica deberá ajustarse al modelo que figura como Anexo III, debidamente firmada y fechada"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre C: Criterios cuantificables mediante fórmulas matemáticas y Oferta Económica"
+    }
+   ]
+  }
+ ]
+}

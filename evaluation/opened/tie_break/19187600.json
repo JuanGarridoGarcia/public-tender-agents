@@ -1,0 +1,606 @@
+{
+ "tender": "19187600",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, best of the last three years",
+   "data": {
+    "minimum": "14.876,03 €",
+    "period": "tres (3) últimos"
+   },
+   "note": "Companies less than five years old can show instead a professional insurance of the same amount, or the tax registration and a report of a bank (page 11). The register of bidders also proves it, if it holds these data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "mediante el volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres (3) últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "por importe igual o superior al exigido en el anuncio de licitación 14.876,03 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services or works in the best of the last three years",
+   "data": {
+    "minimum": "10.413,22 €",
+    "period": "tres (3) últimos años"
+   },
+   "note": "With certificates of good work. Companies less than five years old can use the other means of article 90.1 of the law",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la relación de los principales servicios o trabajos realizados en los tres (3) últimos años, de igual o similar naturaleza"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "sea igual o superior al 70 por ciento de la anualidad media del contrato (14.876,03 x 70% = 10.413,22 €)"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders (ROLECE), or the one of the region",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "The model of declaration also accepts having asked for it, but page 13 asks for the document of the register in the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Que se encuentra inscrito en el Registro de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "note": "In 7 working days. There is no extra guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la constitución de la garantía definitiva de un 5% del precio final ofertado, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition or any other duty, for each fault or each day, of the price",
+   "data": {
+    "percentage": "10 %",
+    "maximum": "50 por cien"
+   },
+   "note": "The ordinary delay costs 0,60 € a day for every 1.000 €, as in the law. If the company does not give what it offered, it also pays the difference with the next bid (page 27), and if the delay makes the buyer lose the European money, that loss (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "penalidades coercitivas del 10 % del precio de adjudicación, IVA excluido, por cada infracción y/o día de incumplimiento de plazos"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "una multa coercitiva de entre el 3 y el 10 % del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "El total de las penalidades no podrá superar el 50 por cien del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "dará lugar a la imposición de penalidades, en la cuantía del 10 % del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means that were promised",
+   "data": {
+    "duty": "obligación esencial"
+   },
+   "note": "The documents speak of a minimum of people and means but give no list. The ones of the bid are the ones that count",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "teniendo este compromiso el carácter de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "adscribir al contrato los medios personales y materiales para la correcta ejecución del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "será causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A conflict of interest, or not following the plan against fraud",
+   "data": {
+    "duty": "No estar incursa en conflicto de interés",
+    "plan": "Plan de Medidas Antifraude"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "No estar incursa en conflicto de interés y no actuar, de manera que la misma interfiera en la correcta ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La obligación del contratista de someterse al Plan de Medidas Antifraude de la Mancomunidad"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "El incumplimiento de una obligación contractual esencial será causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The tender is urgent",
+   "data": {
+    "procedure": "tramitación urgente"
+   },
+   "note": "The bids can be sent for 15 days (page 12) and everything has to work by 15 June 2026, because of the European funds, whatever the day of signing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "el procedimiento abierto simplificado y tramitación urgente"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "les será de aplicación el régimen excepcional de tramitación urgente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El plazo máximo para la creación de la plataforma digital y su puesta en funcionamiento no podrá superar el día 15 de junio de 2026"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The minimum time of technical support: one year or three",
+   "level": "serious",
+   "data": {
+    "first": "al menos UN (1) año",
+    "second": "al menos 3 años"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "una asistencia técnica continua de al menos UN (1) año, sin coste añadido"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "no superando las 48h los tiempos de respuesta y resolución para problemas técnicos, de al menos 3 años desde la finalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "asistencia técnica continua de al menos UN (1) año desde la puesta a disposición"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who has to give the signed forms of the European funds: only the winner, or every company that bids",
+   "level": "minor",
+   "data": {
+    "first": "por la empresa que haya presentado la mejor oferta",
+    "second": "todos los licitadores deberán presentar los Anexos"
+   },
+   "note": "Pages 14 and 18 leave them for the winner, and the list of what goes in the bid (page 13) does not have them. They are, among others, the conflict of interest (DACI), the transfer of data, the commitment with the plan and the environment (DNSH)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberá ser debidamente cumplimentada y firmada electrónicamente, en su momento, por la empresa que haya presentado la mejor oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "todos los licitadores deberán presentar los Anexos debidamente firmados"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el órgano de contratación requerirá al licitador para que presente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the contract is: a platform or an event",
+   "level": "minor",
+   "data": {
+    "first": "la creación de la plataforma digital",
+    "second": "evento de promoción de la marca Madrural"
+   },
+   "note": "Text left from another tender. The annex about new jobs (page 58) also names the action of the events",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El plazo máximo para la creación de la plataforma digital y su puesta en funcionamiento no podrá superar el día 15 de junio de 2026"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "señala un plazo máximo de entrega del servicio de estudio, diseño, realización y ejecución del evento de promoción de la marca Madrural"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "45 of 100",
+    "formula": "points * (lowest / bid) ** 6",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The formula is a picture. A bid equal to the budget gets 0. An environmental criterion is announced, but none has points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Criterio económico (precio): hasta un máximo de 45 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "CRITERIOS EVALUABLES DE FORMA AUTOÁMITACA (hasta 100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "6 = Potencia que define el carácter exponencial"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Pmín = Importe de la oferta más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "cualquiera de los supuestos contemplados en el artículo 85 del Real Decreto 1098/2001"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex 1",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Group of companies, what will be subcontracted and the servers are inside",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El Modelo de Declaración Responsable (Anexo 1), debidamente cumplimentado y firmado electrónicamente"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex 2",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El Modelo de Proposición Económica (Anexo 2), debidamente cumplimentado y firmado electrónicamente"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the criteria by formula, annex 3",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Extra records and extra time of warranty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El Modelo de Declaración de los criterios evaluables de forma automática (Anexo 3), debidamente cumplimentado y firmado electrónicamente"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El documento de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that nothing has changed in the register",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "una declaración responsable en la que el licitador manifieste que las circunstancias reflejadas en el mismo no han experimentado variación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The company, the solution, the work plan with dates, the team, the plan of communication, the training and the technical help",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La Memoria Técnica/Dossier con los datos señalados en el apartado 10º del Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Los licitadores deberán presentar una memoria técnica/dossier con la siguiente información"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the experience of the team",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Goes with the technical report",
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Se deberá acompañar la documentación que acredite la experiencia de los medios personales que se adscribirán al contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the identity card of the representative",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Fotocopia del DNI del representante de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the bank account",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Certificado de titularidad de la cuenta del licitador expedido por la entidad financiera"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being up to date with the taxes and the social security",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Certificados de hallarse al corriente en el cumplimiento de sus obligaciones tributarias y con la Seguridad Social"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex 4",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "el Modelo de Declaración Responsable de Constitución de Unión Temporal de Empresas (Anexo 4)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "debiendo todas y cada una presentar la correspondiente declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts, annex 5",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "note": "Annex 1 also has it, but the document asks for annex 5 apart",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "el Modelo de Declaración de Sometimiento a la Jurisdicción de los Juzgados y Tribunales Españoles para Empresas Extranjeras (Anexo 5)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the bidder and of each outside person or means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberá presentarse una declaración responsable por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part of the bid is confidential",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El SOBRE ELECTRÓNICO ÚNICO o SOBRE “A-B” (documentación administrativa, proposición económica y criterios evaluables de forma automática) deberá incluir preceptivamente los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "éstos designarán, en su caso, y en el sobre correspondiente que parte de la información facilitada por ellos al formular las ofertas ha de ser considerada confidencial"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,937 @@
+{
+ "tender": "16366848",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in this kind of work in the best of the last three years: the yearly budget of the contract",
+   "data": {
+    "minimum": "48.600,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "el volumen de negocios mínimo anual en el año de mayor facturación de dichos tres últimos ejercicios sea del mismo importe del presupuesto base anual de licitación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "1 año 39.600,00 € 9.000,00 € 48.600,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Services like these in the best of the last three years: the yearly budget of the contract",
+   "data": {
+    "minimum": "48.600,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "en el año de mayor ejecución de los servicios de igual o similar naturaleza que los que constituyen el objeto del contrato sea de al menos, el mismo importe del presupuesto base de licitación anual del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "1 año 39.600,00 € 9.000,00 € 48.600,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Projects with public or partly public institutions of art and culture",
+   "data": {
+    "minimum": "2 o más proyectos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Disponer de una experiencia en 2 o más proyectos con instituciones públicas o semi -públicas del sector del arte y a la cultura"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Projects with companies of education",
+   "data": {
+    "minimum": "2 o más proyectos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Disponer de una experiencia en 2 o más proyectos de empresas relacionadas con la educación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Projects of dashboards made with Tableau",
+   "data": {
+    "experience": "proyectos similares"
+   },
+   "note": "The document does not say how many, nor how to prove it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Experiencia demostrable en proyectos similares de diseño y desarrollo de paneles de control en Tableau"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Marketing Cloud Consultant",
+   "data": {
+    "certificate": "Marketing Cloud Consultant"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Marketing Cloud Consultant"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Marketing Cloud Developer",
+   "data": {
+    "certificate": "Marketing Cloud Developer"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Marketing Cloud Developer"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Marketing Cloud Admin",
+   "data": {
+    "certificate": "Marketing Cloud Admin"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Marketing Cloud Admin"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Sales Cloud Consultant",
+   "data": {
+    "certificate": "Sales Cloud Consultant"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Sales Cloud Consultant"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Service Cloud Consultant",
+   "data": {
+    "certificate": "Service Cloud Consultant"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Service Cloud Consultant"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Application Architect",
+   "data": {
+    "certificate": "Application Architect"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "○ Application Architect ○ System Architect ○ Advanced Administrator"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: System Architect",
+   "data": {
+    "certificate": "System Architect"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "○ Application Architect ○ System Architect ○ Advanced Administrator"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Advanced Administrator",
+   "data": {
+    "certificate": "Advanced Administrator"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "○ Application Architect ○ System Architect ○ Advanced Administrator"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Salesforce certification: Platform Developer II",
+   "data": {
+    "certificate": "Platform Developer II"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Disponer de las siguientes sertificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Platform Developer II"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Level of the company in the partner programme of Salesforce",
+   "data": {
+    "level": "nivel SUMMIT"
+   },
+   "note": "The technical document asks for Gold: see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Acreditar nivel SUMMIT dentro del consulting partner program de Salesforce"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of AWS",
+   "data": {
+    "level": "partner acreditado de AWS"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Ser partner acreditado de AWS"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the budget without VAT",
+   "data": {
+    "amount": "5%"
+   },
+   "condition": "Winner only",
+   "note": "The technical document says that there is none: see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Garantía definitiva: por una cuantía equivalente al 5% del presupuesto base de licitación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each day late in answering a demand to put work right, of the price",
+   "data": {
+    "penalty": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "se entenderá como prestación defectuosa cada día de retraso en atender el requerimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "lo que supondrá una penalización del 5% del importe de adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end if the work is still defective after the third written warning",
+   "data": {
+    "limit": "tercer apercibimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "En caso de mantenerse o reiterarse una defectuosa ejecución del contrato tras el tercer"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "apercibimiento escrito, la Fundación del Teatro Real F.S.P. procederá de acuerdo con lo previsto en el apartado 29"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends if the Ministry takes the building of the theatre back from the foundation",
+   "data": {
+    "cause": "revertir la concesión"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "decidiera revertir la concesión a favor de la Fundación Teatro Real F.S.P. del edificio del Teatro Real"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Level of partner of Salesforce",
+   "level": "serious",
+   "data": {
+    "first": "nivel SUMMIT",
+    "second": "Partner Gold"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Acreditar nivel SUMMIT dentro del consulting partner program de Salesforce"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Ser Partner Gold acreditado de Salesforce"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Hours of support a month",
+   "level": "serious",
+   "data": {
+    "first": "50",
+    "second": "40 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "9:00 a 17:00 66,00 € 50 3.300,00 € 39.600,00 €"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "una estimación de 50 horas al mes"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "El contrato de soporte consta de un servicio de 40 horas mínimo mensual dentro de una bolsa de horas anual de 480"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "las horas imputadas a soporte dentro del contrato de 40 horas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Highest price of a year of support",
+   "level": "serious",
+   "data": {
+    "first": "39.600,00 €",
+    "second": "30.000,00 €"
+   },
+   "note": "The price model also has 39.600,00 € (page 46)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "9:00 a 17:00 66,00 € 50 3.300,00 € 39.600,00 €"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "9:00 a 17:00 50 Max (30.000,00 €)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the partner levels and the certificates are proved with the bid",
+   "level": "serious",
+   "data": {
+    "first": "En caso de resultar propuesto para la adjudicación",
+    "second": "si la propuesta del licitador, no demuestra de manera fehaciente estos requerimientos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "En caso de resultar propuesto para la adjudicación, en el trámite de presentación de documentación para la adjudicación del contrato deberá presentarse"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "bastando con su simple presentación para dar cumplimiento a todas las exigencias"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "En todos los casos, si la propuesta del licitador, no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there is a final guarantee",
+   "level": "serious",
+   "data": {
+    "first": "5%",
+    "second": "se exime"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Garantía definitiva: por una cuantía equivalente al 5% del presupuesto base de licitación"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "se exime de la obligatoriedad de constituir fianza"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the work is under guarantee",
+   "level": "serious",
+   "data": {
+    "first": "Durante toda la prestación del servicio",
+    "second": "6 meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Plazo de garantía: Durante toda la prestación del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Los proyectos una vez entregados, dispondrán de 6 meses de garantía"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the work is billed",
+   "level": "minor",
+   "data": {
+    "first": "mensualmente",
+    "second": "trimestral"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La facturación del servicio se realizará mensualmente por la empresa contratista"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La facturación se realizará en pagos parciales de carácter trimestral"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When annex V, on the special conditions, is sent",
+   "level": "minor",
+   "data": {
+    "first": "Antes de finalizar la ejecución del contrato",
+    "second": "antes del inicio de la ejecución del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Antes de finalizar la ejecución del contrato, la empresa adjudicataria aportará una declaración responsable (documento anexo V)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "A presentar antes del inicio de la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the contract lasts",
+   "level": "serious",
+   "data": {
+    "first": "1 año, 2 meses y 20 días",
+    "second": "12 meses"
+   },
+   "note": "From 27 January 2025 to 18 April 2026 there are 1 year, 2 months and 23 days, not 20",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "La duración del contrato es de 1 año, 2 meses y 20 días, comenzando su vigencia no antes del 27 de enero de 2025"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "En todo caso, se deberá finalizar el 18 de abril de 2026"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "480 a consumir durante este periodo de 12 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether part of the work can be subcontracted",
+   "level": "serious",
+   "data": {
+    "first": "podrá concertar con terceros",
+    "second": "medios propios"
+   },
+   "note": "In the table of the contract the box of subcontracting is marked yes",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "28. Modificación del contrato: SI NO 29. Subcontratación: SI NO El contratista podrá concertar con terceros la realización parcial de la prestación"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El servicio será realizado por medios propios de la adjudicataria"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the company keeps the secret",
+   "level": "serious",
+   "data": {
+    "first": "cinco años",
+    "second": "carácter indefinido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "guardar sigilo, durante un plazo de cinco años desde su conocimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "estamos obligados a guardar secreto con carácter indefinido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the promise of people and means is asked for",
+   "level": "serious",
+   "data": {
+    "first": "NO",
+    "second": "Presentación obligatoria en el Archivo electrónico nº 1"
+   },
+   "note": "The mark is on NO, seen in the image of page 7",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Compromiso de adscribir los medios exigidos en el pliego de prescripciones técnicas: SI NO"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Presentación obligatoria en el Archivo electrónico nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "declaración expresa responsable de compromiso de adscripción de medios personales y/o materiales: Anexo III del presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the contract is about",
+   "level": "minor",
+   "data": {
+    "first": "desarrollo de la plataforma Salesforce",
+    "second": "carga y descarga de elementos escenográficos"
+   },
+   "note": "Surely copied from another tender",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Contrato de servicio de desarrollo de la plataforma Salesforce"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "sólo existe un servicio a realizar consistente en la carga y descarga de elementos escenográficos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "65 of 100",
+    "formula": "65 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)",
+    "minimum": "15 of the 35 points of the technical report"
+   },
+   "note": "The model asks for the price of an hour and the totals of the support and of the dashboard. Only the hours used are paid",
+   "calculated": {
+    "points": "100 is 65 + 35"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "correspondiendo los 65 puntos a la oferta más económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Pi = Pm x Ob Ov"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Ob= oferta más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "hasta 35 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "los supuestos previstos en el artículo 85 del RGLCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Será requisito imprescindible obtener un mínimo de 15 puntos en la MEMORIA TÉCNICA"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Declaración responsable de conformidad con lo dispuesto en el artículo 140 LCSP, cuyo modelo consiste en el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "«Archivo electrónico n.º 1 - Documentación Administrativa»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "cada empresa participante aportará la declaración responsable del apartado b) (la DEUC) de esta cláusula"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "«Archivo electrónico n.º 1 - Documentación Administrativa»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex II-1",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "A presentar en el Archivo electrónico nº 1 únicamente si se concurre en UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "«Archivo electrónico n.º 1 - Documentación Administrativa»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex II-2",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Also the ones that are in no group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "los licitadores presentarán una declaración firmada electrónicamente en la que relacionarán aquellas otras empresas del grupo"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "«Archivo electrónico n.º 1 - Documentación Administrativa»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people and means for the contract, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The table says that no means are asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Presentación obligatoria en el Archivo electrónico nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "«Archivo electrónico n.º 1 - Documentación Administrativa»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los documentos que obligatoriamente deben ser incluidos en el archivo electrónico nº 2, relativo a los criterios de adjudicación no evaluables mediante fórmulas, será el siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Archivo electrónico n.º 2 – Proposición: criterios no evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Support, projects, and a page called call-me-now, 10 points, that the technical document does not describe. Also the method, the timetable and the indicators of the dashboard (technical document, page 6)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el archivo electrónico nº 2, el licitador presentará una Memoria Técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Archivo electrónico n.º 2 – Proposición: criterios no evaluables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the partner levels and of the certificates",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "si la propuesta del licitador, no demuestra de manera fehaciente estos requerimientos, su propuesta será directamente anulada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex IV",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "Page 20 says annex V by mistake",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los documentos que se aporten en el Archivo electrónico nº3 se ajustarán al modelo de oferta de criterios evaluables mediante fórmulas del Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "«Archivo electrónico n.º 3 – Proposición: criterios evaluables mediante fórmulas»"
+    }
+   ]
+  }
+ ]
+}

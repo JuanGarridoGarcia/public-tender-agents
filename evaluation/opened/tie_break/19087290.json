@@ -1,0 +1,586 @@
+{
+ "tender": "19087290",
+ "requirements": [
+  {
+   "kind": "authorisation",
+   "what": "Authorisation of the maker of the equipment",
+   "data": {
+    "authorisation": "autorización, acreditación o certificación del fabricante"
+   },
+   "note": "Every bidder declares it in annex III. The equipment is Mellanox (NVIDIA). It has to be kept during the whole contract and proved when asked.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "el mantenimiento de los equipos objeto del contrato será proporcionado directamente por el fabricante, y que la empresa licitadora dispone actualmente de la autorización, acreditación o certificación del fabricante que permite prestar dicho servicio"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "el servicio será proporcionado por el fabricante"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Mellanox MSN2100-CB2F"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "On the last day for bids. A company that applied before that day is accepted with the receipt and a declaration. The register of its autonomous community is also accepted.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "los licitadores que se presenten a la licitación deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Signing up in the contracting site of the university, to send the bid",
+   "data": {
+    "register": "Portal de Contratación de la Universidad Politécnica de Madrid"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Registrarse (darse de alta) en el Portal de Contratación de la Universidad Politécnica de Madrid"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "será necesario disponer de un certificado de firma electrónica válido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defective work or breaking special or essential conditions, by the number of breaches in a month",
+   "data": {
+    "amount": "3%, 6% or 10% del precio del contrato"
+   },
+   "note": "Any departure from the documents or from the bid counts as a breach. Not keeping what was offered costs 5 % each time or 10 %, and very serious labour breaches 10 %.",
+   "calculated": {
+    "amount": "3 % for one breach in a month, 6 % for two or three and 10 % for more than three."
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En caso de incurrir en un incumplimiento mensual se impondrá una penalidad del 3% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En caso de incurrir en dos o tres incumplimientos mensuales, se impondrá una penalidad del 6% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En caso de incurrir en más de tres incumplimientos mensuales, se impondrá una penalidad del 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Por el incumplimiento de las condiciones especiales de ejecución definidas en el contrato se impondrán penalidades de hasta el 10% sobre el precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Por el cumplimiento defectuoso de la prestación definida en el contrato se impondrán penalidades de hasta el 10% sobre el precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "hasta el 10% sobre el precio del contrato, que deberán ser proporcionales al grado de incumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "hubiera sido una entidad distinta a la contratista, se impondrá una penalidad del 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Faults classed as minor, serious or very serious",
+   "data": {
+    "amount": "entre el 5,01% y el 10% del precio de adjudicación del contrato"
+   },
+   "note": "Minor faults cost from 1 % to 3 %. Being late for fifteen days or more is a very serious fault. All together cannot go over 50 % of the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Cada falta muy grave podrá ser sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Cada falta grave podrá ser sancionada con un importe de entre el 3,01% y el 5% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "El retraso o suspensión en la ejecución del contrato igual o superior a quince días"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties reaching a multiple of 5 % of the price",
+   "data": {
+    "cause": "Cada vez que las penalidades alcancen un múltiplo del 5% del precio del contrato"
+   },
+   "note": "It covers every kind of penalty, not only those for being late.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Cada vez que las penalidades alcancen un múltiplo del 5% del precio del contrato, IVA excluido, el Órgano de Contratación estará facultado para proceder a la resolución del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "La reiteración de penalidades o el alcance del porcentaje fijado como límite facultará al Órgano de Contratación para resolver el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether breaking the special conditions can end the contract",
+   "level": "serious",
+   "data": {
+    "first": "☐ Resolución de contrato ☒ Infracción grave",
+    "second": "☒ Resolución de contrato ☒ Infracción grave"
+   },
+   "note": "Page 8 leaves the box of ending the contract empty for these conditions and page 10, which lists them as essential, ticks it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Consecuencias de su incumplimiento: ☐ Resolución de contrato ☒ Infracción grave a los efectos de imposición de penalidades"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Condiciones especiales de ejecución del contrato (artículo 202 LCSP)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Consecuencias de su incumplimiento: ☒ Resolución de contrato ☒ Infracción grave a los efectos de imposición de penalidades"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the support has to last",
+   "level": "serious",
+   "data": {
+    "first": "hasta el 30 de mayo de 2029",
+    "second": "38 meses a contar desde el día posterior a la notificación de la adjudicación"
+   },
+   "note": "The published record says three years. From 17 April 2026 to 30 May 2029 there are about thirty-seven and a half months.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "desde el 17 de abril de 2026, o desde la formalización del contrato si fuera posterior, hasta el 30 de mayo de 2029"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "soporte del fabricante o distribuidor exclusivo de los suministros por un período de 38 meses a contar desde el día posterior a la notificación de la adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "hasta el 30 de mayo de 2029"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for a long delay: 0.60 € a day per 1,000 € of the price, or from 5.01 % to 10 % of the price",
+   "level": "serious",
+   "data": {
+    "first": "0,60 € por cada 1.000 euros",
+    "second": "entre el 5,01% y el 10%"
+   },
+   "note": "Fifteen days late are 0.9 % of the price with the table, and 5.01 % at least with the clause",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Por el incumplimiento del plazo, total o parcial, se impondrá una penalidad diaria en la proporción de 0,60 € por cada 1.000 euros del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "El retraso o suspensión en la ejecución del contrato igual o superior a quince días"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Cada falta muy grave podrá ser sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for a serious breach of a special condition: up to 5 %, or up to 10 % of the price",
+   "level": "serious",
+   "data": {
+    "first": "entre el 3,01% y el 5%",
+    "second": "3% 6% 10%"
+   },
+   "note": "The table counts the breaches of the month. The clause uses light, serious and very serious faults for the same breaches",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Cada falta grave podrá ser sancionada con un importe de entre el 3,01% y el 5% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En caso de incurrir en un incumplimiento mensual se impondrá una penalidad del 3% del precio del contrato. - En caso de incurrir en dos o tres incumplimientos mensuales, se impondrá una penalidad del 6% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En caso de incurrir en más de tres incumplimientos mensuales, se impondrá una penalidad del 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Infracción grave a los efectos de imposición de penalidades"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Por el incumplimiento de las condiciones especiales de ejecución definidas en el contrato se impondrán penalidades de hasta el 10% sobre el precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who does the maintenance: directly the maker, or the company without subcontracting anything",
+   "level": "serious",
+   "data": {
+    "first": "directamente por el fabricante",
+    "second": "no se permite la subcontratación de ninguna parte de la prestación"
+   },
+   "note": "A company that is not the maker cannot do both things to the letter. It is a doubtful one: buying the support of the maker may not count as subcontracting",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "el mantenimiento de los equipos objeto del contrato será proporcionado directamente por el fabricante"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "NO ☒ Dada la naturaleza del contrato no se permite la subcontratación de ninguna parte de la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the DEUC goes in the envelope",
+   "level": "minor",
+   "data": {
+    "first": "Declaración responsable cumplimentando el Documento Europeo Único de Contratación (DEUC)",
+    "second": "Declaración responsable múltiple"
+   },
+   "note": "The table gives the four compulsory annexes of the envelope and the DEUC is not one of them. Annex II is not in the list of annexes either (page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Declaración responsable cumplimentando el Documento Europeo Único de Contratación (DEUC) siguiendo las instrucciones que se acompañan como Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Anexo III : Declaración responsable múltiple"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bidder: more than 25 % under the budget; several: more than 15 percentage points under the average of the bids"
+   },
+   "note": "It is the only criterion. The budget is 25,000 € without VAT",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se otorgará a la oferta más ventajosa 100 puntos, puntuando el resto en relación proporcional directa del precio"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando exista un único licitador: Se considerará oferta anormal aquella cuyo importe, IVA excluido, sea inferior en más de un 25% al presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "aquellas ofertas cuyo importe sea inferior en más de 15 puntos porcentuales a la media aritmética del precio de las ofertas recibidas y admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "100 Mejor oferta realizada Oferta del licitador"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Multiple declaration (annex III)",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It already includes the maker's authorisation, the group of companies, the joint venture, the confidential documents with their reasons, and the declaration of foreign companies with the Spanish courts. The general clause also names the DEUC, but the table does not list it and its annex is not among those ticked.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Anexo III : Declaración responsable múltiple"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid (annex IV)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Anexo IV: Criterios cuantificables de forma automática"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "La OFERTA ECONÓMICA, que será formulada conforme al modelo que se adjunta como Anexo IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration against fraud, corruption and conflicts of interest (annex V)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Anexo V : Declaración responsable principios antifraude, anticorrupción y de ausencia de conflictos de intereses"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Form with the bidder's data for notifications (annex VI)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Anexo VI: Formulario-Resumen de datos del licitador a efectos de notificación y protección de datos de carácter personal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not yet in the register of bidders",
+   "note": "The declaration that goes with it is inside annex III.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "cuyo acuse de recibo emitido por el correspondiente Registro se acompaña a la presente declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being exempt from VAT",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies exempt from VAT",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Aquéllas licitadoras que se encuentren exentas del Impuesto sobre el Valor Añadido deberán presentar documentación acreditativa de dicha circunstancia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only the general clause asks for it; the table does not list it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRES/ARCHIVOS ELECTRÓNICOS A PRESENTAR OBLIGATORIAMENTE POR LOS LICITADORES SOBRE ÚNICO Abierto Simplificado Abreviado"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "En el interior de cada sobre/archivo electrónico se hará constar en hoja independiente su contenido, ordenado numéricamente"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "A.1) SOBRE DE DOCUMENTACIÓN ADMINISTRATIVA 1. Índice"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Las proposiciones se presentarán en UN ÚNICO SOBRE / ARCHIVO ELECTRÓNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only the clause asks for it, not the table on page 5: see the contradictions",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Declaración responsable cumplimentando el Documento Europeo Único de Contratación (DEUC) siguiendo las instrucciones que se acompañan como Anexo II, firmada por el licitador o su representante"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ÚNICO Abierto Simplificado Abreviado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The solvency does not have to be proved here",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "En los casos en que el licitador recurra a la solvencia y medios de otras empresas, cada una de ellas también deberá presentar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ÚNICO Abierto Simplificado Abreviado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "cumplimentando cada una de ellas su propio DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ÚNICO Abierto Simplificado Abreviado"
+    }
+   ]
+  }
+ ]
+}

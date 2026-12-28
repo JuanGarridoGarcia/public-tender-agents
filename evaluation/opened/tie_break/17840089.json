@@ -1,0 +1,244 @@
+{
+ "tender": "17840089",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency, with its figure in annex IV.1",
+   "data": {
+    "where": "Anexo IV.1"
+   },
+   "note": "Annexes II to XII are not in the documents that we have, so the amount is not known. The published record says that it is a yearly turnover. Only the winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Anexo IV.1 Documentación acreditativa de capacidad, solvencia económica y financiera, técnica y profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán aportar la documentación que acredite el cumplimiento de los requisitos de capacidad y solvencia exigidos en el Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency, with what is asked in annex IV.1",
+   "data": {
+    "where": "Anexo IV.1"
+   },
+   "note": "Annexes II to XII are not in the documents that we have, so what is asked is not known. Only the winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Anexo IV.1 Documentación acreditativa de capacidad, solvencia económica y financiera, técnica y profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán aportar la documentación que acredite el cumplimiento de los requisitos de capacidad y solvencia exigidos en el Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the maximum budget without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "☐ 5 % del importe de adjudicación (IVA excluido). ☒ 5% del PBL (IVA excluido)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Any task that is not done, or done badly: the pending invoices are not paid",
+   "data": {
+    "penalty": "no abonándose las facturas pendientes de pago"
+   },
+   "note": "Annex VIII has more penalties (page 12), and it is not in the documents that we have",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El incumplimiento por parte de la empresa adjudicataria de cualquiera de las tareas principales y complementarias designadas será penalizado no abonándose las facturas pendientes de pago"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day of delay costs the price of a day of the contract",
+   "data": {
+    "penalty": "por día de demora, equivalente a la parte proporcional que corresponda del importe de la adjudicación"
+   },
+   "note": "One day of 36 months is about 0,91 € a day for each 1.000 €; the law says 0,60 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "darán lugar a la imposición de una penalización a la empresa adjudicataria, por día de demora, equivalente a la parte proporcional que corresponda del importe de la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The money of the contract is spent before the end, or the needs go over it",
+   "data": {
+    "most": "108.712,40 €",
+    "compensation": "sin que dicha rescisión genere derechos indemnizatorios"
+   },
+   "note": "The units are only an estimate: the spending depends on the needs of the buyer (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "el límite máximo presupuestario del presente contrato será de 108.712,40 €"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "las necesidades reales fuesen superiores a la cantidad indicada, se procederá a la resolución del contrato, sin que dicha rescisión genere derechos indemnizatorios para ninguna de las partes"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Igualmente será causa de resolución del contrato que se alcance el importe de adjudicación antes del vencimiento del plazo de duración del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Será causa de resolución del contrato el haber alcanzado el importe de adjudicación antes del vencimiento del plazo de duración del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How envelope 2 is opened: in private or in public",
+   "level": "minor",
+   "data": {
+    "first": "en acto privado",
+    "second": "públicamente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se procederá posteriormente a la apertura, en acto privado, de los sobres nº DOS"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se efectuará públicamente ante la Mesa de Contratación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of three years",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "more than 20 points below the budget"
+   },
+   "note": "The points and the formula are in annex XI, which is not in the documents that we have. There is only one criterion (page 7), and the published record gives it 100 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se podrán considerar las proposiciones presentadas como anormales cuando las mismas sean inferiores al presupuesto base de licitación en más de 20 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Anexo XI Criterios de adjudicación"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC, annex VII",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The bid goes through Asepeyo's own portal, contratacion.asepeyo.es, not through the platform of the State (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Documento europeo único de capacidad y solvencia (en lo sucesivo, DEUC) mediante el cual se declara que se cumplen con los requisitos de capacidad y solvencia exigidos en el presente pliego (Modelo Anexo VII)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "12.1 Sobre Nº 1 a) Título: documentación general o administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Data of the company, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Datos identificativos de la empresa participante en la licitación (Anexo II)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "12.1 Sobre Nº 1 a) Título: documentación general o administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex V",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The technical document says that the help to the users goes inside this price (page 5). The envelope would also have technical papers if they were asked for, but nobody asks for them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Proposición económica y demás información sometida a fórmulas automáticas, con arreglo al modelo inserto en el presente pliego (Anexo V)"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "12.2 Sobre Nº 2 a) Título: proposición económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    }
+   ]
+  }
+ ]
+}
