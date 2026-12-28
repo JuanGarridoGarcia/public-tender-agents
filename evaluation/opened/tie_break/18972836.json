@@ -1,0 +1,738 @@
+{
+ "tender": "18972836",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Current assets above current liabilities in the last closed year, or net worth that makes up for the difference",
+   "data": {
+    "ratio": "superior a la unidad"
+   },
+   "note": "A person who is not a company shows instead a turnover of at least the value of the contract (page 7)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se debe acreditar que la relación entre el activo corriente y el pasivo corriente es superior a la unidad o, si fuera inferior, que su importe se pueda compensar con el valor del patrimonio neto"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Contracts of web maintenance and development in the last three years, at least one of them for the public sector",
+   "data": {
+    "contracts": "al menos un contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Relación de los contratos de mantenimiento y desarrollo web similares de los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "donde al menos un contrato corresponda a un servicio prestado el ámbito del sector público"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Coordinator of the service, with experience in web projects",
+   "data": {
+    "people": "Un coordinador",
+    "degree": "titulación superior",
+    "years": "5 años"
+   },
+   "note": "24 hours a year of ordinary maintenance and 12 of new work (technical, page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Un coordinador del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Con titulación superior"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Que acredite al menos 5 años de experiencia en proyectos web"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Developer, with experience in WordPress",
+   "data": {
+    "people": "Un desarrollador/programador",
+    "years": "4 años"
+   },
+   "note": "46 hours a year of ordinary maintenance and 35 of new work (technical, page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Un desarrollador/programador"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Que acredite al menos 4 años de experiencia en desarrollo web y sobre entornos WordPress"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "cinco por ciento"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "una garantía de un cinco por ciento del precio final ofertado, excluido el IVA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price of the bid",
+   "data": {
+    "percentage": "cinco por ciento"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "deberá constituir una garantía complementaria equivalente al cinco por ciento el precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "constituirá garantía complementaria por importe equivalente al 5% del precio de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "One very serious breach: a fine of 5 %, or the end of the contract",
+   "data": {
+    "cause": "Cualquier incumplimiento muy grave",
+    "or a fine of": "5%"
+   },
+   "note": "With two of them the contract ends. Two serious faults, three in a month, or a long time with the web down are very serious (pages 22 and 23). The fines for the serious and minor ones are 3 % and 1 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Cualquier incumplimiento muy grave podrá dar lugar"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "a la imposición de penalidad pecuniaria del 5% del importe del presupuesto base de licitación (IVA excluido) o a la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "La comisión de dos faltas muy graves"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people or the means that the work needs, if it is not put right in time",
+   "data": {
+    "days": "cinco días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "con los medios humanos o materiales precisos para su normal ejecución en el plazo estipulado"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "requerirá al contratista para que regularice la situación en el plazo de cinco días"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Adscripción y mantenimiento del equipo técnico mínimo y cualificado comprometido en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El cumplimiento de la presente cláusula tiene el carácter de obligación contractual esencial a efectos de resolución por incumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what was offered and scored, or the team that was promised",
+   "data": {
+    "what was scored": "todo aquello que haya sido objeto de valoración",
+    "team": "equipo técnico mínimo y cualificado comprometido en la oferta"
+   },
+   "note": "Every duty of clause 22 is essential, also the service levels",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Adscripción y mantenimiento del equipo técnico mínimo y cualificado comprometido en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El cumplimiento de la presente cláusula tiene el carácter de obligación contractual esencial a efectos de resolución por incumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Critical incidents are attended day and night, every day",
+   "data": {
+    "hours": "24/7"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "atención prioritaria a incidencias críticas 24/7"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la atención de incidencias críticas fuera del horario ordinario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether changes of the contract are planned",
+   "level": "serious",
+   "data": {
+    "first": "No se contempla la posible modificación del contrato",
+    "second": "no podrá superar el 20 % del precio inicial del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "No se contempla la posible modificación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "el importe de las modificaciones no podrá superar el"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "20 % del precio inicial del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the final guarantee is due: before the award, or in the five working days after signing",
+   "level": "serious",
+   "data": {
+    "first": "10 días hábiles",
+    "second": "cinco días hábiles posteriores a la firma del contrato"
+   },
+   "note": "If it is late, the bid is taken as withdrawn, with a penalty of 3 % of the budget (page 17)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "en el plazo de 10 días hábiles contados a partir del siguiente al de la notificación, presente la documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "haber constituido la garantía definitiva"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "dentro de los cinco días hábiles posteriores a la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many envelopes there are: one with everything, or a second one with the price",
+   "level": "serious",
+   "data": {
+    "first": "en un sobre",
+    "second": "archivo electrónico \"2\""
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "se presentarán en un sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA”"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La apertura del archivo electrónico \"2\" se efectuará, en acto público"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "procediéndose a dar lectura a las ofertas económicas presentadas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How serious it is to break the labour laws: very serious, 5 % of the budget or the end of the contract, or serious, 3 %",
+   "level": "serious",
+   "data": {
+    "first": "muy graves",
+    "second": "graves"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Incumplimientos muy graves: • El incumplimiento de las condiciones de cesión del contrato o subcontratación. • El incumplimiento de la legislación en materia laboral"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Incumplimientos graves: • La desobediencia a las instrucciones de los responsables"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Incumplimiento de la legislación laboral"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the critical incidents are answered at any hour or only in working hours",
+   "level": "serious",
+   "data": {
+    "first": "atención prioritaria a incidencias críticas 24/7",
+    "second": "4 horas hábiles"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "con atención prioritaria a incidencias críticas 24/7"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Tiempo máximo de respuesta: 4 horas hábiles"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The estimated value: it says that it has no VAT, and it is five times the budget with VAT",
+   "level": "minor",
+   "data": {
+    "first": "24.991,40 €",
+    "second": "4.130,81 €"
+   },
+   "note": "Without VAT it would be 20,654.05 €. The published record gives 20,654.07 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "veinticuatro mil novecientos noventa y un euro con cuarenta céntimos (24.991,40 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "teniendo en cuenta el importe total del presupuesto de licitación, IVA excluido, para todo el período de duración previsto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Total contrato sin IVA 4.130,81 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many serious breaches make a very serious one: two, or three in a month",
+   "level": "serious",
+   "data": {
+    "first": "Reiteración de dos o más infracciones graves",
+    "second": "tres incumplimientos graves en el transcurso de un mes"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Reiteración de dos o más infracciones graves"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "La acumulación o reiteración de tres incumplimientos graves en el transcurso de un mes"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The hours a year for new work: 50, or 47 between the two people",
+   "level": "serious",
+   "data": {
+    "first": "50 horas",
+    "second": "12 horas anuales 35 horas anuales"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "una bolsa de horas anual estimada en 50 horas"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Coordinador / JP : 12 horas anuales"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Desarrollador/ Programador: 35 horas anuales"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the ordinary maintenance, and price of the hour for new work",
+   "data": {
+    "points": "80: 50 for the ordinary maintenance and 30 for the price of the hour",
+    "formula": "points * discount / largest discount, for each of the two",
+    "abnormal": "one bidder, more than 15 points below the budget; two, more than 10 below the other bid; three or more, more than 8 below the average, leaving out the bids more than 8 above it"
+   },
+   "note": "The price of the hour cannot go over 29.42 € without VAT",
+   "calculated": {
+    "points": "50 + 30 = 80"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "con un máximo de 50 puntos, mediante la aplicación de la siguiente fórmula: PL = (OL Oe) *50"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "con un máximo de 30 puntos, mediante la aplicación de la siguiente fórmula: PL = (OL Oe) *30"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "OL = Porcentaje de baja ofertado por el licitador cuya oferta se valora"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "en más de 15 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "la que sea inferior en más de 10 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "las que sean inferiores en más de 8 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The model is not in the document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración responsable que se ajustará al modelo indicado en el Anexo I del presente"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the list of similar services",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración responsable donde figure una relación de los servicios realizados de igual o similar naturaleza"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Yearly accounts of the last closed year, or income tax return",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En el caso de sociedades y personas jurídicas cuentas anuales del último ejercicio cerrado depositado en el Registro Mercantil, en el caso de personas físicas, última declaración de la renta presentada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of being up to date with the taxes",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Certificado de estar al corriente de pago en la Agencia Tributaria"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of being up to date with the social security",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Certificado de estar al corriente de pago en la Tesorería de la Seguridad Social"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the people of the team, with their CV",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Relación de trabajadores y currículo vitae del personal puesto a disposición del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex I of each company that lends its means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Si el licitador recurre a la solvencia y medios de otras empresas, cada una de ellas deberá presentar una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Si el licitador recurre a las capacidades de otras entidades, deberá presentar compromiso por escrito de dichas entidades"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex I of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cada uno de ellos deberá presentar la declaración responsable correspondiente al Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "el compromiso de constituir la unión temporal de empresas suscrito por todos los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Si concurre un empresario extranjero, deberá aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "With the free hours. The model is not in the document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La oferta económica se presentará redactada conforme al modelo fijado en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name and profile of the people allowed to handle the information",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only page 28 asks for it: it is not in the list of page 11",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "el licitador deberá incluir en su oferta la propuesta de la persona o personas que"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Se adjuntará una descripción de su perfil profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Archivo electrónico SOBRE Nº 1: \"DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS"
+    }
+   ]
+  }
+ ]
+}

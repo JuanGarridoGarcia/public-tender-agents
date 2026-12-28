@@ -1,0 +1,1088 @@
+{
+ "tender": "17231778",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, best of the last three years",
+   "data": {
+    "minimum": "1.066.666,67 €",
+    "period": "tres últimos"
+   },
+   "note": "The field is that of the three CPV codes of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Volumen anual de negocios en el ámbito del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario, y de presentación de las ofertas, por importe igual o superior al exigido en el anuncio de licitación, esto es 1.066.666,67 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "minimum": "746.666,67 €",
+    "percentage": "70%",
+    "period": "tres últimos años"
+   },
+   "note": "It is the same for new companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Relación de los principales servicios realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "el importe anual acumulado en el año de mayor ejecución igual o superior al 70% del valor estimado del presente contrato, es decir: 746.666,67 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager (R1)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 3",
+    "experience": "5 años",
+    "certificate": "Project Management Professional (PMP)"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "1 100% Titulación de nivel alto TIC nivel 3 (Máster universitario o equivalente MECES 3) y, al menos, 5 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia en dirección de grandes equipos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Certificación Project Management Professional (PMP) del Project Management Institute (PMI)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of development (R2)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 2",
+    "experience": "5 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "1 100% Titulación de nivel medio TIC nivel 2 (Grado universitario o equivalente MECES 2). Al menos, 5 años de experiencia en el desarrollo de proyectos tecnológicos desarrollados en la Administración Pública"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional consultant, specialist in rare diseases (R3)",
+   "data": {
+    "people": "1",
+    "dedication": "50%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "Each extra year, up to five, gives one point. All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "1 50% Titulación de nivel medio TIC nivel 2 (Grado universitario o equivalente MECES 2) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "procesos de trabajo clínicos relacionados con Enfermedades Raras"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional consultant, specialist in health (R4)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "Each extra year, up to five, gives one point. All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "1 100% Titulación de nivel medio TIC nivel 2 (Grado universitario o equivalente MECES 2) y, al menos, 2 años de experiencia en gestión sanitaria"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional consultant (R5)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Consultor 1 100% Titulación de nivel medio TIC nivel 2 (Grado universitario o"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "equivalente MECES 2) y, al menos, 2 años de experiencia"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Data analyst (R6)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "(R6) 1 100% Titulación de nivel medio TIC nivel 2 (Grado universitario o equivalente MECES 2) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Conocimientos avanzados de herramientas de análisis de datos y programación, como SQL, Python, R"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Experiencia en el uso de herramientas de visualización de datos, como Power BI, Tableau o similares"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "BI consultant",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "BI Consultant 1 100% Titulación de nivel medio TIC nivel 2 (Grado universitario o equivalente MECES 2) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Experiencia en la coordinación de equipos multidisciplinares para la implementación de soluciones de BI"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Developer and integrator (R8)",
+   "data": {
+    "people": "6",
+    "dedication": "100%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "InterSystems certificates of these six people give up to 18 points. All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "6 100% Titulación de nivel medio o superior TIC (grado universitario o equivalente MECES 2) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Conocimiento avanzado de estándares de interoperabilidad como HL7 v2.x, HL7 CDA, HL7 FHIR, DICOM, IHE"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Developer and integrator for support (R9)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 1",
+    "experience": "2 años"
+   },
+   "note": "The InterSystems certificate of system administration gives 3 points. All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "1 100% Titulación de Técnico Superior en ramas TIC (Ciclo Formativo de Grado Superior o equivalente MECES 1) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Conocimientos avanzados en tecnologías web y móviles"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of quality (R10)",
+   "data": {
+    "people": "1",
+    "dedication": "50%",
+    "degree": "MECES 2",
+    "experience": "2 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "1 50% Titulación de nivel medio TIC nivel 2 (grado universitario o equivalente MECES 2) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Experiencia en pruebas de software, familiarizados con herramientas de automatización de pruebas y metodologías de aseguramiento de calidad"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of tests (R11)",
+   "data": {
+    "people": "1",
+    "dedication": "50%",
+    "degree": "MECES 1",
+    "experience": "2 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "1 50% Titulación de Técnico Superior en ramas TIC (ciclo formativo de grado superior o equivalente MECES 1) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Amplia experiencia en automatización tanto de Frontend como de Back-end"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Front-end developer (R12)",
+   "data": {
+    "people": "1",
+    "dedication": "100%",
+    "degree": "MECES 1",
+    "experience": "2 años"
+   },
+   "note": "All of the profile's means are promised in annex I. The winner shows the names, the CV, the degrees and the certificates (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "1 100% Titulación de Técnico Superior (ciclo formativo de grado superior o equivalente MECES 1) y, al menos, 2 años de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Contar con formación específica en el ámbito de UX Accesibilidad"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the national security scheme (ENS), medium category, or the other proofs of data protection",
+   "data": {
+    "certificate": "certificación de conformidad con el ENS",
+    "category": "media"
+   },
+   "note": "Instead of the certificate the company may show some or all of these: a data protection officer, protocols for the rights of people and protocols for a security breach",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "en sistemas de categoría media –certificación de conformidad con el ENS"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "O bien algunos o todos los medios siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "designación, nombramiento o contrato de delegado de protección de datos"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "note": "It may be taken from the first payments. There is no provisional guarantee (page 36)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "la constitución de la garantía definitiva por importe del 5 por 100 del precio final ofertado, IGIC excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each week of delay in a milestone",
+   "data": {
+    "penalty": "8,00%"
+   },
+   "note": "Pages 24 and 69 give type 1, 4 %, for the same delay. The four levels of service of the faults cost from 4 % to 6 % of the invoice of the month",
+   "calculated": {
+    "penalty": "The figures of the three types are in a table of page 71 pasted as an image: type 1, 4 %; type 2, 6 %; type 3, 8 %. It is taken off the invoice, day by day"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Por cada semana de retraso en el cumplimiento de los hitos H01 al H11 tendrá una penalización del [Tipo 3]"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Porcentaje de descuento de la facturación por el incumplimiento parcial de los Niveles de Servicio"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "Por cada semana de retraso en los HITOS: H01 al H11 Semanal [Tipo 3]"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means that were promised",
+   "data": {
+    "cause": "obligación esencial"
+   },
+   "note": "A change of a person has to be asked for fifteen days before and approved (page 19). The company also needs its own place to work (page 20)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La efectiva adscripción de estos recursos a la ejecución del contrato se considera obligación esencial del contrato y su incumplimiento será causa de resolución del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El contratista asume la obligación de adscribir a la ejecución del contrato los medios personales y/o materiales a que se comprometió"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not doing everything that the bid offered, above all what won points",
+   "data": {
+    "cause": "todas las condiciones ofertadas"
+   },
+   "note": "The buyer may take 8 % of the price instead (page 72)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El contratista debe cumplir todas las condiciones ofertadas en su proposición"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Incumplimiento de las características de la oferta vinculadas a los criterios de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Se atribuirán carácter de obligación contractual esencial, las siguientes"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Missing the dates of the milestones of the recovery plan",
+   "data": {
+    "cause": "El cumplimiento del plazo previsto en los hitos y objetivos PRTR"
+   },
+   "note": "The money has to be spent by 30 June 2026 (page 9), and the contract lasts 12 months from the signing, with no extension (page 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El cumplimiento del plazo previsto en los hitos y objetivos PRTR"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Se atribuirán carácter de obligación contractual esencial, las siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Incumplimiento de las condiciones especiales de ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the condition that won a tie",
+   "data": {},
+   "condition": "Companies that win thanks to the tie-break",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Si el contrato se le adjudicó en virtud del criterio preferencial previsto en la cláusula 12.3 del presente pliego, la contratista estará obligada a mantener las mismas circunstancias que motivaron la adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "estas obligaciones tienen el carácter de obligaciones contractuales esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The whole team of the bid joins on the day of the signing",
+   "data": {
+    "deadline": "A la firma del contrato"
+   },
+   "note": "It has to be the same people of the bid, unless they have left the company",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "A la firma del contrato se deberá incorporar al proyecto todo el equipo incluido en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El incumplimiento de este requisito facultará al SCS a instar la revocación de la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for each week of delay in a milestone: type 1, 4 %, or type 3, 8 %",
+   "level": "serious",
+   "data": {
+    "first": "Tipo 1",
+    "second": "Tipo 3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El incumplimiento del plazo máximo para la ejecución de los HITOS tendrá una penalización asociada del [Tipo 1]"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "El incumplimiento del plazo máximo para la ejecución de los HITOS tendrá una penalización asociada del [Tipo 1]"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Por cada semana de retraso en el cumplimiento de los hitos H01 al H11 tendrá una penalización del [Tipo 3]"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "Por cada semana de retraso en los HITOS: H01 al H11 Semanal [Tipo 3]"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The money of 2025: the table says ten times more than what its own sum needs",
+   "level": "minor",
+   "data": {
+    "first": "6.400.000,00 €",
+    "second": "1.066.666,67 €"
+   },
+   "note": "It should be 640.000,00 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "2025 6 meses 6.400.000,00 € 44.800,00 € 684.800,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "2026 6 meses 426.666,67 € 29.866,66 € 456.533,33 €"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "TOTAL 12 meses 1.066.666,67 € 74.666,66 € 1.141.333,33 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for not solving the urgent faults in time: type 2, 6 %, or type 1, 4 %",
+   "level": "serious",
+   "data": {
+    "first": "Tipo 2",
+    "second": "Tipo 1"
+   },
+   "note": "The four rows of the table say urgent. The other three are probably the high, normal and low priorities",
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "INC.1 Incidencias de Prioridad Urgente % de incidencias resueltas dentro del plazo de resolución >90% Mensual [Tipo 2]"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "INC.2 Incidencias de Prioridad Urgente % de incidencias resueltas dentro del plazo de resolución >90% Mensual [Tipo 1]"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the promise of the companies that lend their means is handed in",
+   "level": "minor",
+   "data": {
+    "first": "declara presentar los compromisos de las citadas empresas",
+    "second": "requerirán a la licitadora propuesta como adjudicataria"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "declara presentar los compromisos de las citadas empresas de poner a disposición del contrato la solvencia y medios"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Deberá aportarse los compromisos de las entidades que prestan su solvencia y medios"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "los servicios correspondientes requerirán a la licitadora propuesta como adjudicataria para que, dentro del plazo de diez (10) días hábiles"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "30 of 100",
+    "formula": "points * (1 + log10(lowest / bid))",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 10 points below the average, leaving out the highest one if it is more than 10 points above it, and always when it is more than 25 points lower; four or more, more than 10 points below the average, worked out again without those that are more than 10 points above it"
+   },
+   "calculated": {
+    "points": "100 is 40 + 30 + 30"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Criterios económicos:30 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "P = pm * (1 + log (mo / O))"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "el logaritmo en base 10"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Criterios sujetos a juicio de valor: 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Criterios cuantificables de forma automática: 30 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "General responsible declaration, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It holds the data of the company, the labour and environment duties, the promise of people and means and, for foreign companies, the Spanish courts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "a incluir en la declaración responsable del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Documento Europeo Único de Contratación (DEUC), debidamente cumplimentado y firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each subcontractor",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The DEUC of the bidder also says what part and to whom",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "los cuales deberán presentar un DEUC debidamente cumplimentado y firmado por el representante"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "cada una de las empresas agrupadas en la unión deberá aportar un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "presentar escrito de compromiso de constituirse formalmente en unión temporal de empresas, según modelo del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of no significant harm to the environment (DNSH), annex XIII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Declaración responsable por el cumplimiento del principio de no perjuicio significativo a los 6 objetivos medioambientales (DNSH)"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "también deberán presentar un DEUC en el que figure la información pertinente"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "note": "In the DEUC; there is also a model, annex VIII",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Los licitadores deberán indicar, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Annex I says that it goes with it; page 48 asks the winner for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "declara presentar los compromisos de las citadas empresas de poner a disposición del contrato la solvencia y medios"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, annex XIV",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "las empresas licitadoras tendrán que indicar qué documentos administrativos, técnicos y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex III",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Las licitadoras incluirán en este archivo su oferta económica, que deberá redactarse según el modelo Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "ARCHIVO ELECTRÓNICO Nº3 que contendrá la oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid for the criteria by formula, with its signed list of documents, annex IV",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "ajustado al modelo de proposición de criterios de valoración cuantificables de forma automática Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "ARCHIVO ELECTRÓNICO Nº3 que contendrá la oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "Page 47 also asks the winner for it. The envelope is the one for the administrative papers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "mediante informe emitido por la correspondiente Oficina Económica y Comercial de España en el exterior, que se acompañará a la documentación que se presente"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Las proposiciones constarán de un ARCHIVO Nº1, firmado electrónicamente por la persona licitadora"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed list of the technical documents, annex V",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "se deberá aportar la relación de los documentos que la integran, firmada por la licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "según modelo Anexo V"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 2: la proposición relativa a los criterios sometidos a juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copies of the certificates of the technicians",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Se incluirán copia de los certificados que se aporten como mejora de cada rol para los criterios B, C y D"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "ARCHIVO ELECTRÓNICO Nº3 que contendrá la oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the EMAS or ISO 14001 certificate",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "los certificado/s que se aporten como mejora para el criterio G"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "ARCHIVO ELECTRÓNICO Nº3 que contendrá la oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report H: how to find cases for the register, 20 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "Mejor Propuesta para la identificación de Casos para el registro EERR autonómico"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "solo sera tenido en cuenta el contenido expresado en las primeras 20 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 2: la proposición relativa a los criterios sometidos a juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report I: help with the codes, 15 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "Mejor propuesta para la ayuda a la codificación semántica"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "solo sera tenido en cuenta el contenido expresado en las primeras 15 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 2: la proposición relativa a los criterios sometidos a juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report J: dashboard, 10 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "Mejor propuesta de Cuadro de Mando"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "solo sera tenido en cuenta el contenido expresado en las primeras 10 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 2: la proposición relativa a los criterios sometidos a juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report K: change management and training plan, 10 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 88,
+     "quote": "Gestión del cambio y plan de formación"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "solo será tenido en cuenta el contenido expresado en las primeras 10 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "ARCHIVO ELECTRÓNICO N.º 2: la proposición relativa a los criterios sometidos a juicio de valor"
+    }
+   ]
+  }
+ ]
+}

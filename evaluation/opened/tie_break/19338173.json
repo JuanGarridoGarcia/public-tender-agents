@@ -1,0 +1,350 @@
+{
+ "tender": "19338173",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "64.997,15€"
+   },
+   "note": "The proof is not asked for, but the company has to meet it (page 31)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Volumen anual de negocios por importe igual o superior al presupuesto base de licitación del contrato (64.997,15€)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "deberán poseer la solvencia mínima exigida en el presente anexo, aunque estén exentos de su acreditación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "45.498,01 €"
+   },
+   "note": "The proof is not asked for, but the company has to meet it (page 31). Companies younger than five years name instead their technical staff (page 32)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "sea igual o superior al 70 por ciento del Presupuesto Base de Licitación (45.498,01 €)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), or a promise to keep its security measures and to pay for the extra audit",
+   "data": {
+    "level": "categoría MEDIA"
+   },
+   "condition": "Only the company chosen as winner shows it, before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la Certificación de Conformidad con el Esquema Nacional de Seguridad con, al menos, categoría MEDIA"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En caso de no disponer de dicha certificación, deberá presentar una declaración responsable por la que se comprometa a cumplir con las medidas de seguridad"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "el licitador deberá estar en condiciones de exhibir la Certificación de Conformidad con el Esquema Nacional de Seguridad con, al menos, categoría MEDIA"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Official partner of Palo Alto Networks, the maker of the firewall",
+   "data": {
+    "level": "máxima certificación"
+   },
+   "condition": "Only the company chosen as winner shows it, before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Acuerdo de Partner Oficial (Máxima certificación) del fabricante PALO ALTO"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "La empresa adjudicataria deberá disponer de un acuerdo de partner oficial de la máxima certificación con el fabricante Palo Alto"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Contract for the official support of the maker, Palo Alto",
+   "data": {},
+   "condition": "Only the company chosen as winner shows it, before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Contratación del Soporte Oficial del fabricante PALO ALTO"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "debiendo acreditar documentalmente el propuesto como adjudicatario la contratación de dicho soporte oficial del fabricante del equipo"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "More than three serious faults, such as answering late when the firewall is down",
+   "data": {
+    "faults": "más de tres faltas graves"
+   },
+   "note": "The fines are small: 0.5 % of the price for a serious fault and 1 % for a very serious one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "En el caso de reincidencia (más de tres faltas graves de las mencionadas en este mismo apartado) la UA se reserva, previa audiencia a la empresa adjudicataria, el derecho a resolver el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "El incumplimiento de los tiempos de respuesta en las incidencias con criticidad 1"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The programs and the keys of the licences, the day the contract starts",
+   "data": {
+    "time": "desde el mismo día de inicio"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "deberán estar disponibles desde el mismo día de inicio del plazo de duración del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Las licencias deberán estar disponibles desde el mismo día de inicio del plazo de duración del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "80",
+    "formula": "80 * lowest / bid; a bid equal to the budget gets 0",
+    "abnormal": "one bidder, more than 25 points below the budget; two or more, a discount that is 20 points or more above the average discount"
+   },
+   "note": "Licences and maintenance together, for twelve months. The other 20 points are for two more licences, 15 and 5",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Se valorará la oferta más económica con 80"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "80 x (Oferta más baja/Oferta del licitador)"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Si el importe de la oferta económica es igual al"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Presupuesto Base de Licitación se valorará con 0 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "cuando dicha oferta sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "cuando el porcentaje de la baja de la proposición económica exceda en 20 unidades, al menos, la media aritmética de los porcentajes de baja de las proposiciones admitidas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has the group of companies and the Spanish courts inside. Annex IV, on the group, is a model that the list of page 45 does not ask for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Modelo de Declaración responsable (Anexo III)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, with the two extra licences, annex VIII",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Modelo de Oferta (Anexo VIII)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom, annex XVII",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Everybody sends it, also the companies that will not subcontract them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Subcontratación con tratamiento de datos (Anexo XVII)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex III of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cada empresa participante aportará la declaración responsable conforme al modelo del Anexo III al pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "note": "The model is letter D of annex III (page 28)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En el escrito de compromiso se indicará: los nombres y circunstancias de los que la constituyan"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report that says which documents are confidential, and why",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "las empresas licitadoras tendrán que indicar motivadamente, de forma expresa y precisa, mediante memoria o informe técnico razonado, suscritos ambos por técnico competente"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy on the capacity of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dentro del sobre/archivo electrónico único los licitadores deberán incluir"
+    }
+   ]
+  }
+ ]
+}

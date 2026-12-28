@@ -1,0 +1,677 @@
+{
+ "tender": "19217411",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "importe igual o superior al del presupuesto base total de la licitación"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "The budget is 165,000 € without VAT and 199,650 € with it (page 61); the document does not say which one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles por importe igual o superior al del presupuesto base total de la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years, in the best year",
+   "data": {
+    "percentage": "70% del valor estimado del contrato",
+    "certificates": "como mínimo dos certificados"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "70 % of 165,000 € is 115,500 €. Similar means the same first three digits of the CPV",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Una relación de los principales servicios realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "en el importe anual acumulado en el año de mayor ejecución sea como mínimo el 70% del valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "se acreditarán mediante como mínimo dos certificados expedidos o visados por el órgano competente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 20000",
+   "data": {},
+   "note": "The document does not say when it is proved",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Tener auditados los sistemas de seguridad de la información: ISO 20000 e ISO 27001"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Se exige explícitamente el cumplimiento de la normativa europea de protección de datos (GDPR) y sistemas auditados ISO 20000 e ISO 27001"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {},
+   "note": "The document does not say when it is proved",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Tener auditados los sistemas de seguridad de la información: ISO 20000 e ISO 27001"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Se exige explícitamente el cumplimiento de la normativa europea de protección de datos (GDPR) y sistemas auditados ISO 20000 e ISO 27001"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the final price without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Será obligatorio por el contratista constituir una garantía definitiva del 5% del precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "una garantía definitiva del 5% del importe de adjudicación, excluido el IVA"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious fault, such as not keeping what was offered or missing a milestone",
+   "data": {
+    "percentage": "entre el 5,01% y el 10%"
+   },
+   "note": "Three serious faults in a year also make a very serious one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "La falta muy grave será sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Se impondrán al contratista penalidades por incumplir los criterios de adjudicación o cuando se incumplan alguno o algunos de los compromisos asumidos en su oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Incumplimiento de los hitos y objetivos establecidos en el presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Technical support by chat, e-mail and telephone all day, every day",
+   "data": {
+    "hours": "24/7"
+   },
+   "note": "Page 70 of the administrative document also gives 3 points for it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Soporte técnico 24/7: Disponibilidad de canales de atención en línea (chat en vivo, email y teléfono), garantizando respuesta rápida a incidencias, sobre la disponibilidad de la plataforma"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Delivery of the yearly licences",
+   "data": {
+    "time": "El mismo día de la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Entrega de licencias de uso anuales: ◦ Plazo: El mismo día de la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "First meeting of the project, after signing",
+   "data": {
+    "time": "10 días después de la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Kickoff de proyecto (Reunión de inicio): ◦ Plazo: 10 días después de la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The training plans for administrators and for the integration, after signing",
+   "data": {
+    "time": "15 días después de la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Plazo: 15 días después de la formalización del contrato. • Entrega del Plan de Formación Técnica en Integración"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Entrega del Plan de Formación y Capacitación para Administradores"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the contract lasts, and how many years of licences have to be given",
+   "level": "serious",
+   "data": {
+    "first": "dos (2) años",
+    "second": "tres años"
+   },
+   "note": "The budget is only for two years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "El presente contrato tiene una duración dos (2) años a contar desde la fecha de formalización de este"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "La licitación establece un marco temporal de tres años para la ejecución y mantenimiento"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Licencias de uso e infraestructura año 3: 4.500 usuarios"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "por un periodo de dos años"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What it costs to break a special condition of execution: a serious fault, or a very serious one",
+   "level": "serious",
+   "data": {
+    "first": "entre el 3,01% y el 5%",
+    "second": "entre el 5,01% y el 10%"
+   },
+   "note": "Pages 19, 37 and 71 also call it a serious fault",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Los incumplimientos de las condiciones especiales de ejecución. Falta muy grave"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Los incumplimientos de las condiciones especiales de ejecución. − Incumplimiento de los hitos y objetivos"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "podrá ser sancionado el contratista con un importe de entre el 3,01% y el 5% del precio de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "La falta muy grave será sancionada con un importe de entre el 5,01% y el 10% del precio de adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there are partial deadlines",
+   "level": "serious",
+   "data": {
+    "first": "No se contempla",
+    "second": "1 mes después de la formalización del contrato"
+   },
+   "note": "Missing a milestone is a very serious fault (page 37)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "2. Plazos parciales No se contempla"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El adjudicatario queda obligado a cumplir con los hitos y objetivos que se encuentran detallados en el Pliego de Prescripciones Técnicas y en el Anexo IX del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Disponibilidad de los tres entornos (para creación de contenidos): ◦ Plazo: 1 mes después de la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract is under harmonised regulation",
+   "level": "minor",
+   "data": {
+    "first": "sometido a Regulación Armonizada",
+    "second": "no sujeto a regulación armonizada"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Dado que estamos ante un contrato sometido a Regulación Armonizada se procederá así mismo a su publicación en el DOUE"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "se adjudicará por el procedimiento abierto no sujeto a regulación armonizada"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the declarations about the data and about the commitment with the European plan are sent: in envelope 1, or with the signing",
+   "level": "minor",
+   "data": {
+    "first": "Sobre nº 1",
+    "second": "con la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable, obligatoriamente, con el documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Anexo III (DACI) relativo a las declaraciones responsables a la ausencia de conflicto de interés, cesión y tratamiento de datos y compromiso de cumplimiento de principios transversales"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "(Este anexo se incluirá con la formalización del contrato)"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "(Este anexo se incluirá con la formalización del contrato)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the thirty days for paying are counted",
+   "level": "minor",
+   "data": {
+    "first": "de la fecha de la factura",
+    "second": "aprobación de la factura"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "por transferencia a los 30 días de la fecha de la factura"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "dentro de los treinta días siguientes a la aprobación de la factura"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether other companies can do a part",
+   "level": "serious",
+   "data": {
+    "first": "No se contempla",
+    "second": "podrá llevarse a cabo si el responsable no manifiesta su oposición"
+   },
+   "note": "The second one is in the model for the personal data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Ñ. POSIBILIDAD DE SUBCONTRATACIÓN No se contempla"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "La subcontratación podrá llevarse a cabo si el responsable no manifiesta su oposición en el plazo establecido"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price of the two years",
+   "data": {
+    "points": "35",
+    "formula": "35 * (1 - (highest discount - discount) / 75), with the discounts in % of the budget; if it is negative, 0",
+    "abnormal": "several bidders, more than 20 % below the average of the bids; one bidder, more than 25 points below the budget"
+   },
+   "note": "The other 65 points are automatic",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "La oferta económica recibirá una puntuación máxima de 35 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Puntuación licitador = ponderación × (1 − (Porcentaje baja máximo − Porcentaje baja licitador) 75)"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Si el resultado de la puntuación es negativo, se asigna un valor de 0 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "aquellas que sean inferiores en más de un 20% en relación con la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "obligatoriamente, con el documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Cada empresa deberá presentar su DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "asumen el compromiso de constituirse formalmente en unión temporal en caso de resultar adjudicatarios del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their written promise is only for the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "También deberá presentarse un DEUC por las empresas cuya solvencia se integrase"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Declaración responsable de relación de empresas vinculadas con el oferente, ajustada al Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of no conflict of interest (DACI)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The model is annex V, though the text says III",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Anexo III (DACI) relativo a las declaraciones responsables a la ausencia de conflicto de interés"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the transfer and use of data",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The model is annex VI, which says that it goes with the signing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "cesión y tratamiento de datos y compromiso de cumplimiento de principios transversales"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the principles of the recovery plan",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The model is annex VII, which says that it goes with the signing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "cesión y tratamiento de datos y compromiso de cumplimiento de principios transversales"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "En su caso, declaración de confidencialidad en los términos indicados en la cláusula 5.2.3º del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Las empresas extranjeras deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "1. Sobre nº 1: • Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En cada sobre se incluirá un índice con su contenido"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price and the other criteria, annex I",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Cumplimentar el Anexo I del presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Incluir en el Sobre 2"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "2. Sobre nº 2 Contendrá una sola proposición"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on the functions that are offered, for the points",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "la empresa licitadora deberá presentar una memoria donde indique las funcionalidades ofrecidas según los criterios que se detallan en el apartado J.1"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "2. Sobre nº 2 Contendrá una sola proposición"
+    }
+   ]
+  }
+ ]
+}

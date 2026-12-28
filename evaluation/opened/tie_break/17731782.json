@@ -1,0 +1,773 @@
+{
+ "tender": "17731782",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, in the best of the last three years",
+   "data": {
+    "times": "1 vez del valor estimado del contrato",
+    "amount": "12.396,69 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "por importe de 1 vez del valor estimado del contrato. SERVICIOS DE CONSULTORÍA PARA EL PROYECTO TEUNESCO SOLVENCIA 12.396,69 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "One similar work at least in the last three years",
+   "data": {
+    "works": "Un trabajo al menos",
+    "amount": "igual o superior a la suma de los presupuestos base de licitación (IVA incluido)",
+    "total": "14.999,99€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Un trabajo al menos de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Importe acumulado igual o superior a la suma de los presupuestos base de licitación (IVA incluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Importe total (IVA incluido): 14.999,99€"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Web developer",
+   "data": {
+    "profile": "Desarrollador web"
+   },
+   "note": "No minimum of years: the experience gives points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Perfil/es de Desarrollador web"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Deberá adscribirse obligatoriamente al contrato el equipo técnico indicado como solvencia profesional"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Expert in marketing",
+   "data": {
+    "profile": "Experto en marketing"
+   },
+   "note": "No minimum of years: the experience gives points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Perfil/es Experto en marketing"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Deberá adscribirse obligatoriamente al contrato el equipo técnico indicado como solvencia profesional"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "At least two people in the team",
+   "data": {
+    "people": "2 personas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "El número total de personas adscritas al proyecto no podrá ser inferior a 2 personas"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Deberá adscribirse obligatoriamente al contrato el equipo técnico indicado como solvencia profesional"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "One person of the team with knowledge of tourism, proved with a degree or certificate",
+   "data": {
+    "proof": "titulaciones o acreditaciones académicas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Al menos uno de los integrantes del equipo adscrito al contrato debe tener conocimientos en recur-sos turísticos y la promoción turística"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Los conocimientos se acreditarán me-diante las correspondientes titulaciones o acreditaciones académicas"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the register of bidders of the public sector (ROLECE), or in the one of Extremadura",
+   "data": {},
+   "note": "Having asked for it before the last day for bids is enough, with the receipt",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Todas las personas licitadoras que se presenten a la licitación deberán estar inscritas en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Excepción a la obligación de inscripción en el Registro de licitadores: NO"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Sign up in the buyer's own bidding platform before the bid",
+   "data": {
+    "platform": "Portal de licitación electrónica"
+   },
+   "note": "In a joint bid, every company",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "las personas licitadoras deberán estar registradas en el Portal de licitación electrónica de la Diputación Provincial de Cáceres"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price offered without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Garantía definitiva: SI: 5 % del precio final ofertado (excluido el IVA)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Missing a deadline: 10 % of the price, or 50 € a day",
+   "data": {
+    "percentage": "10% del precio del contrato",
+    "amount": "50 € por cada día de retraso"
+   },
+   "note": "50 € a day are about 4 € for each 1.000 €; the law says 0,60 €. The two documents do not agree",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Por incumplimiento de plazos. Se impondrá una penalidad equivalente al 10% del precio del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Incumplimiento de plazos de ejecución: 50 € por cada día de retraso"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Doing the work badly: 10 % of the price, and 20 % if it is serious",
+   "data": {
+    "minor": "Incumplimientos leves: 10%",
+    "serious": "Incumplimientos graves: 20%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Por cumplimiento defectuoso de la prestación objeto del contrato. Se impondrá una penali-dad equivalente al 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Incumplimientos leves: 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Incumplimientos graves: 20% Incumplimientos muy graves: Resolución contractual"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions, the essential duties or what gave points",
+   "data": {
+    "amount": "10% del precio del contrato",
+    "again": "20%",
+    "limit": "50%"
+   },
+   "note": "The special condition is not using sexist language or images; it is also an essential duty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "dará lugar a la imposición de penalidad equivalente al 10% del precio del contrato por cada uno de los incumplimientos, hasta un máximo del50%delprecio"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Condiciones esenciales de ejecución Incumplimiento Reincidencia 10% 20%"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "determinándose una penalidad del 10% del precio del contrato por cada incumplimiento de cada una de las obligaciones esenciales y de los criterios de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the team that was committed",
+   "data": {
+    "cause": "Obligación esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Deberá adscribirse obligatoriamente al contrato el equipo técnico indicado como solvencia profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Dedicación de medios materiales: NO. Obligación esencial a efectos del artículo 211 LCSP: SI. Penalidades en caso de incumplimiento: SI"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A very serious breach",
+   "data": {
+    "cause": "Incumplimientos muy graves"
+   },
+   "note": "It does not say what makes a breach very serious",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Incumplimientos muy graves: Resolución contractual"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many envelopes there are and where each thing goes: two, or three",
+   "level": "serious",
+   "data": {
+    "first": "dos sobres electrónicos",
+    "second": "SOBRE ELECTRÓNICO Nº 3"
+   },
+   "note": "With two envelopes the price goes in number 2, and with three that leaves the company out. The technical document has two (pages 18 and 19)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Las personas licitadoras deberán confeccionar y presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    },
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "ANEXO V DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN VALORADOS MEDIANTE LA APLICACIÓN DE FÓRMULAS (SOBRE ELECTRÓNICO Nº 3)"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "En ningún caso la persona licitadora incluirá en la documentación del sobre número 2, referencia alguna ni documentación que deba incluirse en el sobre número 3, siendo causa de exclusión"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Penalty for delay: 10 % of the price, or 50 € for each day",
+   "level": "serious",
+   "data": {
+    "first": "10% del precio del contrato",
+    "second": "50 € por cada día de retraso"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Por incumplimiento de plazos. Se impondrá una penalidad equivalente al 10% del precio del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Incumplimiento de plazos de ejecución: 50 € por cada día de retraso"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The first payment: 70 % of the price or 10,000 €",
+   "level": "minor",
+   "data": {
+    "first": "70%",
+    "second": "10.000 €"
+   },
+   "note": "10,000 € is about 67 % of the budget",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "un pago del 70% del precio de adjudicación a los 2 meses siguientes a la fecha de adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "un pago de 10.000 € (iva incluido), a los 2 meses siguientes a la fecha de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The highest fine for one breach: 10 % of the price or 20 %",
+   "level": "serious",
+   "data": {
+    "first": "10% del precio del contrato",
+    "second": "20%"
+   },
+   "note": "10 % is also the limit of the law",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "las cuantías de cada una de ellas no podrán ser superior al 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Incumplimientos graves: 20%"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Last day of the work: 31 December or 30 November 2026",
+   "level": "serious",
+   "data": {
+    "first": "31/12/2026",
+    "second": "30 de no-viembre de 2026"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "15 meses y en todo caso desde la formalización del contrato hasta fin de proyecto (31/12/2026)"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "mantenimiento y nuevas cargas de contenidos necesarias se prorrogarán hasta el 30 de no-viembre de 2026"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the solvency of other companies can be used",
+   "level": "serious",
+   "data": {
+    "first": "podrá basarse en la solvencia y medios de otras entidades",
+    "second": "INTEGRACIÓN DE LA SOLVENCIA CON MEDIOS EXTERNOS: NO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la persona licitadora podrá basarse en la solvencia y medios de otras entidades"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "E. INTEGRACIÓN DE LA SOLVENCIA CON MEDIOS EXTERNOS: NO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the warranty lasts: one month, or until the contract ends",
+   "level": "serious",
+   "data": {
+    "first": "1 mes desde la recepción del servicio",
+    "second": "hasta la finalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Plazo de garantía: 1 mes desde la recepción del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "El adjudicatario deberá garantizar hasta la finalización del contrato, los productos derivados de la presente contratación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many posts there are on TikTok: three a month, or at least one a week",
+   "level": "serious",
+   "data": {
+    "first": "3 publicaciones al mes",
+    "second": "una publicación semanal en cada una de las redes"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Un mínimo de 3 publicaciones al mes en Tik tok"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "Al menos una publicación semanal en cada una de las redes so-ciales se destinará al mercado portugués"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the contract is for: a web page and social media, or a study of climate shelters",
+   "level": "minor",
+   "data": {
+    "first": "web de apoyo al proyecto",
+    "second": "estudio para la identificación de refugios climáticos"
+   },
+   "note": "It looks left from another tender of the same project",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "mantenimiento de una web de apoyo al proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "se propone realizar un estudio para la identificación de refugios climáticos y elaboración y diseño de guía digital"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40",
+    "formula": "40 * lowest bid / bid",
+    "abnormal": "article 149 of the law and article 85 of Real Decreto 1098/2001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Proposición económica: Hasta 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Puntuación (P)=--40 x Oferta más baja (OMB) Oferta Licitador (OL)"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Se estará a lo dispuesto en el art. 149 LCSP y art. 85 del Real Decreto 1098/2001"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It includes the group of companies, what will be subcontracted, the servers and the Spanish courts. The technical document has its own model (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "por medio de su representante presentarán una declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "DECLARACIÓN RESPONSABLE ÚNICA (SOBRE ELECTRÓNICO Nº1 )"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "deberán presentar una declaración de compromiso de constitución en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "DECLARACIÓN DE COMPROMISO DE CONSTITUCIÓN EN UNIÓN TEMPORAL (SOBRE ELECTRÓNICO Nº1 )"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "una declaración a incluir en cada sobre, designando qué documentos administrativos y técnicos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the team for the contract",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "deben presentar mediante declaración responsable que cuentan con estos medios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise not to use sexist language or images",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "En la fase de licitación: Declaración jurada con el compromiso de que toda la documentación, publicidad, imagen o material deberá emplear un uso no sexista del lenguaje"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Timetable of the work",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex VII says envelope 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Se aportará un cronograma que incluya la totalidad de las tareas"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En este sobre se incluirá la documentación especificada en el Anexo V del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Picture of the design of the home page, with the contents",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex VII says envelope 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Se aportará una imagen diseñada específicamente para este proyec-to"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En este sobre se incluirá la documentación especificada en el Anexo V del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Portfolio of the last three years",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex VII says envelope 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Se aportará portfolio de la empresa o del personal adscrito al proyecto"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En este sobre se incluirá la documentación especificada en el Anexo V del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Three samples of posts, one for each social network",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Annex VII says envelope 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "tres muestras de copy, uno por cada red social"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En este sobre se incluirá la documentación especificada en el Anexo V del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Annexes V and VI say envelope 3",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "entre la que deberá encontrarse, en todo caso, la proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Documentación correspondiente a los criterios de adjudicación cuantificables mediante la aplicación de fórmulas. En este sobre se incluirá"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the years of experience of the two profiles",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "note": "Annexes V and VI say envelope 3",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Acreditación Experiencia Desarrollador web hasta 5 años"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Acreditación Experiencia Experto en marketing"
+    },
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "EXPERIENCIA PERFILES PROFESIONALES"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "presentar dos sobres electrónicos, señalados con los números 1 y 2"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Documentación correspondiente a los criterios de adjudicación cuantificables mediante la aplicación de fórmulas. En este sobre se incluirá"
+    }
+   ]
+  }
+ ]
+}

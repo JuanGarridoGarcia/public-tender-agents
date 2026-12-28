@@ -1,0 +1,707 @@
+{
+ "tender": "16505514",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years",
+   "data": {
+    "minimum": "88.500,00 €"
+   },
+   "note": "The company has to have it, but does not have to prove it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "las empresas licitadoras deberán disponer de un volumen anual de negocios"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberá ser igual o superior a la cantidad de 88.500,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se exime su acreditación de conformidad con el artículo 159.6.b)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Services like these in the best of the last three years",
+   "data": {
+    "minimum": "41.300,00 €"
+   },
+   "note": "The company has to have it, but does not have to prove it. A company of less than five years shows its technical people instead (page 14)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "las empresas licitadoras deberán disponer de experiencia en la prestación de servicios de las mismas características que las del objeto de la presente contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "que sea igual o superior a la cantidad de 41.300,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technical analyst, or an equivalent professional",
+   "data": {
+    "days": "20 Jornadas"
+   },
+   "note": "The documents do not ask for a degree or years of experience",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Perfil/perfiles de Analista Técnico y/o profesional equivalente durante una estimación de 20 Jornadas"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Los licitadores se comprometen, en caso de resultar adjudicatarios, a adscribir a la ejecución del contrato los perfiles técnicos ofertados"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "En caso de no cumplir los requisitos establecidos se procederá a la exclusión de la oferta presentada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Declaration or certificate of the National Security Scheme (ENS)",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "category": "BÁSICA"
+   },
+   "condition": "Winner only",
+   "note": "The technical document asks for the medium category for the service of mass emails; see the contradiction. In the basic category a declaration is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Cumplimiento Esquema Nacional de Seguridad SI: Categoría BÁSICA"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Este requisito se acreditará por la empresa propuesta como adjudicataria con la correspondiente Certificación de Conformidad con el Esquema Nacional de Seguridad"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "deberá estar en condiciones de exhibir la correspondiente Declaración o Certificación de Conformidad con el Esquema Nacional de Seguridad, para la categoría de seguridad MEDIA, o superior"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) or in the regional one, or an application sent before the last day for bids",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Todos los licitadores que se presenten a licitaciones realizadas a través de este procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defects in the work: 1 % of the month's bill with the first written warning, doubled each time, up to a part of the budget of the contract",
+   "data": {
+    "maximum": "10 por ciento del presupuesto del contrato"
+   },
+   "note": "For breaking labour, social or environmental duties it starts at 5 % of the month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "El primer apercibimiento escrito conllevará una penalización equivalente al 1 por ciento de la facturación del mes"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "su cuantía no podrá ser superior al 10 por ciento del presupuesto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Service levels: the penalties add up and can take the whole bill of the month",
+   "data": {
+    "maximum": "100 %"
+   },
+   "note": "2 % of the month for each serious ticket registered or solved late, and 15 % of the yearly cost of a licence that is not available",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "son acumulables entre sí, y pueden alcanzar hasta el 100 % de la facturación mensual del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Disponibilidad de licencias inferior al 99,999 %: 15% del coste anual de la licencia no disponible"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking environmental, social or labour duties: each warning can cost double the one before, up to 10 % of the budget",
+   "data": {
+    "first": "5 por ciento",
+    "maximum": "10 por ciento"
+   },
+   "note": "Being late again and again with the wages costs 1 % of the price of the contract, on page 20",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "se penalizará el incumplimiento de las obligaciones aplicables en materia medioambiental, social o laboral"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "El primer apercibimiento escrito conllevará una penalización equivalente al 5 por ciento de la facturación del mes en el que se hubiera cursado"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "podrán duplicar el porcentaje de penalización del anterior, atendiendo a la gravedad del incumplimiento y su cuantía no podrá ser superior al 10 por ciento del presupuesto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Licences working less than 99.999 % of the time, of the yearly cost of the licence",
+   "data": {
+    "amount": "15%",
+    "limit": "99,999 %"
+   },
+   "note": "Each time it happens through the fault of the company. It is for the Office 365 licences",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Disponibilidad de licencias inferior al 99,999 %: 15% del coste anual de la licencia no disponible"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end for any breach after the third written warning",
+   "data": {
+    "limit": "tercero de los apercibimientos"
+   },
+   "note": "Also for hindering the inspections and for breaking the limits on subcontracting or the special conditions, such as five hours of training on equality (pages 20 and 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "cualquier incumplimiento contractual que se produzca después de que SEGITTUR hubiera cursado el tercero de los apercibimientos previstos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end for invoicing work that was not done, if it is repeated or reaches a small part of the price",
+   "data": {
+    "limit": "1 por ciento del importe del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "será causa de resolución del contrato la facturación de servicios o trabajos no prestados"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "cuando esta práctica se repita o el importe de lo indebidamente facturado alcance el 1 por ciento del importe del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the technical people offered in the bid",
+   "data": {
+    "duty": "adscribir a la ejecución del contrato los perfiles técnicos ofertados"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "adscribir a la ejecución del contrato los perfiles técnicos ofertados, que se ajustarán a las condiciones y requisitos establecidos en el pliego de prescripciones técnicas. Siendo considerado este aspecto como obligación esencial del contrato a los efectos previstos en el artículo 211 de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Category of the National Security Scheme (ENS)",
+   "level": "serious",
+   "data": {
+    "first": "Categoría BÁSICA",
+    "second": "MEDIA, o superior"
+   },
+   "note": "The technical document says it for the service of mass emails",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Cumplimiento Esquema Nacional de Seguridad SI: Categoría BÁSICA"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "para la categoría de seguridad MEDIA, o superior, de los sistemas que intervengan en la prestación de los servicios indicados"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the work is done",
+   "level": "serious",
+   "data": {
+    "first": "Se prestará en Segittur",
+    "second": "oficinas de la empresa adjudicataria"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El servicio se prestará en Segittur, Paseo de la castellana 135 PL. 16, Madrid"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "La ejecución del servicio se realizará en las oficinas de la empresa adjudicataria"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La empresa contratista estará obligada a ejecutar el contrato en sus propias dependencias o instalaciones salvo que, excepcionalmente"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long each licence is renewed for: twelve months from the day it expires, or until the contract ends",
+   "level": "serious",
+   "data": {
+    "first": "12 meses adicionales",
+    "second": "hasta la fecha de finalización del presente contrato"
+   },
+   "note": "Some licences expire in December 2025 or January 2026, near the end of the contract (table in page 4 of the technical document, a picture)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El adjudicatario hará efectiva la renovación de las licencias a partir de su fecha de vencimiento indicada en la tabla del apartado 4.1 del presente pliego, por 12 meses adicionales, hasta la fecha de finalización del presente contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "será de 12 meses a contar desde la fecha de formalización"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the handover at the end lasts",
+   "level": "serious",
+   "data": {
+    "first": "UN mes",
+    "second": "dos meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Tendrá una duración de UN mes, y el inicio de esta será comunicada por SEGITTUR"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "realizar el traspaso de conocimiento, por un periodo máximo de dos meses, incluso una vez vencido el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How often the report of the service is sent",
+   "level": "minor",
+   "data": {
+    "first": "Trimestralmente",
+    "second": "primeros diez días de cada mes"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Trimestralmente, la empresa adjudicataria deberá elaborar un informe de estado de los servicios"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "se remitirán por correo electrónico a SEGITTUR, dentro de los primeros diez días de cada mes con el informe del correspondiente mes anterior"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the price is a fixed sum, or changes with the licences used",
+   "level": "serious",
+   "data": {
+    "first": "determinado a tanto alzado",
+    "second": "aumentar o disminuir la facturación"
+   },
+   "note": "The model of the bid (page 32) asks for the price of each unit",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El precio del contrato se ha determinado a tanto alzado"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "A petición de SEGITTUR cualquier software identificado en el catálogo podrá aumentar o disminuir, siendo el Adjudicatario el que deberá aumentar o disminuir la facturación"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "cualquier software identificado en el catálogo y que por cualquier circunstancia ya no fuera necesario renovar durante el contrato y se hubiera notificado previamente antes de su renovación, no será facturable por el adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the warranty of 12 months starts",
+   "level": "minor",
+   "data": {
+    "first": "se tomará como referencia la certificación de la última factura",
+    "second": "una vez terminado el plazo de ejecución del contrato"
+   },
+   "note": "There is no final guarantee to give back, and the difference is of some weeks",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Para dicho plazo de garantía, se tomará como referencia la certificación de la última factura, o en su caso, un acto formal y positivo de recepción o conformidad"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Dicho plazo empezará a contar una vez terminado el plazo de ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the seven working days of the winner count",
+   "level": "minor",
+   "data": {
+    "first": "desde el envío de la comunicación",
+    "second": "desde el siguiente a aquél en que hubiera recibido el requerimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "en el plazo de siete días hábiles a contar desde el envío de la comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "en el plazo máximo de 7 días hábiles a contar desde el siguiente a aquél en que hubiera recibido el requerimiento"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bid: more than 35 % under the budget; two: more than 25 % under the other; three or more: more than 20 % under the average, worked out again without the bids over 20 % above it; with two or three bids, also more than 35 % under the budget"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Oferta económica 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "A x Max.P B A = Oferta licitador precio más bajo B = Oferta licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 35 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 25 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 20 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex 2",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It already has inside the promise to give the people and means, and, for foreign companies, that they accept the Spanish courts (pages 30 and 31)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Aportación del Modelo de Declaración responsable conforme establece el art. 140.1.a de la LCSP debidamente cumplimentado"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "En el caso que el empresario recurra a la solvencia y medios de otras empresas, cada una de ellas también deberá presentar el modelo"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "En el caso de uniones temporales de empresas cada una de ellas deberá presentar el Modelo de Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope, annex 4",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Relación o índice de la documentación aportada (Anexo 4)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex 5",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración de pertenencia o no a un grupo empresarial (Anexo 5)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the classification is still in force, annex 6",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use a classification",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable, en su caso, de vigencia de clasificación (Anexo 6)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Data of the company for the notices, annex 8",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Datos identificativos del licitador a efectos de notificaciones (Anexo 8)"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex 3",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It has the price of each unit, and inside what is going to be subcontracted, its amount and to whom (pages 8 and 33)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "La proposición económica y cualquiera otra susceptible de valoración de forma automática, necesariamente firmada, se ajustará al modelo incluido como Anexo 3 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, annex 10",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Los documentos que se designen como confidenciales deberán relacionarse conforme al modelo que figura como Anexo 10 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5.1. SOBRE N.º 1 A) DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal: summary, solution and service levels",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it. The administrative one does not name it, and nothing in it gives points",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Breve descripción de cada uno de los apartados recogidos en el cuadro de valoración"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Descripción de la solución propuesta • Servicio de gestión de licencias. Modelo de gestión y características del servicio"
+    }
+   ]
+  }
+ ]
+}

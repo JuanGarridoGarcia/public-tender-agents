@@ -1,0 +1,1075 @@
+{
+ "tender": "19965168",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "minimum": "al menos una vez y media el valor anual medio del contrato",
+    "period": "año de mayor volumen de negocio de los tres últimos concluidos"
+   },
+   "note": "The contract lasts 3 years, so the yearly average is the one that counts. An official classification can replace it, but the group and category are left blank",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Volumen anual de negocios del licitador o candidato, que referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser al menos una vez y media el valor estimado del contrato cuando su duración no sea superior a un año, y al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services of the last three years",
+   "data": {
+    "minimum": "70 por ciento de la anualidad media del contrato",
+    "period": "tres últimos años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Una relación de los principales servicios efectuados, en los tres últimos años, de igual o similar naturaleza que los que constituyen el objeto del contrato, cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "la igualdad entre los cinco primeros dígitos de los respectivos códigos CPV"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El de contratista principal en más de 3 proyectos de mantenimiento, consultoría, desarrollo software y soporte de Sistemas de Información Geográfica"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Main contractor in GIS projects",
+   "data": {
+    "minimum": "más de 3 proyectos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El de contratista principal en más de 3 proyectos de mantenimiento, consultoría, desarrollo software y soporte de Sistemas de Información Geográfica"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Service coordinator",
+   "data": {
+    "degree": "Titulación Universitaria en Ingeniería, Licenciatura o Grado",
+    "experience": "8 años en Proyectos Tecnológicos y al menos 5 años de experiencia como Jefe de Proyecto en tareas de gestión de proyectos GIS"
+   },
+   "note": "Only the technical document asks for it. One person can take several roles if they meet the conditions of all of them",
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "El adjudicatario proporcionará al proyecto un equipo de trabajo compuesto por, al menos, los siguientes roles: • Coordinador del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Titulación Universitaria en Ingeniería, Licenciatura o Grado. • Experiencia mínima de 8 años en Proyectos Tecnológicos y al menos 5 años de experiencia como Jefe de Proyecto en tareas de gestión de proyectos GIS"
+    },
+    {
+     "document": "technical",
+     "page": 52,
+     "quote": "Coordinador del Servicio 8 5"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "GIS consultant or architect",
+   "data": {
+    "degree": "Titulación Universitaria en Ingeniería, Licenciatura o Graduado",
+    "experience": "8 años en Proyectos Tecnológicos y al menos 5 años como Consultor/Arquitecto en proyectos GIS con tecnología ESRI"
+   },
+   "note": "It is technical solvency and also a promise of means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Consultor/Arquitecto GIS: o Titulación Universitaria en Ingeniería, Licenciatura o Graduado"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Experiencia mínima de 8 años en Proyectos Tecnológicos y al menos 5 años como Consultor/Arquitecto en proyectos GIS con tecnología ESRI"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Se exige un equipo de técnicos participantes en el contrato que reúnan como mínimo las siguientes condiciones"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Experiencia mínima de al menos 5 años como Consultor/Arquitecto en proyectos GIS con tecnología ESRI"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior GIS analyst and programmer",
+   "data": {
+    "degree": "Titulación Universitaria en Ingeniería, Licenciatura o Graduado",
+    "experience": "8 años en Proyectos Tecnológicos y al menos 5 años en proyectos de tecnología GIS como analista/programador"
+   },
+   "note": "Also experience in the design of GIS applications, web and desktop, and knowledge of ArcGIS Enterprise, ArcGIS Online, ArcSDE and ArcGIS Desktop or Pro. It is technical solvency and also a promise of means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Analista/Programador Senior Gis: o Titulación Universitaria en Ingeniería, Licenciatura o Graduado"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Experiencia mínima de 8 años en Proyectos Tecnológicos y al menos 5 años en proyectos de tecnología GIS como analista/programador"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Experiencia en programación con Java, JavaScript, ArcObjects, ArcGIS Runtime SDK y API JavaScript de ESRI"
+    },
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "Experiencia mínima de 5 años en proyectos de tecnología GIS como analista/programador"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Junior GIS developer",
+   "data": {
+    "degree": "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, Técnico Superior en Desarrollo de Aplicaciones Web, o similares",
+    "experience": "4 años en Proyectos Tecnológicos",
+    "GIS experience": "2 años en proyectos de tecnología GIS como desarrollador"
+   },
+   "note": "A promise of means, proved by the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Desarrollador Junior GIS o Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, Técnico Superior en Desarrollo de Aplicaciones Web, o similares"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia mínima de 4 años en Proyectos Tecnológicos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia mínima de 2 años en proyectos de tecnología GIS como desarrollador"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "Experiencia mínima de 2 años en proyectos de tecnología GIS como desarrollador"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "GIS technician",
+   "data": {
+    "degree": "Titulación Universitaria en Ingeniería, Licenciatura o Graduado, Técnico Superior o Formación Profesional II Grado o equivalente",
+    "experience": "8 años en Proyectos Tecnológicos y al menos 5 años en proyectos de tecnología GIS"
+   },
+   "note": "It is technical solvency and also a promise of means. FME and AutoCAD are asked only in the technical document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Técnico GIS o Titulación Universitaria en Ingeniería, Licenciatura o Graduado, Técnico Superior o Formación Profesional II Grado o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia mínima de 8 años en Proyectos Tecnológicos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia mínima de al menos 5 años en proyectos de tecnología GIS"
+    },
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "Se requiere que tenga conocimientos y experiencia con software FME y AutoCAD"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "GIS systems administrator",
+   "data": {
+    "degree": "Titulación Universitaria en Ingeniería, Técnico Superior o Formación Profesional II Grado o equivalente",
+    "experience": "4 años en Proyectos Tecnológicos",
+    "GIS experience": "al menos 2 años en proyectos de tecnología GIS con perfil de administrador de sistemas"
+   },
+   "note": "A promise of means, proved by the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Administrador de sistemas GIS o Titulación Universitaria en Ingeniería, Técnico Superior o Formación Profesional II Grado o equivalente, relacionadas con la administración de sistemas en red o similares"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia mínima de 4 años en Proyectos Tecnológicos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Experiencia mínima de al menos 2 años en proyectos de tecnología GIS con perfil de administrador de sistemas"
+    },
+    {
+     "document": "technical",
+     "page": 35,
+     "quote": "Experiencia mínima de al menos 2 años en proyectos de tecnología GIS con perfil de administrador de sistemas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "BIM manager",
+   "data": {
+    "degree": "Titulación Universitaria en Ingeniería, Licenciatura o Grado; Máster en BIM Management, Digital Construction o similar",
+    "experience": "8 años en Proyectos Tecnológicos y al menos 2 años en proyectos BIM"
+   },
+   "note": "Only the technical document asks for it, and the bid has to give its hourly price",
+   "where": [
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "Titulación Universitaria en Ingeniería, Licenciatura o Grado"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "Experiencia mínima de 8 años en Proyectos Tecnológicos"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "Experiencia mínima de al menos 2 años en proyectos BIM"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "Máster en BIM Management, Digital Construction o similar"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "BIM Manager. Responsable de coordinar y gestionar la implementación de metodologías BIM en proyectos"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of ESRI",
+   "data": {
+    "level": "member partner"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Habilitación empresarial o profesional. ☒ SI ☐NO Se exigirá certificado expedido por ESRI acreditativo de que el adjudicatario sea, al menos, member partner"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Importe: 5% del importe de adjudicación, IVA excluido. No obstante"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Su cuantía será igual al 5 por 100 del importe del precio final ofertado por el licitador, excluido el Impuesto sobre el Valor Añadido"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Garantía definitiva x Sí. Importe: 5% del importe de adjudicación, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Importe: 5% del importe de adjudicación, IVA excluido, para los casos en que la oferta del adjudicatario resultara inicialmente incursa en presunción de anormalidad"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Work with serious technical errors or of low quality",
+   "data": {
+    "amount": "10% en el importe correspondiente al siguiente hito de facturación (certificación base más certificación variable)"
+   },
+   "note": "It also counts not carrying out the preventive maintenance plan and estimates out of proportion",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "a) Por cumplimiento defectuoso ☒ SI ☐NO Por cada ocasión en que se registre un trabajo con errores técnicos graves o con baja calidad técnica, la APBA podrá aplicar una penalización del 10% en el importe correspondiente al siguiente hito de facturación (certificación base más certificación variable)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La priorización incorrecta del 5% de los tickets atendidos mensualmente"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Las desviaciones de más de un 20% en las estimaciones de esfuerzo realizadas por el adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Service levels missed",
+   "data": {
+    "amount": "10% del importe de la certificación base de la siguiente mensualidad",
+    "repeated": "20% del importe de la certificación base de la siguiente mensualidad"
+   },
+   "note": "The first month of the contract does not count",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Por el incumplimiento mensual de alguna de las métricas de los acuerdos de nivel de servicio establecidos en el apartado 3.11 del Pliego de Condiciones Técnicas, se deducirá un 10% del importe de la certificación base de la siguiente mensualidad"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Por el incumplimiento durante 2 meses consecutivos de alguna de las métricas"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se deducirá un 20% del importe de la certificación base de la siguiente mensualidad"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Service levels missed several months",
+   "data": {
+    "cause": "3 meses consecutivos o 5 meses en un año natural"
+   },
+   "calculated": {
+    "cause": "Two causes of the same list: 3 months in a row (page 26) or 5 months in one calendar year (page 27)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "El incumplimiento durante 3 meses consecutivos de alguna de las métricas"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El incumplimiento en 5 meses en un año natural de alguna de las métricas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Five possible penalties in a year",
+   "data": {
+    "cause": "posibilidad de aplicar 5 penalizaciones en un mismo año natural"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Cuando se incurra en la posibilidad de aplicar 5 penalizaciones en un mismo año natural por incumplimiento parcial o cumplimiento defectuoso"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A third professional has to be replaced",
+   "data": {
+    "cause": "se hayan sustituido dos personas del equipo y se detecte la necesidad de sustituir a otro profesional",
+    "notice": "un mes"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Cuando se hayan sustituido dos personas del equipo y se detecte la necesidad de sustituir a otro profesional, la APBA podrá cancelar el contrato con un preaviso de un mes, sin que esto suponga motivo de indemnización a la empresa adjudicataria"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the promised people",
+   "data": {
+    "cause": "incumplimiento del compromiso de adscripción de medios"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El incumplimiento del compromiso de adscripción de medios"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Este compromiso es una obligación contractual esencial"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "incumplimiento de los criterios de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El incumplimiento de los criterios de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Taking over the service",
+   "data": {
+    "deadline": "2 semanas"
+   },
+   "note": "Service levels are not checked during the first month",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Durante las primeras 2 semanas del contrato, el adjudicatario deberá analizar la documentación funcional, técnica y operativa sobre la plataforma"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "A la finalización de esas 2 semanas se producirá la transferencia y responsabilidad de los servicios actualmente en funcionamiento"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the work is paid",
+   "level": "serious",
+   "data": {
+    "first": "tanto alzado",
+    "second": "abonadas en función de las necesidades reales del servicio"
+   },
+   "note": "The technical document pays a fixed sum for the maintenance and the hours used for the developments: 88.000 euros a year of the budget are not sure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se ha fijado en términos de precios aplicables a tanto alzado"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Las partidas en las que se desglosa el presupuesto serán abonadas en función de las necesidades reales del servicio durante la ejecución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "Certificación Base. Facturación fija. Se certificará una cantidad fija mensual"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "El cálculo se realizará de manera desglosada en horas por perfil profesional"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points of the quality part needed to go on",
+   "level": "serious",
+   "data": {
+    "first": "24",
+    "second": "50 por ciento de la puntuación"
+   },
+   "note": "The quality part gives 60 points: 24 are 40%, and half would be 30",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Puntuación técnica mínima en el conjunto de los criterios cualitativos: 24"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "que no alcancen un umbral mínimo del 40 por ciento de la puntuación en el conjunto de los criterios cualitativos"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "entendiendo por tales a aquellas que no alcancen un umbral mínimo del 50"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "por ciento de la puntuación en el conjunto de los criterios cualitativos, no serán tomadas en consideración"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Inaceptable VT < (CC1+CC2)/2"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the secrecy lasts",
+   "level": "serious",
+   "data": {
+    "first": "cinco años",
+    "second": "indefinida"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "Este deber se mantendrá durante un plazo de cinco años desde el conocimiento de esa información"
+    },
+    {
+     "document": "technical",
+     "page": 46,
+     "quote": "La duración de las obligaciones de confidencialidad establecidas en el presente contrato será indefinida mientras la misma ostente tal carácter"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which profiles the team must have: five, or also the coordinator and the BIM manager",
+   "level": "serious",
+   "data": {
+    "first": "perfiles profesionales que cumplan con los siguientes roles",
+    "second": "al menos, los siguientes roles"
+   },
+   "note": "The administrative document names five profiles in the promise, and three in the solvency (pages 31 and 32). The technical one asks for seven, and its annexes I to III have a row for each. The safe way is to propose the seven",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Se deberá presentar compromiso de adscripción a la ejecución del contrato los perfiles profesionales que cumplan con los siguientes roles establecidos en el Apartado 4.5 del Pliego de Condiciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "El adjudicatario proporcionará al proyecto un equipo de trabajo compuesto por, al menos, los siguientes roles"
+    },
+    {
+     "document": "technical",
+     "page": 52,
+     "quote": "BIM Manager 8 2"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Overheads and profit of the budget",
+   "level": "minor",
+   "data": {
+    "first": "13% del presupuesto de ejecución material",
+    "second": "88.844,34"
+   },
+   "note": "Direct and indirect costs are 553.568,58 euros, and 13% of that is 71.963,92. The figures printed are 13% and 6% of the whole budget",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Gastos generales 13% del presupuesto de ejecución material 88.844,34 €"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Beneficio Industrial 6 % del presupuesto de ejecución material 41.005,08 €"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Presupuesto de ejecución material(costes directos e indirectos)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Costes indirectos % de los costes directos 110.713,72 €"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40",
+    "formula": "points * (0.4 * (budget - bid) / (budget - lowest) + 0.6)",
+    "abnormal": "with five bids or more, a discount more than 4 points over the reference discount, which is the average of the discounts within one standard deviation of the average; with fewer than five, more than 4 points over the average discount",
+    "minimum": "24 of the 60 points of quality"
+   },
+   "note": "A bid without any discount still gets 24 of the 40 points. The minimum is half of the points on page 42: see the contradiction. No discount is allowed on the licences, 98,418 €",
+   "calculated": {
+    "formula": "it is a picture on page 43, PE = (40 x discount of the bid / discount of the lowest bid + 60) x CE / 100",
+    "minimum": "the quality adds up to 45 + 15 = 60 points"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Criterio relacionado con los costes, que será (elegir uno) 40"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Se le asignará la puntuación indicada como magnitud CE en el apartado 12 Criterios de Adjudicación de este Cuadro de Características a la oferta más económica"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Baja de una oferta: la diferencia entre el presupuesto base de licitación y el presupuesto de la oferta correspondiente, en tanto por ciento"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "≥ cinco (5) BO > BR + 4 < cinco (5) BO > BM + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Puntuación técnica mínima en el conjunto de los criterios cualitativos: 24"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "40 x Baja de la Oferta Baja de la Oferta más económica + 60"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Licencias ESRI 32.806 € 3 98.418 D (€) Total A+B+C+D(€) No podrá realizarse baja alguna sobre la partida 4"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC (European single document)",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre A: La documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex II of the administrative document: declaration that completes the DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It includes the group of companies and the e-mail for notices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración complementaria al DEUC, anexo II al PCAP, cumplimentando los apartados de la misma que en cada caso procedan"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Los licitadores deberán presentar declaración, bien de que no pertenece a ningún grupo de empresas o bien de que se encuentra en alguno de los supuestos previstos en el artículo 42 del Código de Comercio"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre A: La documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex III of the administrative document: promise of means with the names of the people",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "No proof of the people goes with it. Their qualification is scored, so it must not be written here",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración relativa a la concreción de las condiciones de solvencia (compromiso de adscripción de medios personales y/o materiales)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "esa información deberá indicarse en el Anexo III al PCAP denominado “Concreción de las condiciones de solvencia” a incluir en el sobre A"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre A: La documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and declaration of the companies that lend their means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the company uses the solvency or means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "cada una de ellas deberá presentar el DEUC y una Declaración complementaria"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre A: La documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and declaration of each member of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If companies bid as a joint venture (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "el DEUC y la Declaración complementaria por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre A: La documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex IV: acceptance of the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden, debiendo usare para ello el modelo Anexo IV al PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Sobre A: La documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "At most 20 pages for the understanding of the service and 30 for the method. No figure of the price can appear",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Propuesta Técnica identificándose las siguientes secciones"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "la propuesta técnica deberá estar obligatoriamente compuesta por las siguientes secciones y subsecciones"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre B: ☒ La documentación indicada en la sección “5.1 Contenido de la oferta técnica"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Máximo 20 páginas"
+    },
+    {
+     "document": "technical",
+     "page": 48,
+     "quote": "Máximo 30 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex I of the technical document: summary of the abilities of the team",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Documento resumen de las capacidades del equipo de trabajo, según queda descrito en el Anexo I del Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Se deberá presentar correctamente cumplimentado el Anexo I que acompaña al presente Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre B: ☒ La documentación indicada en la sección “5.1 Contenido de la oferta técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex II of the technical document: projects of each person",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Documento sobre la experiencia del equipo de trabajo en proyectos similares, según queda descrito en el Anexo II del Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "technical",
+     "page": 54,
+     "quote": "Se deberá entregar esta información con un máximo de 3 páginas por profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre B: ☒ La documentación indicada en la sección “5.1 Contenido de la oferta técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof that the people work for the company or signed declaration of each one",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "To win the points for the experience of the team",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Se deberá acreditar mediante modelo TC2 o equivalente en el primer caso, o mediante declaración responsable firmada por el profesional en cuestión en el segundo"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "Se deberá acreditar mediante modelo TC2 o equivalente en el primer caso, o mediante declaración responsable firmada por el profesional en cuestión en el segundo"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre B: ☒ La documentación indicada en la sección “5.1 Contenido de la oferta técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Se deberán presentar los documentos junto con un índice de todos ellos"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Toda la documentación exigida estará debidamente ordenada e indexada"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre B: ☒ La documentación indicada en la sección “5.1 Contenido de la oferta técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex III of the technical document: qualification of the team",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Cuadro resumen de cualificación del equipo de trabajo incluido en el Anexo III que acompaña al Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "deberá presentar el Anexo III del Pliego de Prescripciones Técnicas debidamente cumplimentado"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre C: ☒La documentación que a continuación se indica, acreditativa de los criterios evaluables mediante la aplicación de fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, model of Annex III of the characteristics table",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "The general model of Annex VI is not accepted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Oferta económica debidamente cumplimentada de conformidad con el modelo específico creado para esta licitación y que se incorpora como Anexo III del presente Cuadro de Características"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Los licitadores están obligados a utilizar ese modelo específico, no siendo admitida la oferta económica que se presente siguiendo el modelo general que se incorpora como Anexo VI al PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sobre C: ☒La documentación que a continuación se indica, acreditativa de los criterios evaluables mediante la aplicación de fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents and why",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial, fundamentando el motivo de tal carácter"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Who runs the servers if they are subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the contract means handling personal data and the servers are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 94,
+     "quote": "los licitadores deberán incluir en su oferta información sobre si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 102,
+     "quote": "Indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The instructions of the DEUC have a section for it, D (page 111)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 97,
+     "quote": "Los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex V: promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If companies bid as a joint venture (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se aportará el compromiso de constituir la unión temporal (Anexo V al PCAP)"
+    },
+    {
+     "document": "administrative",
+     "page": 70,
+     "quote": "Se adjunta modelo en el Anexo V del presente Pliego"
+    }
+   ]
+  }
+ ]
+}

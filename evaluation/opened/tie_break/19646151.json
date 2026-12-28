@@ -1,0 +1,664 @@
+{
+ "tender": "19646151",
+ "requirements": [
+  {
+   "kind": "team",
+   "what": "Project leader",
+   "data": {
+    "people": "un/a Jefe de Proyecto"
+   },
+   "note": "No degree or years are asked. It cannot be someone of a subcontractor. The winner proves it before the award (page 82). Earlier projects of the two people give up to 30 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se establece como obligación, la adscripción de un/a Jefe de Proyecto y un/a programador/a, como medios personales para la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El jefe de proyecto y el programador, exigidos como medios personales de adscripción obligatoria a la ejecución de este contrato, no podrán, en ningún caso, ser objeto de subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Programmer",
+   "data": {
+    "people": "un/a programador/a"
+   },
+   "note": "No degree or years are asked. It cannot be someone of a subcontractor. The winner proves it before the award (page 82). Earlier projects of the two people give up to 30 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se establece como obligación, la adscripción de un/a Jefe de Proyecto y un/a programador/a, como medios personales para la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El jefe de proyecto y el programador, exigidos como medios personales de adscripción obligatoria a la ejecución de este contrato, no podrán, en ningún caso, ser objeto de subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium category",
+   "data": {
+    "certificate": "certificación conforme con el Esquema Nacional de Seguridad",
+    "level": "nivel MEDIO"
+   },
+   "note": "It is sent with the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "empresas deberán contar con la correspondiente certificación conforme con el Esquema Nacional de Seguridad, Real Decreto 311/2022, en la categoría de nivel MEDIO, para los servicios y los sistemas de información utilizados para la prestación del objeto de la licitación"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "deberá estar en condiciones de exhibir la correspondiente certificación de conformidad con el Esquema Nacional de Seguridad, Real Decreto 311/2022 en categoría de nivel MEDIO"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificación conforme con el Esquema Nacional de Seguridad, Real Decreto 311/2022, en la categoría de nivel MEDIO"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "registry": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Or having applied before the bids close",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda de conformidad con lo establecido en el apartado 2 del artículo 96 en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "en la fecha final de presentación de ofertas siempre que no se vea limitada la concurrencia"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious breaches, for each one or for each day of a missed deadline",
+   "data": {
+    "penalty": "0,91% al 1,5%",
+    "base": "precio de adjudicación (IVA excluido)"
+   },
+   "note": "Minor breaches 0.1 % to 0.5 % and serious ones 0.51 % to 0.9 %, also for each breach or day",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 118,
+     "quote": "Incumplimientos contractuales muy graves: de 0,91% al 1,5%"
+    },
+    {
+     "document": "administrative",
+     "page": 118,
+     "quote": "esos porcentajes se aplicarán sobre el precio de adjudicación (IVA excluido) y se calculará la penalización por cada infracción, o día de incumplimiento de plazos totales o parciales"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Missing the times to answer and solve incidents, off the monthly payment",
+   "data": {
+    "penalty": "50%",
+    "base": "cuota mensual del Servicio afectado"
+   },
+   "note": "50 % is for the high levels and weekends when under half of the incidents are on time; from 5 % to 20 % for the low and medium levels",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "la Diputación de Burgos tendrá derecho a las siguientes compensaciones en forma de deducción de la cuota mensual del Servicio afectado"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "< 60 % tiempo respuesta/resolución 25% < 50 % tiempo respuesta/resolución 50%"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends without compensation if the buyer's pilot project cannot start",
+   "data": {
+    "compensation": "sin indemnización"
+   },
+   "note": "The monthly payments, 75 % of the price, only begin when the whole pilot project is running (page 13 of the administrative document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "En el caso de que no se pudiera poner en marcha el proyecto piloto de la Diputación Provincial se resolverá el contrato sin indemnización para el adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered",
+   "data": {
+    "duty": "propuestas de mejoras efectuadas por el contratista"
+   },
+   "note": "If the company would not have won without it, it also pays the difference with the next bid (page 119)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "tendrán la consideración de obligaciones esenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La ejecución del contrato de conformidad con las propuestas de mejoras efectuadas por el contratista y admitidas por el órgano de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La cláusula 6ª “Gestión de incidencias” del PPT"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the project leader and the programmer on the contract",
+   "data": {
+    "duty": "obligación esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "formarán parte del contrato que se firme con el adjudicatario con la naturaleza de obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "tendrá la consideración de incumplimiento contractual muy grave pudiendo ser causa de imposición de penalidades inclusive la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se establece como obligación, la adscripción de un/a Jefe de Proyecto y un/a programador/a, como medios personales para la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "deberán ser mantenidos por la empresa adjudicataria durante todo el tiempo de ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Repeating a very serious breach",
+   "data": {
+    "cause": "Reincidir en incumplimientos contractuales tipificados de muy graves"
+   },
+   "note": "Three serious breaches in one year are a very serious one (page 118)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "Reincidir en incumplimientos contractuales tipificados de muy graves en este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Liability insurance of the company, during the contract and its guarantee year",
+   "data": {
+    "amount": "600.000 €",
+    "per victim": "300.000 euros"
+   },
+   "note": "The buyer has to be in it as an additional insured. The table of characteristics does not ask for a copy of the policy",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 95,
+     "quote": "Deberá contar o concertar un contrato de seguro de responsabilidad civil general por riesgos profesionales frente a terceros"
+    },
+    {
+     "document": "administrative",
+     "page": 95,
+     "quote": "el límite de indemnización de la póliza de responsabilidad por anualidad no será inferior a 600.000 € por siniestro y el sublímite por víctima, no será inferior a 300.000 euros"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Answering incidents at night from Monday to Friday and all weekend",
+   "data": {
+    "hours": "Lunes a viernes 24 horas",
+    "weekends": "Fines de semana Todas"
+   },
+   "note": "A blocking incident is answered in 1 hour and solved in 4",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Bloqueante Lunes a viernes 24 horas 1 hora desde el aviso < de 3 horas < de 4 horas"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Fines de semana Todas < 24 horas desde el aviso < de 36 horas < de 48 horas"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The tender is urgent",
+   "data": {
+    "procedure": "Tramitación de urgencia"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Tramitación de urgencia Procedimiento declarado de urgencia conforme a Decreto de Presidencia"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Three plans have to be ready when the contract is signed: communication, handing back the service and recovery",
+   "data": {
+    "deadline": "a la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Plan de comunicación: a la formalización del contrato 2. Plan de devolución del servicio a la formalización del contrato 3. Plan de recuperación: a la formalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "debiéndolo presentar a la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether not keeping the bid, or the people promised, is a serious or a very serious breach",
+   "level": "serious",
+   "data": {
+    "first": "INCUMPLIMIENTOS GRAVES",
+    "second": "INCUMPLIMIENTOS MUY GRAVES"
+   },
+   "note": "The same sentence is in the two lists. A serious breach costs up to 0.9 % and a very serious one up to 1.5 %, and repeating it ends the contract. The rules on subcontracting are also serious in page 117 and very serious in pages 12 and 104",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 116,
+     "quote": "INCUMPLIMIENTOS GRAVES Se considerarán incumplimientos contractuales graves"
+    },
+    {
+     "document": "administrative",
+     "page": 117,
+     "quote": "10. Los incumplimientos de los compromisos concretos ofertados por el adjudicatario en todas las cuestiones que hayan servido como criterios de valoración de las ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 117,
+     "quote": "INCUMPLIMIENTOS MUY GRAVES Tendrán la consideración de incumplimientos contractuales muy graves, además de los calificados así en las diferentes cláusulas de este pliego, los siguientes: 1. Los incumplimientos de los compromisos concretos ofertados por el adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 117,
+     "quote": "incluidas las propuestas de reducción de plazos, o el compromiso de adscripción de los medios personales o materiales exigidos en el apartado G.2.3. del CCP"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for each day of delay",
+   "level": "serious",
+   "data": {
+    "first": "de entre el 0,1% y el 0,5%",
+    "second": "0,60 € por cada 1000 €"
+   },
+   "note": "The percentages go up to 1.5 % a day, which is 25 times more",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 118,
+     "quote": "Incumplimientos contractuales leves: de entre el 0,1% y el 0,5%"
+    },
+    {
+     "document": "administrative",
+     "page": 118,
+     "quote": "se calculará la penalización por cada infracción, o día de incumplimiento de plazos totales o parciales"
+    },
+    {
+     "document": "administrative",
+     "page": 118,
+     "quote": "La demora en la ejecución será objeto de imposición de penalidades diarias en la proporción de 0,60 € por cada 1000 € del precio del contrato IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the buyer is told about a subcontract: five working days before starting, or by the start at the latest",
+   "level": "serious",
+   "data": {
+    "first": "al menos 5 días hábiles de antelación al inicio de la ejecución",
+    "second": "a más tardar, cuando inicie la ejecución del contrato"
+   },
+   "condition": "If something is subcontracted",
+   "note": "Not telling it before is a very serious breach (page 12).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "con al menos 5 días hábiles de antelación al inicio de la ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 103,
+     "quote": "a más tardar, cuando inicie la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the five years of secrecy count",
+   "level": "serious",
+   "data": {
+    "first": "desde el conocimiento de esa información",
+    "second": "en los cinco años siguientes"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Este deber se mantendrá durante un plazo de cinco años desde el conocimiento de esa información"
+    },
+    {
+     "document": "administrative",
+     "page": 110,
+     "quote": "durante su ejecución y en los cinco años siguientes"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "60",
+    "formula": "60 * (0.30 * (budget - bid) / (budget - lowest) + 0.70 * lowest / bid)",
+    "abnormal": "articles 85 and 86 of the general regulation (RGLCAP); also a total of 95 % or more of the points of the criteria"
+   },
+   "note": "A bid equal to the budget, 59.950 € without VAT, gets no points. The other 40 points: 30 for earlier projects of the two people and 10 for a shorter start-up.",
+   "calculated": {
+    "formula": "0,30 is 0.30 and 0,70 is 0.70"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Ponderación global: Max. 60 puntos de 100"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "[ [(TIPO-OFVAL) / (TIPO-OFMIN)] x 0,30 + [ (OFMIN / OFVAL) ] X 0,70 ] x N"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En el caso de que la oferta sea igual al tipo de licitación, la puntuación en este apartado será “0 puntos”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "los parámetros objetivos que se establecen reglamentariamente (artículos 85 y 86 del RGLCAP)"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "se considerarán también desproporcionadas las ofertas en conjunto, cuando obtengan una puntuación total igual o superior al 95 % de la puntuación máxima"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "[ [(TIPO-OFVAL) (TIPO-OFMIN)] x 0,30 + [ (OFMIN OFVAL) ] X 0,70 ] x N"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Complementary declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also says if there is a joint bid, a group of companies, means of others or subcontracting. The general part (page 59) asks for the DEUC too, but the table says that the envelope only has these documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaración responsable complementaria Anexo II CCP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the National Security Scheme (ENS), medium category",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificación conforme con el Esquema Nacional de Seguridad, Real Decreto 311/2022, en la categoría de nivel MEDIO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid, annex I, with the price and the scored part",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Oferta Económica-Técnica - Documentación acreditativa de la experiencia del personal adscrito al contrato Anexo I CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "ANEXO I MODELO DE PROPOSICIÓN ECONÓMICA-TÉCNICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the earlier projects of the two people, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "mediante la aportación de certificados u otra documentación justificativa, acompañada de declaración responsable del licitador en la que se manifieste expresamente que el personal adscrito al contrato (Jefe de proyecto y programador) ha participado"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Documentación acreditativa de la experiencia del personal adscrito al contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register of bidders, and a declaration that nothing is missing",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that have applied and are not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud, emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Justificante de inscripción ROLECE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends means, with the document of its commitment",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "la declaración ha de ser suscrita por cada una de las empresas que integran la solvencia y aportar el documento en el que se formaliza el compromiso de aportación de medios por la empresa indicada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "los licitadores deberán incorporar en"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "cada uno de los archivos (o sobres) una relación con la documentación a la que hayan dado ese carácter"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report that Spanish companies can bid in the country of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "mediante informe de la respectiva Misión Diplomática Permanente española, que se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being in the register (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Justificante de inscripción ROLECE Letra G.1 CCP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "note": "The same annex has the commitment to form the joint venture",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE UNICO “DOCUMENTACIÓN ADMINISTRATIVA Y OFERTA ECONÓMICO - TÉCNICA “ En este sobre se deberá incluir únicamente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "la declaración ha de ser suscrita por cada una de las empresas que compondrán la futura UTE"
+    }
+   ]
+  }
+ ]
+}

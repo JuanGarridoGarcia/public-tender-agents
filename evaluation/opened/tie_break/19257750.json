@@ -1,0 +1,749 @@
+{
+ "tender": "19257750",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "times": "una vez y media el valor estimado del contrato",
+    "amount": "superior a 175.096,42 €"
+   },
+   "note": "One and a half times would be 262,644.63 €, not 175,096.42 €: see the contradiction. The papers of solvency can be replaced at first by the declaration (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberá ser al menos una vez y media el valor estimado del contrato cuando su duración no sea superior a un año"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Deberá acreditar un volumen anual superior a 175.096,42 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, signed before the contract",
+   "data": {
+    "cover": "daños a terceros"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "No amount is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "El adjudicatario vendrá obligado, antes de la formalización del contrato, a suscribir una póliza de seguros que cubra la responsabilidad civil del personal y equipos de la empresa o subcontratados, adscritos a la ejecución de los servicios contratados, por daños a terceros"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years, in the best year",
+   "data": {
+    "percentage": "70 por ciento",
+    "amount": "Superior a 122.567,49 € anuales"
+   },
+   "note": "The papers of solvency can be replaced at first by the declaration (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Superior a 122.567,49 € anuales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior consultant of emergency platforms, with a degree in engineering or similar",
+   "data": {
+    "degree": "Titulación universitaria superior en ingeniería o similar"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El equipo proporcionado por el adjudicatario deberá incluir como mínimo y obligatoriamente el siguiente personal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Consultor de Plataforma de Emergencias Senior Titulación universitaria superior en ingeniería o similar"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación de las acreditaciones anteriores será excluyente para optar a la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Junior consultant of emergency platforms, with a degree in engineering or similar",
+   "data": {
+    "degree": "Titulación universitaria superior: ingeniería o similar"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El equipo proporcionado por el adjudicatario deberá incluir como mínimo y obligatoriamente el siguiente personal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Consultor de Plataforma de Emergencias Junior Titulación universitaria superior: ingeniería o similar"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación de las acreditaciones anteriores será excluyente para optar a la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager, with a degree in IT",
+   "data": {
+    "degree": "Titulación universitaria superior o equivalente en ámbitos TI"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El equipo proporcionado por el adjudicatario deberá incluir como mínimo y obligatoriamente el siguiente personal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Jefe de proyecto Titulación universitaria superior o equivalente en ámbitos TI"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación de las acreditaciones anteriores será excluyente para optar a la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Software architect, with a degree in IT",
+   "data": {
+    "degree": "Titulación universitaria superior o equivalente en ámbitos TI"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El equipo proporcionado por el adjudicatario deberá incluir como mínimo y obligatoriamente el siguiente personal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Arquitecto software Titulación universitaria superior o equivalente en ámbitos TI"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación de las acreditaciones anteriores será excluyente para optar a la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior developer, with a degree in IT",
+   "data": {
+    "degree": "Titulación universitaria superior o equivalente en ámbitos TI"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El equipo proporcionado por el adjudicatario deberá incluir como mínimo y obligatoriamente el siguiente personal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Desarrollador Senior Titulación universitaria superior o equivalente en ámbitos TI"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación de las acreditaciones anteriores será excluyente para optar a la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "en el nivel que resulte de aplicación conforme al análisis de riesgos"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "It has to be proved, but the document does not ask for the certificate by its name, nor say the level",
+   "where": [
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "la plataforma deberá adecuarse a los requisitos establecidos por el Esquema Nacional de Seguridad (ENS), en el nivel que resulte de aplicación conforme al análisis de riesgos correspondiente"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "El adjudicatario deberá acreditar el"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "cumplimiento de los principios básicos y requisitos mínimos de seguridad exigidos por el ENS"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the register of bidders of the public sector (ROLECE)",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "los licitadores que se presenten a licitaciones realizadas a través de este procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Signing up in the bidding platform of the buyer",
+   "data": {
+    "platform": "Plataforma de Licitación Electrónica E-LICITA"
+   },
+   "note": "It is not the State platform. It needs a Windows program installed before (page 28)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Plataforma de Licitación Electrónica E-LICITA"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "es imprescindible que los licitadores interesados se registren"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price without VAT",
+   "data": {
+    "percentage": "CINCO POR CIENTO (5%)"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El importe de la garantía definitiva, ascenderá al CINCO POR CIENTO (5%) del precio de adjudicación, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Any breach of the documents, or not keeping what was offered, ends the contract and loses the guarantee",
+   "data": {
+    "guarantee": "pérdida automática de la garantía definitiva",
+    "breach": "incumplimiento de las condiciones de los pliegos"
+   },
+   "note": "Very serious faults start at 3,001 €, with no limit given (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se tipifican como infracciones muy graves, que conllevarán la resolución del contrato y la pérdida automática de la garantía definitiva"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El incumplimiento de los criterios de adjudicación ofertados por el adjudicatario o de la condición especial de ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El incumplimiento de las condiciones de los pliegos"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Meteorological advice by telephone day and night, every day of the year, and always available for crisis meetings",
+   "data": {
+    "hours": "las 24 horas del día y durante los 365 días del año"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Disponibilidad las 24 horas del día y durante los 365 días del año para cualquier clase de asesoramiento telefónico directo especializado"
+    },
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Disponibilidad permanente para participar en las reuniones municipales"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "las 24 horas del día, todos los días del año"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The turnover: one and a half times the value of the contract, or just its value",
+   "level": "serious",
+   "data": {
+    "first": "una vez y media el valor estimado del contrato",
+    "second": "175.096,42 €"
+   },
+   "note": "One and a half times 175,096.42 € is 262,644.63 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberá ser al menos una vez y media el valor estimado del contrato cuando su duración no sea superior a un año"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Deberá acreditar un volumen anual superior a 175.096,42 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the work lasts: a contract of two months, with one year of support and an application that can take six months",
+   "level": "serious",
+   "data": {
+    "first": "DOS MESES (2)",
+    "second": "un año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El plazo de ejecución del contrato será de DOS MESES (2) a contar desde la fecha de firma del documento de formalización"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Todo ello será durante un año previsto de funcionamiento de la plataforma"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "El plazo máximo para la entrega de la APP será de 6 meses a contar desde la formalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "un servicio de soporte técnico integral durante toda la vigencia del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the papers of the team go with the bid, or the declaration is enough",
+   "level": "serious",
+   "data": {
+    "first": "La no presentación de las acreditaciones anteriores será excluyente",
+    "second": "podrá ser sustituida por la declaración responsable"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El licitador deberá presentar junto con la oferta, una relación detallada de las personas"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La no presentación de las acreditaciones anteriores será excluyente para optar a la adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La aportación inicial de la documentación antes señalada podrá ser sustituida por la declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What a very serious breach costs, such as not keeping what was offered: a fine that can reach the end of the contract, or always the end",
+   "level": "serious",
+   "data": {
+    "first": "A partir de 3.001 €, pudiendo llegar a la resolución del contrato",
+    "second": "que conllevarán la resolución del contrato y la pérdida automática de la garantía definitiva"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se clasifican como infracciones muy graves, no cumplir las condiciones esenciales de ejecución, las mejoras introducidas en los criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "A partir de 3.001 €, pudiendo llegar a la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "que conllevarán la resolución del contrato y la pérdida automática de la garantía definitiva, como cláusula penal"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the data can be: only in the European Union, or in the European Economic Area",
+   "level": "minor",
+   "data": {
+    "first": "exclusivamente en centros de datos ubicados dentro del territorio de la Unión Europea",
+    "second": "fuera del Espacio Económico Europeo"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "exclusivamente en centros de datos ubicados dentro del territorio de la Unión Europea"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "En ningún caso se permitirá la transferencia o alojamiento de datos fuera del Espacio Económico Europeo"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "55 of 100",
+    "formula": "points * share * (budget - bid) / (budget - lowest), where the share is 25 % if the average is less than 5 % below the budget, 50 % from 5 to 10 %, 75 % from 10 to 15 % and 100 % above 15 %",
+    "abnormal": "more than 25 % below the average of the bids (less than 0.75 times the average)"
+   },
+   "note": "The abnormal bids count as the lowest one. The other 45 points are for extra months of support, one point each",
+   "calculated": {
+    "abnormal": "0.75 is 0,75"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Baja sobre el precio. 55 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "CRITERIOS MATEMÁTICOS (100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Yi =( (It-Oi) x PR x Ce) / (It-Omin)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Si P está comprendido entre 0,001% y 4,99% se repartirán el 25% de los puntos (PR=25%)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Si P está comprendido entre 5% y 9,99% se repartirán el 50% de los puntos (PR=50%)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Si P está comprendido entre 10% y 14,99% se repartirán el 75% de los puntos (PR=75%)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Si P es mayor del 15% se repartirán el 100% de los puntos (PR=100%)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Se considera oferta temeraria toda aquella oferta que sea inferior a 0,75 x M"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration or DEUC",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración responsable que se ajustará al formulario de documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declarations on the workers with disabilities and on the equality plan",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Declaraciones relativas a las empresas que estén obligadas a tener en su plantilla trabajadores con discapacidad y contar con un plan de igualdad"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the people of the team, with their CVs and the organisation chart",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Not sending it leaves the company out (page 9)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El licitador deberá presentar junto con la oferta, una relación detallada de las personas que vayan a integrar la actuación y el organigrama"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy on the capacity of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "informe de la Misión Diplomática Permanente u Oficina Consular de España"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of no conflict of interest (DACI), annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Annexes II to VII are not in the document. The winner sends them, and annex III again, within 15 working days after signing (page 21)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración de Ausencia de Conflicto de Intereses (DACI) conforme al ANEXO III"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Papers of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán presentar, todos y cada uno de los empresarios, los documentos exigidos en la presente cláusula"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Las empresas extranjeras deberán presentar declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of the same group that bid separately",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberá detallar que documentación tiene ese carácter mediante la oportuna declaración firmada y debidamente justificada"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, with the extra months of support",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Proposición formulada estrictamente conforme al siguiente modelo"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "además de un escrito de compromiso solidario"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se incluirá un índice en el que se hará constar una relación numérica"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Contracts and social security papers of the workers with disabilities",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that want the preference in a tie",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Contratos de trabajo y documentos de cotización a la Seguridad Social de los trabajadores con discapacidad"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "UN ÚNICO archivo denominado SOBRE 3"
+    }
+   ]
+  }
+ ]
+}

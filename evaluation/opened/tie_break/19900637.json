@@ -1,0 +1,342 @@
+{
+ "tender": "19900637",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) or in the one of the region",
+   "data": {
+    "when": "en la fecha final de presentación de ofertas"
+   },
+   "note": "It is enough to have asked for the registration before that date, with all the papers. No other solvency has to be proved",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través de procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en la fecha final de presentación de ofertas siempre que no se vea limitada la concurrencia"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "deadline",
+   "what": "Deliver the licences",
+   "data": {
+    "deadline": "10 días hábiles"
+   },
+   "note": "The licences of today end on 07/07/2026",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las licencias deberán ser entregadas en el plazo máximo de 10 días hábiles a contar a partir del día siguiente al de la formalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Las licencias deberán ser entregadas en el plazo máximo de 10 días hábiles a contar a partir del día siguiente al de la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the bidder has to explain an abnormally low bid",
+   "level": "serious",
+   "data": {
+    "first": "cinco días hábiles",
+    "second": "3 días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "el plazo máximo para que justifique su oferta el licitador no podrá superar los cinco días hábiles desde el envío de la correspondiente comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "el plazo máximo para que justifique su oferta el licitador no podrá superar los 3 días hábiles desde el envío de la correspondiente comunicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is paid",
+   "level": "minor",
+   "data": {
+    "first": "en un único pago una vez entregada la licencia",
+    "second": "según cada uno de los encargos establecidos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El pago se efectuará en un único pago una vez entregada la licencia al departamento de Informática"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "la adjudicataria presentará ante el Ayuntamiento de l’Alfàs del Pi factura por el valor de los trabajos realizados según cada uno de los encargos establecidos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, the only criterion",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se asignará a este apartado hasta un máximo de 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "P=Pmax x Omin O Donde: P=Puntuación de la oferta considerada"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Para determinar si una oferta incurre en baja temeraria, se aplicará lo establecido en el Artículo 85 del RGLCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "aprobado por Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "estableciendo que se aplicará el art. 85 del RGLAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable que se adjunta como ANEXO I de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also says what part would be subcontracted, its amount and to whom",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Anexo II, de acuerdo al modelo que se adjunta al presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the registration in the register of bidders, or of having asked for it",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "If it was only asked for: the receipt of the application and a declaration that all the papers were given (page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Justificante de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the social security",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Certificados de encontrarse al corriente con la Agencia Tributaria y Seguridad Social"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Written commitment of the other companies",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Cuando el licitador desee recurrir a las capacidades de otras entidades, compromiso por escrito de dichas entidades de que va a disponer de los recursos necesarios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En el supuesto de que la oferta se presentara por una unión temporal de empresarios, deberá acompañar el compromiso de constitución de la unión"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "el licitador deberá indicar la documentación que considere confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of who will run the servers or their services",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the servers or their services are going to be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "La obligación de los licitadores de indicar en su oferta, si tienen previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Los licitadores deberán indicar en la oferta (Anexo II), la parte del contrato que tengan previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the tax agency",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Certificados de encontrarse al corriente con la Agencia Tributaria y Seguridad Social"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of accepting the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "note": "The model of annex I asks for it in a footnote, but does not carry the text",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Sobre denominado SOBRE ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "En el caso de que la empresa fuera extranjera, debe de declarar su sometimiento al fuero español"
+    }
+   ]
+  }
+ ]
+}

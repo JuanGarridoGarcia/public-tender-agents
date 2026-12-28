@@ -1,0 +1,496 @@
+{
+ "tender": "19925271",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, compared with the estimated value",
+   "data": {
+    "times": "una vez y media"
+   },
+   "note": "The document gives no figure in euros. The published record says that the estimated value is 143,000 €, which would ask for 214,500 €",
+   "calculated": "1.5 * 214500 = 321750",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "por importe, al menos, de una vez y media el valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El valor estimado del contrato es 214.500 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work for local councils in the last three years, with certificates",
+   "data": {
+    "years": "tres últimos años"
+   },
+   "note": "No amount or number is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "en el curso de, como máximo, los tres últimos años, a favor de entidades locales, a acreditar mediante certificados"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Projects that took town councils to the certificate of the national security scheme (ENS)",
+   "data": {
+    "councils": "dos Ayuntamientos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "proyectos que hayan conducido a la obtención de la certificación del Esquema Nacional de Seguridad en dos Ayuntamientos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "years": "ocho (8) años"
+   },
+   "note": "The whole team is proved with the bid (page 17)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Dirección de proyecto / coordinación técnica. Experiencia acreditada de al menos ocho (8) años en proyectos de seguridad de la información y/o protección de datos en el sector público"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Cybersecurity specialist, or equivalent certificate",
+   "data": {
+    "certificate": "CEH u OSCP"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Especialista en ciberseguridad. Certificación CEH u OSCP, o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Specialist in audits of the national security scheme, or equivalent certificate",
+   "data": {
+    "certificate": "CISA o CISM"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Certificación CISA o CISM (ISACA), o equivalente en auditoría/gestión de la seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Privacy specialist, with experience in local councils",
+   "data": {
+    "certificate": "Certificación oficial de Delegado de Protección de Datos (AEPD)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Certificación oficial de Delegado de Protección de Datos (AEPD)"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Experiencia específica en protección de datos en entidades locales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Training specialist",
+   "data": {
+    "hours": "100 horas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Experiencia acreditada de al menos 100 horas de formación impartida"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Different people in the team, at least",
+   "data": {
+    "people": "cuatro (4) personas distintas"
+   },
+   "note": "One person can fill more than one of the five profiles",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el equipo adscrito deberá estar integrado por un mínimo de cuatro (4) personas distintas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS)",
+   "data": {
+    "level": "categoría MEDIA"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el adjudicatario deberá estar en posesión de certificación categoría MEDIA de los sistemas de información conforme al ENS"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Member of the national network of security operation centres",
+   "data": {
+    "network": "Red Nacional de SOC"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "exige que el prestador del servicio esté integrado en la Red Nacional de SOC"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the award without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "una garantía definitiva de 5 por 100 del precio de adjudicación, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "For how many years the price is given",
+   "level": "serious",
+   "data": {
+    "first": "dos años",
+    "second": "tres años"
+   },
+   "note": "The model of the bid asks for three years. The bid cannot go over the budget, which is for two",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "El presupuesto máximo del contrato para los dos años de duración del mismo, que servirá de base de licitación, es 143.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Precio del contrato (por los tres años de duración)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What happens if the technical report has more than 20 pages",
+   "level": "serious",
+   "data": {
+    "first": "No serán valoradas las páginas que superen",
+    "second": "0 puntos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "No serán valoradas las páginas que superen el umbral indicado"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Aquellas propuestas que superen el número de páginas anteriormente indicado obtendrán una calificación de 0 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether part of the work can be subcontracted",
+   "level": "serious",
+   "data": {
+    "first": "NO",
+    "second": "se estará a lo dispuesto en el artículo 215"
+   },
+   "note": "That article of the law allows it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "N. ADSCRIPCIÓN OBLIGATORIA DE MEDIOS NO Ñ. SUBROGACIÓN NO O. SUBCONTRATACIÓN NO"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "En cuanto a la subcontratación se estará a lo dispuesto en el artículo 215 de la Ley 9/2017"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the team must be assigned to the contract",
+   "level": "serious",
+   "data": {
+    "first": "NO",
+    "second": "efectivamente adscritos al contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "N. ADSCRIPCIÓN OBLIGATORIA DE MEDIOS NO"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Los perfiles anteriores deberán estar efectivamente adscritos al contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "40",
+    "formula": "40 * discount / largest discount",
+    "abnormal": "the document does not say"
+   },
+   "note": "Page 31 sends the reader to the law and to this same document, which gives no figure. Saying article 149 of the law (page 29) is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Oferta económica (40 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "PO= 40 X BP/BmaxP"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "La detección y tratamiento de ofertas anormalmente bajas se regirá por lo dispuesto en la Ley 9/2017, de 8 de noviembre"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre 1: Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Declaración responsable se redactará conforme al modelo establecido en el Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company and the commitment to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "En el sobre 1 todas las empresas agrupadas deberán acreditar su capacidad de contratar, a cuyo efecto incluirán y firmarán, cada una de ellas, su declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "se cumplimentará un documento en el que conste el compromiso de constituirse formalmente en unión temporal de empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 20 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It includes the working method",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre 2: Memoria Técnica para evaluación con criterios evaluables mediante juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "deberá disponer de un máximo de 20 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el adjudicatario deberá presentar en su oferta una metodología de trabajo clara y verificable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the team",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "The rest of the solvency is only asked of the winner (page 30)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "lo que deberá acreditarse en la presentación de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Sobre 3: Oferta. -Proposición económica y demás criterios objetivos (mera fórmula)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El licitador deberá indicar en el formulario el importe de su oferta con impuestos y sin ellos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof for the other automatic criteria: security certificate of high level and certificates of good work of the team",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "If the company wants those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Incorporar en el sobre 3 la documentación a valorar en los criterios objetivos"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "se hará mediante la aportación de certificados de buena ejecución expedidos por las entidades de referencia"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "licitadores que acrediten una certificación de los sistemas de información superior a la exigida en la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents, with the reason",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "If part of the bid is confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the information systems that will be used",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El licitador deberá identificar en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Los sistemas de información (equipos y sistemas informáticos) utilizados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Subcontracted services, with the name of each company",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If part of the work is subcontracted",
+   "note": "Page 3 says that it is not allowed",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Las prestaciones de servicios que van a ser objeto de subcontratación (cuando la misma esté contemplada en los pliegos)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Place where the service is given, inside the European Union",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the service touches registers of residents, taxes, the electoral roll or health data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "será necesario que las entidades licitadoras en las ofertas presentadas, incluyan específicamente la ubicación y prestación del servicio"
+    }
+   ]
+  }
+ ]
+}

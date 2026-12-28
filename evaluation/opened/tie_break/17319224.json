@@ -1,0 +1,554 @@
+{
+ "tender": "17319224",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "81.000 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles",
+    "field": "en el ámbito al que se refiere el contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La cifra anual de negocios en el ámbito al que se refiere el contrato, referida al mejor ejercicio dentro de los tres últimos disponibles, deberá ser al menos una vez y media del valor anual medio del contrato (81.000 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services of the last three years",
+   "data": {
+    "amount": "37.800,00 €",
+    "years": "tres últimos años"
+   },
+   "note": "In the year of most work. Similar means CPV codes that start with 722. New companies can show instead a digital platform, five computers and five technicians with a degree (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Una relación de los principales servicios o trabajos realizados que sean de igual o similar naturaleza que los que constituyen el objeto del contrato, en el curso de los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "una cifra igual o superior al 70% de la anualidad media en el año de mayor ejecución (37.800,00 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "en el curso de los tres últimos años, atendiendo a tal efecto a los tres primeros dígitos del código CPV 722"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Two people to advise the teachers",
+   "data": {
+    "people": "mínimo de 2 profesionales",
+    "degree": "titulaciones oficiales relacionadas con la educación o comunicación audiovisual"
+   },
+   "note": "The administrative document asks for no promise of people (page 9 of its own numbering), so nobody asks for their papers before the award.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "equipo de mediación que esté compuesto por un mínimo de 2 profesionales que cuenten con titulaciones oficiales relacionadas con la educación o comunicación audiovisual"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El asesoramiento a los docentes, mínimo de dos profesionales con titulación adecuada"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El asesoramiento a los docentes, mínimo de dos profesionales con titulación adecuada"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Rights to show the films of the catalogue, with the contracts",
+   "data": {
+    "films": "un mínimo de 140 obras audiovisuales"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "It is shown when the buyer asks for it. Each irregularity costs 5 % of the price (administrative, page 47)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El adjudicatario debe disponer de los derechos necesarios para poder visualizar las obras a través de la plataforma"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "deberá estar en disposición de exhibir los contratos de la cesión de derechos de las obras que le sean solicitados"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "un mínimo de 140 obras audiovisuales de alto valor educativo y cultural"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the Duero platform of the region, with the data up to date",
+   "data": {
+    "register": "Plataforma Duero de Contratación electrónica"
+   },
+   "note": "Without it the bid is left out. The register of bidders of the State is not compulsory here (page 38)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Los licitadores también deberán darse de alta o actualizar sus datos en la Plataforma Duero de Contratación electrónica"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "el incumplimiento de esta obligación por los licitadores dará lugar a su exclusión del procedimiento de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 por ciento del importe de adjudicación del contrato"
+   },
+   "note": "It can be kept back from the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "garantía definitiva del 5 por ciento del importe de adjudicación del contrato, excluido el Impuesto sobre el Valor Añadido"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "GARANTÍA PROVISIONAL: No GARANTÍA DEFINITIVA: Sí Descripción de las garantías: 5% Constitución mediante retención de precio: Sí"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered",
+   "data": {
+    "cause": "cumplir la proposición que hubiese realizado con arreglo a los criterios de adjudicación"
+   },
+   "note": "There are smaller penalties first: 0,5 % of the price for each training session or outing not given and 1 % for each webinar.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "el contratista está obligado a cumplir la proposición que hubiese realizado con arreglo a los criterios de adjudicación. La observancia de este cumplimiento reviste el carácter de obligación contractual esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El incumplimiento de las obligaciones contractuales de carácter esencial definidas en el presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "queda obligado a observar el cumplimiento de la oferta que hubiese realizado con arreglo a los criterios de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Films without the rights to show them",
+   "data": {
+    "cause": "los incumplimientos superan el 10% de las obras del catálogo"
+   },
+   "note": "Before that, each irregularity costs 5 % of the price of the award.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "los incumplimientos superan el 10% de las obras del catálogo, dará lugar a la resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El adjudicatario debe disponer de los derechos necesarios para poder visualizar las obras a través de la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "5% del precio de adjudicación del contrato, excluido IVA, por cada irregularidad detectada"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The platform has to be open to its users from the day after signing",
+   "data": {
+    "deadline": "desde el día siguiente a la fecha de formalización del contrato"
+   },
+   "note": "Or from 1 September 2025, if the contract is signed before.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El plazo durante el cual los usuarios podrán acceder a la plataforma: 24 meses, contados desde el 1 de septiembre de 2025, o desde el día siguiente a la fecha de formalización del contrato, si ésta fuera posterior"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many webinars have to be given",
+   "level": "serious",
+   "data": {
+    "first": "durante cada curso escolar",
+    "second": "durante la vigencia del contrato"
+   },
+   "note": "Two each school year, as the budget also counts them, or two in the whole contract. It changes the work, the points and the 1 % penalty for each one not given.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "La empresa adjudicataria deberá impartir durante cada curso escolar de ejecución del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Organización de dos webinars online complementarios o formaciones similares para resolver dudas e incidencias"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "dos webinars online complementarios o formaciones similares durante la vigencia del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "se han tenido en cuenta los siguientes costes anuales"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "formaciones similares durante la vigencia del contrato (como mínimo dos)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many films need teaching material: 60 % of the catalogue offered, or 60 % of 140",
+   "level": "serious",
+   "data": {
+    "first": "un 60% de las obras audiovisuales del catálogo",
+    "second": "un 60% de 140 obras audiovisuales"
+   },
+   "note": "With a catalogue of 300 films it is 180 or 84. It is the same with the films with subtitles, 50 % (technical document, page 6, and administrative, page 19)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "recursos pedagógicos para trabajar como mínimo un 60% de las obras audiovisuales del catálogo en el aula"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "(como mínimo un 60% de 140 obras audiovisuales)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the servers have to be of the company",
+   "level": "serious",
+   "data": {
+    "first": "En servidores propios del contratista",
+    "second": "Solo podrá subcontratar el hosting externo de los servidores"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "El tratamiento de los datos que sea necesario realizar para la correcta ejecución del contrato se llevará a cabo: En servidores propios del contratista encargado del tratamiento de datos"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Solo podrá subcontratar el hosting externo de los servidores que den soporte al servicio así como los servicios de administración y mantenimiento de los servidores"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The number of the tender",
+   "level": "minor",
+   "data": {
+    "first": "A2025/006214",
+    "second": "A2025/003799"
+   },
+   "note": "The wrong one is in the model of the declaration, annex 2, and in annex 9",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "CÓDIGO DE EXPEDIENTE A2025/006214 CONTRATO SERVICIOS"
+    },
+    {
+     "document": "administrative",
+     "page": 89,
+     "quote": "Licitación: A2025/003799.- SERVICIO DE CINECLUBS ESCOLARES DE LA COMUNIDAD DE CASTILLA Y LEÓN"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the agreement on personal data lasts",
+   "level": "minor",
+   "data": {
+    "first": "24 meses como máximo",
+    "second": "La misma duración que el contrato principal"
+   },
+   "note": "The contract lasts two years and the extension another two, so with the extension it is 48 months.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 106,
+     "quote": "El presente acuerdo tiene una duración de 24 meses como máximo, coincidente con el plazo de ejecución del contrato y su prórroga"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Plazos parciales: No Prórrogas convencionales previstas: Sí Duración: La misma duración que el contrato principal"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the whole contract",
+   "data": {
+    "points": "55",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "a bid more than 10 % below the average of the bids. That 10 % goes down 0.111 for each point in the other criteria, until 5 % with all the 45 points"
+   },
+   "note": "A bid equal to the budget gets no points, and one above it is rejected.",
+   "calculated": {
+    "abnormal": "0,111 is 0.111"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Se otorgarán 55 puntos a la oferta más favorable. La oferta que coincida con el tipo de licitación obtendrá 0 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "BL = Importe de la baja ofertada por el licitante. B+ = Importe de la mayor baja ofertada"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Ofertas que se desvíen a la baja en más de un 10% de la media aritmética de las ofertas económicas admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Este porcentaje disminuirá en una razón de 0,111 por cada punto que obtenga el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "será del 5 % si la oferta obtiene la puntuación máxima (45 puntos) en la valoración del resto de los criterios"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Precio 55.00 Criterio: Incremento del número de obras audiovisuales del catálogo"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC), Annex 1",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "La cumplimentación del DEUC, que se hará conforme al modelo que se adjunta como Anexo 1 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Una declaración responsable que deberá cumplimentarse conforme al formulario normalizado del DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "cada empresa integrante de la futura UTE deberá presentar un formulario normalizado del DOCUMENTO EUROPEO ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company relies on the means of another one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "cada una de ellas a cuya capacidad recurra deberá aportar declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration and commitments, Annex 2",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also holds the Spanish courts for foreign companies, what will be subcontracted, where the servers are and the promise of secrecy. Each member of a joint venture signs one.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberá aportarse una DECLARACIÓN RESPONSABLE DE PERTENENCIA O NO A UN GRUPO DE EMPRESAS"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Esta indicación será realizada por el licitador en el Anexo 2 Modelo de declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "Sujeción a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 89,
+     "quote": "Anexo 2 DECLARACIÓN RESPONSABLE/COMPROMISO MÚLTIPLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Person who receives the notices, Annex 3",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Leaving it out is a reason to be excluded.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "el licitador deberá cumplimentar el Anexo 3"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El incumplimiento de esta obligación por el licitador será motivo de exclusión del procedimiento"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and the other offers judged by formula, Annex 5",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Showing any of it in envelope 1 means exclusion.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº2: PROPOSICIÓN RELATIVA A LOS CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "habrá de incluir, necesariamente, la oferta económica, que se hará conforme al modelo que se adjunta"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "Anexo 5 MODELO DE PROPOSICIÓN ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SI EN EL SOBRE NÚMERO 1 FIGURASE DOCUMENTACIÓN CORRESPONDIENTE AL SOBRE NÚMERO 2, EL LICITADOR SERÁ EXCLUIDO"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La oferta realizada con arreglo a estos criterios de adjudicación se incluirá en el sobre nº2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "note": "Each one with the stamp CONFIDENCIAL",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "los licitadores deberán especificar expresamente qué documentos de la proposición tienen carácter confidencial y los motivos y circunstancias"
+    }
+   ]
+  }
+ ]
+}

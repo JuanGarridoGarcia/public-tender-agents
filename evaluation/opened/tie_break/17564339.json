@@ -1,0 +1,309 @@
+{
+ "tender": "17564339",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "The document takes it for granted: it asks for the certificate and does not say what a company does without it. There is no solvency or guarantee, because it is the shortest procedure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El archivo electrónico o sobre deberá contener la documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "a) Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Declara que las circunstancias y datos que figuran inscritos en el ROLECE no han experimentado variación desde la fecha de la certificación del ROLECE presentada a esta licitación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defective work, or not reaching the minimum of the documents or of the bid: 1 % of the budget, and more if it is serious or very serious",
+   "data": {
+    "maximum": "10 por 100"
+   },
+   "note": "Delay costs 0,60 € a day for each 1.000 €; faults with the environment, up to 600 € (page 30)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "la cuantía de la sanción será un 1 por 100 del presupuesto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "podrán alcanzar hasta un 5 por 100 o hasta el máximo legal del 10 por 100, respectivamente"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer stops the contract for good, or withdraws from it",
+   "data": {
+    "cause": "La suspensión definitiva del contrato acordada por ENAIRE"
+   },
+   "note": "The document does not say what it would pay",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "La suspensión definitiva del contrato acordada por ENAIRE"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El desistimiento. Cuando la resolución del contrato sea por causas imputables al contratista"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The company disappears or joins another one, and the buyer does not accept the new one",
+   "data": {
+    "cause": "La extinción de la personalidad jurídica de la sociedad mercantil contratista"
+   },
+   "note": "The same happens if a self-employed contractor dies and the heirs offer to go on",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La extinción de la personalidad jurídica de la sociedad mercantil contratista"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "ENAIRE puede admitir o desechar el ofrecimiento, sin que en este último caso haya derecho a indemnización alguna"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "under three bids: none; three or four: discount more than 10 points over the average discount; five or more: discount more than 10 points over the reference discount, which is the average of the ones within one standard deviation"
+   },
+   "note": "No unit price can be over the ones of the technical document (page 16). The formulas of page 9 are pictures in part. The company has three days at least to explain a low bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El único criterio de valoración será el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Las ofertas se clasificarán por orden creciente en función del precio ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se considerará más ventajosa la oferta más económica y que cumpla con todo lo exigido en el PPT"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Cuando el número de las ofertas a considerar sea menor de tres no se podrá considerar ninguna como anormalmente baja"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mayor o igual que cinco: BO > BR + 10"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "menor que cinco y mayor que dos: BO > BM + 10"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the official register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies in the register",
+   "note": "The document does not say that being in the register is compulsory",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "La prueba del contenido del Registro se efectuará mediante certificación del órgano encargado del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "desde la fecha de la certificación del ROLECE presentada a esta licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has inside whether the company belongs to a group and, for foreign companies, that they accept the Spanish courts (pages 35 and 36)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se incluirá declaración responsable de acuerdo al modelo recogido en el anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "cada uno de los empresarios que la componen deberá aportar la correspondiente declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "deberán presentar compromiso de constituirse formalmente en unión temporal en caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate on the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "se acreditará mediante informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical document: that the product fits, and detail of the supply",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also says that the company accepts to be paid only for what it really delivers (technical document, page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Documentación que demuestren la adecuación técnica a la oferta del pliego. - Detalle del suministro ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "With the number of units and the price of each one. Another model leaves the bid out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Proposición según Anexo I firmada por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Se incluirá en las ofertas el desglose en partidas unitarias todos y cada uno de los elementos que integran el suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán presentar sus ofertas a través de la Plataforma de Contratación del Sector Público, en un único archivo electrónico o sobre"
+    }
+   ]
+  }
+ ]
+}

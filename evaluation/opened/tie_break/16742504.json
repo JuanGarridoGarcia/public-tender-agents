@@ -1,0 +1,551 @@
+{
+ "tender": "16742504",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "150.490,00 €"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "por importe igual o superior a: - 150.490,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "data": {
+    "amount": "70.343,00 €"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "Companies younger than five years prove it in another way",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual a: - 70.343,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "Nivel ALTO"
+   },
+   "note": "The document does not say if it is about the company or about the programs, nor how it is proved",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "Cumplimiento Esquema Nacional Seguridad: Nivel ALTO"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El incumplimiento de los requisitos especificados en este pliego podrá suponer la exclusión del licitador"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Certification of the maker of the firewall for the company that installs it",
+   "data": {
+    "level": "certificación Gold"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "El implantador deberá poseer al menos la certificación Gold del fabricante"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El incumplimiento de los requisitos especificados en este pliego podrá suponer la exclusión del licitador"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the contract",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Garantía definitiva (*) 5 %"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Se tendrá que depositar un 5% del importe del precio del contrato con una garantía definitiva"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price of the contract without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Garantía complementaria (**) 5 %"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Por ofertas inicialmente incursas en presunción de anormalidad: 5% del importe del precio del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not starting in time, stopping, or three serious faults in a quarter",
+   "data": {
+    "percentage": "hasta el 10% del precio del Contrato"
+   },
+   "note": "Breaking the rules of subcontracting costs up to 50 % of the subcontract and can end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "se considerarán faltas muy graves (penalidad hasta el 10% del precio del Contrato): - No dar comienzo la prestación del suministro contratado dentro del plazo establecido"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "una penalidad de hasta un 50 por ciento del importe del subcontrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A change in who controls the company",
+   "data": {
+    "cause": "un cambio de control societario"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "así como un cambio de control societario en la persona jurídica entendiendo control según lo estipulado en el artículo 42 del Código de Comercio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Changing the people or the means of the bid without permission",
+   "data": {
+    "cause": "sin contar con la previa autorización"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "la sustitución de tales medios no podrá efectuarse sin contar con la previa autorización de la Entidad contratante"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "se considerará causa de resolución del contrato el incumplimiento de alguna de las obligaciones citadas en los apartados anteriores"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Fines of any kind reach 5 % of the price",
+   "data": {
+    "amount": "un múltiplo del 5% del precio del contrato"
+   },
+   "note": "One minor fault can already cost 5 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Cuando las penalidades, por cualquier causa, alcancen un múltiplo del 5% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "el órgano de contratación estará facultado para proceder a la resolución del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Liability insurance, which also covers professional liability, during the whole contract",
+   "data": {
+    "amount": "300.000 €"
+   },
+   "note": "The document does not say when it is shown",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "X SI NO Limite indemnización de la póliza: RC GENERAL/RC PROFESIONAL 300.000 €"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "La persona adjudicataria ha de presentar, además del certificado, la póliza, el recibo de pago de la misma"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the contract has to be signed",
+   "level": "serious",
+   "data": {
+    "first": "quince días hábiles",
+    "second": "quince días naturales"
+   },
+   "note": "Not signing in time costs 3 % of the budget and the contract goes to the next company (page 28)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "no más tarde de los quince días hábiles siguientes a aquel en que se realice la notificación de la adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Plazo: Antes de quince días naturales desde la remisión de la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether breaking the special conditions of execution ends the contract",
+   "level": "serious",
+   "data": {
+    "first": "será causa de resolución del contrato",
+    "second": "NO"
+   },
+   "note": "Page 32 only gives penalties for it, and page 27 also says that it ends the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "igualmente consideradas esenciales y cuyo incumplimiento será causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Atribución del carácter de obligación contractual esencial cuyo incumplimiento será causa de resolución [art. 211.f) de la LCSP]: SÍ ☐ NO ☒"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The guarantee of the installation",
+   "level": "serious",
+   "data": {
+    "first": "2 años",
+    "second": "dos meses"
+   },
+   "note": "Page 62 gives 24 months from the delivery of each supply",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "El adjudicatario deberá garantizar por tanto como mínimo por 2 años IN SITU los bienes objeto del presente contrato así como el montaje y la instalación efectuada"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El proyecto dispondrá de una garantía de al menos dos meses desde su fecha de finalización"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "54 of 100",
+    "formula": "points * (1 - (bid - lowest) / budget)",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 10 points below the average, leaving out the highest one if it is more than 10 points above it, and always when it is more than 25 points lower; four or more, more than 10 points below the average, worked out again without those that are more than 10 points above it, or with the three lowest if fewer than three are left",
+    "minimum": "20 of the 40 points that depend on a judgement"
+   },
+   "note": "The formula is a picture. The price has four parts, each with its own maximum. The other 6 points by formula are for delivering in 10 or 5 working days instead of 15",
+   "calculated": {
+    "formula": "the 1 is a symbol of the picture"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "PSe = Presupuesto Oferta más Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "PL = Presupuesto de Licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Hasta un máximo de 54 Puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "CRITERIOS SUBJETIVOS 40 TOTAL PUNTOS 100"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el precio de su oferta sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "la oferta cuyo precio sea inferior en más de 20 unidades porcentuales al de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "las ofertas cuyos precios sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "las ofertas cuyos precios sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Será necesario obtener una puntuación igual o superior a 20 puntos en el conjunto de los criterios sometidos a Juicio de Valor"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of annex I.1, or DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It also has the group of companies and the promise of foreign companies to accept the Spanish courts, which page 13 asks for apart",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Anexo I Declaración Responsable del procedimiento que corresponda"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se incluirá una declaración responsable, según el Anexo I.1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se puede entregar el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration or DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The written promise of article 75.2 is only for the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "cada una de ellas también deberá presentar la declaración responsable o el documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the linked companies that also bid, annex II",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies of the same group that bid separately",
+   "note": "Not sending it means that there are none",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Anexo II Declaración sobre Empresas vinculadas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "si dos o más empresas vinculadas presentan ofertas, todas ellas deberán cumplimentar y presentar el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to keep the special conditions of execution, annex VII",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Anexo VII Compromiso observancia obligatoria condiciones especiales de ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom, annex IX",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Anexo IX Declaración sobre la parte del objeto del contrato cuya ejecución se propone subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "1 Sobre A DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "It says inside which parts are confidential, and why. All in one PDF",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Memoria descriptiva. - Características y calidad técnica y funcional de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "La oferta técnica presentada deberá estar debidamente firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "2 Sobre B DOCUMENTACIÓN SUJETA A VALORACIÓN CON CRITERIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and delivery time, annex III",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "ANEXO III: Oferta criterios de valoración cuantificables automáticamente o mediante fórmulas"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "3 Sobre C DOCUMENTACIÓN SUJETA A VALORACIÓN CON CRITERIOS"
+    }
+   ]
+  }
+ ]
+}

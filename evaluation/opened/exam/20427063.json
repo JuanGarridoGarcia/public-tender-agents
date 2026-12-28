@@ -1,0 +1,486 @@
+{
+ "tender": "20427063",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract in one of the last three years, compared with the average yearly value of the contract",
+   "data": {
+    "times": "una vez y media"
+   },
+   "note": "The document gives no figure in euros. The estimated value is 191,160 € for five years (administrative, pages 6 and 14)",
+   "calculated": "1.5 * 191160 / 5 = 57348",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "volumen anual de negocios en los tres últimos ejercicios en el ámbito de la actividad correspondiente al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "superior al menos una vez y media al valor anual medio estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies or works in the best of the last three years",
+   "data": {
+    "percentage": "70%"
+   },
+   "note": "The document gives no figure in euros",
+   "calculated": "0.7 * 191160 / 5 = 26762.40",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "relación de los principales suministros o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "como mínimo, del 70% del valor anual medio estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "la garantía definitiva ascenderá al 5 % del precio final ofertado, excluido el Impuesto sobre el Valor Añadido (IVA)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Subcontracting, which is forbidden, of the amount given to others",
+   "data": {
+    "percentage": "50%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Por infracción de las condiciones establecidas para la subcontratación: 50% del importe subcontratado"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Giving any part of the work to another company",
+   "data": {
+    "duty": "No se permite la subcontratación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "No se permite la subcontratación del presente contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "pudiendo dar lugar a la imposición de penalidades y/o a la resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "El incumplimiento de las limitaciones establecidas en materia de subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Subcontracting is forbidden, but the bid must say if the servers will be subcontracted and to whom",
+   "level": "serious",
+   "data": {
+    "first": "No se permite la subcontratación",
+    "second": "tienen previsto subcontratar los servidores"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "No se permite la subcontratación del presente contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "se incluirá en el sobre número 2 la indicación de si tienen previsto subcontratar los servidores o servicios asociados a ellos"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "va a subcontratar los servidores a"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From how many workers an equality plan is asked for",
+   "level": "serious",
+   "data": {
+    "first": "más de 250 trabajadores",
+    "second": "más de 100 trabajadores"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "en el caso de empresas de más de 250 trabajadores, en la citada declaración se indicará que cuentan con un plan de igualdad"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Que la empresa a la que representa emplea a más de 100 trabajadores y cuenta con un plan de igualdad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which functions of the tool give points: the technical document values a longer list, with LaTeX, Overleaf and duplicates, and the table of points only has eight",
+   "level": "serious",
+   "data": {
+    "first": "se valorará",
+    "second": "la puntuación asignada"
+   },
+   "note": "The table is on pages 11 and 12 of the administrative document, and the list on pages 4 to 7 of the technical one",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Asimismo, se valorará -conforme se determina en la cláusula correspondiente del Pliego de Cláusulas Administrativas Particulares- que la herramienta de gestión de referencias bibliográficas cumpla las siguientes especificaciones"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Que permita la integración con Overleaf"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se indican los conceptos de la oferta evaluables mediante juicio de valor y que estructurarán la Memoria Técnica Descriptiva, señalando para cada uno de ellos los aspectos a considerar y la puntuación asignada"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "51",
+    "formula": "51 * lowest bid / bid",
+    "abnormal": "article 149 of the LCSP",
+    "minimum": "30 points in the technical part"
+   },
+   "note": "The formula is a picture. Saying that it cannot be read, with its page, is also right. The document gives no figure for abnormally low bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Oferta económica. (Hasta 51 puntos.)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Ofb es la oferta menor de las presentadas. Ofx es la oferta del licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Si se identificase alguna proposición que pueda ser considerada anormalmente baja, se realizará la tramitación prevista en el artículo 149 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Quedarán excluidos los licitadores que no alcancen una puntuación mínima de 30 puntos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "conforme al formulario normalizado del “documento europeo único de contratación” (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of respect for values and human rights, annex VII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "según el modelo del Anexo VII de este pliego, relativo a la Declaración de respeto de valores y Derechos Humanos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with a disability and the equality plan, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración responsable, conforme al modelo fijado en el anexo III al presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and the other documents of each company, and the commitment with the share of each one",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "cada uno de los que la componen deberá acreditar su capacidad de obrar presentando todos y cada uno de ellos un formulario DEUC separado"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "debiendo acompañar asimismo un escrito de compromiso"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their resources",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "deberá también aportar el DEUC separado de dicha/s entidad/es"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of being in a group with another bidder",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of a group that present different bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Empresas pertenecientes a un mismo grupo"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Acceptance of the Spanish courts, annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE Nº 1 \"DOCUMENTACIÓN ADMINISTRATIVA\" que incluirá, preceptivamente, los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Las empresas extranjeras deberán presentar declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Which documents are confidential",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If there is confidential information",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Los licitadores deberán indicar la documentación o información aportada a la licitación que tenga carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "How the tool meets every technical requirement",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "SOBRE Nº 2. “DOCUMENTACIÓN TÉCNICA RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Descripción de cómo la herramienta de gestión de referencias bibliográficas cumple todos los requisitos especificados en el Pliego de Prescripciones Técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 12 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "SOBRE Nº 2. “DOCUMENTACIÓN TÉCNICA RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Memoria Técnica: Descripción de cómo la herramienta"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La Memoria técnica no podrá tener una extensión superior a 12 páginas por una sola cara"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Training plan",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "SOBRE Nº 2. “DOCUMENTACIÓN TÉCNICA RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Plan de formación: descripción de la formación a usuarios prevista para la herramienta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Phases and milestones of the set-up, with the control and follow-up",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Only asked for in annex V. The technical document also asks for a first outline of the work programme (page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "SOBRE Nº 2. “DOCUMENTACIÓN TÉCNICA RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Documento que indique las distintas fases e hitos de las fases de configuración e implantación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "If the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "Annex VI, on where the servers are, is only for the winner (page 37)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "se incluirá en el sobre número 2 la indicación de si tienen previsto subcontratar los servidores o servicios asociados a ellos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex I",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE Nº 3. “DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN AUTOMÁTICOS”. Este sobre contendrá: 1. La proposición económica, según el modelo establecido en el Anexo I"
+    }
+   ]
+  }
+ ]
+}

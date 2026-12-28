@@ -1,0 +1,637 @@
+{
+ "tender": "17159092",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the field of the contract, best of the last three years",
+   "data": {
+    "amount": "igual o superior al exigido en el anuncio de licitación",
+    "years": "tres últimos disponibles"
+   },
+   "note": "The published notice repeats this sentence and gives no figure. Another page says that nobody has to prove it (page 6)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "por importe igual o superior al exigido en el anuncio de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El volumen de negocios mínimo anual exigido no excederá de una vez y media el valor estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years",
+   "data": {
+    "yearly": "70 por ciento de la anualidad media del contrato",
+    "one contract": "20% del presupuesto base de licitación",
+    "years": "tres últimos años"
+   },
+   "note": "With certificates. Similar means the same first three digits of the CPV code. Another page says that nobody has to prove it (page 6)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Relación de los principales servicios efectuados en los tres últimos años, de igual o similar naturaleza"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "uno de los contratos haya tenido un precio igual o superior al 20% del presupuesto base de licitación del presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Data protection officer",
+   "data": {
+    "certificate": "certificada como Delegado de Protección de Datos por una entidad de certificación acreditada por ENAC",
+    "degree": "título universitario de grado/licenciatura en Derecho",
+    "experience": "al menos cinco años como Delegado de Protección de Datos"
+   },
+   "note": "Either the certificate or the degree in law, and the five years in both cases. This person has to be at the town hall at least one full day a month",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "deberá estar certificada como Delegado de Protección de Datos por una entidad de certificación acreditada por ENAC, conforme a la norma UNE-EN ISO/IEC 17024:2012"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "o bien estar en posesión del título universitario de grado/licenciatura en Derecho"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "experiencia demostrada de al menos cinco años como Delegado de Protección de Datos"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Definitive guarantee",
+   "data": {
+    "percent": "5 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "constitución de la garantía definitiva por importe del 5 por 100 del precio final ofertado, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "percent": "5 %"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "The table of page 5 says there is none",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "deberá constituir una garantía complementaria por importe del 5 % del precio final ofertado, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions on employment, equality and work safety",
+   "data": {
+    "penalty": "10%",
+    "base": "precio del contrato"
+   },
+   "note": "The table ticks eight conditions, each one with 10%, and one of them is hiring people with disabilities or at risk of exclusion",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "las penalidades proporcionales a la gravedad del incumplimiento serán hasta el 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Contratación de personas con discapacidad o en riesgos de exclusión social X 10% del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Combatir el paro (jóvenes y mujeres) X 10% del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "las penalidades proporcionales a la gravedad del incumplimiento serán hasta el 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the solvency has to be proved",
+   "level": "serious",
+   "data": {
+    "first": "se eximirá a los licitadores de la acreditación de la solvencia",
+    "second": "deberá aportar la documentación acreditativa de su solvencia económica, financiera y técnica"
+   },
+   "note": "Page 6 says it both for the economic and for the technical solvency",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "se eximirá a los licitadores de la acreditación de la solvencia económica y financiera"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "La entidad propuesta deberá aportar la documentación acreditativa de su solvencia económica, financiera y técnica de conformidad con lo señalado en la cláusula 9"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "la acreditación de la solvencia económica, financiera y técnica se realizará por los siguientes medios"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When a bid is abnormally low, with three or more bids",
+   "level": "serious",
+   "data": {
+    "first": "más de 10 unidades porcentuales a la media aritmética",
+    "second": "reducción superior al 18% respecto a la media aritmética"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Cuando concurran tres o más licitadores, las ofertas que propongan una reducción superior al 18% respecto a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Extra guarantee",
+   "level": "serious",
+   "data": {
+    "first": "Garantía complementaria No",
+    "second": "garantía complementaria por importe del 5 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Garantía complementaria No"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Si su oferta hubiese estado incursa inicialmente en presunción de anormalidad, además de la garantía reseñada, deberá constituir una garantía complementaria por importe del 5 % del precio final ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Yearly budget, in words and in figures",
+   "level": "serious",
+   "data": {
+    "first": "CINCO MIL QUINIENTOS SESENTA EUROS",
+    "second": "5.510 €"
+   },
+   "note": "The rest of the documents say 5.510 €",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El presupuesto base anual del presente contrato es de CINCO MIL QUINIENTOS SESENTA EUROS (5.510 €), impuestos no incluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El presupuesto base de licitación tiene un importe de 5.510 € más el IVA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the price can be in envelope 2: it is the place for it, and the same page says that putting it there leaves the bid out",
+   "level": "serious",
+   "data": {
+    "first": "se incluirá la proposición económica",
+    "second": "no podrá figurar ninguna información relativa al precio"
+   },
+   "note": "The sentence comes from a tender with three envelopes. Here there are two",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "se incluirá la proposición económica que se presentará redactada conforme al modelo fijado en el Anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "En este Sobre nº 2 no podrá figurar ninguna información relativa al precio ni al contenido del Sobre nº 3"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Las proposiciones se presentarán en DOS SOBRES cerrados"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 2 de «CRITERIOS VALORABLES EN CIFRAS O PORCENTAJES» (Proposición económica y ampliación de la formación)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Last day to ask questions",
+   "level": "minor",
+   "data": {
+    "first": "6 días antes del transcurso del plazo",
+    "second": "12 días antes del transcurso del plazo"
+   },
+   "note": "The buyer answers 3 days before the end in one page and 6 days before in the other",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "a condición de que la hubieren pedido al menos 6 días antes del transcurso del plazo de presentación de las proposiciones"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "el requerimiento de información que la persona interesada hubiere formulado al menos 12 días antes del transcurso del plazo de presentación de las proposiciones"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time the buyer has to award the contract",
+   "level": "minor",
+   "data": {
+    "first": "tres meses",
+    "second": "UN MES"
+   },
+   "note": "After that time the companies can take their bids back",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "el plazo máximo para efectuar la adjudicación será de tres meses a contar desde la apertura de las proposiciones"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "La adjudicación del contrato deberá realizarse en el plazo máximo de UN MES, a contar desde el día siguiente al de la apertura del primer sobre"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60",
+    "formula": "60 * lowest / bid",
+    "abnormal": "pages 7 and 25 give different rules: with three bidders or more, more than 10 points below the average (page 7), or a reduction over 18 % from the average (page 25); with two, more than 20 points or 20 % below the other bid; with one, more than 25 points or 25 % below the budget"
+   },
+   "note": "On page 7, with three bidders, a discount over 25 points is always too low",
+   "calculated": {
+    "abnormal": "7 and 25 are also page numbers"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se valorará con un máximo de 60 puntos a la oferta más económica"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "P = (POM÷PO) x 60"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "concurriendo un solo licitador, se proponga una reducción superior al 25%"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Cuando concurran dos licitadores, la oferta que proponga una reducción superior al 20 %"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "las ofertas que propongan una reducción superior al 18%"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Mejor oferta económica (De 0 a 60 puntos)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración responsable de conformidad con lo dispuesto en el artículo 140 LCSP, cuyo modelo consiste en el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company uses the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando se recurra a la solvencia y medios de otras empresas de conformidad con el artículo 75 LCSP, cada una de ellas deberán presentar la declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Adicionalmente a la declaración se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the same group that also bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of a group in which another one also bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "distintas proposiciones para concurrir individualmente a la adjudicación, deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "las empresas pertenecientes a un mismo grupo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on workers with disabilities, employment duties and equality",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The clause calls it annex III, but its model is annex IV. Annex III is the declaration of not being banned",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Declaración responsable conforme al modelo del Anexo III relativa al cumplimiento de la obligación de contar con un dos por ciento de trabajadores con discapacidad"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "MODELO DE DECLARACIÓN RESPONSABLE RELATIVA A HALLARSE AL CORRIENTE DEL CUMPLIMIENTO DE LA OBLIGACIÓN DE CONTAR CON UN DOS POR CIENTO DE TRABAJADORES CON DISCAPACIDAD"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the training of the data protection officer",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "documentos acreditativos de la formación del Delegado de Protección de datos propuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the service",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Memoria de prestación del servicio, con concreta referencia a su adaptabilidad al programa tipo privacy driver o similar"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE Nº 1 , de «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS»"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid and extra training hours, annex I",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The receipt of the platform has to be sent by e-mail on the same day (page 19). The model names another contract, about parking software",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "SOBRE Nº 2 “CRITERIOS VALORABLES EN CIFRAS O PORCENTAJES”"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "se incluirá la proposición económica que se presentará redactada conforme al modelo fijado en el Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "MODELO DE PROPOSICIÓN ECONÓMICA Y DE CRITERIOS EVALUABLES DE FORMA AUTOMATICA"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 2 de «CRITERIOS VALORABLES EN CIFRAS O PORCENTAJES» (Proposición económica y ampliación de la formación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the confidential documents, annex V",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "note": "The heading of its model names only envelope 1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "una declaración a incluir en cada sobre, designando qué documentos administrativos y técnicos y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "SOBRE Nº 1, DE «DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y DE CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "cada empresa participante aportará la declaración responsable del apartado uno de esta cláusula"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report that their country admits Spanish companies",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Las restantes empresas extranjeras podrán contratar si justifican, mediante informe emitido por la correspondiente Oficina"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "que se acompañará a la documentación que se presente, acreditando que el Estado de procedencia de la empresa extranjera admite, a su vez, la participación de empresas españolas"
+    }
+   ]
+  }
+ ]
+}

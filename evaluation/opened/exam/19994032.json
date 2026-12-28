@@ -1,0 +1,617 @@
+{
+ "tender": "19994032",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "123.966,95 €"
+   },
+   "note": "The reason given on the same page says once the estimated value",
+   "calculated": "1.5 * 82644.63 = 123966.95",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "deberá ser al menos una vez y media el valor estimado de contratación, es decir, por importe de 123.966,95 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the last three years, three of them in the same year",
+   "data": {
+    "supplies": "tres",
+    "period": "los tres últimos años"
+   },
+   "note": "The document gives no minimum amount: it says \"al que se indica\", and what comes next is the experience of a person",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "Una relación de los principales suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "haber realizados tres de ellos en el mismo año en los que el importe acumulado sea igual o superior al que se indica"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Person in charge of the services",
+   "data": {
+    "people": "1",
+    "years": "3 años"
+   },
+   "note": "It is also what companies less than five years old must show",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "1 – Encargado de los servicios ≥ 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector, or the one of Andalusia",
+   "data": {},
+   "note": "Having asked for it before the last day for bids is also enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público o en el Registro de Licitadores de la Comunidad Autónoma de Andalucía, en la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "5 % del importe de precio final ofertado (excluido el IVA)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Doing the work badly in a very serious way, of the price of the contract",
+   "data": {
+    "worst": "10%"
+   },
+   "note": "Minor cases 1 % and serious ones 5 %. Fifteen days late, false reports or three serious cases in a year count as very serious (page 56)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "o hasta el máximo legal del 10%,del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "El retraso o suspensión en la prestación del contrato igual o superior a quince días"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Se considerará cumplimiento defectuoso del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not doing what was offered to win points, of the budget of the contract",
+   "data": {
+    "worst": "10%"
+   },
+   "note": "As a rule it is 1 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "su cuantía será un 1% del presupuesto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "podrán alcanzar hasta un 5% o hasta el máximo legal del 10%, respectivamente"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "se ha incumplido alguno o algunos de los compromisos asumidos en su oferta"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not recycling the containers and packages, of the price of the contract",
+   "data": {
+    "worst": "10%"
+   },
+   "note": "As a rule it is 1 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "El contratista tiene la obligación de reciclar para su reutilización los envases utilizados en la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "o hasta el máximo legal del 10% del precio del contrato, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Insurance for damages to others",
+   "data": {
+    "minimum": "500.000,00 €"
+   },
+   "note": "The technical document only says a sufficient amount (page 11)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "cuya póliza alcanzará la cuantía de 500.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "el licitador que resulte adjudicatario deberá tener suscrito el correspondiente seguro de responsabilidad civil"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the four months start",
+   "level": "serious",
+   "data": {
+    "first": "desde la fecha de formalización",
+    "second": "a partir del día siguiente a la recepción de la notificación de la adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "de CUATRO MESES, desde la fecha de formalización del mismo"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "contados a partir del día siguiente a la recepción de la notificación de la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The time to accept the goods after they are delivered",
+   "level": "minor",
+   "data": {
+    "first": "Dentro del mes siguiente a la entrega",
+    "second": "QUINCE (15) DÍAS desde la entrega"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Dentro del mes siguiente a la entrega o realización del objeto"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "tendrá lugar en un plazo de QUINCE (15) DÍAS desde la entrega"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "85",
+    "formula": "85 * lowest bid / bid; a bid equal to the budget gets 0",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three, more than 10 below the average, and always over 25; four or more, more than 10 below the average. With high points for quality: 22, 17, 8 and 8",
+    "minimum": "7,50 points, half of the ones for quality"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "Oferta económica (hasta un máximo de 85 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "Pi = ((Mejor Oferta/Oferta a valorar) * 85)"
+    },
+    {
+     "document": "administrative",
+     "page": 98,
+     "quote": "Se puntuará con 0 puntos aquella oferta que sea igual al precio de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "Si la oferta es inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "en más de 22 unidades porcentuales y ha obtenido al menos el 90% de la puntuación en los aspectos cualitativos"
+    },
+    {
+     "document": "administrative",
+     "page": 101,
+     "quote": "inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 101,
+     "quote": "económicamente inferior en más de 17 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 101,
+     "quote": "Las ofertas inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 101,
+     "quote": "Las ofertas inferiores en más de 8 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "sea inferior al 50% del máximo establecido (menos de 7,50 puntos)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of annex III",
+   "data": {
+    "envelope": "UNO"
+   },
+   "note": "Page 78 and annex III also say single envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "SOBRE UNO: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN RELATIVA A CRITERIOS DE ADJUDICACIÓN CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "se ajustará al modelo que se incluye en el Anexo III"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of having asked for the register, and a declaration",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If not yet in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitida por el correspondiente Registro y de una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company whose means are used",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "If the means of other companies are used",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "SOBRE UNO: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN RELATIVA A CRITERIOS DE ADJUDICACIÓN CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "la declaración responsable de estas, de forma separada y por cada una de las entidades"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint venture",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "SOBRE UNO: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN RELATIVA A CRITERIOS DE ADJUDICACIÓN CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "declaración responsable separada por cada empresa participante"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex IV",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "SOBRE UNO. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS DE ADJUDICACIÓN SUBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "deberán presentar una declaración de compromiso de constitución en unión temporal, conforme al modelo establecido en el anexo IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on disabled workers, labour law and equality, annex V",
+   "data": {
+    "envelope": "UNO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "SOBRE UNO. DOCUMENTACIÓN ADMINISTRATIVA Y CRITERIOS DE ADJUDICACIÓN SUBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "los licitadores deberán aportar declaración responsable, conforme al modelo fijado en el Anexo V"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 40 pages at most",
+   "data": {
+    "envelope": "UNO"
+   },
+   "note": "It includes data sheets, images and drawings to scale. Longer reports get 0 points (page 94)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "en el SOBRE UNO los licitadores, junto con la documentación administrativa, deberán incluir"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Memoria técnica, que detallará con precisión las prestaciones objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "será como máximo de 40 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Data sheets of the products",
+   "data": {
+    "envelope": "UNO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "en el SOBRE UNO los licitadores, junto con la documentación administrativa, deberán incluir"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Fichas técnicas: Descripción detallada de las características y especificaciones de los productos ofertados"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Fichas técnicas detalladas del equipamiento ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Signed declaration that the products follow the rules",
+   "data": {
+    "envelope": "UNO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "en el SOBRE UNO los licitadores, junto con la documentación administrativa, deberán incluir"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Declaración de conformidad: Documento firmado en el que se certifique el cumplimiento de las normativas"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Declaración de conformidad con las normativas requeridas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Official certificates of laboratories for the products",
+   "data": {
+    "envelope": "UNO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "en el SOBRE UNO los licitadores, junto con la documentación administrativa, deberán incluir"
+    },
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Certificados oficiales: Documentación emitida por laboratorios"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Certificados oficiales emitidos por laboratorios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex IX",
+   "data": {
+    "envelope": "DOS"
+   },
+   "note": "Annex IX says single envelope (page 95)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "SOBRE DOS: DOCUMENTACIÓN RELATIVA A CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "deberá ajustarse al modelo que figura en el Anexo IX"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Prices of each article",
+   "data": {
+    "envelope": "DOS"
+   },
+   "note": "It is part of the form of the economic bid, annex IX",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "SOBRE DOS. CRITERIOS EVALUABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 96,
+     "quote": "Deberá aportarse asimismo un detalle con los precios unitarios por artículo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the extra years of warranty",
+   "data": {
+    "envelope": "DOS"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "SOBRE DOS. CRITERIOS EVALUABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Declaración responsable de compromiso de extensión del periodo de garantía"
+    },
+    {
+     "document": "administrative",
+     "page": 96,
+     "quote": "en la que se indique el período de extensión de garantía"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents with the reason, annex VI",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "If part of the bid is confidential",
+   "note": "If the reason is a technical or trade secret, its proof goes with it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "deberá presentarse, en su caso, una declaración por cada sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 94,
+     "quote": "deberá adjuntar la documentación acreditativa de esta circunstancia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the documents in the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En el interior de cada sobre se hará constar en archivo independiente su contenido (índice de documentación aportada)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work that will be subcontracted, its amount and to whom, in annex III",
+   "data": {
+    "envelope": "UNO"
+   },
+   "condition": "If part of the work is subcontracted",
+   "note": "Page 78 says single envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "SOBRE UNO: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN RELATIVA A CRITERIOS DE ADJUDICACIÓN CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "deberá indicar la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    }
+   ]
+  }
+ ]
+}

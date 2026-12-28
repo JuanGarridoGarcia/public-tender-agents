@@ -1,0 +1,880 @@
+{
+ "tender": "17186576",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the field of the contract",
+   "data": {
+    "amount": "384.191,63 €",
+    "period": "mejor de los tres últimos años"
+   },
+   "note": "The document says the figure includes VAT, but it is the budget without VAT: see the contradiction. Only the winner proves it, with the annual accounts.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El volumen anual de negocios en el ámbito del contrato, referido al mejor de los tres últimos años, por un importe mínimo que deberá ser, al menos, igual o superior a: 384.191,63 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "minimum": "384.191,63 €"
+   },
+   "note": "Page 9 prints the amount wrong, as 384.1919,63 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "el importe anual acumulado de los principales servicios de igual o similar naturaleza del año de mayor ejecución de los tres últimos ejercicios, sea igual o superior al presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Importe IVA excluido: 384.191,63 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project coordinator and adviser",
+   "data": {
+    "experience": "mínimo de 5 años de experiencia en la coordinación de equipos y en las funciones indicadas, o al menos 3 implantaciones de clientes similares",
+    "people": "Una persona coordinadora y asesora del proyecto"
+   },
+   "note": "The company also has to have a control centre for incidents, open Monday to Friday from 9:00 to 19:00. The table leaves the people and means of section F.5 blank, but everybody promises in Anexo 6 the people the technical document asks for.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Una persona coordinadora y asesora del proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Deberá de contar con un mínimo de 5 años de experiencia en la coordinación de equipos y en las funciones indicadas, o al menos 3 implantaciones de clientes similares"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the maker: useful life of the solution",
+   "data": {
+    "certificate": "Certificado del fabricante de la solución",
+    "level": "como mínimo, una vida útil de 10 años en el momento de la firma"
+   },
+   "note": "See the contradiction about who gives it and when.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Certificado del fabricante de la solución en donde se compromete a que dicha solución dispone de, como mínimo, una vida útil de 10 años en el momento de la firma"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "deberá de entregar un certificado del fabricante de la solución en donde se compromete a que dicha solución dispone de, como mínimo, una vida útil de 10 años en el momento de la firma de contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% DEL IMPORTE FINAL OFRECIDO (IVA excluido)"
+   },
+   "note": "The boxes of the provisional and the extra guarantee say no. It may be paid by keeping back part of the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "GARANTÍA DEFINITIVA: 5% DEL IMPORTE FINAL OFRECIDO (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "un importe del 5 % del importe final ofrecido por el licitador, o del presupuesto base de licitación, cuando la cuantía del contrato se determine en función de precios unitarios"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Finishing the installation late",
+   "data": {
+    "amount": "0.5% del importe de la implantación por cada día de retraso"
+   },
+   "note": "0.5 % of 74.082,85 € is about 370 € a day, 0.96 € per 1,000 € of the contract. The general daily penalties of the law may be added.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "el importe de la penalización será de 0.5% del importe de la implantación por cada día de retraso"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "La fase de implantación será hasta el 31 de diciembre del 2025"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Servicio de implantación, instalación y formación del sistema. 74.082,85 €"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "The system works less than 99.75 % of the month: 1 % of the monthly cost for each 0.05 %, up to all of it",
+   "data": {
+    "percentage": "1%",
+    "maximum": "la totalidad del servicio"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se penalizará por cada 0.05% que no se cumpla el límite un 1% del coste mensual del servicio afectado, con un máximo de la totalidad del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "En todo momento debe de garantizarse una disponibilidad mensual del 99.75%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Paying the wages late again and again, or breaking social, labour or environment duties: 5 % of the price, again each month",
+   "data": {
+    "percentage": "cinco por ciento",
+    "maximum": "50 por ciento"
+   },
+   "note": "Two months already make 10 % of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Incumplimientos o los retrasos reiterados en el pago de los salarios"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La penalidad podrá llegar hasta el cinco por ciento del precio del contrato, y podrá reiterarse cada mes mientras persista el impago hasta alcanzar el límite conjunto del 50 por ciento de este precio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "cumplimiento defectuoso de la prestación que afecte a características que se hayan tenido en cuenta para definir los criterios de adjudicación"
+   },
+   "note": "Breaking the labour, social and environmental law or the data protection duties also ends the contract.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Incumplimiento de las obligaciones siguientes, que se califican como esenciales a efectos del art. 211.1.f)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Incumplimiento o cumplimiento defectuoso de la prestación que afecte a características que se hayan tenido en cuenta para definir los criterios de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Changing the staff assigned to the contract",
+   "data": {
+    "cause": "mantendrá la plantilla adscrita a la prestación a lo largo de toda la ejecución del contrato"
+   },
+   "note": "The other special conditions are social: the wages of the collective agreement and the rights of the ILO.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El cumplimiento de las condiciones especiales de ejecución de carácter social y de protección de datos tiene carácter de obligación esencial a los efectos previstos en el art. 211.1.f)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El contratista mantendrá la plantilla adscrita a la prestación a lo largo de toda la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means promised",
+   "data": {
+    "cause": "tendrá el carácter de obligación esencial"
+   },
+   "note": "Everybody signs it in Anexo 6. The box of the table says it is not essential: see the contradiction.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 104,
+     "quote": "se compromete a adscribir a la ejecución del contrato los medios personales y materiales suficientes para llevarla a cabo adecuadamente"
+    },
+    {
+     "document": "administrative",
+     "page": 104,
+     "quote": "el mantenimiento de las cuales tendrá el carácter de obligación esencial a los efectos previstos en el artículo 211.f) de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Stops for maintenance always at night",
+   "data": {
+    "duty": "realizarse siempre en horario nocturno"
+   },
+   "note": "The normal support is Monday to Friday from 9:00 to 19:00, with an e-mail and a telephone for emergencies whose hours are not given.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "En caso de que alguna actuación preventiva implique una parada parcial o total de algunos de los servicios, deberá de ser consensuada y autorizada por el EPRTVIB, y realizarse siempre en horario nocturno a no ser que el EPRTVIB autorice lo contrario"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who gives the certificate of the maker and when",
+   "level": "serious",
+   "data": {
+    "first": "en el sobre 1",
+    "second": "El adjudicatario"
+   },
+   "note": "Who follows the technical document doesn't put it in the envelope.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Se presentará en el sobre 1 todos los documentos del mismo debidamente identificados y firmados"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Certificado del fabricante de la solución en donde se compromete"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El adjudicatario deberá de entregar un certificado del fabricante de la solución"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Envelope of the declaration on subcontracting",
+   "level": "serious",
+   "data": {
+    "first": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL",
+    "second": "el sobre con la proposición económica"
+   },
+   "note": "The declaration gives the amount to be subcontracted, and the bid of price goes in envelope 2, so showing it too early may leave the company out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Declaración relativa a la subcontratación, en su caso, conforme al modelo del ANEXO 3 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Cuando se haya exigido así en la letra P del cuadro de características del contrato, el sobre con la proposición económica también contendrá la declaración sobre la intención de suscribir subcontratas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The turnover asked for: the price with VAT, or the amount without it",
+   "level": "serious",
+   "data": {
+    "first": "384.191,63 €",
+    "second": "IVA incluido"
+   },
+   "note": "With VAT it would be 464,871.87 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "384.191,63 € que corresponden al precio de licitación del contrato, IVA incluido"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Importe IVA excluido: 384.191,63 €"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Total: 464.871,87 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Not keeping the people and means promised: it can end the contract, or it cannot",
+   "level": "serious",
+   "data": {
+    "first": "El compromiso tendrá el carácter de obligación esencial a los efectos de resolución del contrato, de acuerdo con lo previsto en el art. 211.1.f): SÍ NO",
+    "second": "el mantenimiento de las cuales tendrá el carácter de obligación esencial"
+   },
+   "note": "On page 9 the marked box is NO, which is only seen in the picture of the page",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SÍ NO El compromiso tendrá el carácter de obligación esencial a los efectos de resolución del contrato, de acuerdo con lo previsto en el art. 211.1.f): SÍ NO"
+    },
+    {
+     "document": "administrative",
+     "page": 104,
+     "quote": "el mantenimiento de las cuales tendrá el carácter de obligación esencial a los efectos previstos en el artículo 211"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the licences and the support last: two years, or two years less the time to put the system in place",
+   "level": "serious",
+   "data": {
+    "first": "los dos años de contrato",
+    "second": "Fecha de inicio: Desde la formalización del contrato"
+   },
+   "note": "The two years count from signing and the first phase is inside them, but the budget pays 24 whole months of licences",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Presupuesto de licitación para los dos años de contrato para un mínimo de 50 usuarios concurrentes"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Duración del contrato: 2 años Fecha de inicio: Desde la formalización del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Desde el 1 de enero del 2026 hasta la finalización del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "el precio total de las licencias durante los dos años de contrato"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Una vez iniciada la fase de explotación, y no antes, se empezarán a facturar las partidas correspondientes a las licencias de uso y al servicio de soporte y mantenimiento"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the four months of guarantee start: when the contract ends, or when each part is accepted",
+   "level": "serious",
+   "data": {
+    "first": "desde la fecha de finalización del contrato",
+    "second": "desde la fecha de recepción o conformidad del trabajo"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "4 meses, a contar desde la fecha de finalización del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 87,
+     "quote": "contador desde la fecha de recepción o conformidad del trabajo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The points of the improvements: 38 or 12",
+   "level": "minor",
+   "data": {
+    "first": "MEJORAS (de 0 a 38 puntos)",
+    "second": "MEJORAS ( de 0 a 12 puntos)"
+   },
+   "note": "The two parts, 7 and 5, add up to 12",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "MEJORAS (de 0 a 38 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "MEJORAS ( de 0 a 12 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Mejoras hasta un 12%"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The number of the file that the guarantee has to show: 4/25 or 03/25",
+   "level": "minor",
+   "data": {
+    "first": "EPC 4/25",
+    "second": "EPC 03/25"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Número de expediente: EPC 4/25"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Garantía definitiva del EPC 03/25"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of putting it in place (4), of the hardware (4), of the licences (10) and of the support (20)",
+   "data": {
+    "points": "38",
+    "formula": "points * lowest / bid",
+    "abnormal": "with one bid, more than 25 percentage points under the budget; with two, more than 20 points under the other; with three or more, more than 10 points under the average or more than 25"
+   },
+   "note": "Four prices with the same formula, each against the lowest one: 4 points for putting it in place, 4 for the hardware, 10 for the licences and 20 for the support. A price equal to its maximum gets 0.",
+   "calculated": {
+    "formula": "a bid equal to the budget gets zero points"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Oferta económica hasta un 38%"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Oferta económica de la implantación 4%"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Oferta económica servicio de soporte y mantenimiento 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Oferta económica licencias de uso 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "P i = (Importe OMB / Importe O i) x 4"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Las ofertas económicas que igualen el precio de licitación (74.082,85€) serán valoradas con cero puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cuando, con un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas. En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Declaración responsable presentada conforme al modelo del Documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 2: declaration on article 129 (taxes, environment, employment)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Declaración responsable del artículo 129 LCSP conforme al modelo del ANEXO 2 de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 3: declaration on subcontracting",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If something will be subcontracted",
+   "note": "Another clause puts it in the envelope of the price: see the contradiction.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Declaración relativa a la subcontratación, en su caso, conforme al modelo del ANEXO 3 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Se exige la presentación con la oferta de una declaración sobre la parte del contrato que el licitador tenga previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 4: promise to set up a joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Compromiso de constitución de unión temporal de empresas (si procede) conforme al modelo del ANEXO 4 de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 5: declaration of confidential data and documents",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración de confidencialidad de datos y documentos (si procede) conforme al ANEXO 5 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Esta declaración se incluirá en el sobre 1 de documentación general"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 6: promise of people and means",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración de adscripción de medios conforme al modelo del ANEXO 6 de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 7 or 8: declaration on the group of companies",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Everybody gives one of the two.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración positiva, conforme al ANEXO 7 de este pliego, o negativa, conforme al ANEXO 8 relativa a grupo empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 9: promise to meet the special conditions",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Declaración de compromiso de cumplir con las obligaciones derivadas de las condiciones especiales de ejecución del contrato conforme al ANEXO 9"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the maker on the useful life of the solution",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The technical document asks for it only from the winner: see the contradiction.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Certificado del fabricante de la solución en donde se compromete a que dicha solución dispone de, como mínimo, una vida útil de 10 años"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "En el caso de unión temporal de empresarios, se deben presentar tantos DEUC como empresas integrantes de la unión, firmados, cada uno, por los representantes respectivos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that rely on others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "En el caso de que el licitador recurra a la solvencia y medios de otras empresas, debe presentar su propio DEUC y tantos DEUC como entidades de que se trate"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Documentación general (sobre núm. 1)"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Las empresas extranjeras deben presentar una declaración de someterse a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "SOBRE NÚM. 1: DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo 1: price bid, improvements and environmental criterion",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "SOBRE NÚM. 2: PROPOSICIÓN EVALUABLE MEDIANTE FÓRMULAS MATEMÁTICAS"
+    },
+    {
+     "document": "administrative",
+     "page": 95,
+     "quote": "ANEXO 1 (de obligada presentación en el sobre 2)"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Deberá presentarse el Anexo I debidamente cumplimentado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 9001 certificate",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "SOBRE NÚM. 2: PROPOSICIÓN EVALUABLE MEDIANTE FÓRMULAS MATEMÁTICAS"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "CERTIFICADO DEL SISTEMA DE GESTIÓN DE CALIDAD UNE-EN ISO 9001:2015"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Presenta la certificación UNE-EN ISO 9001:2015 vigente en la fecha de presentación de ofertas: 2,5 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Presenta la certificación UNE-EN ISO 14001:2015 vigente en la fecha de presentación de ofertas: 2,5 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "With the schedule of the installation, the training plan, the works in other broadcasters and the training and experience of the people. Any datum of the criteria by formula in this envelope leaves the company out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "SOBRE NÚM.3: PROPOSICIÓN TÉCNICA EVALUABLE MEDIANTE JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Deberá presentarse una propuesta técnica con la documentación que el licitador considere necesaria"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "la Propuesta Técnica deberá de estar firmada por el licitador en cada uno de los documentos que la integren"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 14001 certificate",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "SOBRE NÚM. 2: PROPOSICIÓN EVALUABLE MEDIANTE FÓRMULAS MATEMÁTICAS"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "CERTIFICAT DEL SISTEMA DE GESTIÓ AMBIENTAL UNE-EN ISO 14001:2015"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Presenta la certificación UNE-EN ISO 14001:2015 vigente en la fecha de presentación de ofertas: 2,5 puntos"
+    }
+   ]
+  }
+ ]
+}

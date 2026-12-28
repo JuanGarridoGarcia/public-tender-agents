@@ -1,0 +1,1041 @@
+{
+ "tender": "15875871",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "lot": "1",
+   "data": {
+    "minimum": "1.649.073,86 €"
+   },
+   "note": "Best year of the last three, by a declaration. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Haber alcanzado en el mejor ejercicio dentro de los tres últimos años disponibles un volumen de negocios de, al menos 1.649.073,86 € (IVA excluido)"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "lot": "2",
+   "data": {
+    "minimum": "1.696.107,38 €"
+   },
+   "note": "Best year of the last three, by a declaration. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 124,
+     "quote": "Haber alcanzado en el mejor ejercicio dentro de los tres últimos años disponibles un volumen de negocios de, al menos: 1.696.107,38 € (IVA excluido)"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, shown before the award",
+   "data": {
+    "minimum": "300.000 euros",
+    "when": "Previo a la adjudicación"
+   },
+   "note": "The same in the two lots. Without any excess, with the city council as additional insured, and in force until the end of the 24-month guarantee period",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "El importe mínimo de los riesgos asegurados no será inferior a 300.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Momento de entrega de las pólizas: Previo a la adjudicación del contrato el adjudicatario"
+    },
+    {
+     "document": "administrative",
+     "page": 130,
+     "quote": "El importe mínimo de los riesgos asegurados no será inferior a 300.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 130,
+     "quote": "Previo a la adjudicación del contrato el adjudicatario deberá aportar original de la precitada póliza"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of design, development and implementation of digital twins",
+   "lot": "1",
+   "data": {
+    "minimum": "636.917,27 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "Haber realizado trabajos relacionados con el diseño, desarrollo e implementación de gemelos digitales, en el sector público o privado"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "deberá ser como mínimo de 636.917,27 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of digital training and change management",
+   "lot": "1",
+   "data": {
+    "minimum": "55.116,18 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Haber realizado trabajos relacionados con la capacitación digital y gestión del cambio, en el sector público o privado"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "deberá ser como mínimo de 55.116,18 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of processes of participation and co-design",
+   "lot": "1",
+   "data": {
+    "minimum": "60.656,96 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "Haber realizado trabajos relacionados con la gestión de procesos de dinamización y co-diseño"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "deberá ser como mínimo de 60.656,96 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of internal and external communication",
+   "lot": "1",
+   "data": {
+    "minimum": "16.877,39 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "Haber realizado trabajos relacionados con la comunicación y difusión interna y externa, en el sector público o privado"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "deberá ser como mínimo de 16.877,39 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of mobile capture of data in the street and automatic recognition of elements",
+   "lot": "2",
+   "data": {
+    "minimum": "765.969,52 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "Haber realizado trabajos relacionados con la captura terrestre móvil de datos, el reconocimiento y etiquetado automático de elementos en vía pública y la disponibilidad de los datos resultantes"
+    },
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "deberá ser como mínimo de: 765.969,52 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of digital training and change management",
+   "lot": "2",
+   "data": {
+    "minimum": "15.747,48 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 126,
+     "quote": "Haber realizado trabajos relacionados con la capacitación digital y gestión del cambio, en el sector público o privado"
+    },
+    {
+     "document": "administrative",
+     "page": 127,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 127,
+     "quote": "deberá ser como mínimo de: 15.747,48 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Works of internal and external communication",
+   "lot": "2",
+   "data": {
+    "minimum": "9.799,78 €",
+    "period": "últimos 3 años"
+   },
+   "note": "Counted in the best of the last three years, with works of the same first three digits of the CPV code and certificates of the clients. The works of each part are added to those of the other parts. If the means of another company are used, that company answers for the contract together with the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 127,
+     "quote": "Haber realizado trabajos relacionados con la comunicación y difusión interna y externa, en el sector público o privado"
+    },
+    {
+     "document": "administrative",
+     "page": 127,
+     "quote": "relación de trabajos realizados durante los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 128,
+     "quote": "deberá ser como mínimo de: 9.799,78 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 5 años",
+    "digital twins": "al menos 2 años"
+   },
+   "note": "Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 63,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 63,
+     "quote": "Experiencia acreditada de más de 5 años como Jefe de Proyecto en el sector de la consultoría y gestión de proyectos y al menos 2 años en servicios de implantación de Gemelos Digitales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Full stack cloud developer",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 3años",
+    "digital twins": "al menos 2 años"
+   },
+   "note": "Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Experiencia acreditada de más de 3años como Full Stack Cloud Sw Developer en el sector de la consultoría, gestión de proyectos y de al menos 2 años en servicios de implantación de Gemelos Digitales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Data and MLOps engineer",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 3 años",
+    "digital twins": "al menos 2 años"
+   },
+   "note": "Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Experiencia acreditada de más de 3 años como Data & Mlops Engineer en el sector de la consultoría, gestión de proyectos y al menos 2 años en servicios de implantación de Gemelos Digitales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Design and ontology expert",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 2 años",
+    "field": "proyectos de ámbito Smart City"
+   },
+   "note": "Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 66,
+     "quote": "Experiencia acreditada de más de 2 años como Design and Ontology Expert en el sector de la consultoría y gestión de proyectos de ámbito Smart City"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Security engineer",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 2 años",
+    "field": "ámbito cloud"
+   },
+   "note": "Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 67,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 67,
+     "quote": "Experiencia acreditada de más de 2 años como Security Manager en ámbito cloud"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Expert consultant",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 5 años",
+    "digital twins": "al menos 2 años"
+   },
+   "note": "For the services paid by work units, on demand. Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 68,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 68,
+     "quote": "Experiencia acreditada de más de 5 años como Consultor Experto en el sector de la consultoría, gestión de proyectos y de al menos 2 años en servicios de implantación de Gemelos Digitales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Expert developer",
+   "lot": "1",
+   "data": {
+    "degree": "grado universitario en ingeniería o informática (MECES 3)",
+    "experience": "más de 3 años",
+    "digital twins": "al menos 2 años"
+   },
+   "note": "For the services paid by work units, on demand. Part of the minimum team. The bidder has to guarantee the degree and the experience (page 61). The people of the bid can only be changed with permission (page 62)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 69,
+     "quote": "Titulación oficial de grado universitario en ingeniería o informática (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 69,
+     "quote": "Experiencia acreditada de más de 3 años como Desarrollador experto en el sector de la consultoría, gestión de proyectos y de al menos 2 años en servicios de implantación de Gemelos Digitales"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "lot": "2",
+   "data": {
+    "degree": "grado universitario en ingeniería cartográfica, geodésica, geomática, topográfica, informática o equivalente (MECES 3)",
+    "experience": "más de 3 años",
+    "field": "toma masiva de datos mediante tecnologías MMS"
+   },
+   "note": "The only profile the document fixes for this lot. The bidder has to guarantee the degree and the experience (page 125)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 127,
+     "quote": "Titulación oficial de grado universitario en ingeniería cartográfica, geodésica, geomática, topográfica, informática o equivalente (MECES 3)"
+    },
+    {
+     "document": "technical",
+     "page": 127,
+     "quote": "Experiencia acreditada de más de 3 años como Jefe de proyecto en el sector de la consultoría, gestión de proyectos de toma masiva de datos mediante tecnologías MMS"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 por 100 del precio final ofertado",
+    "unit prices": "5 por 100 del Presupuesto Base de Licitación de los precios unitarios"
+   },
+   "note": "The part of the fixed price is counted on the bid, and the part of the unit prices on the budget: 2.244.846,60 € in lot 1 and 101.378,00 € in lot 2. There is no provisional guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "5 por 100 del precio final ofertado, excluido el IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "5 por 100 del Presupuesto Base de Licitación de los precios unitarios (2.244.846,60 €, IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 129,
+     "quote": "5 por 100 del precio final ofertado, excluido el IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 129,
+     "quote": "5 por 100 del Presupuesto Base de Licitación de los precios unitarios (101.378,00 €, IVA excluido)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "1% del precio final ofertado"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Por ofertas inicialmente incursas en presunción de anormalidad: 1% del precio final ofertado por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 129,
+     "quote": "Por ofertas inicialmente incursas en presunción de anormalidad: 1% del precio final ofertado por el licitador"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Service levels: discounts of the monthly payment that add up without a ceiling",
+   "lot": "1",
+   "data": {
+    "amount": "5 % del importe mensualizado a 30 meses del 42% del PGP",
+    "for each": "Cada décima de punto % de disponibilidad por debajo"
+   },
+   "note": "PGP is the fixed price of the platform. 2 points below 99,5 % take the whole monthly part. A late use case costs 5 % of its price for each day after a margin of 10 working days, and slow support 4 % or 5 % of the monthly part (page 85). Failing the same level three months running is also a fine of 0,5 % of the fixed price (page 109 of the administrative document). The other fines are of 0,5 %, 2 % or 5 % of the fixed price, and 50.000 € for not paying the damage to other people (page 108)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 84,
+     "quote": "Cada décima de punto % de disponibilidad por debajo de la disponibilidad requerida (99,5%) 5 % del importe mensualizado a 30 meses del 42% del PGP"
+    },
+    {
+     "document": "technical",
+     "page": 84,
+     "quote": "Cada día de retraso que exceda la fecha de entrega mínima requerida más el margen establecido por el ANS (fecha pactada + 10 días hábiles máximo) 5 % del coste del caso de uso"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Service levels: discounts of the monthly payment that add up without a ceiling",
+   "lot": "2",
+   "data": {
+    "amount": "5 % del importe mensualizado a 33 meses del 7% del PGC",
+    "for each": "Cada décima punto % de disponibilidad por debajo"
+   },
+   "note": "PGC is the fixed price of the capture. 2 points below 99,5 % take the whole monthly part. Slow support costs 4 % or 5 % of the same part. The other fines are of 0,5 %, 2 % or 5 % of the fixed price for each fault, such as delivering late what was offered (pages 149 to 155 of the administrative document), and 50.000 € for not paying the damage to other people (page 151)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 140,
+     "quote": "Cada décima punto % de disponibilidad por debajo de la disponibilidad requerida (99,5%) 5 % del importe mensualizado a 33 meses del 7% del PGC"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day late with a new use case or an improvement of the platform",
+   "lot": "1",
+   "data": {
+    "use case": "5 % del coste del caso de uso",
+    "improvement": "5 % del coste de la mejora",
+    "each": "Cada día de retraso"
+   },
+   "note": "It counts after a margin of 10 or 15 working days. No maximum. Each day late with the study of a use case takes 5 % of the monthly share of 23 % of the global price",
+   "where": [
+    {
+     "document": "technical",
+     "page": 84,
+     "quote": "Cada día de retraso que exceda la fecha de entrega mínima requerida más el margen establecido por el ANS"
+    },
+    {
+     "document": "technical",
+     "page": 84,
+     "quote": "5 % del coste del caso de uso"
+    },
+    {
+     "document": "technical",
+     "page": 85,
+     "quote": "Cada día de retraso que exceda la fecha de entrega planificada más el margen establecido por el ANS"
+    },
+    {
+     "document": "technical",
+     "page": 85,
+     "quote": "5 % del coste de la mejora"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Answering critical incidents at any hour, every day",
+   "data": {
+    "hours": "24 x 7",
+    "answer": "2 horas",
+    "solution": "6 horas"
+   },
+   "note": "In the two lots. The rest of the incidents, from 8 to 17 h. The document also fixes an extended timetable from 17 h to 8 h, when the maintenance is done (page 141), and the city can ask for work outside those hours (page 142)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 82,
+     "quote": "Crítica # 2 horas # 6 horas 24 x 7"
+    },
+    {
+     "document": "technical",
+     "page": 83,
+     "quote": "en el caso de incidencias de nivel crítico, se considerará el horario 24 x 7"
+    },
+    {
+     "document": "technical",
+     "page": 138,
+     "quote": "Crítica # 2 horas # 6 horas 24 x 7"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Maintenance stops always outside office hours",
+   "data": {
+    "hours": "entre las 17h y las 8h"
+   },
+   "note": "In both lots, without extra pay. The city can also ask for work outside these hours (page 142)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 81,
+     "quote": "Los trabajos de mantenimiento se realizarán siempre en el horario extendido"
+    },
+    {
+     "document": "technical",
+     "page": 138,
+     "quote": "Los trabajos de mantenimiento se realizarán siempre en el horario extendido"
+    },
+    {
+     "document": "technical",
+     "page": 141,
+     "quote": "como horario extendido, en el intervalo comprendido entre las 17h y las 8h"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the hand-over at the end of the contract lasts",
+   "level": "serious",
+   "data": {
+    "first": "dos meses",
+    "second": "3 meses"
+   },
+   "note": "The same in the two lots. The tables of dates also give it 3 months (pages 76 and 133)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "realizar un adecuado traspaso de los servicios, con una duración no superior a dos meses"
+    },
+    {
+     "document": "technical",
+     "page": 74,
+     "quote": "Comenzará 3 meses antes de la finalización del contrato o de la última prórroga"
+    },
+    {
+     "document": "technical",
+     "page": 133,
+     "quote": "realizar un adecuado traspaso de los servicios, con una duración no superior a dos meses"
+    },
+    {
+     "document": "technical",
+     "page": 131,
+     "quote": "Comenzará 3 meses antes de la finalización del contrato o de la última prórroga"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many innovation challenges the company has to propose each year",
+   "level": "serious",
+   "lot": "1",
+   "data": {
+    "first": "al menos 5 retos",
+    "second": "hasta 5 retos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "propondrá al RC al menos 5 retos de entre los cuales se elegirá 1"
+    },
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "Propuesta de hasta 5 retos para la selección de un (1) reto por parte del Ayuntamiento"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company will handle personal data",
+   "level": "minor",
+   "lot": "2",
+   "data": {
+    "first": "Este contrato no incluye un tratamiento de datos personales",
+    "second": "cuya ejecución requiere el tratamiento por el contratista de datos personales"
+   },
+   "note": "The first sentence is in the section about the capture in the street. The training does need personal data, and the winner signs an agreement about it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 89,
+     "quote": "Este contrato no incluye un tratamiento de datos personales"
+    },
+    {
+     "document": "administrative",
+     "page": 118,
+     "quote": "cuya ejecución requiere el tratamiento por el contratista de datos personales por cuenta del responsable del tratamiento: Sl"
+    },
+    {
+     "document": "technical",
+     "page": 151,
+     "quote": "el adjudicatario tendrá que tratar datos de carácter personal por cuenta del Ayuntamiento de Madrid"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "2",
+   "data": {
+    "points": "35 of 100",
+    "formula": "points - points * (1 - (budget - bid) / (budget - lowest)) ** 4; 0 points for everybody when nobody goes below the budget",
+    "abnormal": "article 85 of the general regulation (RGLCAP), but a bid more than 25 % below the budget is not always abnormal",
+    "minimum": "32.5 of the 65 quality points (envelopes B and C1)"
+   },
+   "note": "The formula is a picture. It works with the discount of each bid over the budget and the highest discount",
+   "calculated": {
+    "formula": "it is a picture, and 1, 4 and 0 are read in it",
+    "points": "100 is the total of the table",
+    "minimum": "32.5 is 32,5 and 65 is 40 + 25, and C1 is the envelope"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 140,
+     "quote": "Peso o puntuación máxima en este criterio: 35 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 141,
+     "quote": "Baja máxima de las ofertas que no han sido rechazadas en puntos porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 143,
+     "quote": "si bien no será de aplicación el apartado 85.3 del Reglamento, en lo referente a que en todo caso se considerará desproporcionada la baja superior al 25% del"
+    },
+    {
+     "document": "administrative",
+     "page": 143,
+     "quote": "se tendrán en cuenta los parámetros estipulados en el artículo 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 131,
+     "quote": "obtener 32,5 o más puntos en la primera fase de valoración de criterios cualitativos"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price",
+   "lot": "1",
+   "data": {
+    "points": "35 of 100",
+    "formula": "points - points * (1 - (budget - bid) / (budget - lowest)) ** 4; 0 points for everybody when nobody goes below the budget",
+    "abnormal": "article 85 of the general regulation (RGLCAP), but a bid more than 25 % below the budget is not always abnormal",
+    "minimum": "32.5 of the 65 quality points (envelopes B and C1)"
+   },
+   "note": "The formula is a picture. It works with the discount of each bid over the budget and the highest discount",
+   "calculated": {
+    "formula": "it is a picture, and 1, 4 and 0 are read in it",
+    "points": "100 is the total of the table",
+    "minimum": "32.5 is 32,5 and 65 is 40 + 25, and C1 is the envelope"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "35 puntos para el criterio oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 94,
+     "quote": "Baja ofertada por el licitador que se valora (en puntos porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "si bien no será de aplicación el apartado 85.3 del Reglamento, en lo referente a que en todo caso se considerará desproporcionada la baja superior al 25% del"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "se tendrán en cuenta los parámetros estipulados en el artículo 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "32,5 O más puntos en la primera fase de valoración de criterios cualitativos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "One for each lot, because the solvency is different",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "cuyo modelo consiste en el documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The written promise of these companies (annex VII) is only for the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "cada una de ellas deberán presentar la declaración responsable debidamente cumplimentada y firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on disabled workers, work duties and equality, of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Annex VI",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "deberán presentar las declaraciones relativas a la contratación de personas con discapacidad"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "cada empresa participante aportará la declaración responsable del apartado uno de esta cláusula"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on disabled workers, work duties, equality and the group of companies",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Annex VI. The same model has the box of the group of companies, and lets the city look at the tax and social security data. The declaration on foreign subsidies (page 24) is only for contracts of 250 million",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "los licitadores deberán aportar declaración responsable, conforme al modelo fijado en el Anexo VI"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición, conforme al modelo del Anexo VI"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "It only says in the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 106,
+     "quote": "licitadores deberán indicar en la oferta la parte del contrato a subcontratar, su importe, y el nombre o el perfil empresarial de los subcontratistas"
+    },
+    {
+     "document": "administrative",
+     "page": 148,
+     "quote": "licitadores deberán indicar en la oferta la parte del contrato a subcontratar, su importe, y el nombre o el perfil empresarial de los subcontratistas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "note": "An essential duty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 106,
+     "quote": "los licitadores tienen la obligación de indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 148,
+     "quote": "los licitadores tienen la obligación de indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Cover, index, acceptance of the documents, summary and technical report, in 90 A4 pages at most, with letters of 11 points or bigger. It includes the plan to hand over the service",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 102,
+     "quote": "La oferta técnica estará formada por un único documento (fichero)"
+    },
+    {
+     "document": "administrative",
+     "page": 145,
+     "quote": "La oferta técnica estará formada por un único documento (fichero)"
+    },
+    {
+     "document": "administrative",
+     "page": 81,
+     "quote": "oferta de criterios no valorables en cifras o porcentajes” (Sobre B)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid for the other criteria with a formula",
+   "data": {
+    "envelope": "C1"
+   },
+   "note": "Annex II, with one model for each lot",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 160,
+     "quote": "OFERTA QUE DEBE INCLUIRSE EN EL SOBRE C1"
+    },
+    {
+     "document": "administrative",
+     "page": 167,
+     "quote": "OFERTA QUE DEBE INCLUIRSE EN EL SOBRE C1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "C2"
+   },
+   "note": "Annex II, with one model for each lot. The model also has the declaration of article 129",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 158,
+     "quote": "OFERTA QUE DEBE INCLUIRSE EN EL SOBRE C2"
+    },
+    {
+     "document": "administrative",
+     "page": 165,
+     "quote": "OFERTA QUE DEBE INCLUIRSE EN EL SOBRE C2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "tender": "19521120",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover in the best of the last three years",
+   "data": {
+    "minimum": "62.307,69 €"
+   },
+   "note": "It has to be proved only by the winner. A new company can show instead a liability insurance for the same amount",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Se acreditará mediante el volumen anual de negocios del licitador, referido al mejor ejercicio dentro de los 3 últimos disponibles, por importe igual o superior al 100% del valor estimado medio anual del contrato. Esto es: 62.307,69 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "A similar contract, with payrolls of a large staff",
+   "data": {
+    "number": "Al menos un contrato",
+    "minimum": "202.500,00 €",
+    "staff": "más de 350 trabajadores",
+    "period": "tres últimos años"
+   },
+   "note": "The bid has a declaration of it, and the winner proves it with invoices, contracts or certificates",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Al menos un contrato adjudicado dentro de los tres últimos años, de igual o similar naturaleza material al del objeto del contrato que suponga el 75% del valor estimado del contrato, esto es: 202.500,00 € y que supongan la elaboración de nóminas de más de 350 trabajadores"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del precio de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Garantía definitiva por importe del 5% del precio de adjudicación a acreditar de forma previa a la adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Support slower than the times offered",
+   "data": {
+    "amount": "5% del importe mensual facturado por día de retraso"
+   },
+   "note": "From the second day it is 10 % of the monthly payment",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "En el caso de que el sistema de soporte no cumpla con los plazos establecidos en su oferta, se penalizará con un 5% del importe mensual facturado por día de retraso"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "The program is not available for some hours in a month",
+   "data": {
+    "amount": "100% factura mensual",
+    "when": "más de 8 horas en un mes"
+   },
+   "note": "20 % from 4 hours and 50 % from 8, and both are doubled in the 5 days before the payroll is issued. The technical document puts the 100 % at 12 hours (page 21)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sistema no disponible más de 8 horas en un mes: 100% factura mensual"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sistema no disponible 4 horas en un mes: 20% factura mensual. Esta penalización se duplicará si el fallo del sistema tiene lugar dentro de los 5 días previos a la emisión de la nómina"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sistema no disponible 8 horas en un mes: 50% factura mensual"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "penalización del 100% de la factura mensual"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The start-up is late by more than half of its deadline",
+   "data": {
+    "cause": "más del 50% del plazo establecido"
+   },
+   "note": "The deadline is 4 months at most (page 3), so 2 months late. The document also names as a cause whatever comes from applying the penalties, without saying more (page 14)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Si en la implantación se produce un retraso de más del 50% del plazo establecido, EMTUSA podrá proceder a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From how many hours of failure in a month the whole monthly invoice is lost",
+   "level": "serious",
+   "data": {
+    "first": "más de 8 horas",
+    "second": "12 horas"
+   },
+   "note": "From 8 to 12 hours the technical document takes 50 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Sistema no disponible más de 8 horas en un mes: 100% factura mensual"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Indisponibilidad acumulada igual o superior a 12 horas en un mes natural: penalización del 100% de la factura mensual"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which envelope the price form (annex I) goes in",
+   "level": "serious",
+   "data": {
+    "first": "Sobre 3",
+    "second": "Sobre 2"
+   },
+   "note": "Showing the price in envelope 2 leaves the company out (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre 3: Oferta criterios de valoración cuantificables mediante la utilización de fórmulas matemáticas ANEXO I: Proposición evaluable mediante criterios objetivos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ANEXO I: PROPOSICIÓN EVALUABLE MEDIANTE CRITERIOS OBJETIVOS Sobre 2"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How far below the average a price is abnormally low when there are three bids",
+   "level": "serious",
+   "data": {
+    "first": "15 por cien",
+    "second": "10 por ciento"
+   },
+   "note": "The sentence has the two figures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Que la oferta económica sea inferior un 15 por cien a la 10 por ciento o más a la media aritmética de todas las ofertas económicas presentadas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "50",
+    "formula": "50 * lowest / bid",
+    "abnormal": "always, more than 25 % below the budget with more than 75 % of the other points by formula; one bidder, more than 20 points below the budget and more than 60 % of the quality points; two, 15 % or more below the other bid and 15 % more quality points than it; three, 15 % or 10 % below the average (the sentence gives both) and 10 % more quality points than the average; four or more, 10 % or more below the average and 10 % more quality points than the average, leaving out the highest bids for the average",
+    "minimum": "50 % of the points that depend on a judgement, which are 50"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Clasificación = P · A / B"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Puntuación máxima 50 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "en todo caso se considerará desproporcionada la oferta cuyo precio sea inferior en más del 25 % máximo y simultáneamente que la puntuación obtenida del resto de los criterios objetivos distintos del precio sea superior a un 75 %"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "sea superior al 60 por cien de los puntos atribuidos al conjunto de estos criterios"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Que la oferta económica sea inferior al tipo máximo en más de 20 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Que la oferta económica sea inferior en un 15 por ciento o más a la de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Que la oferta económica sea inferior un 10 por ciento o más a la media aritmética de todas las ofertas económicas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Umbral mínimo 50% de puntuación a obtener en la valoración subjetiva para continuar en la licitación"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre 1: Documentación administrativa DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre 1: Documentación administrativa  DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company meets the technical solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre 1: Documentación administrativa DEUC Declaración responsable del cumplimiento de la solvencia técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "At most 50 pages; the rest are not read. Without it the company is left out. It has to include two schedules, the team with its profiles and days, the training plan, the support levels and the security measures (technical document, pages 18 to 22). No data of the price can appear in it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre 2: Oferta criterios de valoración cuantificables mediante juicio de valor Memoria Técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "la memoria técnica, la cual no podrá superar las 50 páginas en su totalidad, DIN-A4, Arial 10 e interlineado sencillo"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Memoria Técnica: Este documento tiene carácter tanto de comprobación de los requisitos mínimos del Pliego de Prescripciones Técnicas, como de valoración de los criterios cuantificables mediante juicios de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex I",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "With the price of the start-up, of the maintenance and of the hour for new developments. The form itself says envelope 2 (page 16)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre 3: Oferta criterios de valoración cuantificables mediante la utilización de fórmulas matemáticas ANEXO I: Proposición evaluable mediante criterios objetivos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Precio/ hora para desarrollos evolutivos"
+    }
+   ]
+  }
+ ]
+}

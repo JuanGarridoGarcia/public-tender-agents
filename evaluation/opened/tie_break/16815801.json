@@ -1,0 +1,333 @@
+{
+ "tender": "16815801",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "251.500,50 euros",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "el volumen anual de negocios referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de las ofertas por importe igual o superior a una vez y media el valor estimado del contrato (251.500,50 euros)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services done",
+   "data": {
+    "number": "TRES (3) servicios de igual o similar naturaleza",
+    "period": "los tres últimos años"
+   },
+   "note": "New companies prove it with the work of their technical people. No lowest amount is given.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "facilitando una relación de TRES (3) servicios de igual o similar naturaleza a los que constituyen el objeto del contrato en el curso de como máximo, los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ENS",
+   "data": {
+    "level": "categoría media o superior"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "todos los licitadores que se presenten deberán, además: acreditar estar en posesión de la certificación del Esquema Nacional de Seguridad (ENS), en categoría media o superior"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "el adjudicatario de este procedimiento deberá estar en posesión de la certificación del ENS en una categoría igual o superior a la del ICO"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Certified partner of Hitachi",
+   "data": {
+    "authorisation": "partner certificado por Hitachi"
+   },
+   "note": "The winner also needs the maintenance of the product hired with the maker for the whole contract.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El contratista deberá ser un partner certificado por Hitachi"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "aval a primer requerimiento de entidad financiera o la retención de un porcentaje del precio, a determinar por el ICO"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "The document asks for no other guarantee.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "podrá exigir la previa presentación o constitución de garantías suficientes que permitan asegurar la correcta ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "podrán consistir en la constitución de aval a primer requerimiento de entidad financiera o la retención de un porcentaje del precio, a determinar por el ICO, hasta la ejecución total del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Any breach or poor work that is not put right in seven days",
+   "data": {
+    "limit": "SIETE (7) días naturales"
+   },
+   "note": "It covers any duty, such as keeping an insurance during the contract (page 16) or the code of conduct (page 18)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "18.1.- Deficiencias en la ejecución de las prestaciones derivadas de la presente contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El incumplimiento de cualquiera de las obligaciones establecidas en el presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se requiera a la otra parte para que proceda a su subsanación en un plazo no superior a SIETE (7) días naturales"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Si la otra parte no subsana razonablemente en el plazo referido, se podrá instar la resolución"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the solvency or the capacity during the contract",
+   "data": {
+    "duty": "los requisitos de capacidad general y solvencia exigidos en la contratación"
+   },
+   "note": "It covers the ENS certificate, which is part of the solvency (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Mantener, durante toda la vigencia del contrato y sus posibles prorrogas, los requisitos de capacidad general y solvencia exigidos en la contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El incumplimiento de cualquiera de las obligaciones establecidas en el presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Permission to subcontract",
+   "level": "serious",
+   "data": {
+    "first": "sin el consentimiento expreso del ICO",
+    "second": "La comunicación se realizará por escrito al responsable del contrato"
+   },
+   "note": "One clause asks for permission and the other only for a written notice.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "El contratista no podrá ni subcontratar con terceros la ejecución del servicio ni ceder a terceros los derechos y obligaciones que se derivan de la presente contratación, sin el consentimiento expreso del ICO"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La prestación del contrato podrá ser objeto de subcontratación parcial por el contratista en los términos del artículo 215 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la intención de subcontratar deberá comunicarse tras la adjudicación del contrato y, a más tardar, cuando se inicie la ejecución del mismo. La comunicación se realizará por escrito al responsable del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price bid is sent: on magnetic media, or only through the electronic tool",
+   "level": "minor",
+   "data": {
+    "first": "soporte magnético",
+    "second": "exclusivamente de forma electrónica"
+   },
+   "note": "It looks like an old sentence: only the tool works",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La proposición se deberá presentar en soporte magnético, en formato PDF"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bidder: more than 25 % under the budget; two bidders: more than 20 % under the other; three or more: more than 20 % under the median"
+   },
+   "note": "It is the only criterion. The bid cannot be over the estimated value, 167,667 € without VAT, which is the budget",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Oferta económica 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La valoración se efectuará aplicando la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Concurriendo un solo licitador, la proposición económica sea inferior al valor estimado del contrato en más de 25 %"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "si la proposición económica de un licitador es inferior en más de 20% a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Cuando concurran tres o más licitadores las proposiciones económicas que supongan una rebaja superior al 20% de la mediana de las ofertas recibidas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "no podrán superar el valor estimado del contrato para el presente procedimiento. En caso de que se supere dicho importe, la oferta quedaría excluida"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Parts II and III, and only section A of part IV.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "11.2.1 Sobre A) DOCUMENTACIÓN GENERAL. Documento Europeo Único de Contratación (en adelante, DEUC) Los licitadores deberán aportar una declaración responsable que siga el formulario normalizado del DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "los licitadores deberán incluir, en todo caso, la información prevista en las partes II y III del Anexo 2"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the identity card or passport of the signer",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Certified by a notary, or with a declaration that it matches the original.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Además del DEUC, el sobre A deberá contener la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Copia del DNI o del Pasaporte del licitador, o en su caso, de la persona que firma la declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "11.2.1 Sobre A) DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Joint-venture document of article 69",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Además del DEUC, el sobre A deberá contener la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En el caso de empresas que concurran a la licitación agrupadas en unión temporal deberán aportar el documento a que se refiere el artículo 69 de la LCSP. De no cumplirse este requisito, la oferta quedará excluida del procedimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "11.2.1 Sobre A) DOCUMENTACIÓN GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo I: price bid",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Any price in the other envelope leaves the company out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "11.2.2 Sobre B) PROPOSICIÓN RELATIVA LOS CRITERIOS CUANTIFICABLES MEDIANTE LA APLICACIÓN DE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "redactada conforme al modelo que se adjunta como Anexo I al Presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Este sobre únicamente contendrá la proposición relativa a los criterios cuantificables mediante fórmula redactada conforme al modelo que se adjunta como Anexo I"
+    }
+   ]
+  }
+ ]
+}

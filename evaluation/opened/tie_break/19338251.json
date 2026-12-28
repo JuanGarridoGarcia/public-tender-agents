@@ -1,0 +1,486 @@
+{
+ "tender": "19338251",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, best of the last three years",
+   "data": {
+    "amount": "62.010,00 €",
+    "period": "tres últimos disponibles"
+   },
+   "note": "The company has to have it, but does not have to prove it: signing annex I is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El año de mayor volumen de negocio de los tres últimos disponibles deberá ser igual o superior a una vez y media el valor estimado del contrato, es decir, a 62.010,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Los licitadores deberán poseer la solvencia mínima indicada anteriormente, aunque estén exentos de su acreditación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiere el contrato de los tres últimos ejercicios disponibles"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "data": {
+    "amount": "28.938,00 €",
+    "period": "tres últimos años"
+   },
+   "note": "The company has to have it, but does not have to prove it: signing annex I is enough. Similar means the same first three figures of the CPV code",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Relación de los principales suministros efectuados en los tres últimos años, de igual o similar naturaleza que los que constituyen el objeto del contrato, cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% de la anualidad estimada media del contrato, en concreto, 28.938,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of Microsoft for the cloud (CSP)",
+   "data": {
+    "level": "Microsoft Cloud Solution Provider (CSP) o equivalente superior"
+   },
+   "note": "It is proved in the bid, with a paper from Microsoft or a copy of its public list of partners",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "El licitador deberá acreditar su condición de proveedor autorizado de licencias Microsoft, ostentando la categoría de Microsoft Cloud Solution Provider (CSP) o equivalente superior dentro del programa oficial de partners de Microsoft"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la condición de partner Microsoft CSP"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked to be registered before the bids close is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Estar inscrito en el Registro Oficial de Licitadores y empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "justificante de presentación de la solicitud de inscripción dentro del plazo de presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each working day late with the first licences",
+   "data": {
+    "amount": "0,5% del precio del contrato",
+    "period": "cada día hábil de retraso"
+   },
+   "note": "At 5% the contract can be ended. For the licences asked for later, 0.60 euros a day for each 1,000 euros. For answering a problem late, from 50 to 300 euros each time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Por cada día hábil de retraso sobre dicho plazo, se impondrá una penalidad del 0,5% del precio del contrato IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "en un plazo máximo de 21 días hábiles"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each critical incident answered late",
+   "data": {
+    "amount": "300,00€",
+    "time": "4 horas hábiles"
+   },
+   "note": "With the whole budget a month is 2,650 €, so it is 11 % of the invoice. The other incidents cost from 50 € to 200 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Crítica Servicio no disponible 4 horas hábiles 300,00€ por incumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Three late answers to critical problems in a month",
+   "data": {
+    "cause": "acumulación de tres incumplimientos de plazos de respuesta de incidencias críticas en el período de un mes"
+   },
+   "note": "A critical problem has to be answered in 4 working hours",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La acumulación de tres incumplimientos de plazos de respuesta de incidencias críticas en el período de un mes podrá ser considerada incumplimiento grave, facultando al órgano de contratación para resolver el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many months the total price of the bid covers",
+   "level": "serious",
+   "data": {
+    "first": "x 24",
+    "second": "12 meses"
+   },
+   "note": "Multiplying by 24, as the model says, doubles the price and goes over the budget, which leaves the bid out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Precio total contrato 12 meses (Sin IVA) (D)= (C) x 24"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "por el precio total de contrato para 12 meses de duración"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Duración del contrato (expresar en meses) 12"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the 30 days to pay are counted",
+   "level": "minor",
+   "data": {
+    "first": "30 días fecha factura",
+    "second": "fecha de aprobación de la factura"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Plazo de pago: 30 días fecha factura"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "dentro de los treinta días siguientes a la fecha de aprobación de la factura"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the certificate of the register is sent, or the buyer looks for it",
+   "level": "minor",
+   "data": {
+    "first": "Certificado de estar inscrito en el Registro Oficial de Licitadores",
+    "second": "No será preciso que los licitadores aporten el certificado de inscripción"
+   },
+   "note": "The first is about the bid, and the second is in the clause of the documents of the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificado de estar inscrito en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "No será preciso que los licitadores aporten el certificado de inscripción"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the licences for 12 months",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bid: 25 % under the budget. Two: 20 % under the other one. Three or more: 10 % under the average, leaving out those 10 % over it"
+   },
+   "note": "The price is the only criterion. No unit price can be over its maximum. The symbols of the formula are broken in the text; its explanation is right below",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Hasta un máximo de 100 Puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se dará mayor puntuación a la oferta con el precio más bajo de las ofertas válidamente emitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Omb= Oferta económica de cuantía mínima entre todas las admitidas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration on the requirements, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It already has the commitment to form a joint venture, the group of companies, the Spanish courts and what is subcontracted. Each company of a joint venture sends its own",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the companies that lend their means, annex V",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "note": "The list of documents calls it annex VI by mistake",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "mediante la presentación a tal efecto del compromiso escrito de dichas entidades"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "ANEXO V: MODELO DE COMPROMISO PARA LA INTEGRACIÓN DE LA SOLVENCIA CON MEDIOS EXTERNOS"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE), or proof of having asked for it",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificado de estar inscrito en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público o justificante de presentación de la solicitud"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being a Microsoft CSP partner",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Documentación que acredite, según lo solicitado en el apartado “Requisitos Técnicos del Proveedor” del PCT, la condición de partner Microsoft CSP"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Dicha condición se acreditará mediante cualquiera de los siguientes medios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Anexo II Modelo de oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate on the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe que acredite la capacidad de obrar expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on whether that country admits Spanish companies",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "Not needed for countries of the agreement of the World Trade Organization",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with reasons on what is confidential",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Los licitadores deberán indicar, si es el caso, mediante una declaración complementaria motivada qué información facilitada es, a su parecer, constitutiva de ser considerada confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "La información confidencial deberá figurar en documento separado del resto de información"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sobre único • Anexo I: Declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex I of the companies that lend their means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Los licitadores deberán presentar su proposición en UN ÚNICO (1) SOBRE O ARCHIVO ELECTRÓNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "incluirse declaración responsable del Anexo I de la empresa que presta los medios de solvencia"
+    }
+   ]
+  }
+ ]
+}

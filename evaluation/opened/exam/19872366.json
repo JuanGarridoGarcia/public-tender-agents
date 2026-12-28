@@ -1,0 +1,530 @@
+{
+ "tender": "19872366",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in one of the last three years, compared with the estimated value",
+   "data": {
+    "times": "una vez y media"
+   },
+   "note": "The document gives no figure in euros. The estimated value is 82,625 €",
+   "calculated": "1.5 * 82625 = 123937.50",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "sea igual o superior a una vez y media el valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "asciende a 82.625,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for professional risks, at least of the estimated value",
+   "data": {
+    "minimum": "valor estimado del presente contrato"
+   },
+   "note": "The estimated value is 82,625 € (administrative, page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Seguro de Responsabilidad Civil por riesgos profesionales por importe igual o superior al valor estimado del presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar projects finished in the last three years, with certificates",
+   "data": {
+    "projects": "tres (3) proyectos"
+   },
+   "note": "Companies less than five years old have other ways (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Debe haber realizado con éxito al menos tres (3) proyectos de naturaleza análoga o similar al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deben haber sido ejecutados en el transcurso de los últimos tres (3) años"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS), or equivalent",
+   "data": {
+    "level": "Nivel alto"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El certificado del Esquema Nacional de Seguridad, Nivel alto, o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality, or equivalent",
+   "data": {
+    "standard": "ISO9001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Certificado de calidad ISO9001 o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "years": "5 años"
+   },
+   "note": "Every profile is proved with the CV, a list of jobs and the record of working life",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Project manager: con una experiencia mínima dirigiendo proyectos de software con al menos 5 años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Expert in user experience and interface (UX/UI)",
+   "data": {
+    "years": "5 años",
+    "degree": "estudios superiores"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "deberá contar con estudios en diseño web y experiencia demostrable de 5 años, estudios superiores"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technical director",
+   "data": {
+    "years": "10 años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Un director técnico: con conocimientos demostrables en análisis y programación. Con una experiencia mínima de 10 años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Computer graphics (CGI) artist, or equivalent",
+   "data": {
+    "degree": "estudios superiores en producción y diseño 3D"
+   },
+   "note": "Also knowledge of Unreal Engine, Unity 3D or equivalent",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Un artista de CGI o equivalente: con estudios superiores en producción y diseño 3D"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "3D programmer",
+   "data": {
+    "degree": "estudios superiores"
+   },
+   "note": "With tools like Unity 3D or Unreal Engine",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Un programador 3D: con estudios superiores y con conocimientos en análisis y programación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Storytelling specialist",
+   "data": {
+    "experience": "creación de scripts y storyboard"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Especialista en Storytelling: Experto en Storytelling. Debe haber trabajado en la creación de scripts y storyboard"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector, or the application filed before the deadline",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Dicha aptitud para contratar se acreditará mediante la inscripción en el Registro Oficial de Licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "deberá acreditar la constitución de la garantía de un 5% del precio final ofertado, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price of the bid",
+   "data": {
+    "percentage": "hasta un 5%"
+   },
+   "condition": "If the bid was at first considered abnormally low and the buyer asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "una garantía complementaria de hasta un 5% del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition of the contract, for each breach or for each day late, of the price",
+   "data": {
+    "percentage": "5%"
+   },
+   "note": "It is 50 € a day for each 1,000 €, against 0.60 € of the law. The special conditions are hiring unemployed people under 30 and an environmental report (pages 38 and 39). Other faults: from 0.1 to 4.9%",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "la imposición de las penalidades coercitivas del 5% del precio de adjudicación IVA excluido, por cada infracción y/o día de incumplimiento de plazos"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Se consideran muy graves los incumplimientos por parte del adjudicatario de cualquiera de las condiciones especiales de ejecución"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The money for the contract does not arrive",
+   "data": {
+    "compensation": "sin derecho a indemnización alguna"
+   },
+   "note": "It is paid with a European grant (page 9)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En los casos que no exista la indicada consignación presupuestaria, el contrato quedará resuelto sin derecho a indemnización alguna por parte del contratista"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the guarantee of 2 years starts",
+   "level": "serious",
+   "data": {
+    "first": "desde el inicio de la prestación del servicio",
+    "second": "con la aceptación final"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "tendrán una garantía de 2 años desde el inicio de la prestación del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "El período de garantía comienza con la aceptación final del suministro"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Best economic bid",
+   "data": {
+    "points": "35",
+    "formula": "lowest bid / bid * 35",
+    "abnormal": "the document does not say",
+    "minimum": "50% of the points of the criteria of quality"
+   },
+   "note": "Page 25 speaks of bids considered abnormally low, but no page says from what figure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "1. MEJOR OFERTA ECONÓMICA. HASTA 35 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Pi = [POM / PO] x 35"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "estableciendo un umbral mínimo del 50% de la puntuación en el conjunto de los criterios cualitativos para continuar en el proceso selectivo"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders, or the receipt of the application and a declaration",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUANTIFICABLE A TRAVÉS DE CRITERIOS DE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Certificado justificativo de la inscripción de la empresa en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex II, or the European document (DEUC)",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUANTIFICABLE A TRAVÉS DE CRITERIOS DE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "demás declaraciones conforme al Anexo II de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "podrá ser sustituido mediante la presentación del Documento Europeo Único de Contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex XI and the commitment to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUANTIFICABLE A TRAVÉS DE CRITERIOS DE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se aportará una declaración responsable conforme al modelo del Anexo XI de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "además se aportará el compromiso de constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Written commitment of both companies, annex XII",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Using the resources of others",
+   "note": "Page 24 asks the winner for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "habrá de aportar compromiso por escrito de ambas entidades, conforme al modelo adjunto en el Anexo XII"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of having no conflict of interest (DACI), annex IV",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUANTIFICABLE A TRAVÉS DE CRITERIOS DE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración de Ausencia de Conflicto de Intereses del personal externo a la Administración Pública (DACI) conforme modelo Anexo IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of doing no significant harm to the environment (DNSH)",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The number of the annex is missing in the document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUANTIFICABLE A TRAVÉS DE CRITERIOS DE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable sobre el cumplimiento del principio de no perjuicio significativo a los seis objetivos medioambientales (DNSH)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 30 pages at most",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It must not say how long the work will take, which is scored in the other envelope (page 19)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO ELECTRÓNICO “A”: DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUANTIFICABLE A TRAVÉS DE CRITERIOS DE JUICIOS DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Memoria Técnica, que recoja todos aquellos aspectos descritos en el presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "no podrá exceder de 30 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex I",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "ARCHIVO ELECTRÓNICO “B”: CRITERIOS EVALUABLES AUTOMÁTICAMENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Se deberá aportar el Anexo I, relativo al modelo de oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "The other automatic criteria, annex III",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "ARCHIVO ELECTRÓNICO “B”: CRITERIOS EVALUABLES AUTOMÁTICAMENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Anexo III, modelo criterios evaluables automáticamente distintos del precio"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the tourism expert: CV, degrees, record of working life and projects",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "If a tourism expert is offered",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "ARCHIVO ELECTRÓNICO “B”: CRITERIOS EVALUABLES AUTOMÁTICAMENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La no aportación de dichos documentos acreditativos supondrá la no valoración del presente criterio de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La empresa licitadora deberá acreditar que el experto dispone de la titulación"
+    }
+   ]
+  }
+ ]
+}

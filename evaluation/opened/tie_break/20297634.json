@@ -1,0 +1,689 @@
+{
+ "tender": "20297634",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in this kind of work in the best of the last three years",
+   "data": {
+    "minimum": "45.285,80 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Volum anual de negocis en l'àmbit del contracte, referit al millor exercici dins dels tres últims disponibles, per import igual o superior al valor estimat del contracte, és a dir, 45.285,80 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance, with the promise to renew it during the contract",
+   "data": {
+    "minimum": "45.285,80 €"
+   },
+   "note": "It is listed next to the turnover, as point B, with nothing that says that one of the two is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Disposar d'una pòlissa de responsabilitat civil per riscos professionals amb una cobertura per import igual o superior al valor estimat del contracte (45.285,80 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "acompanyada del compromís de renovació o pròrroga"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies and services in the last three years, with certificates of good work for two of them",
+   "data": {
+    "number": "almenys dos (2)",
+    "years": "últims tres anys",
+    "content": "subministrament de llicències Microsoft 365 i servicis d'implantació o configuració"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "en els últims tres anys"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "S'aportaran certificats de bona execució d'almenys dos (2) d'ells"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "subministrament de llicències Microsoft 365 i servicis d'implantació o configuració de l'entorn Microsoft 365 / Intune / Entra ID"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Microsoft certificates MS-500, SC-100, MS-203, MS-101 and MS-102 when the work is done",
+   "data": {
+    "certificates": "MS-500, SC-100, MS-203, MS-101, MS-102"
+   },
+   "condition": "Winner only",
+   "note": "They are certificates that Microsoft gives to people. The administrative document does not list them",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "haurà d’estar en possessió en el moment de la prestació dels serveis de les següents certificacions de Microsoft"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "MS-500 Microsoft 365 Security Administration o SC-100 Microsoft Cibersecurity Architect o MS-203 Microsoft 365 Messaging o MS-101 Microsoft 365 Mobility and Security o MS-102 Microsoft 365 Administrator"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "The team has the MS365 Certified Fundamentals and Security Operations Analyst Associate certificates on the day of the award",
+   "data": {
+    "certificates": "MS365 Certified Fundamentals, Security Operations Analyst Associate"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "L’equip assignat al projecte deurà tindre les certificacions MS365 Certified Fundamentals o la equivalent en el moment de l’adjudicació, a banda de la certificació Security Operations Analyst Associate"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "ISO 27001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Certificat ISO 27001 vigent en matèria de Sistemes de Gestió de la Seguretat de la Informació, emés per una entitat acreditada per l'ENAC"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "ISO27001 Sistemes de Gestió de la Seguretat de la Informació"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), high level",
+   "data": {
+    "certificate": "ENS",
+    "level": "Nivell Alt"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Certificat de conformitat de l'Esquema Nacional de Seguretat (ENS) en Nivell Alt, vigent a la data de finalització del termini per a presentar ofertes"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Certificat de conformitat de l'Esquema Nacional de Seguretat (ENS) en Nivell Alt"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Microsoft Solutions Partner for Modern Work",
+   "data": {
+    "designation": "Modern Work Solutions Partner"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Certificat acreditatiu de la condició de Soci de Solucions del programa Microsoft Cloud Partner Program (MCPP) en vigor"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "com a mínim la designació de Soci de Solucions per a Treball Modern (Modern Work Solutions Partner) o designació equivalent"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "L'adjudicatari haurà d'acreditar ser Soci de Solucions del programa Microsoft Cloud Partner Program"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) or in the regional one, or an application sent before the last day for bids",
+   "data": {
+    "register": "Registre Oficial de Licitadors i Empreses Classificades del Sector Públic"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "les empreses hauran d'estar inscrites en el Registre Oficial de Licitadors i Empreses Classificades del Sector Públic (ROLECSP) o en el registre autonòmic equivalent"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price without VAT",
+   "data": {
+    "amount": "5%"
+   },
+   "condition": "Winner only",
+   "note": "The document only names a bank guarantee (aval)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "una garantia del 5% del preu final oferit, exclòs l'Impost sobre el Valor Afegit (IVA)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "5%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "una garantia complementària del 5% del preu final oferit, de manera que la garantia total aconseguisca el 10% d'este import"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract, in place of fining, if a promise of the bid that gave points is broken",
+   "data": {
+    "cause": "algun dels compromisos continguts en la seua oferta"
+   },
+   "note": "Also for repeated or serious faults (page 37) and for breaking the secrecy (page 9)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Quan el contractista haja incomplit algun dels compromisos continguts en la seua oferta que hagueren sigut tinguts en compte en l'adjudicació"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "L'incompliment pel contractista dels compromisos continguts en la seua oferta que hagueren sigut tinguts en compte en l'adjudicació del contracte, llevat que l'Ajuntament opte per la imposició de penalitats"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Support service open 24 x 7",
+   "data": {
+    "hours": "24 x 7"
+   },
+   "note": "By telephone or by email. A critical fault is solved in 6 hours (technical document, page 7)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "un servici de suport al qual es puguen comunicar totes aquelles incidències o peticions relacionades amb este subministrament, amb un horari de 24 x 7"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences have to be supplied and working in 15 calendar days",
+   "data": {
+    "deadline": "15 dies naturals"
+   },
+   "note": "The rest is done in steps, from 30 to 75 days",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El subministrament efectiu de les llicències s'ha de realitzar en un termini màxim de 15 dies naturals des del dia següent a la formalització"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Subministrament i activació de llicències Màxim 15 dies naturals des de la formalització"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the licences are paid: by use, or a whole year at once",
+   "level": "serious",
+   "data": {
+    "first": "facture únicament per les llicències que s'estiguen gastant en cada moment",
+    "second": "A l'inici del segon any"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "facture únicament per les llicències que s'estiguen gastant en cada moment"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Llicències Any 1 + Serveis A l'inici del contracte, una vegada subministrades les llicències i acreditat l'inici dels treballs d'implantació Llicències Any 2 A l'inici del segon any de vigència del contracte"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Llicències Any 2 A l'inici del segon any de vigència del contracte"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the special appeal (recurs especial) can be used",
+   "level": "minor",
+   "data": {
+    "first": "inferior al llindar establit en l'article 44",
+    "second": "susceptible de recurs especial"
+   },
+   "note": "It changes when the contract is signed: 15 working days after the award, or at once",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El valor estimat del contracte és inferior al llindar establit en l'article 44 de la LCSP per a la interposició de recurs especial en matèria de contractació"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "En tant que el contracte és susceptible de recurs especial en matèria de contractació conforme a l'article 44 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El present Plec i el de Prescripcions Tècniques podran ser objecte del recurs especial en matèria de contractació"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the secrecy lasts",
+   "level": "serious",
+   "data": {
+    "first": "cinc anys",
+    "second": "persistirà fins i tot després de finalitzar la relació contractual"
+   },
+   "note": "The technical document does not set an end. Breaking the secrecy can end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Este deure es mantindrà durant un termini de cinc anys des del coneixement d'eixa informació"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "L'obligació de confidencialitat persistirà fins i tot després de finalitzar la relació contractual"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which body is the buyer",
+   "level": "minor",
+   "data": {
+    "first": "l'Alcaldia de l'Ajuntament de Montserrat",
+    "second": "el Ple"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "L'òrgan competent per a efectuar la present contractació és l'Alcaldia de l'Ajuntament de Montserrat"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "L'òrgan de contractació és el Ple"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the data and the servers can be",
+   "level": "minor",
+   "data": {
+    "first": "Espai Econòmic Europeu",
+    "second": "territori de la Unió Europea"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "L'emmagatzematge de dades haurà d'estar localitzat dins de l'Espai Econòmic Europeu (EEE)"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "estaran situats dins del territori de la Unió Europea, preferiblement en la Península Ibèrica"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the turnover is proved: with the tax summary, or with the yearly accounts",
+   "level": "minor",
+   "data": {
+    "first": "mitjançant el resum de la declaració de l'IVA (model 390)",
+    "second": "per mig dels seus comptes anuals aprovats i depositats en el Registre Mercantil"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "acreditat mitjançant el resum de la declaració de l'IVA (model 390) o, quan el licitador no estiga obligat a realitzar declaració d'IVA, mitjançant les comptes anuals"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "S'acreditarà per mig dels seus comptes anuals aprovats i depositats en el Registre Mercantil"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, as one discount over the whole budget",
+   "data": {
+    "points": "80 of 100",
+    "formula": "steps of 2 % of discount over the budget: 8 points more for each step, from 0 points under 2 % to 80 points with 20 % or more",
+    "abnormal": "the document does not say",
+    "minimum": "10 of 20 in the criteria by judgement"
+   },
+   "note": "A discount over 20 % gives no more points. Clause 13.1 speaks of bids that look too low \"as this document says\", but no rule is written. The company has 7 working days to explain one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "10.1.1 Criteri econòmic (Fins a 80 punts)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Per a la valoració de les proposicions i la determinació de la millor oferta s'atendrà la valoració fins a un total de 100 punts"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Entre un 0% i un 2% de baixa (Entre 45.285,80 € i 44.380,08 €) 0 Punts Entre un 2% i un 4% de baixa (Entre 44.380,07 € i 43.474,37 €) 8 Punts"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Un 20% de baixa (36.228,63 €) 80 Punts"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "serà imprescindible aconseguir una puntuació mínima de 10 punts en els criteris qualitatius no valorables en xifres o percentatges"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Fins a 20 punts"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "s’estableix un llindar de baixa per a les ofertes d’un 20%"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration in the form of the DEUC, annex 1",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It has inside whether the company belongs to a group and, for foreign companies, that they accept the Spanish courts (page 40)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "DECLARACIÓ RESPONSABLE DEL LICITADOR, degudament firmada, que s'ajustarà al formulari del Document Europeu Únic de Contractació (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A: Documentació administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the National Security Scheme (ENS), high level",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Certificat de complir amb el ENS (Esquema Nacional de Seguretat) de NIVELL ALT"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A: Documentació administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 27001 certificate",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Certificat ISO 27001 en vigor per a Gestió de la Seguretat de la Informació"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A: Documentació administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of Microsoft partner",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Certificat acreditatiu de la condició de Soci del programa Microsoft Cloud Partner Program (MCPP) en vigor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A: Documentació administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that belong to a group",
+   "note": "The model of the declaration of envelope A asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Les empreses pertanyents a un mateix grup empresarial, presentaran una Declaració Responsable relativa al grup empresarial al qual pertanyen i comprensiva de totes les societats pertanyents al mateix grup"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A: Documentació administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies not registered yet",
+   "note": "The page does not say the envelope; A is the one with the administrative documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "acreditant-ho mitjançant l'acuse de rebut de la sol·licitud emés pel corresponent Registre, juntament amb una declaració responsable de no haver rebut requeriment de subsanació"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A: Documentació administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Dins de cada sobre, s'inclouran els següents documents així com una relació numerada d'estos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "50 pages at most. Inside: the web platform, the plan with its calendar, the maintenance, the support and the team with its certificates. No prices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Memòria Tècnica amb el següent contingut obligatori"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "El nombre màxim de cares del document serà de 50, grandària de lletra 11"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE B: Documentació la ponderació de la qual depèn de juí de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the discount, annex 2",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "The model also has the names of the technical people, with their role and certificates",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Oferta econòmica: percentatge de baixa únic sobre el pressupost base de licitació total"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE C: Proposició econòmica i documentació quantificable de manera automàtica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of training and of Microsoft of the people of the project",
+   "data": {
+    "envelope": "C"
+   },
+   "condition": "If they are used to prove the technical solvency",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Certificats de formació i certificacions Microsoft del personal adscrit al projecte, si s'al·leguen a efectes de solvència tècnica"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "S'adjunten còpies dels certificats Microsoft del personal indicat"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE C: Proposició econòmica i documentació quantificable de manera automàtica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Joint bids",
+   "note": "The document only names it when it speaks of the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Quan s'haguera presentat el compromís de constituir una UTE, cada una de les empreses integrants de la mateixa presentarà la documentació indicada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Els licitadors estan obligats a indicar en la seua oferta, si tenen previst subcontractar els servidors o els servicis associats a estos, el nom o el perfil empresarial"
+    }
+   ]
+  }
+ ]
+}

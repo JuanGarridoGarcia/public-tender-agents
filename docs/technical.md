@@ -237,8 +237,9 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | File | What it does |
 |---|---|
 | `evaluation/keys/` | One key for each development tender, written with the [labelling guide](labelling_guide.md) |
-| `evaluation/exam_keys.txt` | The fingerprint of the key of each test tender. The keys are published after the final exam (D-054) |
+| `evaluation/exam_keys.txt` | The fingerprint of the key of each test tender, published before the exam (D-054) |
 | `evaluation/tie_break_keys.txt` | The same for the 114 closed tenders that break the tie (D-101) |
+| `evaluation/opened/` | The 134 keys that have judged, published when nobody could use them any more. Its README says how to check their seals. They are not used to improve the agents |
 | `evaluation/exam_excluded.txt` | The fingerprint of the list of excluded companies of the test. The list is published after the final exam (D-084) |
 | `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
 | `src/tender_agents/quotes.py` | Says if a page has a sentence |
@@ -246,7 +247,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/readers.py` | A paid reader looks for what is missing in a key (D-056). **It spends money** |
 | `evaluation/readers/` | The model, the price and the brakes of the reader, and what it is asked |
 
-`python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The keys of the exam are not in the repository (D-054), so `--keys FOLDER` says where they are, and WORK has to be out of the repository too.
+`python -m evaluation.readers FOLDER TENDER... --work FOLDER --limit DOLLARS` shows the most that it could cost. It only pays with `--spend`. The keys of the exam are not with the development ones (D-054), so `--keys FOLDER` says where they are, and WORK has to be out of the repository too.
 
 - **Nothing is paid twice.** Each answer is saved before it is used. When the program runs again, it goes on where it stopped. Changing the guide, the questions or the settings of the reader changes what is asked, and that is paid again. Correcting a key is free.
 - **The limit is for all the runs.** It counts everything that was spent with the same `--work` folder. Each tender has its own limit too.

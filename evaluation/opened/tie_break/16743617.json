@@ -1,0 +1,345 @@
+{
+ "tender": "16743617",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders, of the State or of the region, or having asked for it",
+   "data": {
+    "register": "ROLECE"
+   },
+   "note": "There is no solvency, guarantee or insurance (page 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El licitador deberá acreditar estar inscrito en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "todos los licitadores que se presenten deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "haber realizado la solicitud de inscripción en el mencionado Registro para poder concurrir a la presente licitación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "deadline",
+   "what": "The licences start on fixed dates, whatever the day of signing",
+   "data": {
+    "lot 1": "28/02/2025",
+    "lot 2": "31/12/2024",
+    "lot 3": "21/01/2025"
+   },
+   "note": "The technical document was signed on 28 January 2025: two of the three dates had already gone by. The administrative document gives a month from the signing to deliver (page 24)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "3 licencias Autocad LT desde 28/02/2025 al 27/02/2028"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "desde 31/12/2024 al 31/12/2027"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "1 licencia de Bentley Map Standalone desde 21/01/2025 al 22/01/2028"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the contract lasts",
+   "level": "minor",
+   "data": {
+    "first": "UN MES",
+    "second": "36 meses"
+   },
+   "note": "The month is the time to deliver and the 36 months are those of the licences, but both are given as the length of the contract; the published record has one month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Plazo total: UN MES a partir de la fecha de formalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El contrato tendrá una duración de 36 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether maintenance is included",
+   "level": "serious",
+   "data": {
+    "first": "Incluye mantenimiento: NO",
+    "second": "Mantenimiento y actualizaciones"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Incluye mantenimiento: NO"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "5.2. Mantenimiento y actualizaciones: Durante la vigencia del contrato, el Ayuntamiento de Tarifa deberá de disponer de la última versión de las herramientas software mencionadas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the lot, for the 36 months",
+   "lot": "1",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "the document does not say"
+   },
+   "note": "It gives five working days to justify a bid that looks too low, but not when it is too low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "CRITERIO OFERTA ECONOMICA: (100 PUNTOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se atiende a un único criterio de adjudicación de carácter económico"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "P= 100* OM/OL)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "la mesa seguirá el procedimiento previsto en el artículo 149"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "1 3 Licencias Autocad LT"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price of the lot, for the 36 months",
+   "lot": "2",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "the document does not say"
+   },
+   "note": "It gives five working days to justify a bid that looks too low, but not when it is too low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "CRITERIO OFERTA ECONOMICA: (100 PUNTOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se atiende a un único criterio de adjudicación de carácter económico"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "P= 100* OM/OL)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "la mesa seguirá el procedimiento previsto en el artículo 149"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "2 3 Licencias Presto"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price of the lot, for the 36 months",
+   "lot": "3",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "the document does not say"
+   },
+   "note": "It gives five working days to justify a bid that looks too low, but not when it is too low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "CRITERIO OFERTA ECONOMICA: (100 PUNTOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se atiende a un único criterio de adjudicación de carácter económico"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "P= 100* OM/OL)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "la mesa seguirá el procedimiento previsto en el artículo 149"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "3 2 Licencias Bentley"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration and price, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "There are two models: one to bid for all the lots and one for some of them. It has inside the Spanish courts for foreign companies and the promise of those that lend their means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE 1 Anexo II. DECLARACIÓN RESPONSABLE Y PROPOSICIÓN ECONOMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Las proposiciones deberán presentarse en un Único sobre electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes conforme al Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "cada empresa participante aportará la declaración responsable conforme al modelo establecido en el Anexo del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Las proposiciones deberán presentarse en un Único sobre electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes conforme al Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "deberá aportarse el compromiso de constitución de la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Las proposiciones deberán presentarse en un Único sobre electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes conforme al Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what is confidential, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "El modelo para dicha declaración se encuentra en el Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial, fundamentando el motivo de tal carácter"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Las proposiciones deberán presentarse en un Único sobre electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes conforme al Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the same group",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of the same group that bid separately",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "las empresas pertenecientes a un mismo grupo"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Las proposiciones deberán presentarse en un Único sobre electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes conforme al Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic proposal, with every part of the solution and its price",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it, to compare the bids",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "los adjudicatarios deberán presentar un documento de propuesta/oferta económica. En este documento deben incluir todos los elementos incluidos en la solución propuesta y sus respectivos importes"
+    }
+   ]
+  }
+ ]
+}

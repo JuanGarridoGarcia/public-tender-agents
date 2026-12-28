@@ -1,0 +1,806 @@
+{
+ "tender": "16343427",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "1.092.472,07 €",
+    "period": "tres últimos"
+   },
+   "note": "Without VAT",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "mediante el volumen anual de negocios, referido al mejor ejercicio dentro de los tres últimos disponibles en función de la fecha de constitución o de inicio de las actividades del empresario y de la presentación de las ofertas, por importe igual o superior a 1.092.472,07 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "minimum": "509.820,30 €",
+    "period": "últimos tres años"
+   },
+   "note": "Without VAT. The line for a classification that could replace it is empty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "mediante una relación de los principales servicios en los últimos tres años, de igual o similar naturaleza que los que constituyen el objeto del contrato, por un importe mínimo en el año de mayor ejecución, de 509.820,30 €"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "los tres primeros dígitos de los códigos de la CPV correspondiente a los servicios realizados coinciden"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of the security office",
+   "data": {
+    "people": "1",
+    "degree": "Grado en Informática o Telecomunicaciones",
+    "experience": "3 años",
+    "certificate": "CISA, CISSP, CISM o ISO 27001 Lead Auditor"
+   },
+   "note": "One of the four certificates is enough. Full time and only for this contract. The CV goes in the bid and wins points above these minimums. All of them have to be able to be in Valladolid in less than two hours for a meeting (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Jefe de la Oficina de Seguridad ▪ Grado en Informática o Telecomunicaciones"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Disponer de Certificación en: CISA, CISSP, CISM o ISO 27001 Lead Auditor"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "al menos 3 años como jefe de proyecto o dirección de proyectos en materia de seguridad de la información"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Jefe de la Oficina de Seguridad 1"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Specialist in rules and audits",
+   "data": {
+    "people": "1",
+    "degree": "Grado en Informática o Telecomunicaciones",
+    "experience": "3 años",
+    "certificate": "CISA, CISSP, CISM o ISO 27001 Lead Auditor"
+   },
+   "note": "One of the four certificates is enough. 288 more hours of this profile are for the technical assistance. Full time and only for this contract. The CV goes in the bid and wins points above these minimums. All of them have to be able to be in Valladolid in less than two hours for a meeting (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Especialista Normativa y Auditorias TIC ▪ Grado en Informática o Telecomunicaciones"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Disponer de Certificación en: CISA, CISSP, CISM o ISO 27001 Lead Auditor"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "al menos 3 años de experiencia en asesoría legal en auditorias y seguridad de la información"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Especialista en Normativa y Auditorias TIC. 1"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Junior technician in rules and audits",
+   "data": {
+    "people": "1",
+    "degree": "Grado en Informática o Telecomunicaciones"
+   },
+   "note": "No experience is asked for. 576 more hours of this profile are for the technical assistance. Full time and only for this contract. The CV goes in the bid and wins points above these minimums. All of them have to be able to be in Valladolid in less than two hours for a meeting (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Técnico junior en Normativa y Auditorias TIC ▪ Grado en Informática o Telecomunicaciones"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Técnico Junior en Normativa y Auditorías TIC 1"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior specialist in information security",
+   "data": {
+    "people": "2",
+    "degree": "Técnico Superior de Formación Profesional o Grado en informática o telecomunicaciones",
+    "experience": "3 años"
+   },
+   "note": "432 more hours of this profile are for the technical assistance. Full time and only for this contract. The CV goes in the bid and wins points above these minimums. All of them have to be able to be in Valladolid in less than two hours for a meeting (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Técnico Superior de Formación Profesional o Grado en informática o telecomunicaciones"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "al menos 3 años de experiencia en el ámbito de la seguridad de la información"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Especialista Senior en Seguridad de la Información 2"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior specialist in technology law",
+   "data": {
+    "people": "1",
+    "degree": "Grado en Derecho",
+    "experience": "3 años"
+   },
+   "note": "288 more hours of this profile are for the technical assistance. Full time and only for this contract. The CV goes in the bid and wins points above these minimums. All of them have to be able to be in Valladolid in less than two hours for a meeting (technical document, page 9)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Especialista senior en Derecho Tecnológico ▪ Grado en Derecho"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "3 años como especialista en temas legales relacionados con las Tecnologías de la Información"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Especialista Senior en Derecho Tecnológico 1"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Junior technician in information security",
+   "data": {
+    "degree": "Técnico Superior de Formación Profesional o Grado en informática o telecomunicaciones",
+    "experience": "1 año de experiencia laboral en Tecnologías de la Información y Telecomunicaciones"
+   },
+   "note": "Only for the technical help, 576 hours",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Técnico junior en Seguridad de la Información ▪ Técnico Superior de Formación Profesional o Grado en informática o telecomunicaciones"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Experiencia acreditada: 1 año de experiencia laboral en Tecnologías de la Información y Telecomunicaciones"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Junior technician in technology law",
+   "data": {
+    "degree": "Grado en Derecho",
+    "experience": "1 año de experiencia en derecho tecnológico o master de derecho tecnológico"
+   },
+   "note": "Only for the technical help, 288 hours",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Técnico junior en Derecho Tecnológico ▪ Grado en Derecho"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Experiencia acreditada: 1 año de experiencia en derecho tecnológico o master de derecho tecnológico"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Declaration of conformity with the national security scheme (ENS), for personal data of the basic level",
+   "data": {
+    "certificate": "declaración de conformidad",
+    "level": "nivel básico"
+   },
+   "note": "For a service that is the only one in the market and has no certificate, a promise to give the security measures is enough (technical document, page 30)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "declaración de conformidad del licitador con el Esquema Nacional de Seguridad para el tratamiento de datos personales categorizados de nivel básico"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "la GRS podrá requerir a la empresa adjudicataria del servicio la correspondiente Declaración o Certificación de Conformidad con el ENS"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Security products and services certified by the national cryptology centre (CCN), or in its catalogue",
+   "data": {
+    "certificate": "certificados por el Centro Criptológico Nacional (CCN)"
+   },
+   "note": "Another certificate with criteria that the CCN accepts is valid too. The winner has to show it before the final award",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "hayan sido certificados por el Centro Criptológico Nacional (CCN)"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "hayan sido incluidos en el Catálogo de Productos y Servicios de Seguridad de las Tecnologías de la Información y Comunicación del CCN"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Es requisito obligatorio que la empresa adjudicataria en la fase de adjudicación provisional aporte información precisa"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Signing up in the contracting procedure of the regional health service",
+   "data": {
+    "where": "Sede electrónica de la Administración de la Comunidad de Castilla y León",
+    "when": "con carácter previo a su participación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Los licitadores, con carácter previo a su participación en cualquier procedimiento de licitación de la Gerencia Regional de Salud de Castilla y León, deberán también darse de alta en el procedimiento de contratación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "formulario que tiene a su disposición en la Sede electrónica de la Administración de la Comunidad de Castilla y León"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "note": "Of the price offered for the office, and of the budget for the technical assistance. There is no provisional guarantee and no extra guarantee (pages 49 and 55)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "5 por 100 del precio final ofertado IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "5 por 100 del presupuesto base de licitación IVA excluido, para el Servicio de Asistencia Técnica"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not giving the course of five hours about safety at work, taken off every invoice",
+   "data": {
+    "penalty": "1%"
+   },
+   "note": "1 % of a price of 2.184.944,14 € is about 21.800 €, more than a third of the invoice of a month, which is about 61.000 € for the office",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "penalización del 1% del importe de adjudicación del contrato, IVA excluido. Se descontará de cada factura que se emita a lo largo del incumplimiento, hasta alcanzar la penalización máxima permitida legalmente"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Se deberá impartir una acción formativa durante la vigencia del contrato y con una duración mínima de 5 horas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the declaration of conformity with the ENS goes in the bid, or the winner gives it later if it is asked for",
+   "level": "serious",
+   "data": {
+    "first": "debe incluirse en el sobre de DOCUMENTACIÓN ADMINISTRATIVA GENERAL",
+    "second": "podrá requerir a la empresa adjudicataria"
+   },
+   "note": "The same sentence of page 57 speaks of the winner and of the bidder, inside the list of what every bidder puts in the first envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Documentación específica exigida para licitar en función del objeto del contrato y que debe incluirse en el sobre de DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "el adjudicatario deberá de aportar declaración de conformidad del licitador con el Esquema Nacional de Seguridad"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "la GRS podrá requerir a la empresa adjudicataria del servicio la correspondiente Declaración o Certificación de Conformidad con el ENS"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the technical report can have annexes",
+   "level": "serious",
+   "data": {
+    "first": "No se admiten anexos",
+    "second": "Aportación del Curriculum vitae de todo el personal"
+   },
+   "note": "The report has 100 pages at most, and the same envelope asks for the CVs and the proofs of six people, worth 19 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "No se admiten anexos"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Aportación del Curriculum vitae de todo el personal que forma parte del equipo permanente"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La documentación acreditativa de lo ofertado para la Capacitación, cualificación y experiencia laboral del personal"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the two months to start the service are counted",
+   "level": "serious",
+   "data": {
+    "first": "desde 7 de febrero de 2025 o fecha posterior que se indique en el contrato",
+    "second": "entre la formalización del contrato"
+   },
+   "note": "Each week of delay costs 2.000 € (page 60)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "máximo 2 meses desde 7 de febrero de 2025 o fecha posterior que se indique en el contrato"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Se medirá como el tiempo transcurrido entre la formalización del contrato y la consecución de los siguientes hitos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bidder says what is going to be subcontracted",
+   "level": "minor",
+   "data": {
+    "first": "No se exige información al licitador sobre la subcontratación",
+    "second": "Se exige cumplimentar la sección D de la Parte II del DEUC"
+   },
+   "note": "The marked box is seen in the image of page 58",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "No se exige información al licitador sobre la subcontratación"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Se exige cumplimentar la sección D de la Parte II del DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "INFORMACIÓN RELATIVA A LOS SUBCONTRATISTAS EN CUYA CAPACIDAD NO SE BASA EL OPERADOR ECONÓMICO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the DEUC is printed or electronic",
+   "level": "minor",
+   "data": {
+    "first": "imprimirlo en papel",
+    "second": "en soporte electrónico"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Una vez cumplimentado electrónicamente imprimirlo en papel, firmarlo e incluirlo en el sobre nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La documentación para licitar podrá constar de hasta tres sobres, en soporte electrónico y forma telemática"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "25 of 100",
+    "formula": "two parts, 0.7 of the points at the reference price. From the budget to the reference: 0.7 * points * (budget - bid) / (budget - reference). Below the reference: points * (0.3 * bid + 0.7 * best - reference) / (best - reference). The best is the lowest bid, or 0.9 * budget if that is lower; the reference is the average, completed with 0.9 * budget up to 5 bids",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; more than two, more than 30 points below the average"
+   },
+   "note": "15 points for the security office and 10 for the technical help, each with this formula. It is a picture, on pages 52 and 53",
+   "calculated": {
+    "points": "100 is 49 + 51",
+    "formula": "0.7 is 0,7, 0.3 is 1 - 0,7, 0.9 is 90 %, and 5 is in the picture of page 53"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "OFERTA ECONOMICA 25"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "TOTAL, CRITERIOS VALORABLES MEDIANTE JUICIO DE VALOR 49"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "TOTAL, CRITERIOS VALORABLES MEDIANTE FORMULAS 51"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "se aplicará una fórmula con dos tramos, de acuerdo a la siguiente expresión"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "el mínimo entre los POn ofertados o el 90 % del precio de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "k = 0,7 es un factor que, multiplicado por Vmax, determina la puntuación correspondiente al importe de referencia"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Cuando, concurriendo un solo licitador, el precio ofertado sea inferior al presupuesto base de licitación sin IVA en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Cuando concurran dos licitadores, la que el precio ofertado sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Cuando concurran más de dos licitadores, las que sean inferiores en más de 30 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC, annex 1",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable del ANEXO 1 que se ajusta al formulario de documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "sobre de DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "En las Uniones Temporales de Empresarios cada uno de los que la componen deberá aportar la declaración responsable a que se refiere la letra A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "cada una de ellas también deberá presentar la declaración responsable a que se refiere la letra A)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "se acompañará el compromiso de constitución de unión temporal en documento privado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "formularán declaración responsable sometiéndose a la jurisdicción de los Juzgados y Tribunales españoles de cualquier orden"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Declaración sobre si la empresa pertenece o no a un grupo empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Declaración de pertenecer o no a un grupo empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of conformity with the ENS, basic level",
+   "data": {
+    "envelope": "administrative documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "declaración de conformidad del licitador con el Esquema Nacional de Seguridad para el tratamiento de datos personales categorizados de nivel básico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "En hoja independiente, se presentará un índice de su contenido"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Sobre de “CRITERIOS QUE DEPENDEN DE UN JUICIO DE VALOR”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 100 pages at most",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "note": "With the plan to start the service, the plan for emergencies, and the security measures of its own offices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Memoria técnica con los requisitos exigidos en el apartado 12 del PPT. Máximo 100 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proofs of the training and experience of the permanent team",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La documentación acreditativa de lo ofertado para la Capacitación, cualificación y experiencia laboral del personal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to hire the people of the technical help",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Declaración de compromiso de contratación en caso de adjudicación de los perfiles que forman parte de la asistencia técnica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CVs of the permanent team, signed",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Deberá aportarse Curriculum Vitae firmado por el titular de este"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Aportación del Curriculum vitae de todo el personal que forma parte del equipo permanente"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "En el sobre 2 los licitadores deberán incluir toda la documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what is offered for the people of the technical help",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Deberá aportarse una declaración responsable detallando lo ofertado respecto de los perfiles referidos en cada punto"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La declaración responsable detallando lo ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company will keep the security measures",
+   "data": {
+    "envelope": "criteria by judgement"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 31,
+     "quote": "el licitador en su oferta deberá aportar una declaración responsable en la que se comprometa a garantizar las medidas de seguridad necesarias"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Información relativa a las medidas de seguridad de la información y protección de datos personales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex 2",
+   "data": {
+    "envelope": "criteria by formula"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "La oferta económica se formulará ajustada al modelo que se adjunta como ANEXO 2 de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Sobre de “CRITERIOS EVALUABLES MEDIANTE FÓRMULAS”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Service levels offered, annex 3",
+   "data": {
+    "envelope": "criteria by formula"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "DATOS OFERTADOS A INCLUIR EN EL SOBRE RELATIVO A CRITERIOS EVALUABLES MEDIANTE FÓRMULAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "deberán especificarse expresamente qué documentos de la proposición tienen carácter confidencial y los motivos"
+    }
+   ]
+  }
+ ]
+}

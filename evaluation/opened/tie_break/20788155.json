@@ -1,0 +1,748 @@
+{
+ "tender": "20788155",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, without VAT",
+   "data": {
+    "amount": "141.000,00 €"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "el año de mayor volumen de negocio de los tres últimos concluidos sea igual o superior 141.000,00 €, IVA no incluido"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance, for each claim, that also covers personal data",
+   "data": {
+    "amount": "300.000,00 €"
+   },
+   "condition": "Only the company chosen as winner, before signing",
+   "note": "It is kept until 31 December 2027; not keeping it can end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "El capital mínimo asegurado será de TRESCIENTOS MIL EUROS (300.000,00 €) por siniestro"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "mediante la aportación de copia de la póliza en vigor y del último recibo de pago satisfecho, con carácter previo a la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Supplies of software of the same kind (CPV 487), in the best of the last three years, without VAT",
+   "data": {
+    "amount": "43.400,00 euros",
+    "percentage": "70%"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "A company less than five years old can prove it with a report about the licence",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "en el año de mayor ejecución de los tres últimos años, suministros análogos que el objeto del contrato (CPV: 487) por un importe anual acumulado igual o superior al 70% del valor estimado del suministro del contrato, que asciende a 43.400,00 euros, IVA no incluido"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director who has led the installation and the data migration of biobank software in three biobanks",
+   "data": {
+    "people": "1",
+    "biobanks": "tres (3) biobancos distintos"
+   },
+   "note": "Only biobanks with their own number in the national register count. The bid names the person",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Un (1) director de proyecto, con experiencia acreditada en la dirección o coordinación de proyectos de implantación y migración de datos de software de gestión de biobanco en, al menos, tres (3) biobancos distintos"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Un (1) director de proyecto, interlocutor principal con el IBSAL"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician in charge of the installation and the data migration, who has done them in three biobanks",
+   "data": {
+    "people": "1",
+    "biobanks": "tres (3) biobancos distintos"
+   },
+   "note": "Only biobanks with their own number in the national register count. The bid names the person",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "un (1) técnico responsable de la implantación y migración de datos, con experiencia acreditada en la ejecución técnica de la implantación y migración de datos de software de gestión de biobanco en, al menos, tres (3) biobancos distintos"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Un (1) técnico responsable de la implantación y migración de datos"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium level or higher",
+   "data": {
+    "level": "nivel MEDIO o superior"
+   },
+   "note": "The certificate is the one of the system that is used for the work. The document does not say when it is shown",
+   "where": [
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "La solución deberá cumplir los requisitos del Esquema Nacional de Seguridad (ENS), regulado por el Real Decreto 311/2022, de 3 de mayo, en nivel MEDIO o superior, y el adjudicatario deberá mantener la certificación del sistema de información"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "el contratista deberá mantener la certificación del sistema de información utilizado para la prestación en el nivel MEDIO del Esquema Nacional de Seguridad (ENS)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the award amount without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "La garantía definitiva será del 5 % del importe de adjudicación del contrato, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious breach (the third record), of the award price",
+   "data": {
+    "percentage": "hasta el 10 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Incumplimiento muy grave (3 actas): penalización de hasta el 10 % del precio de adjudicación del contrato, excluido el IVA"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Being late without a reason more than twice",
+   "data": {
+    "times": "más de dos ocasiones"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "El retraso injustificado y reiterado (en más de dos ocasiones) en la prestación de los servicios objeto del presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the project director and the technician",
+   "data": {
+    "duty": "obligaciones esenciales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Este compromiso se integrará en el contrato, teniendo el carácter de obligaciones esenciales, de tal forma que su incumplimiento será causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "cuyo cumplimiento tendrá el carácter de obligación contractual esencial"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the security certificate (ENS) during the contract",
+   "data": {
+    "duty": "mantener la certificación"
+   },
+   "note": "The document gives a choice: a penalty or the end of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Durante toda la vigencia del contrato, el contratista deberá mantener la certificación del sistema de información utilizado para la prestación en el nivel MEDIO"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Estas condiciones tienen la consideración de obligaciones contractuales esenciales, de conformidad con lo dispuesto en el artículo 202.2 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the insurance until the end",
+   "data": {
+    "until": "31 de diciembre de 2027"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "El adjudicatario deberá tener suscrita y mantener en vigor durante toda la ejecución del contrato, incluido el período de mantenimiento hasta el 31 de diciembre de 2027, una póliza de responsabilidad civil general"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "El incumplimiento de esta obligación tendrá la consideración de condición esencial de ejecución del contrato a los efectos del artículo 211.1, apartado f) LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Changing any of the conditions that won the contract",
+   "data": {
+    "cause": "La modificación unilateral"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "La modificación unilateral de alguna de las condiciones tenidas en cuenta para la adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licence is installed in one week from the signing",
+   "data": {
+    "days": "una (1) semana"
+   },
+   "note": "Offering less than a week gives 3 points",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "El plazo máximo de instalación de la licencia será de una (1) semana a partir de la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the last part of the price, 10 %, is paid: at the end of the maintenance, in December 2027, or before the end of 2026",
+   "level": "serious",
+   "data": {
+    "first": "al finalizar el servicio",
+    "second": "antes del 31 de diciembre de 2026"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "por el servicio de mantenimiento durante un año, que se emitirá al finalizar el servicio y previa verificación de su correcta realización"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "La totalidad de los pagos deberá realizarse antes del 31 de diciembre de 2026"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "El mantenimiento del software se extenderá hasta el 31 de diciembre de 2027"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What envelope 2 can say about the team: the training and the role of each member, or nothing that shows how many they are",
+   "level": "serious",
+   "data": {
+    "first": "la formación y papel de cada integrante",
+    "second": "ni incluirá información sobre su número, experiencia"
+   },
+   "note": "Showing in envelope 2 what is scored in envelope 3 leaves the company out (page 57)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "descripción del equipo humano con indicación de la formación y papel de cada integrante"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "descripción del equipo humano con indicación de la formación y papel de cada integrante"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "La propuesta no identificará nominalmente a las personas que integrarán el equipo ni incluirá información sobre su número, experiencia o participación previa en proyectos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the function that watches how full the stores are is proved, 5 points: with documents of the maker, or with a declaration",
+   "level": "serious",
+   "data": {
+    "first": "documentación técnica del fabricante y/o capturas de pantalla",
+    "second": "declaración responsable"
+   },
+   "note": "A document that is missing gives 0 points (page 63)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Acreditación: documentación técnica del fabricante y/o capturas de pantalla que acrediten la funcionalidad"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Para el criterio 17.1.3 (monitorización de almacenes): Anexo IV, declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 96,
+     "quote": "Documentación adjunta: documentación técnica del fabricante y/o capturas de pantalla que acrediten la funcionalidad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the licence is for life or ends in December 2027",
+   "level": "serious",
+   "data": {
+    "first": "licencia vitalicia",
+    "second": "finalización del período de vigencia de la licencia (31 de diciembre de 2027)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Este contrato tiene por objeto la prestación del suministro de una licencia vitalicia de gestión de biobanco"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "La solución debe ofrecerse en una forma de licencia vitalicia, válida para al menos 15 usuarios concurrentes"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "antes de la finalización del período de vigencia de la licencia (31 de diciembre de 2027)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the 19,740 € of the budget are: VAT or indirect costs",
+   "level": "minor",
+   "data": {
+    "first": "Importe del IVA (21 %): 19.740,00 euros",
+    "second": "Costes indirectos: 19.740,00 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Importe del IVA (21 %): 19.740,00 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Costes indirectos: 19.740,00 euros"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who has to be named in the bid: the two people or only the technician",
+   "level": "minor",
+   "data": {
+    "first": "identificar a estas personas",
+    "second": "identifica al técnico responsable"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "El licitador deberá identificar a estas personas, indicando nombre, cualificación profesional y experiencia relevante"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "el licitador identifica al técnico responsable de la implantación y migración de datos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the promised people have to stay",
+   "level": "serious",
+   "data": {
+    "first": "durante toda la fase de implantación y migración",
+    "second": "durante el periodo de ejecución del servicio"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Ambas mantendrán su dedicación efectiva al contrato durante toda la fase de implantación y migración"
+    },
+    {
+     "document": "administrative",
+     "page": 124,
+     "quote": "a mantenerlos durante el periodo de ejecución del servicio que constituye el objeto de este contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price without VAT",
+   "data": {
+    "points": "25",
+    "formula": "(budget - bid) / (budget - lowest) * 25",
+    "abnormal": "the limits of article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "Another 35 points are automatic and 40 are judged. Page 13 speaks of a minimum of 50 % if there are phases, but annex 1 sets none",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Oferta económica: hasta 25 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Puntuación = [(Presupuesto base de licitación − Precio ofertado) (Presupuesto base de licitación − Precio mínimo ofertado)] × 25"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "aplicando a las ofertas económicas los parámetros objetivos previstos en el artículo 85 del RGLCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC, annex 2",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "cuyo modelo consiste en el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Their written promise, annex 7, is only for the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "otra declaración responsable relativa a dicha/s entidad/es"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the company, annex 3",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It has the Spanish courts, the group and the workers with disabilities",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración complementaria del licitador, debidamente firmada, formulada con arreglo al modelo del ANEXO 3"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people, annex 18",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Compromiso de dedicar o adscribir a la ejecución del contrato los medios personales indicados en el presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "según el modelo del ANEXO 18 de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC, annex 3 and annex 18 of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "calculated": {
+    "envelope": "1 is in the title of the envelope"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Cuando dos o más empresas presenten oferta conjunta de licitación, cada una aportará la documentación exigida en los apartados anteriores"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "presentará el compromiso de constituirse formalmente en unión temporal en caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 1: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, annex 9",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "una declaración a incluir en cada sobre, designando qué documentación general, técnica y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work plan",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "20 pages are recommended (page 102)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Plan de trabajo y organización (criterio 17.2.1): memoria en la que se desarrolle la propuesta organizativa"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 2: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Video of the software",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It must not show how full the stores are: that is scored in envelope 3",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Una demostración en vídeo de la licencia que permita visualizar el proceso de registro de muestras"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "un vídeo demostrativo de la utilización de la licencia, en archivo descargable"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 2: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Description of the software, in PDF",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Un dossier explicativo en formato PDF que describa la demostración"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 2: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and promises for the points, annex 4",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "With the name of the technician and what is going to be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Oferta económica (criterio 17.1.1): precio ofertado sin IVA y tipo impositivo aplicable"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "conforme al modelo del ANEXO 4 al presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 3: OFERTA ECONÓMICA Y DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE FÓRMULAS AUTOMÁTICAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Papers of the maker or screenshots of the control of the stores",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "documentación técnica del fabricante y/o capturas de pantalla que acrediten la funcionalidad"
+    },
+    {
+     "document": "administrative",
+     "page": 96,
+     "quote": "Documentación adjunta: documentación técnica del fabricante"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 3: OFERTA ECONÓMICA Y DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE FÓRMULAS AUTOMÁTICAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the biobanks on the experience of the team",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "certificado expedido por el biobanco o su institución jurídica para cada biobanco que se desee contabilizar"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 3: OFERTA ECONÓMICA Y DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE FÓRMULAS AUTOMÁTICAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the company on its maintenance technicians",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "certificado de la empresa con identificación de cada técnico, su capacitación profesional y su fecha de antigüedad en la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO N.º 3: OFERTA ECONÓMICA Y DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN EVALUABLES MEDIANTE FÓRMULAS AUTOMÁTICAS"
+    }
+   ]
+  }
+ ]
+}

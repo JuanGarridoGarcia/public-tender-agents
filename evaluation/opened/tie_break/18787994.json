@@ -1,0 +1,615 @@
+{
+ "tender": "18787994",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "103.899,97 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "note": "A certificate of the official register (ROLECE) also proves it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "El volumen anual de negocios del licitador o candidato, referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de las actividades del empresario por importe igual o superior al valor estimado del contrato (103.899,97 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services or works done",
+   "data": {
+    "amount": "103.899,97 €",
+    "period": "los tres últimos años, que en el año de mayor ejecución"
+   },
+   "note": "Companies under five years old prove instead the machines, material and technical equipment they will use.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de los tres últimos años, que en el año de mayor ejecución sea igual"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "superior al valor estimado del contrato (103.899,97 €)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "people": "un jefe de proyecto",
+    "degree": "Titulación universitaria (licenciatura o grado) en Ingeniería Informática, Ingeniería del Software, Ciencias del Dato, Ingeniería Industrial o similares",
+    "experience": "Mínimo de 5 años de experiencia en proyectos de implementación de plataformas y soluciones similares"
+   },
+   "note": "Only the company proposed as winner sends the CV and the work record.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "El equipo propuesto, deberá de contar con un jefe de proyecto, con la siguiente formación académica y experiencia profesional"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Titulación universitaria (licenciatura o grado) en Ingeniería Informática, Ingeniería del Software, Ciencias del Dato, Ingeniería Industrial o similares"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Mínimo de 5 años de experiencia en proyectos de implementación de plataformas y soluciones similares a la propuestas en el presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "ISO 27001 de seguridad de la información"
+   },
+   "note": "It is asked of the management software that the bidder offers.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Disponer del Esquema Nacional de Seguridad (ENS) con el alcance que establece el Real Decreto 311/2022 y de la ISO 27001 de seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "certificate": "Certificación de conformidad con el Real Decreto 3/2010"
+   },
+   "note": "It covers the systems behind the cloud service, certified by an ENAC body, with the level that suits the contract: the document does not say which one. Only the winner has to bring it. One page cites the decree of 2010 and another the one in force.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "el adjudicatario deberá, obligatoriamente, aportar la correspondiente Certificación de conformidad con el Real Decreto 3/2010, emitida por una entidad de certificación independiente homologada por la ENAC"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Disponer del Esquema Nacional de Seguridad (ENS) con el alcance que establece el Real Decreto 311/2022 y de la ISO 27001 de seguridad de la información"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "con el nivel adecuado a la normativa de aplicación según el objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del precio final ofertado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "la garantía definitiva, que ascenderá al 5% del precio final ofertado por el licitador, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Defective or partial work, or breaking the duties of the European funds",
+   "data": {
+    "amount": "diez por ciento"
+   },
+   "note": "Of the budget of the contract: two per cent as a rule, five if it is serious and ten if it is very serious.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Por incumplimiento de las obligaciones derivadas del Plan de Recuperación, Transformación y Resiliencia- Next Generation EU"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "Por cumplimiento defectuoso o incumplimiento parcial"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "en cuyo caso podrán alcanzar hasta un cinco por ciento o hasta el máximo legal del diez por ciento, respectivamente"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day without giving the list of subcontractors or the proof that they are paid",
+   "data": {
+    "amount": "uno por mil del importe de adjudicación del contrato"
+   },
+   "condition": "If something is subcontracted",
+   "note": "Per day.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "se podrán imponer penalidades diarias al adjudicatario, en la proporción de un uno por mil del importe de adjudicación del contrato, I.V.A. excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "El contratista adjudicatario remitirá al ente público contratante, cuando éste lo solicite, relación detallada de aquellos subcontratistas que participen en el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not answering a second request for the follow-up report",
+   "data": {
+    "cause": "no ser atendido un segundo requerimiento del informe de seguimiento",
+    "rule": "diez días hábiles"
+   },
+   "note": "It is the report on the milestones of the European funds.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "En caso de no ser atendido un segundo requerimiento del informe de seguimiento respectivo, podrá ser considerado causa de resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "deberán facilitar la información requerida en el plazo de diez días hábiles desde su solicitud por parte del Ayuntamiento"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "serán causas de resolución aquellas que se señalen expresamente con ese carácter en este Pliego o en el de Prescripciones Técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "On-board computers installed",
+   "data": {
+    "deadline": "15 días desde la comunicación de la adjudicación"
+   },
+   "note": "Seven vehicles: five tow vehicles and two washers.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "se instalarán ordenadores embarcados en el plazo máximo de 15 días desde la comunicación de la adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "5 remolcadores y 2 baldeadoras"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Warranty of the platform",
+   "level": "serious",
+   "data": {
+    "first": "garantía de 5 años para la Plataforma web de gestión",
+    "second": "2 años a partir de su aceptación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "una garantía de 5 años para la Plataforma web de gestión en los términos indicados en el PPT"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "El adjudicatario deberá garantizar el software ofertado y prestado en el marco de este proyecto durante un periodo de 2 años a partir de su aceptación por parte del Ayuntamiento"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "incluye garantía de mantenimiento en condiciones operativas y funcionalidad definidas en el contrato y el hosting para el alojamiento de la plataforma y los datos, durante 5 años"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Support hours",
+   "level": "serious",
+   "data": {
+    "first": "8hx5",
+    "second": "de 8:00h a 15:00h"
+   },
+   "note": "From 8:00 to 15:00 there are seven hours, not eight.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "atención de estas con disponibilidad 8hx5 (de lunes a viernes de 8:00h a 15:00h)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the on-board computers have to be installed",
+   "level": "serious",
+   "data": {
+    "first": "plazo máximo de 15 días desde la comunicación de la adjudicación",
+    "second": "4 meses contados a partir del día siguiente a la fecha de formalización"
+   },
+   "note": "The work cannot start before signing, and signing takes at least ten days from the award.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "se instalarán ordenadores embarcados en el plazo máximo de 15 días desde la comunicación de la adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "El plazo de ejecución para la implementación y puesta en marcha de la plataforma es de 4 meses contados a partir del día siguiente a la fecha de formalización del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El plazo de ejecución del contrato para la realización de los trabajos de suministro se ha estimado en 4 meses"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "No podrá iniciarse la ejecución del contrato sin su previa formalización"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "considerada desde el día siguiente a la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The share of the direct costs does not match its own amounts",
+   "level": "minor",
+   "data": {
+    "first": "Costes directos: 81 %",
+    "second": "87.310,90 € 103.899,97 €"
+   },
+   "note": "87,310.90 of 103,899.97 is 84 %. The 13 % and the 6 % are worked out on the direct costs",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Costes directos: 81 %"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Costes directos 87.310,90 €"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Total sin IVA 103.899,97 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Climate label of the contract, with its percentage",
+   "level": "serious",
+   "data": {
+    "first": "036 Acciones en el ámbito de la transición ecológica y sostenible (coeficiente del 100 %)",
+    "second": "044 Gestión de residuos comerciales e industriales (coeficiente del 40 %)"
+   },
+   "note": "The company has to keep the green label of the European funds, and breaking it has a penalty (administrative, page 46)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "036 Acciones en el ámbito de la transición ecológica y sostenible (coeficiente del 100 %)"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "044 Gestión de residuos comerciales e industriales: medidas de prevención, minimización, separación, reutilización y reciclado. (coeficiente del 40 %)"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "50",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP): more than 25 % under the budget with one bidder, more than 20 % under the other bid with two, and more than 10 % under the average with three or more"
+   },
+   "note": "The formula is used apart for five prices: 27 points the platform, 2 the bins, 1 the mobile islands, 6 the hand terminals and 14 the on-board computers. A price without any discount gets 0 points in its part. The abnormal rule looks at the whole price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "se valorarán hasta un máximo global de 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "CRITERIO 1: OFERTA ECONÓMICA: MÁXIMO 50 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "TODOS LOS SUBCRITERIOS SE VALORARÁN CON LA MISMA FÓRMULA: P=X OB/OL"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "OB= Oferta más baja presentada (mejor oferta en ese subcriterio)"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "27 puntos Oferta económica 1"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "2 puntos Oferta económica 2"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "1 punto Oferta económica 3"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "6 puntos Oferta económica 4"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "14 puntos Oferta económica 5"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "acudiendo a lo dispuesto en el artículo 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando la baja económica sea inexistente, la puntuación obtenida en el subcriterio será de 0 puntos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European Single Procurement Document (DEUC)",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "12.1 Sobre o archivo electrónico \"A\": capacidad para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable del licitador, conforme al formulario del DEUC establecido en el Reglamento"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex I: declaration on staff, equality, disability and joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It also holds the promise of people and means and, if there is a joint venture, the commitment to set it up. Each member of the joint venture signs one.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "12.1 Sobre o archivo electrónico \"A\": capacidad para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Declaración responsable del licitador de si cuenta con 50 o más trabajadores en plantilla, y en caso afirmativo, que dispone del correspondiente Plan de Igualdad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex V: declaration of no conflict of interest (DACI)",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The winner has to give it again before signing.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "12.1 Sobre o archivo electrónico \"A\": capacidad para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Declaración responsable del licitador de ausencia de conflicto de intereses (DACI) conforme al modelo establecido en este pliego (Anexo V)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that rely on the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "12.1 Sobre o archivo electrónico \"A\": capacidad para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "debiendo presentarse por cada una de ellas una declaración responsable en la que figure la información pertinente para estos casos, con arreglo al formulario normalizado del documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "12.1 Sobre o archivo electrónico \"A\": capacidad para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En este caso cada una de las empresas deberá presentar su DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex II: price and the rest of the scored offer",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Putting it in envelope A leaves the bidder out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Se presentará un sobre o archivo electrónico “B” por licitador, donde se incluirá la oferta económica y demás criterios evaluables mediante fórmula conforme al modelo normalizado del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Se presentará un sobre o archivo electrónico \"B\" por licitador, donde se incluirá la oferta económica y demás criterios evaluables mediante fórmula conforme al modelo normalizado del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "12.2 Sobre o archivo electrónico \"B\": criterios de adjudicación evaluables de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Este índice deberá estar dentro de cada uno de los sobres o archivos electrónicos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Names of the people in charge of the work",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it. The CVs are only sent by the company proposed as winner.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Los licitadores designarán en su oferta, claramente, a las personas responsables de la elaboración del trabajo objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Part that will be subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If something is subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Los licitadores deberán indicar en su oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex III: commitment on the solvency",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "The list of envelope A does not name it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "LAS ENTIDADES LICITADORAS DEBERÁN PRESENTAR EL COMPROMISO DE ESTAR EN POSESIÓN DE LAS CONDICIONES MÍNIMAS DE SOLVENCIA ECONÓMICA Y FINANCIERA Y TÉCNICA O PROFESIONAL"
+    }
+   ]
+  }
+ ]
+}

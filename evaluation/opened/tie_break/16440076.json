@@ -1,0 +1,419 @@
+{
+ "tender": "16440076",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, shown before the award",
+   "data": {
+    "minimum": "50.000,00€"
+   },
+   "note": "It has to be kept during the whole contract. Neither turnover nor earlier works are asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "El propuesto como adjudicatario deberá tener suscrita póliza de seguro de responsabilidad civil por un importe mínimo de 50.000,00€ que deberá acreditarse mediante la presentación de la póliza del seguro y último recibo de pago de la prima"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Authorised distributor of HERE",
+   "data": {
+    "maker": "Here"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El licitador debe aportar en el sobre único certificado de distribuidor autorizado de Here para el suministro de las licencias de la cartografía"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Certificado de distribuidor autorizado de Here para el suministro de las licencias de cartografía"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked to be registered before the bids close is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "los licitadores que se presenten a esta licitación deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not supplying one update of the maps in the year",
+   "data": {
+    "amount": "50% sobre el coste de suscripción del siguiente año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "En el caso de no suministrar una actualización durante el año de la suscripción, se podrá aplicar una penalización del 50% sobre el coste de suscripción del siguiente año"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day late with the supply",
+   "data": {
+    "amount": "5 por 1000",
+    "period": "cada día natural de retraso"
+   },
+   "note": "5 euros a day for each 1.000 euros. For the updates of the maps, section N fixes the other penalty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "también podrá exigir la penalización o compensación económica de 5 por 1000 por cada día natural de retraso"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "salvo que en el Apartado N del Cuadro de Características Específicas se establezca una regulación distinta"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Any other breach, because there is no guarantee",
+   "data": {
+    "amount": "hasta el 30% del importe de adjudicación"
+   },
+   "note": "For the breaches that have no penalty of their own in section N. Section N has 1.000 euros for breaking the social clauses or the special condition",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "En defecto de garantía constituida, la penalización será de hasta el 30% del importe de adjudicación, sin perjuicio de la facultad que se reserva EMT de resolver el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "GARANTÍA DEFINITIVA Y PLAZO PARA SU CONSTITUCIÓN No se exige"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special condition of execution or the social clauses, each time",
+   "data": {
+    "amount": "1.000 €"
+   },
+   "note": "There is one invoice a year of 8,900 € at most, so it is 11 % of it. The condition is to add new technology to the product",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "El incumplimiento en cuanto al apartado X “Condición especial de ejecución” se penalizará con 1.000 € por incumplimiento"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "si se deduce incumplimiento de las condiciones previstas en el referido Apartado T, se penalizará con 1.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer has no money in its budget for the next years",
+   "data": {
+    "cause": "existencia de partida presupuestaria suficiente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "si se trata de contratos plurianuales, quedará condicionada a la existencia de partida presupuestaria suficiente en el presupuesto de EMT"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "La duración del contrato será de 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not getting a permit needed for the supply",
+   "data": {
+    "cause": "no pudiese obtener alguna de las referidas autorizaciones"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "El adjudicatario deberá disponer de las autorizaciones administrativas necesarias para el suministro de los bienes. En caso de que no pudiese obtener alguna de las referidas autorizaciones por causa a él imputable, EMT podrá resolver el contrato sin previo aviso"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the 3 % is worked out on, if the winner does not sign: the budget of the tender, or the amount of the award",
+   "level": "minor",
+   "data": {
+    "first": "3% del presupuesto base de licitación",
+    "second": "3% del presupuesto de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "se le exigirá el importe del 3% del presupuesto base de licitación, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "EMT le exigirá el 3% del presupuesto de adjudicación, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price of the three years without VAT",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bid: 50 % under the budget. Two: 30 % under the other one. Three or more: 30 % under the average, leaving out those 10 % over it"
+   },
+   "note": "The price is the only criterion",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Oferta Económica: 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "La fórmula de cálculo será la siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "OEMB: oferta económica más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "sea inferior al presupuesto base de licitación en más de 50 puntos porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la que sea inferior en más de 30 puntos porcentuales respecto de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "las que sean inferiores en más de 30 puntos porcentuales respecto de la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cuyas ofertas sean superiores en más de los 10 puntos porcentuales la referida media"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration and price bid, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It already has the Spanish courts, the group of companies and the e-mail for the notices. A joint venture sends only one, signed by all",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las ofertas se presentarán, en un único sobre electrónico que será cifrado en la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración responsable y la oferta de criterios valorables de forma automática, redactada conforme al modelo del Anexo II a este PCG"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "La Declaración Responsable del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "If the application is not resolved yet, its receipt and a declaration of having sent the papers and not having been asked to correct them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las ofertas se presentarán, en un único sobre electrónico que será cifrado en la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Certificado acreditativo de la inscripción en ROLECSP"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of authorised distributor of HERE",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las ofertas se presentarán, en un único sobre electrónico que será cifrado en la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "Certificado de distribuidor autorizado de Here para el suministro de las licencias de cartografía"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las ofertas se presentarán, en un único sobre electrónico que será cifrado en la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En el interior del sobre electrónico se incluirá un índice de la documentación que se incorpora en el mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las ofertas se presentarán, en un único sobre electrónico que será cifrado en la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberá aportarse el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las ofertas se presentarán, en un único sobre electrónico que será cifrado en la plataforma"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres una relación con la documentación a la que hayan dado este carácter"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "LA FORMA DE PRESENTACIÓN DE LAS OFERTAS SERÁ EN UN ÚNICO SOBRE"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    }
+   ]
+  }
+ ]
+}

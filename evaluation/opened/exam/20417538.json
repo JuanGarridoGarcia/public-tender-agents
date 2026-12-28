@@ -1,0 +1,549 @@
+{
+ "tender": "20417538",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in any of the last three years",
+   "data": {
+    "amount": "90.000,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "volumen anual de negocios de la empresa en las cuentas anuales de cualquiera de los tres últimos ejercicios por importe igual o superior al valor estimado del contrato 90.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "amount": "90.000 €"
+   },
+   "note": "Companies younger than five years prove it with their staff and their resources",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "durante el año de mayor ejecución dentro de los últimos tres años será igual o superior al valor estimado del contrato (90.000 €), IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS)",
+   "data": {
+    "level": "categoría MEDIA"
+   },
+   "note": "The two documents do not agree on whether it is always compulsory. See the risks",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Certificación de Conformidad con el Esquema Nacional de Seguridad (ENS), categoría MEDIA o superior"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "la correspondiente conformidad con el ENS en categoría MEDIA o superior"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager, in charge of the service",
+   "data": {
+    "people": "Un Jefe de Proyecto",
+    "degree": "Ingeniero Técnico/Grado en Informática o Telecomunicaciones",
+    "years": "cinco años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Un Jefe de Proyecto / Responsable del Servicio, que actuará como POC"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Deberá contar con al menos cinco años de experiencia en la dirección de proyectos de infraestructuras TIC y titulación mínima de Ingeniero Técnico/Grado en Informática o Telecomunicaciones"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Systems technician",
+   "data": {
+    "people": "Un Técnico de Sistemas",
+    "degree": "Ciclo Formativo y/o certificación técnica equivalente",
+    "years": "cinco años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Un Técnico de Sistemas con experiencia mínima de cinco años en mantenimiento de sistemas servidor"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Titulación mínima de Ciclo Formativo y/o certificación técnica equivalente acreditada"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technician",
+   "data": {
+    "people": "Un Técnico de Soporte",
+    "degree": "Ciclo Formativo y/o certificación técnica equivalente",
+    "years": "cuatro años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Un Técnico de Soporte con experiencia mínima de cuatro años en soporte y mantenimiento de sistemas de tipo workstation (Windows), Titulación mínima de Ciclo Formativo y/o certificación técnica equivalente acreditada"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "5 por 100 del precio final ofertado, excluido el IVA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Additional guarantee, of the price",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "If the bid was abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Por ofertas inicialmente incursas en presunción de anormalidad: 5% del precio final ofertado por el licitador"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not keeping the people or the resources of the contract",
+   "data": {
+    "amount": "150 euros por día"
+   },
+   "note": "The price is at most 72,000 €, so it is 2.08 € a day for each 1,000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "una penalidad de 150 euros por día de incumplimiento para el caso de incumplimiento del compromiso de adscripción de medios personales o materiales"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties that add up to too much, from 2 % for not keeping the people",
+   "data": {
+    "limit": "2 por ciento"
+   },
+   "note": "For faulty work it is 5 % (page 69), and at 10 % the contract can be or has to be ended (pages 71 and 72). Any of them is right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "las penalidades alcancen un múltiplo del 2 por ciento del precio del contrato, el órgano de contratación estará facultado para proceder a la resolución"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Two very serious breaches",
+   "data": {
+    "number": "dos infracciones muy graves"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "La comisión de dos infracciones muy graves por el contratista facultará a la Sociedad"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the security certificate (ENS) during the contract",
+   "data": {
+    "duty": "mantenerse vigentes y actualizadas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "deberán mantenerse vigentes y actualizadas durante toda la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "se atribuye el carácter de obligaciones contractuales esenciales a las condiciones especiales de ejecución 1ª, 4ª, 6ª y 9ª"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "El incumplimiento de las obligaciones contractuales esenciales calificadas como tales a lo largo de este documento"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the security certificate (ENS) is needed: on the day of the bid, or before signing and only if the law asks for it",
+   "level": "serious",
+   "data": {
+    "first": "en el momento de presentación de la oferta",
+    "second": "con carácter previo a la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "en vigor en el momento de presentación de la oferta y durante toda la vigencia del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "deberá acreditar, con carácter previo a la formalización del contrato, o en todo caso antes del inicio efectivo de los servicios"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether subcontracting the handling of personal data needs a written permission",
+   "level": "minor",
+   "data": {
+    "first": "si el responsable no manifiesta su oposición",
+    "second": "deberá ser autorizada por escrito"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "La subcontratación podrá llevarse a cabo si el responsable no manifiesta su oposición en el plazo establecido"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "La subcontratación deberá ser autorizada por escrito por el RESPONSABLE, siempre antes de su inicio"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The days to top up the guarantee after a penalty: working days, or just days",
+   "level": "serious",
+   "data": {
+    "first": "15 días hábiles",
+    "second": "quince días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se reajustará la garantía en el plazo de 15 días hábiles"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En el mismo plazo contado desde la fecha en que se hagan efectivas las penalidades o indemnizaciones, el adjudicatario deberá reponer o ampliar la garantía"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "en el plazo de quince días desde la ejecución, incurriendo en caso contrario en causa de resolución"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "51",
+    "formula": "51 * lowest / bid",
+    "abnormal": "one bidder, 25 % below the budget and more than 90 % of the points of the other criteria; two, more than 20 % above the points of the other bid, both in price and in the other criteria; three or more, more than 10 % above the average points in price, and in the other criteria more than the average plus the mean deviation",
+    "minimum": "24,5 points in the criteria that depend on a judgement"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "se valorará la oferta económica, que se realizará a baja sobre el presupuesto base de licitación, hasta un máximo de 51 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Pm, es el precio sin IVA de la oferta más baja admitida. PO, es el precio sin IVA de la oferta a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Que la oferta económica sea un 25% más baja que el presupuesto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "sea superior al 90% de la puntuación total"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "sea superior en más de un 20% a la de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "sea superior en más de un 10% a la media aritmética de las puntuaciones de todas las ofertas económicas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "sea superior a la suma de la media aritmética de las puntuaciones de las ofertas y la desviación media de estas puntuaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "aquellas ofertas que no alcancen un mínimo de 24,5 puntos en los citados criterios de adjudicación evaluables mediante juicio de valor serán excluidas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE Nº 1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable de conformidad con lo dispuesto en el artículo 140 LCSP, cuyo modelo consiste en el documento europeo único de contratación (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about workers with a disability, labour rules and equality, annex X",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable conforme al modelo del Anexo X"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to assign the team and the resources, annex XI",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se deberá aportar dicho compromiso, conforme al modelo fijado en el Anexo XI"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC and annex X of the companies that lend their resources",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "cada una de ellas deberán presentar la declaración responsable debidamente cumplimentada y firmada"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Además, deberán presentar las declaraciones contenidas en el Anexo X"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid, with the commitment to form it",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "cada empresa participante aportará la declaración responsable del apartado uno de esta cláusula"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of belonging to the same group",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of a group that send several bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE Nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal, 60 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "En el sobre 2, denominado DOCUMENTACIÓN REFERENTE A CRITERIOS DE VALORACIÓN CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR, deberá incluirse la Propuesta técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "no deberá superar la extensión de 60 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex VI",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE Nº 3"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "se incluirá la proposición que se presentará redactada conforme a los modelos fijados en el Anexo VI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, also the servers, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "El contratista deberá indicar en su oferta la parte del contrato que tenga prevista subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the contents of each envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "En su interior se hará constar una relación numérica de los documentos que contienen"
+    }
+   ]
+  }
+ ]
+}

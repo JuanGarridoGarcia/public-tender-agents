@@ -1,0 +1,438 @@
+{
+ "tender": "20098364",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, at least the average yearly value of the contract",
+   "data": {
+    "minimum": "valor anual medio del contrato"
+   },
+   "note": "The document gives no figure in euros",
+   "calculated": "183700 / 48 * 12 = 45925",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El volumen anual de negocios del licitador o candidato, que referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El valor anual medio del contrato, el cual se calculará"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "y multiplicando por 12 el cociente resultante"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years, of the average yearly value",
+   "data": {
+    "percentage": "70%"
+   },
+   "note": "The document gives no figure in euros. Companies less than five years old have other ways (page 15)",
+   "calculated": "0.7 * 45925 = 32147.50",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70%, de la anualidad media del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS), in force on the last day to bid",
+   "data": {
+    "level": "ALTO"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "La empresa debe contar necesariamente con el Certificado ENS de nivel ALTO"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "debe estar en vigor a la fecha final de presentación de las ofertas"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Esquema Nacional de Seguridad (ENS) en su NIVEL ALTO"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Being the owner of the software, with the certificate of the register of intellectual property",
+   "data": {
+    "proof": "certificado del Registro de la Propiedad Intelectual"
+   },
+   "note": "In force on the day of the bid. A company that resells the software of another cannot bid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "deberán acreditar la Propiedad Intelectual de la aplicación ofertada a su nombre, mediante el correspondiente certificado del Registro de la Propiedad Intelectual"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "La no presentación de este certificado implicará la exclusión de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "deberán acreditar la Propiedad Intelectual de la aplicación ofertada a su nombre"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the contract without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Garantía Definitiva: SI. Importe: 5% del presupuesto de adjudicación IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "una garantía complementaria de un 5 por 100 del precio final ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for the liability of the business, shown at the signing",
+   "data": {
+    "amount": "900.000 euros"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "All the insurances have to last until the end of the guarantee",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "seguro de responsabilidad civil de explotación, con un límite de indemnización de 900.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El contratista deberá presentar, a la firma del contrato, copia de las pólizas de seguro"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for accidents of the workers, shown at the signing",
+   "data": {
+    "amount": "900.000 euros",
+    "for each victim": "300.000 euros"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "seguro de responsabilidad civil patronal, con un límite de indemnización de 900.000 euros y un sublímite por víctima de 300.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El contratista deberá presentar, a la firma del contrato, copia de las pólizas de seguro"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for the liability of the services, shown at the signing",
+   "data": {
+    "amount": "900.000 euros"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "seguro de responsabilidad civil de servicios, con un límite de indemnización de 900.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El contratista deberá presentar, a la firma del contrato, copia de las pólizas de seguro"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for legal defence and bonds, shown at the signing",
+   "data": {
+    "cover": "defensa jurídica y fianzas"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "No amount is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "contrato de seguro de defensa jurídica y fianzas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El contratista deberá presentar, a la firma del contrato, copia de las pólizas de seguro"
+    }
+   ]
+  }
+ ],
+ "risks": [],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "25",
+    "formula": "lowest bid * 25 / bid",
+    "abnormal": "article 85 of the general regulation (Real Decreto 1098/2001)",
+    "minimum": "12,5 points in the technical bid"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "CRITERIO ECONÓMICO (PRECIO): MÁXIMO 25 Puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Pfn = (Ib*25)/Ion"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "las ofertas que se encuentren en los supuestos relacionados en el artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas, aprobado por Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Los licitadores que no consigan 12,5 puntos en la oferta técnica (criterios subjetivos), no pasarán a la fase económica"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el ARCHIVO ELECTRÓNICO/SOBRE 1 deberá incluirse la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "formulario de documento europeo único de contratación (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that completes the DEUC, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el ARCHIVO ELECTRÓNICO/SOBRE 1 deberá incluirse la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "La declaración responsable complementaria de la DEUC, que se ajustará al modelo establecido en el ANEXO II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el ARCHIVO ELECTRÓNICO/SOBRE 1 deberá incluirse la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "deberán presentar el compromiso de constitución de la unión"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the company that lends its resources",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Using the resources of others",
+   "note": "Only said in annex II, which goes in envelope 1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "presenta también un DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 12 sheets on both sides at most",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Archivo Electrónico/Sobre nº 2.- Documentación acreditativa de los criterios cuya valoración depende de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La memoria tendrá una extensión máxima de doce hojas a doble cara"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Training plan",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Archivo Electrónico/Sobre nº 2.- Documentación acreditativa de los criterios cuya valoración depende de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El Plan de Formación deberá estar acompañado de una documentación de soporte"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the people of the team, by name, with their CVs",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only asked for in the technical document",
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "los licitadores deberán aportar una relación nominal de las personas asignadas al equipo de trabajo del proyecto, acompañada de un currículum"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Third-party licences that the software needs",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the software needs any",
+   "note": "Only asked for in the technical document",
+   "where": [
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "las propuestas deben especificar las licencias de productos de terceros"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, with the answers about the other automatic criteria, annex III",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Archivo Electrónico/Sobre nº 3.- Documentación acreditativa de los criterios cuya valoración se realiza de forma automática"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ANEXO III MODELO DE PROPOSICIÓN ECONÓMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Criterios objetivos distintos del precio"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of quality: ISO 27001, 33000, 14001 and 9001",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that have them and want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Archivo Electrónico/Sobre nº 3.- Documentación acreditativa de los criterios cuya valoración se realiza de forma automática"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificados de calidad que posee la empresa licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Si cuenta con el certificado ISO 27001:2022"
+    }
+   ]
+  }
+ ]
+}

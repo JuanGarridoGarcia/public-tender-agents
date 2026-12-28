@@ -1,0 +1,969 @@
+{
+ "tender": "19965540",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "minimum": "468.000,00 €"
+   },
+   "note": "Or the official classification: group V, subgroup 5, category 3 (page 65)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "El volumen anual de negocios referido al mejor ejercicio dentro de los tres (3) últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de las ofertas por importe neto igual o superior a: 468.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for damages to others, handed in before the award",
+   "data": {
+    "minimum": "600.000,00 euros"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "Seguro de responsabilidad civil por importe de 600.000,00 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "Momento de entrega de las pólizas Previa a la adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years",
+   "data": {
+    "minimum": "218.400,00 €",
+    "percentage": "70%"
+   },
+   "note": "Or the official classification: group V, subgroup 5, category 3 (page 65). The figure counts the budget with VAT",
+   "calculated": "0.70 * 623953.44 / 2 = 218383.70",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% de la anualidad media del contrato: 218.400,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "IT systems architect",
+   "data": {
+    "people": "1",
+    "degree": "Ingeniería Superior TIC",
+    "years": "8 años"
+   },
+   "note": "Also 6 years in WebLogic, monitoring tools, Red Hat, storage, VMware and scripts, and medium or high English (page 27)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Arquitecto de sistemas IT 1 Completa"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Formación universitaria mínima: Ingeniería Superior TIC"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Experiencia mínima de 8 años en el diseño e implantación de arquitecturas redundantes en alta disponibilidad"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Al menos 8 años de experiencia en labores de consultoría sobre proyectos de migración"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Network and security engineer",
+   "data": {
+    "people": "1",
+    "degree": "Ingeniería técnica o grado universitario",
+    "years": "8 años",
+    "certificates": "CCNA, CCNP"
+   },
+   "note": "Also 8 years with network equipment (page 28), and medium or high English",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Ingeniero de redes y seguridad 1 Completa"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Experiencia mínima de 8 años en el diseño de redes internas"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Formación universitaria mínima: Ingeniería técnica o grado universitario en el ámbito de las TIC"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Certificaciones CCNA, CCNP, o certificación equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Systems, virtualisation and storage engineer",
+   "data": {
+    "people": "1",
+    "degree": "Ingeniería técnica o grado universitario",
+    "years": "8 años",
+    "certificates": "Red Hat Certified Architect (RHCA), Red Hat Certified Engineer (RHCE)"
+   },
+   "note": "Also 6 years in storage, backups and tools that find weak points, 5 years in the national security scheme, and medium or high English (pages 28 and 29)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Ingeniero de sistemas, virtualización y almacenamiento 1 Completa"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Formación universitaria mínima: Ingeniería técnica o grado universitario en el ámbito de las TIC"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Experiencia mínima de 8 años en administración de sistemas operativos Red Hat Enterprise Linux y Unix"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Experiencia mínima de 8 años en tecnologías de virtualización"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Certificaciones Red Hat Certified Architect (RHCA), Red Hat Certified Engineer (RHCE), o certificación equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior administrator of Oracle databases",
+   "data": {
+    "people": "1",
+    "degree": "Ingeniería Superior TIC",
+    "years": "10 años",
+    "years as administrator": "8 años"
+   },
+   "note": "Also 5 years in data models and in Forms/Reports, 3 in data governance and in migrations, and 2 with the national security scheme (page 30)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Administrador Senior de Bases de Datos Oracle 1 Completa"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Formación académica universitaria: Ingeniería Superior TIC"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Experiencia profesional en materia TIC de al menos 10 años"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "con al menos 8 años de experiencia acreditable en administración y diseño avanzado de Bases de Datos Oracle"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS), of the company or of the unit that will do the work",
+   "data": {},
+   "note": "The document does not say the level",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "El licitador deberá facilitar un Certificado de Conformidad con el ENS emitido a nivel organizativo"
+    },
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "deberá encontrarse en estado vigente en el momento de la licitación y mantenerse vigente durante toda la duración del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the economic bid without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "Se requiere garantía definitiva ☒ SI ☐ NO Porcentaje de la garantía definitiva 5 % de la oferta económica IVA excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A stop of the service, for an update or for maintenance, that lasts more than allowed, for each one",
+   "data": {
+    "worst": "3.000,00 €"
+   },
+   "note": "More than 24 hours over the time allowed, or not telling of the stop. A month is paid at 21,486 € at most",
+   "calculated": "3000 / (257832 / 12) = 0.14",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "Cada una de las interrupciones del servicio por fallo en actualización o labor de mantenimiento, conllevan las siguientes penalidades económicas"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "Criticidad Penalidad Leve 300,00 € Grave 1.000,00 € Muy grave 3.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "The team is not complete at the start, for each working day",
+   "data": {
+    "first days": "600,00 €",
+    "worst": "3.000,00 €"
+   },
+   "note": "The legal penalty would be 309 € a day",
+   "calculated": "0.60 * 515664 / 1000 = 309.40",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "El incumplimiento de incorporación del personal con el inicio del servicio, conllevan las siguientes penalidades económicas"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "Leve 600,00 € x día hábil entre el 1º y el 5º Grave 1.000,00 € x día hábil entre el 6º y el 15º Muy grave 3.000,00 € x día hábil a partir del 16º"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Someone of the team is off and is not replaced, for each working day",
+   "data": {
+    "first days": "600,00 €",
+    "worst": "3.000,00 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "El incumplimiento a la hora de la sustitución del personal que se encuentre de baja, conlleva las siguientes penalidades económicas"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Leve 600,00 € x día hábil entre el 1º y el 5º Grave 1.000,00 € x día hábil entre el 6º y el 15º Muy grave 3.000,00 € x día hábil a partir del 16º"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Handing in a document late",
+   "data": {
+    "worst": "30.000,00 €"
+   },
+   "note": "It is for the design of the future database. The plans of handover and training cost 15,000 € each, the maintenance plan 10,000 € and the security report 5,000 € (pages 79 and 80)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "El retraso en las entregas será objeto de penalización conforme a la siguiente tabla"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Validación técnica previa a la migración y conformidad expresa del ISFAS OA. 30.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "More than three very serious stops of the service in 30 days",
+   "data": {
+    "stops": "más de 3",
+    "period": "30 días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "En el caso de ocurrir más de 3 incidencias Muy Graves en un periodo de 30 días naturales será considerado motivo suficiente para la anulación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Twenty working days at the start without the complete team",
+   "data": {
+    "days": "20 días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "Trascurridos 20 días hábiles será considerado motivo suficiente para la anulación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Twenty working days without replacing someone of the team",
+   "data": {
+    "days": "20 días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Trascurridos 20 días hábiles será considerado motivo suficiente para la anulación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A document forty working days late",
+   "data": {
+    "days": "40 días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Trascurridos 40 días hábiles sin que se haya producido la entrega, de cualquiera de los entregables, será considerado motivo suficiente para la anulación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The team of the first day is not the one of the bid",
+   "data": {
+    "duty": "los recursos ofertados en su propuesta"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "deberá estar formado por los recursos ofertados en su propuesta. En caso contrario, el ISFAS OA podrá instar la rescisión del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Taking on the staff of the previous company",
+   "data": {
+    "cause": "Obligación de subrogación"
+   },
+   "note": "The list of the staff should be in annex XIII (page 49), but that annex is about security (page 114)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Obligación de subrogación por norma legal, un convenio colectivo o un acuerdo de negociación colectiva de eficacia general (artículo 130 LCSP) (Cláusula 47) SI ☒"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "People on call all day and all year for urgent faults",
+   "data": {
+    "hours": "24x7x365",
+    "answer on working days": "1 hora",
+    "answer on other days": "6 horas"
+   },
+   "note": "The company pays the trips and the extra hours (technical, page 14)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "La cobertura del servicio será 24x7x365"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "con un tiempo de respuesta no superior a 1 hora en días laborables, y 6 horas el resto de días"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Planned work on Saturdays and holidays, without extra cost",
+   "data": {
+    "when": "sábados o festivos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "ISFAS OA podrá requerir sin coste adicional, la prestación de servicios en sábados o festivos"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The whole team works at the offices of the buyer every working day",
+   "data": {
+    "place": "Calle Alcalá número 120",
+    "hours": "08:30 a 18:00"
+   },
+   "note": "Working from outside is not possible (technical, page 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Sede de ISFAS en Madrid de la Calle Alcalá número 120 de Madrid"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Los trabajos se desarrollarán dentro del horario de 08:30 a 18:00 en días laborables"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The tender is urgent",
+   "data": {
+    "procedure": "Tramitación urgente"
+   },
+   "note": "The box is also marked on page 64",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Tramitación ordinaria ☒ Tramitación urgente"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The whole team in place on the first day",
+   "data": {
+    "day": "desde el inicio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Se incorporarán en esta fase, y desde el inicio del contrato, todos los miembros del equipo de trabajo"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "El equipo de trabajo que se incorpore el primer día del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the promise of the team is an essential duty",
+   "level": "serious",
+   "data": {
+    "first": "obligaciones contractuales esenciales",
+    "second": "no tiene el carácter de obligación esencial"
+   },
+   "note": "If the documents differ, the administrative one wins (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Estos compromisos se integrarán en el contrato, y se les atribuirá el carácter de obligaciones contractuales esenciales"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "El compromiso de adscripción no tiene el carácter de obligación esencial del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The time to replace someone of the team: 15 working days, but the penalty starts on the first one",
+   "level": "serious",
+   "data": {
+    "first": "15 días laborables",
+    "second": "entre el 1º y el 5º"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "la empresa estará obligada a cubrir la baja con un perfil de igual o superior calificación técnica en un plazo máximo de 15 días laborables"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Leve 600,00 € x día hábil entre el 1º y el 5º"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the handover plan is due: a month before the handover phase starts, or at the end of the contract",
+   "level": "serious",
+   "data": {
+    "first": "al menos UN mes antes de iniciarse esta fase",
+    "second": "A la finalización del contrato"
+   },
+   "note": "The phase starts a month before the end of the contract (page 63). Handing the plan in late costs 15,000 € (page 80)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Plan de devolución, al menos UN mes antes de iniciarse esta fase"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "Plan de devolución Transferencia final del servicio, documentación e inventario actualizado. A la finalización del contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "55",
+    "formula": "55 * lowest bid / bid; the bid is the sum of the four prices for an hour, multiplied by 3.600 hours",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three, more than 10 below the average, and always over 25; four or more, more than 10 below the average",
+    "minimum": "a bid marked as poor (0%) in two or more technical criteria is left out"
+   },
+   "note": "The formula is on page 69. No price for an hour can go over the ones of the table of page 68: 36.38 € and 35.24 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Puntuación máxima 55 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "se procederá a la SUMA del precio ofertado para cada uno de los perfiles multiplicándose el resultado por 3.600"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "la oferta sea inferior al PBL (IVA excluido) en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "la oferta sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "concurriendo tres licitadores, las ofertas que sean inferiores en más de 10 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "En el caso de que una oferta obtuviera una calificación DEFICIENTE (0%) en dos más criterios, la oferta será EXCLUIDA del proceso de licitación"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single document (DEUC), annex XIV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Declaración responsable que se ajustará al formulario de Documento Europeo Único de Contratación (DEUC), conforme al modelo establecido en el Anexo XIV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company whose means are used",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the means of other companies are used",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "cada empresa participante aportará el Documento Europeo Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se deberá presentar una declaración, conforme al modelo establecido en el Anexo III"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the security of clause 16",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The contract is not classified (page 67), so there is little to declare",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Declaración responsable del cumplimiento de los requisitos de seguridad establecida en la cláusula 16"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Declaración de pertenencia a grupo empresarial. Conforme al modelo que se acompaña como Anexo IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the team, annex V",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se deberá aportar dicho compromiso conforme al modelo del Anexo V"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "se acreditarán cumplimentando el Anexo V Compromiso de Adscripción de Medios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on disabled workers, labour law and equality, annex VI",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Declaración responsable, conforme al modelo del Anexo VI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Leaving it out excludes the bid (page 23)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "los licitadores deberán indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of who represents the company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If it is not in the certificate of the register of bidders",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "se adjuntarán los documentos acreditativos de identificación y/o apoderamiento suficientes"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the identity card of the person who signs",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "CONTENIDO DEL SOBRE Nº 1.- DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "El licitador aportará copia del DNI/NIE del (los) declarante (s) o representante (s) o apoderado (s)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work that will be subcontracted, its amount and to whom, annex VIII",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If part of the work is subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "Nº1: Incluir cumplimentado el Anexo VIII Subcontratación"
+    },
+    {
+     "document": "administrative",
+     "page": 82,
+     "quote": "Los licitadores deberán indicar en su oferta la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid, in one document of 50 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It has a summary, the maintenance plan, the practical case of a migration, the maintenance of data and the way to work with the buyer (page 69)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "CONTENIDO DEL SOBRE Nº 2.- “CRITERIOS CUANTIFICABLES MEDIANTE UN JUICIO DE VALOR”"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "Sobre 2 – Criterios cuantificables mediante un juicio de valor (oferta técnica)"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "La oferta técnica se presentará en un único documento, que no podrá exceder en ningún caso de las 50 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "CONTENIDO DEL SOBRE Nº 3.- “Criterios cuantificables automáticamente”"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La OFERTA ECONÓMICA será formulada conforme al modelo fijado en el Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents",
+   "data": {
+    "envelope": "2 and 3"
+   },
+   "condition": "If part of the bid is confidential",
+   "note": "Each of the two envelopes has its own list. The economic bid is never confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "CONTENIDO DEL SOBRE Nº 3.- “Criterios cuantificables automáticamente”"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "CONTENIDO DEL SOBRE Nº 2.- “CRITERIOS CUANTIFICABLES MEDIANTE UN JUICIO DE VALOR”"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Los licitadores deberán presentar en el sobre una declaración en la que se indique cuáles de los documentos presentados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the national security scheme and its certificate, annex XIII",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "Aportar Anexo XIII. Esquema Nacional de Seguridad ☒ SI"
+    },
+    {
+     "document": "administrative",
+     "page": 114,
+     "quote": "Unido a esta declaración responsable, se aporta el Certificado de Conformidad con el ENS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on intellectual property, annex XVIII",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Page 84 calls it annex XVII, which is the code of ethics",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 84,
+     "quote": "Aportar Anexo XVII Declaración relativa a la propiedad intelectual ☒ SI"
+    },
+    {
+     "document": "administrative",
+     "page": 124,
+     "quote": "Anexo XVIII. Declaración relativa a la propiedad intelectual"
+    }
+   ]
+  }
+ ]
+}

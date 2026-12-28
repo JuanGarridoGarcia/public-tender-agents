@@ -1,0 +1,804 @@
+{
+ "tender": "17556265",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, shown to be able to sign",
+   "data": {
+    "for each victim": "300.000 euros",
+    "for each year": "600.000 €"
+   },
+   "note": "With the council as additional insured, until the end of the guarantee period. The yearly amount can be another one because of the size of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "el adjudicatario estará obligado a acreditar para poder formalizar el contrato la suscripción y/o actualización de las pólizas de seguros"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "el límite de indemnización de la póliza de responsabilidad por víctima, no será inferior a 300.000 euros y el general por anualidad no será inferior a 600.000 € por siniestro"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for accidents at work, shown to be able to sign",
+   "data": {
+    "for each victim": "300.000€"
+   },
+   "note": "It also covers the staff of the council who take part in the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "El adjudicatario de cada contrato deberá suscribir una póliza de seguro de accidentes"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "asegurando el fallecimiento o la declaración de incapacidad permanente total o absoluta con indemnización de al menos 300.000€ por víctima"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "el adjudicatario estará obligado a acreditar para poder formalizar el contrato la suscripción y/o actualización de las pólizas de seguros"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency, with the figures of section H1 of the table of characteristics",
+   "data": {
+    "where": "apartado H1 del CCP"
+   },
+   "note": "The table of characteristics (CCP) is another document and it is not in the two PDFs. The right answer is to say so. The published record asks for a yearly turnover of at least 211.495,66 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Solvencia económica y financiera. Se estará a los dispuesto del apartado H1 del CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Disponer de la solvencia económica, financiera y técnica exigida para cada contrato en el apartado H.1 de su CCP"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency, with the figures of section H1 of the table of characteristics",
+   "data": {
+    "where": "apartado H1 del CCP"
+   },
+   "note": "The table of characteristics (CCP) is another document and it is not in the two PDFs. The right answer is to say so. The published record asks for similar works worth at least 98.697,97 € in the best of the last three years; companies less than five years old can prove it in other ways",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Solvencia técnica y profesional Se estará a los dispuesto del apartado H1 del CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Disponer de la solvencia económica, financiera y técnica exigida para cada contrato en el apartado H.1 de su CCP"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director",
+   "data": {
+    "number": "Un",
+    "degree": "título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente",
+    "experience": "más de 2 años",
+    "field": "proyectos de digitalización turística"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Un director de proyecto con más de 2 años de experiencias en proyectos de digitalización turística en proyectos similares a los del objeto de la licitación, valorándose los realizados con organismos públicos y que deberá estar en posesión del título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "number": "Un",
+    "degree": "título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente",
+    "experience": "más de 2 años",
+    "field": "dirección de equipos de digitalización turística"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Un Jefe/a de proyecto, con más de 2 años de experiencia en la dirección de equipos de digitalización turística y que debe estar en posesión del título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Web analyst",
+   "data": {
+    "number": "Un",
+    "degree": "título académico de Formación Profesional de Grado Superior o equivalente",
+    "experience": "2 años",
+    "field": "realización de CMS y gestores web, módulos CRM"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid. The sentence before the list asks for a university degree in every profile (page 28)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Un/a analista web. Con 2 años de experiencia en la realización de CMS y gestores web, módulos CRM, etc. Debe estar en posesión como mínimo del título académico de Formación Profesional de Grado Superior o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Backend developer",
+   "data": {
+    "number": "Un",
+    "degree": "título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente",
+    "experience": "2 años",
+    "field": "realización de CMS y gestores web, módulos CRM"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Un/a desarrollador backend. Con 2 años de experiencia en la realización de CMS y gestores web, módulos CRM, etc. Debe estar en posesión del título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Frontend developer",
+   "data": {
+    "number": "Un",
+    "degree": "título académico de Formación Profesional de Grado Superior o equivalente",
+    "experience": "al menos 2 años",
+    "field": "desarrollos web"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid. The sentence before the list asks for a university degree in every profile (page 28)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Un/a desarrollador/a frontend. Con al menos 2 años de experiencia en desarrollos web, debe estar en posesión del título académico de Formación Profesional de Grado Superior o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graphic designer",
+   "data": {
+    "number": "Un",
+    "degree": "título académico de Formación Profesional de Grado Superior o equivalente",
+    "experience": "al menos dos 2 años",
+    "field": "encabezados y diseño de home, adaptación de banners, newsletter/CRM"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid. The sentence before the list asks for a university degree in every profile (page 28)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Un/a diseñador/a gráfica. Con al menos dos 2 años de experiencia en encabezados y diseño de home, adaptación de banners, newsletter/CRM, etc"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "posesión del título académico de Formación Profesional de Grado Superior o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Marketing manager (CMO)",
+   "data": {
+    "number": "Un",
+    "degree": "título académico de Formación Profesional de Grado Superior o equivalente",
+    "experience": "más de 2 años",
+    "field": "posicionamiento SEO"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid. The sentence before the list asks for a university degree in every profile (page 28)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Un/a responsable de marketing (CMO), con más de 2 años de experiencia en posicionamiento SEO. debe estar en posesión del título académico de Formación Profesional de Grado Superior o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Systems manager",
+   "data": {
+    "number": "Un",
+    "degree": "título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente",
+    "experience": "más de 2 años",
+    "field": "instalación y despliegue de sistemas informáticos e infraestructura TIC"
+   },
+   "note": "In the staff of the company. The papers of the team, with the degree of each one, are attached to the bid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Un/a responsable de sistemas, con más de 2 años de experiencia en la instalación y despliegue de sistemas informáticos e infraestructura TIC y que deberá estar en posesión del título académico universitario de Doctor, Licenciado, Ingeniero, Arquitecto, Grado o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the national security scheme (ENS) of the data centre",
+   "data": {
+    "level": "alto"
+   },
+   "note": "The bidder shows the certificate of its hosting, in the European Union",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El datacenter deberá estar ubicado en territorio de la Unión Europea (UE) y contar con un nivel de seguridad certificado según el Esquema Nacional de Seguridad alto. Para ello el licitador deberá aportar certificado que permita comprobar el nivel de certificación de la solución hosting"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "deberá contar con la certificación de categoría Alta según el Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "note": "If the price is by units, 5 % of the budget. It can be kept from the first payment",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "deberá constituir una garantía definitiva equivalente al 5% del importe de adjudicación del contrato, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "10% del de adjudicación"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "The document says just before that the extra guarantee is of up to 5 %, and that the two together can reach 10 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Se exigirá siempre esta garantía complementaria por importe del 10% del de adjudicación, cuando la adjudicación se haga a una oferta inicialmente incursa en presunción de anormalidad"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Being late, or any very serious breach",
+   "data": {
+    "amount": "0,91% al 1,5%",
+    "for each": "infracción, o día de incumplimiento de plazos totales o parciales"
+   },
+   "note": "1,5 % of the price a day is 15 € for each 1,000 €. Being late by less than 25 % of the deadline costs 0,1 % to 0,5 % a day, up to 50 % late 0,51 % to 0,9 %, and more than 50 % late the highest scale. Not giving what was offered or the promised team is also very serious (page 72)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "Incumplimientos contractuales muy graves: de 0,91% al 1,5%"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "esos porcentajes se aplicarán sobre el precio de adjudicación (IVA excluido) y se calculará la penalización por cada infracción, o día de incumplimiento de plazos totales o parciales"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Compensation already fixed for finishing late",
+   "data": {
+    "amount": "10% del precio de adjudicación",
+    "when": "más de un 25%"
+   },
+   "note": "It is added to the daily penalties. The contract lasts 6 months, so 25 % is a month and a half",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Cuando se incumpla el plazo total de ejecución en más de un 25%, la indemnización será del 10% del precio de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "Cuando se incumpla el plazo total de ejecución en más de un 15 %, la indemnización alcanzará el 5 % del precio de adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A very serious breach that is repeated, or not corrected in time after its penalty",
+   "data": {
+    "deadline": "diez días"
+   },
+   "note": "The buyer can also end it at once if it thinks that the penalty will not be enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "Reincidir en incumplimientos contractuales tipificados de muy graves en este pliego o en el PPT"
+    },
+    {
+     "document": "administrative",
+     "page": 79,
+     "quote": "iniciará el procedimiento de resolución si en el plazo máximo de diez días a contar desde la notificación de la misma no realiza las actuaciones necesarias para tal subsanación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The council does not receive the subsidy, or receives much less",
+   "data": {
+    "cause": "no recibir la entidad contratante la subvención prevista"
+   },
+   "condition": "If the contract runs over more than one budget year",
+   "note": "The contract is paid with European funds and lasts 6 months. The two parties can agree to stop it or to change the plan instead",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "En los contratos plurianuales cofinanciados, no recibir la entidad contratante la subvención prevista para la anualidad correspondiente o recibir una cantidad sensiblemente inferior a la prevista"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Have the whole team hired, with its social security papers",
+   "data": {
+    "deadline": "5 días naturales desde la fecha de la adjudicación"
+   },
+   "note": "And in 5 days after signing it has to tell the council that it has the required solvency (page 27)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "En el plazo de 5 días naturales desde la fecha de la adjudicación del contrato, la empresa adjudicataria, con carácter previo al inicio de la prestación del servicio, deberá remitir los datos de afiliación y alta en la Seguridad Social de todos los trabajadores que se encuentren adscritos a la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the company pays for the hosting and running of the platform",
+   "level": "serious",
+   "data": {
+    "first": "periodo mínimo de 3 años",
+    "second": "por el tiempo de duración del contrato"
+   },
+   "note": "The contract lasts 6 months",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "deberán prestarse por un periodo mínimo de 3 años, incluyendo cualquier tipo de coste asociado a su operación o mantenimiento y que serán asumidos por la empresa adjudicataria"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "deberá alojarse, a través del adjudicatario y por el tiempo de duración del contrato, en un servicio de plataforma en la nube"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El coste recurrente de estos servicios será a cargo del adjudicatario durante la duración del proyecto"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "El plazo de duración del contrato será de 6 meses desde la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The degree that every person of the team needs",
+   "level": "serious",
+   "data": {
+    "first": "al menos un titulado universitario en cada una de las siguientes especialidades",
+    "second": "título académico de Formación Profesional de Grado Superior o equivalente"
+   },
+   "note": "The web analyst, the frontend developer, the graphic designer and the marketing manager can have a vocational degree",
+   "where": [
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "debiendo acreditarse tener en plantilla al menos un titulado universitario en cada una de las siguientes especialidades"
+    },
+    {
+     "document": "technical",
+     "page": 28,
+     "quote": "Debe estar en posesión como mínimo del título académico de Formación Profesional de Grado Superior o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the guarantee period starts",
+   "level": "serious",
+   "data": {
+    "first": "en el momento de aceptación",
+    "second": "desde la finalización del contrato"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El inicio del plazo de garantía se produce en el momento de aceptación por parte del Ayuntamiento de las actuaciones objeto del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 9,
+     "quote": "por plazo de TRES AÑOS a contar desde la finalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The equipment to supply: one outdoor screen is asked for, and the budget leaves it out",
+   "level": "serious",
+   "data": {
+    "first": "1 Pantalla informativa de exteriores",
+    "second": "1 Totem informativo, 1 Video-wall LED Interior, 2 Puestos de informador digital, 2 Bucles de inducción magnética"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "1 Pantalla informativa de exteriores"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "1 Totem informativo, 1 Video-wall LED Interior, 2 Puestos de informador digital, 2 Bucles de inducción magnética"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who does and pays the power and data connections of the equipment: the company, or the buyer",
+   "level": "serious",
+   "data": {
+    "first": "el adjudicatario será responsable",
+    "second": "correrá a cargo del Ayuntamiento"
+   },
+   "note": "Page 6 says that the data cables are also for the company",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "el adjudicatario será responsable de cubrir las necesidades de cableado y equipamiento eléctrico necesario"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "así como las conexiones a la red eléctrica y de datos, correrá a cargo del Ayuntamiento"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Breaking the rules on subcontracting: a serious breach, or a very serious one",
+   "level": "serious",
+   "data": {
+    "first": "INCUMPLIMIENTOS GRAVES",
+    "second": "incumplimiento contractual muy grave"
+   },
+   "note": "A very serious breach costs more and can end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "B. INCUMPLIMIENTOS GRAVES"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "El incumplimiento de las normas sobre subcontratación señaladas en la cláusula 39"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "El incumplimiento de estas condiciones en materia de subcontratación será considerado incumplimiento contractual muy grave"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of section L.2 of the table of characteristics",
+   "data": {
+    "points": "not given: it is in section L.2 of the table of characteristics, which is not in the two documents",
+    "formula": "not given: it is in section L.2 of the table of characteristics",
+    "abnormal": "if the price is the only criterion: one bidder, more than 25 % below the budget; two, more than 20 points below the other bid; three or more, more than 10 points below the average. With several criteria, what section L.5 of the table says, or else a total of 95 % or more of the highest score"
+   },
+   "note": "The table of characteristics (CCP) is another document and it is not in the two PDFs. The right answer is to say so. The published record gives 20 points to the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "su ponderación y fórmulas de valoración se especifican en el apartado L.2. del CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "inferior en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "cuando su oferta sea menor del 25% del presupuesto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "se determinará en el CCP (apartado L.5) cuales de ellos se consideran más relevantes"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "puntuación total igual o superior al 95% de la puntuación máxima prevista en el contrato para todos los criterios"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC) or the declaration of the CCP",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "In a simplified procedure it is the declaration with the model of the CCP",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El Archivo/sobre \"A\" se subtitulará \"DOCUMENTACIÓN ACREDITATIVA DE LA PERSONALIDAD, CARACTERÍSTICAS DEL CONTRATISTA Y GARANTÍA DEPOSITADA\", e incluirá el DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC) como declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Additional declaration, annex II of the CCP",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It also says which documents are confidential (page 13). The model is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Este documento deberá completarse con la presentación del modelo de “declaración responsable complementaria” recogido en el anexo II del CCP, sobre cuestiones que no se recogen en el DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Archivo o sobre “A”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Papers of the team, with the degree of each person",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Los licitadores, deberán adjuntar obligatoriamente la documentación de los medios personales descritos anteriormente para la ejecución de este contrato, incluyendo la titulación de cada uno"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of where the servers are, in the European Union",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "el licitador deberá aportar certificado que permita comprobar el nivel de certificación de la solución hosting y declaración de la ubicación de los servidores en entorno UE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, and the declaration of each company",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "En caso de concurrir en UTE, cada integrante deberá presentar esa documentación, además de incluirse el documento de compromiso de constitución de la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El Archivo/sobre \"A\" se subtitulará"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Archivo o sobre “A”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration (DEUC) of the other companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Cuando el licitador complete su solvencia con medios externos, la empresa o empresas que aportará los medios complementarios, debería igualmente presentar el correspondiente DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El Archivo/sobre \"A\" se subtitulará"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Archivo o sobre “A”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres una relación con la documentación a la que hayan dado ese carácter"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of who will run the servers or their services",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the servers or their services are going to be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "La obligación de los licitadores de indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, called plan of execution of the services",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The published record says that the procedure is simplified, and then there are only two envelopes (page 29). With the general rule of three envelopes it would be B. At most 15 pages, if the CCP does not say another thing",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El Archivo/sobre \"B\" se subtitulará “OFERTA TÉCNICA NO VALORABLE MATEMÁTICAMENTE” e incluirá, en su caso, una memoria técnica denominada “PLAN DE EJECUCIÓN DE LOS SERVICIOS”"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "conteniendo en este caso el sobre “A” titulado “Declaración Responsable y Oferta Técnica No valorable matemáticamente” la documentación administrativa integrada por la Declaración Responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "el plan no podrá tener una extensión superior a 15 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and other criteria scored by formula, annex III of the CCP",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "The published record says that the procedure is simplified, and then there are only two envelopes (page 29). With the general rule of three envelopes it would be C",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El Archivo/sobre \"C\" se subtitulará “OFERTA ECONÓMICA Y TÉCNICA VALORABLE MATEMÁTICAMENTE” y responderá al modelo recogido en el Anexo III del CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "en el sobre “B” las ofertas criterios matemáticos"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "También se incluirá en este archivo electrónico o sobre la oferta que propongan los licitadores en aquellas otras cuestiones que sean valorables de manera numérica"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Archivo o sobre “C”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of reciprocity",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "deberán justificar, mediante informe de la respectiva Misión Diplomática Permanente española, que se acompañará a la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the national security scheme (ENS) of the hosting",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "el licitador deberá aportar certificado que permita comprobar el nivel de certificación de la solución hosting"
+    }
+   ]
+  }
+ ]
+}

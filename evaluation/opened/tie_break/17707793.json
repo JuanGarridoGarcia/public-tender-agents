@@ -1,0 +1,986 @@
+{
+ "tender": "17707793",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "minimum": "una vez y media el valor anual medio del contrato",
+    "period": "año de mayor volumen de los tres últimos concluidos"
+   },
+   "note": "Instead of the turnover, a professional insurance of at least 83.057,85 euros can be shown",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "debiendo disponer de un volumen anual de negocios referido al año de mayor volumen de los tres últimos concluidos de al menos una vez y media el valor anual medio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "o alternativamente, mediante la disposición de un seguro de indemnización por riesgos profesionales vigente hasta el fin del plazo de presentación de ofertas, por importe no inferior al valor estimado del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services of the last three years",
+   "data": {
+    "period": "tres (3) últimos años",
+    "minimum": "70% de la anualidad media del contrato"
+   },
+   "note": "New companies can use the means of letters b) and e) of article 90",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "una relación de los principales servicios efectuados en el curso de los tres (3) últimos años, de igual o similar naturaleza que los que constituyen el objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "debiendo ser el importe anual acumulado en el año de mayor ejecución igual o superior al 70% de la anualidad media del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director",
+   "data": {
+    "number": "1",
+    "degree": "MECES 3",
+    "experience": "6 años de experiencia en gestión y coordinación de proyectos de digitalización turística"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "1. Director/a de proyecto: asumirá las labores de coordinación y dirección"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Nivel mínimo de formación MECES 3"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mínimo 6 años de experiencia en gestión y coordinación de proyectos de digitalización turística similares a los del objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Adicionalmente, se exige la adscripción a la ejecución del Contrato de los medios personales y condiciones siguientes"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of design and contents",
+   "data": {
+    "degree": "MECES 2",
+    "experience": "mínimo 3 años de experiencia en la creación y gestión de contenidos digitales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Responsable de diseño y contenidos: Es el responsable de la creación, gestión y optimización de contenido digital"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los requisitos mínimos exigidos al perfil a. Formación: Nivel mínimo de formación MECES 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mínimo 3 años de experiencia en la creación y gestión de contenidos digitales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Adicionalmente, se exige la adscripción a la ejecución del Contrato de los medios personales y condiciones siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "2. Responsable de diseño y contenidos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Web analyst",
+   "data": {
+    "degree": "MECES 1",
+    "experience": "mínimo 6 años de experiencia en la creación y gestión de contenidos digitales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Analista web: es el responsable del análisis y diseño de la solución, responsable de la integración y calidad del dato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Nivel mínimo de formación MECES 1"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mínimo 6 años de experiencia en la creación y gestión de contenidos digitales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Adicionalmente, se exige la adscripción a la ejecución del Contrato de los medios personales y condiciones siguientes"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Full stack developer",
+   "data": {
+    "degree": "MECES 2",
+    "experience": "mínimo 3 años de experiencia en la creación y gestión de contenidos digitales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Desarrollador/a Full Stack: es el responsable de desarrollar e implementar la estrategia de digitalización del proyecto"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Nivel mínimo de formación MECES 2"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mínimo 3 años de experiencia en la creación y gestión de contenidos digitales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Adicionalmente, se exige la adscripción a la ejecución del Contrato de los medios personales y condiciones siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "4. Desarrollador/a Full Stack"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Frontend developer",
+   "data": {
+    "degree": "MECES 1",
+    "experience": "mínimo 5 años de experiencia en la creación y gestión de contenidos digitales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Desarrollador/a frontend: es el responsable de desarrollar e implementar que la interfaz sea atractiva, funcional, pruebas (unitarias, integración, sistema y aceptación) a. Formación: Nivel mínimo de formación MECES 1"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mínimo 5 años de experiencia en la creación y gestión de contenidos digitales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Adicionalmente, se exige la adscripción a la ejecución del Contrato de los medios personales y condiciones siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "5. Desarrollador/a frontend"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS) of the hosting",
+   "data": {
+    "level": "ENS alto"
+   },
+   "note": "It is asked of the data centre or cloud, not of the company",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "deberá contar con un nivel de seguridad certificado según el ENS alto, para lo cual el licitador deberá aportar un certificado que permita comprobar el nivel de certificación de la solución hosting y la ubicación de los servidores"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "modularidad, transferencia de datos y seguridad contando con la certificación de categoría alta según el ENS"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "deberá contar con la certificación de categoría Alta según el Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked to be registered before the bids close is enough. The register of the region is also valid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Todos los licitadores que se presenten a esta licitación deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del presupuesto máximo de licitación"
+   },
+   "note": "It is counted on the budget, not on the price offered: 4.152,89 euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "una garantía de un 5% del presupuesto máximo de licitación, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Any very serious breach, each time, of the price of the award",
+   "data": {
+    "amount": "10% del precio de adjudicación"
+   },
+   "note": "5 % when it is minor and 7 % when it is serious, such as breaking the special conditions of execution",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Los incumplimientos contractuales conllevarán la imposición de penalidades coercitivas de hasta el 5%, 7% 0 10% del precio de adjudicación IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Missing a partial deadline: a warning, of the total amount of the award, each time more",
+   "data": {
+    "amount": "1 por 100 del importe total de adjudicación"
+   },
+   "note": "1 % for a delay of one day is much more than the 0.06 % of the law. The second one costs 2 % and the third 3 %. A delay of the whole contract costs what the law says",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "El primer apercibimiento supondrá una penalización del 1 por 100 del importe total de adjudicación correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Si se produjese un segundo y tercer apercibimiento, se aplicará una penalización del 2 y del 3 por 100"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración"
+   },
+   "note": "It includes the shorter time offered: the new deadline is the one of the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Tendrán la condición de obligaciones esenciales de ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoración de acuerdo con los criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "serán causas de resolución del contrato al amparo del artículo 211 f) de la LCSP, las establecidas como obligaciones esenciales en la Cláusula 19ª"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "se considerará que el incumplimiento de un criterio de adjudicación ofertado es una causa de resolución contractual"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Work plan at the start of the works",
+   "data": {
+    "deadline": "al inicio de los trabajos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "Plan de Trabajo al inicio de los trabajos: cronograma, desarrollado por fases y con todas las tareas relativas a las actuaciones claramente identificadas y definidas"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "entrega del plan de implantación definitivo al Ayuntamiento, que se entregará y se anexará al contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Subject of the extra training that gives 5 points",
+   "level": "serious",
+   "data": {
+    "first": "aplicado al sector turístico",
+    "second": "aplicado al sector público"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Formación certificada en Inteligencia de destino & Big Data aplicado al sector turístico"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "una persona con un máster o formación certificada en inteligencia de destino y Big Data aplicado al sector público"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "máster o formación certificada en inteligencia de destino y Big Data aplicado al sector público"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who gives the declaration on the recovery plan (PRTR)",
+   "level": "minor",
+   "data": {
+    "first": "Los licitadores deberán presentar en el Sobre A",
+    "second": "al empresario que haya presentado la mejor oferta"
+   },
+   "note": "The list of envelope UNO does not name it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Los licitadores deberán presentar en el Sobre A una declaración responsable, conforme al modelo recogido en pliegos, relativa al compromiso de cumplir con los diferentes requisitos de los proyectos (contrataciones) financiados con fondos del Plan de Recuperación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se requerirá al empresario que haya presentado la mejor oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Declaración responsable relativa al compromiso de cumplimiento de los principios transversales establecidos en el PRTR y que pudieran afectar al ámbito objeto de Gestión, conforme al Anexo VI"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time for the winner to give its tax and Social Security certificates",
+   "level": "serious",
+   "data": {
+    "first": "plazo de 7 días hábiles",
+    "second": "plazo de cinco días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "para que en el plazo de 7 días hábiles a contar desde el envío de la comunicación presenten, en su caso, la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "en caso de que vaya a resultar adjudicatario, la acredite en un plazo de cinco días, mediante la presentación de"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the servers can be: only in the European Union, or also outside it with an authorisation",
+   "level": "serious",
+   "data": {
+    "first": "ubicado en territorio de la Unión Europea",
+    "second": "de lo contrario, solicitar la autorización pertinente"
+   },
+   "note": "Page 20 also says inside the European Union. With servers outside it the bid can be left out",
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "Será de tipo servidor dedicado (físico o en cloud) ubicado en territorio de la Unión Europea"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "deberá ubicarse dentro del espacio europeo común, o de lo contrario, solicitar la autorización pertinente a la Agencia Española de protección de Datos"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "la solución se alojará en un Datacenter ubicado dentro del territorio de la Unión Europea"
+    },
+    {
+     "document": "technical",
+     "page": 17,
+     "quote": "se valorará específicamente que el servicio cloud se ofrezca desde infraestructura alojada en el espacio económico europeo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The name of the contract that goes on the envelopes: a mixed one of supply and service, or one of service",
+   "level": "minor",
+   "data": {
+    "first": "CONTRATO MIXTO DE SUMINISTRO Y SERVICIO",
+    "second": "CONTRATO DE SERVICIO"
+   },
+   "note": "Page 2 says that it is a contract of services",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "CONTRATO MIXTO DE SUMINISTRO Y SERVICIO DE DISEÑO DE HERRAMIENTAS DIGITALES"
+    },
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "CONTRATO DE SERVICIO DE DISEÑO DE HERRAMIENTAS DIGITALES"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "20",
+    "formula": "points * (1 - (bid - lowest) / budget / 4)",
+    "abnormal": "article 85 of the general regulation (RGLCAP): one bid, more than 25 % under the budget; two, more than 20 % under the other one; three, more than 10 % under the average, or more than 25 % under the budget; four or more, more than 10 % under the average",
+    "minimum": "21 of the 40 points that depend on a judgement"
+   },
+   "note": "A price of twice the lowest loses less than 5 points: the price decides very little here",
+   "calculated": {
+    "formula": "it is a picture on page 10, Pv = [1 - ((Ov - Om) / IL) x (1/4)] x Pmax"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Oferta económica más ventajosa (valoración máxima 20 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Om: importe de la mejor oferta económica (la más económica)"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "IL: importe de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Las ofertas que no alcancen un mínimo de 21 puntos de los 40 correspondientes a los criterios sujetos a juicio de valor serán automáticamente rechazadas"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "en base a lo establecido en el artículo 85 del RD 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of the bidder, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It already has the Spanish courts for foreign companies and the e-mail for the notices",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La declaración responsable se presentará conforme al modelo incluido en el Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of no conflict of interest (DACI), annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "DACI, conforme al Anexo IV de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "At most 30 pages, with the address of a demo that works: without it, no points in that criterion. The technical document also wants an implementation plan, a training plan and the way of handing the service over in the proposal",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "MEMORIA TÉCNICA, con una descripción detallada de los trabajos a realizar"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La empresa licitadora incluirá en la memoria técnica la URL de acceso a un entorno “demo”"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "El contenido de la propuesta técnica no excederá de 30 páginas a una cara"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La no inclusión de la URL en la memoria técnica implicará una valoración de 0 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work plan with schedule",
+   "data": {
+    "envelope": "1"
+   },
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Plan de trabajo con cronograma en el que se detalle los plazos de desarrollo de programación e hitos intermedios"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Document on support and maintenance",
+   "data": {
+    "envelope": "1"
+   },
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Acreditación de soporte técnico y mantenimiento de incidencias"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "un documento indicando como va a resolver la empresa adjudicataria las incidencias"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Numbered list of the documents",
+   "data": {
+    "envelope": "1"
+   },
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se incluirán los siguientes documentos, así como una relación numerada de los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the recovery plan (PRTR)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Only the technical document asks the bidders for it, and calls the envelope \"A\". The administrative one asks only the winner",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Los licitadores deberán presentar en el Sobre A una declaración responsable, conforme al modelo recogido en pliegos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "asumen el compromiso de constituirse formalmente en unión temporal en caso de resultar adjudicatarios del contrato. (Anexo II)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "presentando todas y cada una de ellas la correspondiente declaración responsable (anexo I)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex I of each member of the joint venture and of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE) or the bidder uses the means of others",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "presentando todas y cada una de ellas la correspondiente declaración responsable (anexo I)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "cada una de ellas deberán presentar también, la correspondiente declaración responsable (anexo I)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the confidential documents",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "calculated": {
+    "envelope": "UNO is 1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "ARCHIVO O SOBRE “UNO” DOCUMENTACIÓN ADMINISTRATIVA Y DOCUMENTACIÓN CUYA PONDERACIÓN DEPENDE DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "las personas licitadoras podrán presentar una declaración, designando qué documentos administrativos y técnicos y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex III",
+   "data": {
+    "envelope": "2"
+   },
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO O SOBRE “DOS”, DE CRITERIOS OBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "PROPOSICIÓN ECONÓMICA: Se presentará conforme al modelo del Anexo III del presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certified solutions in the Segittur catalogue",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO O SOBRE “DOS”, DE CRITERIOS OBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Acreditación de disponer de soluciones certificadas por destinos dentro del catálogo de destinos turísticos inteligentes de Segittur"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "siendo imprescindible aportar la URL de acceso a la ficha de la solución"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to finish earlier",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "note": "30 days earlier at most",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO O SOBRE “DOS”, DE CRITERIOS OBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Compromiso de mejora en los plazos de ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "la reducción del plazo pueda superar los 30 días"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Badge of accessible tourism company",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO O SOBRE “DOS”, DE CRITERIOS OBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Acreditación de disponer del distintivo de empresa turística accesible"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Será imprescindible adjuntar dicho distintivo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the extra training of one person",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "note": "The proof of the experience of the people cannot go in envelope UNO either (page 17)",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO O SOBRE “DOS”, DE CRITERIOS OBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Acreditación de la formación adicional exigida, al menos, a un técnico adscrito al proyecto"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "con una duración mínima de la acción formativa de 110 horas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the hosting: security level and place of the servers",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "el licitador deberá aportar un certificado que permita comprobar el nivel de certificación de la solución hosting y la ubicación de los servidores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register of bidders, with a declaration",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the registration has been asked for and is not finished",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the professional experience",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "The list of envelope two does not name it",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "ARCHIVO O SOBRE “DOS”, DE CRITERIOS OBJETIVOS"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "En este sobre no se incluirá la documentación acreditativa de la experiencia profesional, que deberá incluirse en el sobre DOS"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,714 @@
+{
+ "tender": "17403248",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly sales in the field of the contract, or net worth",
+   "data": {
+    "minimum": "167.659,12 €",
+    "how": "el año de mayor volumen de negocios en el curso de los últimos 3 años concluidos o cuantía media de los tres años",
+    "or net worth of": "108.196,02 €"
+   },
+   "note": "Only one of the two is needed: the sales or the net worth. A company that uses the means of another one has to have at least 40 % by itself (administrative, page 24).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "solvencia económica y financiera por cualquiera de los medios siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Requisito mínimo: Que el año de mayor volumen de negocios en el curso de los últimos 3 años concluidos, debe ser al menos de un importe de una vez y media el valor anual medio"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "167.659,12 € o con una cuantía media de los tres años que debe ser como mínimo al menos de un importe de una vez y media el valor anual medio del contrato: 167.659,12 €"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "acreditar que dispone de unos fondos propios (patrimonio neto) que sean de al menos el 20% del importe del contrato (financiero): 108.196,02 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years",
+   "data": {
+    "minimum": "78.240,92 €",
+    "period": "últimos tres años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Experiencia del empresario en la realización de suministros similares a los que son objeto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "El importe anual acumulado en el año de mayor ejecución sea igual o superior a la 70% de la anualidad media del contrato: 78.240,92 €"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "ejecutado durante cualquiera de los últimos tres años suministros similares a las que son objeto de esta licitación, avalados por certificados de buena ejecución"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Connection with the buyer's electronic administration platform already working when the bid is sent",
+   "data": {
+    "platform": "GESTIONA de ES PUBLICO",
+    "when": "En el momento de la presentación de ofertas"
+   },
+   "note": "The document does not say how it is proved.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "En el momento de la presentación de ofertas, la empresa proponente debe disponer de conexión e integración con la plataforma de administración electrónica"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "la solución implantada es GESTIONA de ES PUBLICO"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Framework (ENS), high category, for the accounting system",
+   "data": {
+    "standard": "Esquema Nacional de Seguridad",
+    "level": "ALTA",
+    "by": "Entidad de Certificación acreditada por el Centro Criptográfico Nacional (CCN)"
+   },
+   "note": "Handed over by the winner before the award.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Debe cumplir el Esquema Nacional de Seguridad en su CATEGORÍA ALTA"
+    },
+    {
+     "document": "technical",
+     "page": 25,
+     "quote": "Certificado de conformidad con el Esquema Nacional de Seguridad en su categoría ALTA para el sistema de contabilidad, emitido por una Entidad de Certificación acreditada por el Centro Criptográfico Nacional (CCN)"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Recognised as a point of presence of the SARA network",
+   "data": {
+    "what": "reconocimiento de condición de Punto de Presencia de la Red SARA"
+   },
+   "condition": "If the services need access to the SARA network",
+   "note": "Page 25 lists the document, before the award, without repeating that condition.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "necesiten que el adjudicatario tenga acceso a la red SARA entonces el adjudicatario debe estar reconocido como condición de Punto de Presencia de la Red Sara"
+    },
+    {
+     "document": "technical",
+     "page": 25,
+     "quote": "Documento emitido desde la Secretaría General de la Administración Digital en el que se acredita el reconocimiento de condición de Punto de Presencia de la Red SARA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "5% de l’import d’adjudicació IVA exclòs"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "está obligado a constituir una garantía definitiva del 5% del precio final ofertado por los licitadores para toda la duración del contrato, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious faults: three times the value of what was not supplied or of the damage",
+   "data": {
+    "amount": "el valor del triple del suministro dejado de prestar o por el daño producido"
+   },
+   "note": "Serious faults pay twice that value. If they cannot be valued, up to 4.000 € and 2.000 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "Las faltas muy graves se podrán penalizar, en las infracciones evaluables económicamente, con la imposición de una penalidad por el valor del triple del suministro dejado de prestar o por el daño producido"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "la comisión de faltas graves será penalizadas, en las faltas evaluables económicamente, con la imposición de una penalidad por doble del valor del suministro dejado de prestar"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Paying the wages late again and again, or below the collective agreement",
+   "data": {
+    "amount": "hasta el 10% del precio del contrato",
+    "each": "por cada infracción"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "incumplimiento o retraso reiterado en el pago de salarios"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "se impondrán penalidades coercitivas hasta el 10% del precio del contrato, IVA excluido, por cada infracción"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each day late in the shorter time offered for putting the system in place",
+   "data": {
+    "amount": "250 euros por día"
+   },
+   "note": "0.56 € for each 1,000 € of the highest price, and over 0.60 as soon as the bid is 7 % lower. The buyer can also end the contract. Only for companies that offer that improvement, worth 30 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "con respecto a la ejecución del criterio de adjudicación reducción del plazo de implantación i migración"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "imponer penalidades, en la proporción de 250 euros por día de incumplimiento"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not carrying out the improvements that won points",
+   "data": {
+    "cause": "El hecho de no ejecutar las mejoras presentadas por la empresa adjudicataria y que constituyen criterios de adjudicación"
+   },
+   "note": "If what is missed is the shorter start-up time that was offered, the buyer can end the contract or take 250 euros a day (administrative, page 77).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "el incumplimiento de una obligación que constituyó un criterio de adjudicación, por sí mismo representa un manifiesto fraude"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "El hecho de no ejecutar las mejoras presentadas por la empresa adjudicataria y que constituyen criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "o bien con la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "A single very serious fault, such as breaking the rules on subcontracting or not paying the subcontractors",
+   "data": {
+    "cause": "en materia de subcontratación",
+    "or": "relativas los pagos que los contratistas adjudicatarios deben realizar los subcontratistas"
+   },
+   "note": "A fine or the end of the contract. Also on the list: secrecy, and the minimum service in a strike",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "El incumplimiento por los contratistas, de las condiciones establecidas en el artículo 215.2.c) LCSP en materia de subcontratación"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "relativas los pagos que los contratistas adjudicatarios deben realizar los subcontratistas o suministradores"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "penalidades de 2.001 € hasta 4.000 €, o bien con la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Moving the data out of office hours, in the afternoon",
+   "data": {
+    "hours": "a partir de las 15:00"
+   },
+   "note": "Without extra pay. Help for the users is only from 8:00 to 15:00 on working days (page 23)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Los trabajos de migración, o de instalación de los datos migrados, se realizarán fuera de la jornada laboral de los empleados"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "deberán realizarse en horario de tarde a partir de las 15:00"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Plan for moving the data at the start of the service, and training plan before it",
+   "data": {
+    "migration plan": "En el inicio del servicio",
+    "training plan": "previo inicio al servicio"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "En el inicio del servicio tendrán que presentar el plan de"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Los licitadores deben presentar previo inicio al servicio un Plan de formación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the staff works only for this contract",
+   "level": "serious",
+   "data": {
+    "first": "disposición permanente y exclusiva",
+    "second": "ninguno de los trabajadores que destine a la ejecución de este contrato tendrá como tarea única"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Poner a disposición permanente y exclusiva de los suministros contratados la totalidad del personal, maquinaria, vehículos, instalaciones y otros bienes propuestos en su oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "ninguno de los trabajadores que destine a la ejecución de este contrato tendrá como tarea única los trabajos propios del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the plans for the start-up are handed over",
+   "level": "serious",
+   "data": {
+    "first": "presentar a sus ofertas",
+    "second": "En el inicio del servicio"
+   },
+   "note": "The administrative document does not name any plan among the documents of the bid. The training plan is asked before the service starts on page 20, and the same page speaks of the one put forward before, in the bid.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Los licitadores tendrán que presentar a sus ofertas el mejor plan de implantación, con especial atención a esta fase crítica"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Los licitadores deben presentar previo inicio al servicio un Plan de formación acorde con las necesidades planteadas"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "En el inicio del servicio tendrán que presentar el plan de"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is given in the bid",
+   "level": "serious",
+   "data": {
+    "first": "por el precio de",
+    "second": "dos precios"
+   },
+   "note": "The model asks for one total price and a discount for the two parts; the technical document asks for the price of the start and a yearly price of the cloud service",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "Que se compromete a la ejecución del contrato, por el precio de"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "aplicar el porcentaje de baja ofertados a cada uno de los conceptos"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "El licitador debe presentar dos precios"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40",
+    "formula": "points*(budget-bid)/(budget-lowest)",
+    "abnormal": "more than 15 % below the average, or more than 10 % below it with over 25 % more points than the average in the other criteria; with one bidder, more than 25 % below the budget, or more than 20 % with over half of the other points"
+   },
+   "note": "All the criteria add up to 90 points. The discount applies the same to the cloud service (339,177 €) and to the start (107,914 €)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "de 0 a 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Precio licitación - Precio oferta que se valora x puntos máximos que se pueden obtener / precio licitación- precio de la oferta más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Contengan precios inferiores a la media aritmética de todas las ofertas económicas presentadas en más de un 15%, y en caso de que concurra un solo licitador, si la oferta económica es un 25% más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "en más de un 10% y hayan obtenido una valoración correspondiente al resto de los criterios distintos del precio superior en un 25%"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "si la oferta es inferior al presupuesto base de licitación en más de un 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "es superior al 50% de los puntos máximos de estos criterios"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "la cual consiste con la declaración DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "deberán presentarse tantas declaraciones como empresas integrantes de la unión"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Sworn declaration of not being banned from contracts",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Annex II",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "DECLARACIÓN JURADA NO ESTAR INCURSO EN PROHIBICIONES DE CONTRATAR"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "prevista en el modelo del anexo II de este PCA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The promise of those companies is handed in only by the winner (page 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "cada una de las empresas a las que acuda deberán presentar la"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the requirements that are not in the DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Annex III: equality plan, workers with a disability, group of companies, Spanish courts, ties, e-mail, confidential documents and place of the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 96,
+     "quote": "MODELO DE DECLARACIÓN RESPONSABLE DE CUMPLIMIENTO DE REQUISITOS EXIGIDOS POR PCAP Y NO INCLUIDA EN EL DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "asumen el compromiso de constituirse formalmente en UTE en caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The clause names annex IV as its model, but that annex is another one. It also goes in the DEUC (page 80)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "el licitador deberá indicar la parte del contrato que tenga previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Esta declaración no debe contener información que permita conocer el importe de la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO A: DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the organisation, profits and funding of the body (article 65.1)",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Only bodies of article 65.1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "DOCUMENTACIÓN ADMINISTRATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS (DEUC, ANEXO II, III)"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "La declaración sobre el cumplimiento de los requisitos relativos a su organización, destino de sus beneficios, sistemas de financiación a que se refiere el artículo 65.1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and improvements offered",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Annex V. The table names annex IV and clause 15 names annex VII, and both say that they do not apply",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "Modelo de proposición (sobre o archivo B) denominado"
+    },
+    {
+     "document": "administrative",
+     "page": 100,
+     "quote": "Que las mejoras en la prestación del suministro, y que constan como criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE/ARCHIVO B: PROPOSICIÓN ECONÓMICA Y PROPOSICIÓN TÉCNICA RELATIVA LOS CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El contratista indicará a su oferta, si tienen previsto subcontratar servidores o servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Dentro de cada sobre o archivo se hará constar en hoja independiente su contenido, enunciado numéricamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Plan for putting the system in place, with the moving of the data",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Asked for only by the technical document. It gives no points",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Los licitadores tendrán que presentar a sus ofertas el mejor plan de implantación"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Los licitadores tendrán que aportar un Plan de trabajo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work plan",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "The administrative document does not name it.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Los licitadores tendrán que aportar un Plan de trabajo de acuerdo con estos requisitos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Training plan",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Asked for only by the technical document, which says both before the service and with the bid",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Los licitadores deben presentar previo inicio al servicio un Plan de formación"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "el planteado previamente a su oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Plan of help for the start",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Asked for only by the technical document",
+   "where": [
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "los licitadores tendrán que presentar un Plan de apoyo"
+    }
+   ]
+  }
+ ]
+}

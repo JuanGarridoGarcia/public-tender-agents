@@ -1,0 +1,691 @@
+{
+ "tender": "19979467",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "6.000,00 €",
+    "years": "tres últimos concluidos"
+   },
+   "lot": "1",
+   "note": "The company has to have it, but does not have to prove it (page 29)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser de al menos una vez el importe de licitación del lote o los lotes que licite"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "LOTE 1: 6.000,00 € 1.260,00 € 7.260,00 € LOTE 2: 3.719,10 € 781,01 € 4.500,11 €"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "3.719,10 €",
+    "years": "tres últimos concluidos"
+   },
+   "lot": "2",
+   "note": "The company has to have it, but does not have to prove it (page 29)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser de al menos una vez el importe de licitación del lote o los lotes que licite"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "LOTE 1: 6.000,00 € 1.260,00 € 7.260,00 € LOTE 2: 3.719,10 € 781,01 € 4.500,11 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the last three years, in the best year",
+   "data": {
+    "amount": "6.000,00 €",
+    "years": "tres últimos años"
+   },
+   "lot": "1",
+   "note": "The company has to have it, but does not have to prove it (page 29). New companies: degrees of their people (page 31)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Relación de los principales suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El importe acumulado en el año de mayor ejecución sea igual o superior al importe de licitación del lote o la suma de los lotes a los que licite"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "LOTE 1: 6.000,00 € 1.260,00 € 7.260,00 € LOTE 2: 3.719,10 € 781,01 € 4.500,11 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the last three years, in the best year",
+   "data": {
+    "amount": "3.719,10 €",
+    "years": "tres últimos años"
+   },
+   "lot": "2",
+   "note": "The company has to have it, but does not have to prove it (page 29). New companies: degrees of their people (page 31)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Relación de los principales suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El importe acumulado en el año de mayor ejecución sea igual o superior al importe de licitación del lote o la suma de los lotes a los que licite"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "LOTE 1: 6.000,00 € 1.260,00 € 7.260,00 € LOTE 2: 3.719,10 € 781,01 € 4.500,11 €"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium category",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "level": "categoría media"
+   },
+   "note": "Of the systems that hold the platforms. Only the technical document asks for it, and it does not say when it is proved",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "La empresa adjudicataria acreditará y mantendrá durante toda la vigencia del contrato el cumplimiento del Esquema Nacional de Seguridad (ENS) en categoría media, conforme al Real Decreto 311/2022"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "registry": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Or having applied before the bids close",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda de conformidad con lo establecido en el apartado 2 del artículo 96 en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en la fecha final de presentación de ofertas siempre que no se vea limitada la concurrencia"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Being late",
+   "data": {
+    "penalty": "10% del precio del contrato"
+   },
+   "note": "The company can offer up to half of those days, for points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Penalidades por incumplimiento de plazos Penalidades: 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "45 días naturales para el lote 1 y 60 días naturales para el lote 2"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Defective work",
+   "data": {
+    "penalty": "10% del precio del contrato"
+   },
+   "note": "It covers the answer times: 24 hours for advice, 8 hours for critical errors and 5 hours for a disaster, or half of them if offered",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Cumplimiento defectuoso de la prestación objeto del contrato Penalidades: 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Toda ejecución defectuosa del contrato que impida su ejecución o que suponga el incumplimiento de las condiciones esenciales del mismo"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El incumplimiento de los niveles de servicio comprometidos dará lugar a la aplicación de las penalidades previstas en el Pliego de Cláusulas Administrativas Particulares"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not meeting the special conditions of the contract",
+   "data": {
+    "penalty": "10% del precio del contrato"
+   },
+   "note": "They are hiring people who find it hard to get a job, up to 5% of the team, and measures against sexual harassment in companies of more than 10 workers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Incumplimiento de las condiciones especiales de ejecución del contrato Penalidades: 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "hasta llegar a un 5% sobre el total de la plantilla que ejecute el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "Criterios de adjudicación de las ofertas"
+   },
+   "note": "The box of the bid criteria is the only one ticked: price, shorter start-up, faster answers and more hours of training",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Se consideran obligaciones esenciales del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Criterios de adjudicación de las ofertas (artículo 122.3 LCSP)"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "serán causas de resolución del contrato las establecidas como obligaciones esenciales por el órgano de contratación en el Anexo XIII"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the solvency has to be proved",
+   "level": "serious",
+   "data": {
+    "first": "se eximirá a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional",
+    "second": "Se acreditará mediante: Las Cuentas anuales aprobadas"
+   },
+   "note": "The same annex says both things. The list of papers of the winner does not have them (pages 12 and 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "se eximirá a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Se acreditará mediante: Las Cuentas anuales aprobadas y depositadas en el Registro Mercantil"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "avalados con certificados de buena ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "deberá ser de al menos una vez el importe de licitación del lote o los lotes que licite"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "El importe acumulado en el año de mayor ejecución sea igual o superior al importe de licitación del lote o la suma de los lotes a los que licite"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is set: unit prices or one amount for each lot",
+   "level": "serious",
+   "data": {
+    "first": "Precios unitarios",
+    "second": "un solo pago"
+   },
+   "note": "Annex IX, of unit prices, is blank, and the model of the bid asks for one amount for each lot",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "SISTEMA DE DETERMINACIÓN DEL PRECIO: Precios unitarios"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Fase 1 — Implantación y puesta en marcha (un solo pago) 6.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "LOTE 1 IMPORTE BASE IMPONIBLE: IVA (21%) TOTAL BASE + IVA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company will handle personal data",
+   "level": "minor",
+   "data": {
+    "first": "En el presente contrato el adjudicatario tratará datos de carácter personal: / No",
+    "second": "tendrá la condición de encargada del tratamiento respecto de los datos personales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "En el presente contrato el adjudicatario tratará datos de carácter personal: No, ver Acuerdo de Encargado del tratamiento"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "La empresa adjudicataria tendrá la condición de encargada del tratamiento respecto de los datos personales a los que acceda con ocasión del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The VAT of the two lots together does not match its calculation: 21 % of 9,719.10 € is 2,041.01 €",
+   "level": "minor",
+   "data": {
+    "first": "1.981,01 €",
+    "second": "21%"
+   },
+   "note": "The total with VAT and the VAT of each lot are right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "TOTAL: 9.719,10 € 1.981,01 € 11.760,11 €"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Tipo IVA aplicable (21%)"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid, the same in both lots",
+   "data": {
+    "points": "60",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "PRECIO: máximo 60 puntos. Se otorgarán 60 puntos al licitador que oferte el menor precio"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "P= 60 x (OM/OL)"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Para el criterio precio los establecidos en el art. 85 del RGLCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Index, and data for the electronic notices",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DATOS DEL LICITADOR A EFECTOS DE NOTIFICACIÓN ELECTRÓNICA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Se hará constar al menos un CIF o NIF al que dirigir las notificaciones telemáticas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC). A cumplimentar conforme a las indicaciones incluidas en el Anexo III, firmado por el licitador o su representante"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "se aportará un DEUC por cada lote o grupo de lotes al que se apliquen los mismos requisitos de solvencia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Deeds of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies less than five years old",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberán aportar junto al Documento Europeo Único de Contratación, escrituras de constitución de la empresa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "COMPROMISO DE CONSTITUCIÓN DE UNIÓN TEMPORAL DE EMPRESARIOS, EN SU CASO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se deberá aportar una declaración indicando los nombres y circunstancias de los empresarios que la suscriban"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about the group of companies, annex IV",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Everybody sends it, belonging to a group or not",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DECLARACIÓN DE PERTENENCIA A GRUPO EMPRESARIAL. Conforme al modelo que se acompaña como Anexo IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of accepting the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Todas las empresas no españolas deben aportar"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales Españoles de cualquier orden"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of reciprocity",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid, annex VIII",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "With the price, the shorter start-up, the answer times and the hours of training of each lot",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La OFERTA ECONÓMICA será formulada conforme al modelo que se adjunta como Anexo VIII de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Reducción del plazo de entrega en días naturales ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "También se incluirá en este sobre la oferta económica y el resto de documentos relativos a la propuesta ofertada"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Unit prices, annex IX",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Its box is ticked in the index of annexes, but the annex is blank",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Los anexos marcados con X deberán ser presentados por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "ANEXO IX PRECIOS UNITARIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Information about data protection, annex XIX",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Its box is ticked in the index of annexes",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Los anexos marcados con X deberán ser presentados por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "ANEXO XIX INFORMACIÓN SOBRE PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL DE LOS LICITADORES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En estos casos cada una de las empresas deberá presentar asimismo su DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company whose means are used",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones constarán de un sobre/archivo electrónico ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En caso de que la solvencia o adscripción de medios exigida se cumpla con medios externos al licitador, deberá presentarse un DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    }
+   ]
+  }
+ ]
+}

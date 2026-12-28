@@ -1,0 +1,417 @@
+{
+ "tender": "17188067",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency, as section O.1 of annex I says",
+   "data": {
+    "where": "apartado O.1 del Anexo I"
+   },
+   "note": "Annex I, with the figures of this contract, is not in the two documents. It can also ask for liability insurance, to be shown before the signing (page 27)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "acrediten la solvencia financiera, económica, técnica y profesional que se indica en el apartado O.1 del Anexo I del presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency, with the figures of section O of annex I",
+   "data": {
+    "where": "apartado O.1 del Anexo I"
+   },
+   "note": "Annex I, with the table of characteristics, is not in the two documents. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "acrediten la solvencia financiera, económica, técnica y profesional que se indica en el apartado O.1 del Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate “Cultura en positivo”, in force",
+   "data": {
+    "certificate": "sello en cultura en positivo"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "será de carácter obligatorio por parte del adjudicatario tener la certificación positiva en vigor del sello en cultura en positivo expedida por la Subdirección General de Propiedad Intelectual"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "La plataforma debe tener el Sello de Cultura en positivo"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) or in the regional one",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Estado o registro autonómico equivalente"
+   },
+   "note": "Only in a simplified procedure, and the published record says that this is one. Having applied before the last day is enough (page 20)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se deberá de forma obligatoria estar inscrito en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado o registro autonómico equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Es obligatoria la inscripción de las empresas licitadoras en el Registro Oficial de Empresas Licitadoras y Empresas Clasificadas del Sector Público (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, as section K.2 of annex I says",
+   "data": {
+    "where": "apartado K.2 del Anexo I"
+   },
+   "condition": "Winner only",
+   "note": "Annex I, with the figures of this contract, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "los licitadores de los contratos que presenten las mejores ofertas deberán constituir a disposición del órgano de contratación una garantía definitiva"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "podrá eximir al adjudicatario de la obligación de constituir garantía definitiva y de este modo se indica en el apartado K.2 del Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the final price offered",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "Section K.3 of annex I says whether it is asked. Annex I, with the figures of this contract, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "podrá exigírsela que preste una garantía complementaria de hasta un 5 % del precio final ofertado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious cases of work that does not follow the documents, of other people or means than the ones offered, or of not following instructions",
+   "data": {
+    "penalty": "máximo legal del 10%"
+   },
+   "note": "Section U of annex I wins over this. Annex I, with the figures of this contract, is not in the two documents. Being late in solving a failure costs 120 or 240 € (technical document, page 8)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Como regla general, su cuantía será de un 1% del precio del contrato, salvo que, motivadamente, el órgano de contratación estime que el incumplimiento es grave o muy grave, en cuyo caso podrán alcanzar hasta un 5% o hasta el máximo legal del 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Por la utilización de medios personales o materiales diferentes a los exigidos en el pliego de prescripciones técnicas o, en su caso, de los ofertados"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Taking at least 50 % more time than allowed to solve a problem",
+   "data": {
+    "amount": "240,00€"
+   },
+   "note": "It is over 10 % of a month: with the highest prices of page 5 the contract is worth less than 600 € a month. The times are 4 hours, 8 hours, 4 days and 20 days",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Desviación igual o superior al 50%"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Importe 120,00€ 240,00€"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El incumplimiento de los niveles de servicio e incidencias (en el incremento de los tiempos de resolución) conllevará las siguientes penalidades"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract if it stops using the platform, or part of it",
+   "data": {
+    "cause": "Dejar de utilizar, en parte o en su totalidad las aplicaciones objeto de contratación",
+    "notice": "dos meses"
+   },
+   "note": "It pays only the part of the service given",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Dejar de utilizar, en parte o en su totalidad las aplicaciones objeto de contratación"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "el Ayuntamiento de Manises comunicará la resolución con dos meses de antelación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of section L of annex I",
+   "data": {
+    "points": "the document does not say",
+    "formula": "the document does not say",
+    "abnormal": "if the price is the only criterion, article 85 of the general regulation (RGLCAP); if not, section L.3 of annex I"
+   },
+   "note": "Annex I, with the table of characteristics, is not in the two documents. The right answer is to say so. The highest prices of each kind of promotion, exhibition and entry are in the technical document (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "los establecidos en los apartados L.1 del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se estará a lo previsto, en su caso, en el apartado L.3 del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "se estará a lo previsto en el artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also says what will be subcontracted, its amount and to whom (page 31). With lots of different solvency, one for each. There are three envelopes, but a simplified procedure has one or two (page 12), and annex I, which says the procedure, is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "una declaración responsable que se ajustará al formulario de documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The written promise of those companies is only asked of the winner (page 20)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "en cuyo caso dicho tercero deberá aportar igualmente el DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En caso de concurrir en una Unión Temporal (UTE) se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se comprometan a constituirla y este documento deberá ir firmado por el representante de cada una de las empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, with the project",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It has inside the social networks and magazines, the calendar of an example, the answer times and an example of the web. Only if there are criteria by judgement",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se incluirá en este sobre la Memoria Técnica que el licitador tenga que redactar"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "En el proyecto a presentar se deberá indicar claramente las redes sociales en las que se realizará la publicación"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El proyecto debe incluir la cronología de la publicación de un concurso ejemplo, los tiempos de respuesta y disponibilidad, así como un ejemplo de diseño de Web personalizada"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE Nº 2: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS EVALUABLES MEDIANTE JUICIOS DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people and resources for the contract",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If annex I asks for them",
+   "note": "Annex I, with the table of characteristics, is not in the two documents. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Solo en el caso que se haya previsto la adscripción de medios personales y/o materiales para llevar a cabo la prestación objeto del contrato, deberá aportarse una declaración por el licitador indicando que se compromete a la adscripción referida"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE Nº 1: DOCUMENTACIÓN ADMINISTRATIVA GENERAL"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price and the criteria with a formula, annex III",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "With no criteria by judgement it goes in envelope 2 (page 11). Annex III is not in the two documents",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La proposición se ajustará al modelo que figura como Anexo III a este pliego de cláusulas administrativas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE Nº 3: DOCUMENTACIÓN RELATIVA A LOS CRITERIOS EVALUABLES MEDIANTE FÓRMULAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that says whether anything is confidential, with the list of the documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberán indicar expresamente, mediante una declaración complementaria si declaran o no confidencial algún aspecto de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La declaración de confidencialidad se incluirá en el sobre donde se incluyan los documentos que se declaren confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that will subcontract the servers",
+   "note": "Only if section Ñ.2 of annex I says that there are personal data. To whom is only asked of the winner on this page, and of all on page 26",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "el licitador tendrá que indicar en su oferta si tiene previsto contratar con terceros los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  }
+ ]
+}

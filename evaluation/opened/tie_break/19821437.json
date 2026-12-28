@@ -1,0 +1,1052 @@
+{
+ "tender": "19821437",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "50.254,84 €",
+    "period": "mejor ejercicio dentro de los tres (3) últimos disponibles"
+   },
+   "note": "The box ticked is the budget of the first year; the ticks are only seen in the picture of the page. The insurance is not ticked.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al que se"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "referido al mejor ejercicio dentro de los tres (3) últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de las ofertas por importe igual o superior a: Presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "CON OCHENTA Y CUATRO CÉNTIMOS (50.254,84 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services done",
+   "data": {
+    "number": "un mínimo de tres (3) servicios",
+    "period": "los últimos tres (3) años",
+    "size": "empresas con más de 150 usuarios"
+   },
+   "note": "With desktops and laptops, Microsoft systems, Office 365, Business Central, VPN, antivirus, tickets, points of sale and digital signs. It is proved with certificates of good performance.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Relación de los principales servicios realizados en los últimos tres (3) años de igual o similar naturaleza que los que constituyen el objeto del contrato. En particular, deberán acreditar haber realizado un mínimo de tres (3) servicios"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "la prestación de servicios de soporte microinformático presencial y en remoto a empresas con más de 150 usuarios"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "un mínimo de tres (3) servicios de igual o similar naturaleza"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Laptop for the technician",
+   "data": {
+    "means": "un (1) ordenador portátil asignado específicamente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Para poder licitar se exige que el Técnico Microinformático tenga a su disposición un (1) ordenador portátil asignado específicamente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of the project",
+   "data": {
+    "degree": "Titulación FPII o Universitaria en informática",
+    "certificate": "Certificación vigente ITIL",
+    "years": "CINCO (5) años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Persona a la que se exige: Responsable/ jefe del Proyecto. ● Requisitos exigidos: ○ Titulación FPII o Universitaria en informática ○ Certificación vigente ITIL"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Persona a la que se exige: Responsable jefe del Proyecto - Nº mínimo de años de experiencia: CINCO (5) años. - Cargo y/o funciones para los que se exige experiencia: o Gestión de proyectos de servicios de IT"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Responsable / jefe del Proyecto - Nº mínimo de años de experiencia: CINCO (5) años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technician",
+   "data": {
+    "number": "una (1) persona",
+    "degree": "Formación FP o universitaria específica en informática",
+    "certificate": "AZ-305, AZ-900, 2V0-21.19, ATP-SerSolV3, Windows Server 2016 (MCSA), CCNA, Microsoft Certified Professional (MCP), Certificado de Profesionalidad de Desarrollo de Proyectos de Infraestructuras de Telecomunicación",
+    "years": "CINCO (5) años"
+   },
+   "note": "Five years of user support with at least 150 users, and knowledge of NetApp. The person also does a practical test at the museum that gives 10 points.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Persona a la que se exige: Técnico Microinformático ● Requisitos exigidos: ○ Formación FP o universitaria específica en informática. ○ Certificación AZ-305 - Diseño de soluciones de infraestructura de Microsoft Azure ○ Certificación AZ-900 - Microsoft Azure Fundamentals ○ Certificación 2V0-21.19 - Professional VMware vSphere 6.7"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Certificación ATP-SerSolV3 - HPE ATP - Server Solutions V3 ○ Certificación Windows Server 2016 (MCSA) (G616-8607) ○ Certificación CCNA (Cisco Certified Network Associate Routing and Switching) ○ Certificación Microsoft Certified Professional (MCP) ○ Certificado de Profesionalidad de Desarrollo de Proyectos de Infraestructuras de Telecomunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Persona a la que se exige: Técnico Microinformático - Nº mínimo de años de experiencia: CINCO (5) años"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "con un mínimo de 150 usuarios, haciendo uso de la herramienta de ticketing ServicedDesk Plus o similar. o Conocimientos de gestión de cabinas NetApp"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "el Contratista deberá aportar el servicio de una (1) persona"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ENS",
+   "data": {
+    "level": "Nivel Medio como mínimo"
+   },
+   "note": "A declaration of the company is not enough. A favourable audit report with the application to the CCN is.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Esquema Nacional de Seguridad Nivel Medio como mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 %"
+   },
+   "note": "Of the award price. In money or with a bank guarantee, following Anexo VIII.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "(porcentaje sobre el precio de adjudicación: 5 %)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "el Contratista estará obligado a constituir una Garantía Definitiva en favor de la Fundación por el importe indicado en el referido punto 10 de Cuadro-Resumen"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "cuatro veces el importe de la garantía"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Cuando la propuesta de adjudicación se realice a favor del licitador cuya oferta hubiera estado incursa inicialmente en presunción de temeridad, se exigirá al mismo una garantía definitiva equivalente a cuatro veces el importe de la garantía prevista en el anterior apartado"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract without cause",
+   "data": {
+    "rule": "resolución sin causa del Contrato por la sola voluntad de la Fundación"
+   },
+   "note": "It pays only the work done and the proved expenses.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "en caso de resolución sin causa del Contrato por la sola voluntad de la Fundación o por causa imputable a ésta, el Contratista tendrá derecho únicamente al abono de la parte del objeto del Contrato ejecutado"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Unhappy users",
+   "data": {
+    "cause": "al menos, un 5 % de los usuarios valoran como deficiente o muy deficiente el servicio"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Valoración insatisfactoria del servicio de soporte prestado. Se considerará insatisfactorio si, al menos, un 5 % de los usuarios valoran como deficiente o muy deficiente el servicio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Changing the people or equipment offered",
+   "data": {
+    "cause": "Sustitución de personal, equipos, materiales u otros elementos comprometidos en la oferta"
+   },
+   "note": "A change needs the permission of the buyer, who also approves each person and can ask for another one.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Sustitución de personal, equipos, materiales u otros elementos comprometidos en la oferta presentada por el Contratista"
+    },
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "realizar sustituciones del personal adscrito al servicio sin autorización previa por parte de la Fundación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the quality or deadlines offered",
+   "data": {
+    "cause": "Incumplimiento de las condiciones de calidad y/o plazos comprometidos en la oferta"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Incumplimiento de las condiciones de calidad y/o plazos comprometidos en la oferta presentada por el Contratista"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Starting late",
+   "data": {
+    "cause": "Retraso en el inicio de la ejecución del Contrato superior a 30 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Retraso en el inicio de la ejecución del Contrato superior a 30 días"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Thirty days without service because of illness, accident or force majeure",
+   "data": {
+    "cause": "no pudiese prestar sus servicios durante un plazo de treinta (30) días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Si por enfermedad, accidente o por causas de fuerza mayor el Contratista no pudiese prestar sus servicios durante un plazo de treinta (30) días"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "proceder a una nueva contratación para sustituir al Contratista, con carácter temporal o definitivo, y resolver, en su caso, el presente Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the guarantee",
+   "data": {
+    "cause": "La desaparición de las garantías del Contratista o su insuficiencia"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La desaparición de las garantías del Contratista o su insuficiencia (cuando éstas hayan sido requeridas), a menos que sean sustituidas por otras nuevas e igualmente seguras"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the permits needed for the work",
+   "data": {
+    "cause": "La pérdida de clasificación requerida para licitar o de las autorizaciones administrativas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La pérdida de clasificación requerida para licitar o de las autorizaciones administrativas para poder ejecutar el objeto del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "A technician working at the museum",
+   "data": {
+    "people": "una (1) persona",
+    "place": "las instalaciones de la Fundación",
+    "hours": "1.672"
+   },
+   "note": "The hours are about one person during the whole year, and there is no fixed timetable. The table also accepts the offices of the company: see the contradictions",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "el Contratista deberá aportar el servicio de una (1) persona"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El servicio será prestado en las instalaciones de la Fundación"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "mil seiscientas setenta y dos horas (1.672)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the work is paid",
+   "level": "serious",
+   "data": {
+    "first": "precios alzados, fijos y cerrados",
+    "second": "en función de las horas efectivamente incurridas"
+   },
+   "note": "The table ticks unit prices by the hour.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "en la que se expresará el importe ofertado por los servicios como precios alzados, fijos y cerrados"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "El contratista emitirá mensualmente una factura con vencimiento a los sesenta (60) días, en función de las horas efectivamente incurridas y validadas en la prestación del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "la multiplicación del precio unitario hora, por el número de horas estimadas del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Precios unitarios: precio por hora"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the work is done",
+   "level": "serious",
+   "data": {
+    "first": "Oficinas del proveedor del servicio",
+    "second": "en las instalaciones de la Fundación"
+   },
+   "note": "The table ticks both places and the technical document only names the museum.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Museo Nacional Thyssen-Bornemisza Otro: Oficinas del proveedor del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "El servicio será prestado en las instalaciones de la Fundación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Highest price in words and in figures",
+   "level": "serious",
+   "data": {
+    "first": "CINCUENTA MIL DOSCIENTOS CINCUENTA EUROS CON OCHENTA Y CUATRO CÉNTIMOS",
+    "second": "50.254,84 €"
+   },
+   "note": "The costs add up to the figure.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "CINCUENTA MIL DOSCIENTOS CINCUENTA EUROS CON OCHENTA Y CUATRO CÉNTIMOS (50.254,84 €)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Estimated value",
+   "level": "minor",
+   "data": {
+    "first": "301.505,04 €",
+    "second": "301.525,04 €"
+   },
+   "calculated": {
+    "second": "251.274,20 € + 50.250,84 € = 301.525,04 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "TRESCIENTOS UN MIL QUINIENTOS CINCO EUROS CON CUATRO CÉNTIMOS (301.505,04 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "DOSCIENTOS CINCUENTA Y UN MIL DOSCIENTOS SETENTA Y CUATRO EUROS CON VEINTE CÉNTIMOS (251.274,20 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "CINCUENTA MIL DOSCIENTOS CINCUENTA EUROS CON OCHENTA Y CUATRO CÈNTIMOS (50.250,84 €)"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)",
+    "minimum": "22.5 of 45 in envelope 2"
+   },
+   "note": "The price compared is the hourly price multiplied by the estimated hours, 1,672. Highest price 50.254,84 € a year without VAT.",
+   "calculated": {
+    "minimum": "22,5 is 22.5, and it is envelope 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "PUNTUACIÓN TOTAL 100 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "P = Pmáx * (OEMV / OE)"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "OEMV = Oferta Económica Más Ventajosa 40 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "las que se encuentre en los supuestos previstos en el artículo 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "un umbral mínimo de puntuación necesaria para continuar en el proceso selectivo del Concurso de 22,5 puntos sobre 45"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that choose it instead of the documents",
+   "note": "With the DEUC only Anexo II and Anexo IX are also sent. A company registered in the ROLECE may instead send Anexo V, Anexo VII and Anexo IX.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los licitadores podrán presentar en el Sobre nº 1, como prueba preliminar y en sustitución de la documentación exigida en este punto el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo II: data for notices",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "el Anexo II “Datos Identificativos del Licitador”, tal y como se indica en el apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El Anexo II “Datos Identificativos del Licitador a Efectos de Notificaciones” correctamente cumplimentado"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo IX: accepting the documents",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El licitador deberá entregar, debidamente cumplimentado el Anexo IX, donde manifieste su aceptación al contenido de los Pliegos de Cláusulas Particulares y de Prescripciones Técnicas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo V: code of ethics",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Los licitadores deberán aportar el Anexo V (“Compromiso Código Ético aplicado a la gestión de compras”), debidamente cumplimentado"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo VII: the ROLECE data are still valid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the ROLECE",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "una declaración responsable de vigencia de los datos contenidos en el certificado conforme al modelo incluido en el presente Pliego como ANEXO VII"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Deeds, powers and identity cards",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "note": "The ROLECE makes them unnecessary.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "el sobre contendrá la escritura de constitución y, en su caso, las posteriores escrituras de modificación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberán acreditar documentalmente el título de su representación, y deberán incluir fotocopia de su DNI"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Documentos que acrediten la capacidad de obrar y, en su caso, la representación de las empresas licitadoras"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo III: not banned, signed as a notarial record",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "note": "A signature only certified by the notary is not accepted.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "la declaración responsable deberá otorgarse ante Notario, como Acta de Manifestaciones, que deberá ser actualizada a la fecha de la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annual accounts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "REQUISITOS DE SOLVENCIA ECONÓMICA O FINANCIERA Y TÉCNICA O PROFESIONAL (Deberán acreditarse en el Sobre nº1)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Los licitadores deberán presentar la documentación señalada en el punto 7.1 del Cuadro-Resumen para acreditar su solvencia económica"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Se acreditará por medio de las Cuentas Anuales depositadas en el registro correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of similar services",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "REQUISITOS DE SOLVENCIA ECONÓMICA O FINANCIERA Y TÉCNICA O PROFESIONAL (Deberán acreditarse en el Sobre nº1)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Los licitadores deberán presentar la documentación señalada en el punto 7.2 del Cuadro-Resumen para acreditar su solvencia técnica y profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Certificados de buena ejecución expedidos por las entidades contratantes"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ENS certificate",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "REQUISITOS DE SOLVENCIA ECONÓMICA O FINANCIERA Y TÉCNICA O PROFESIONAL (Deberán acreditarse en el Sobre nº1)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Certificación/es de calidad sobre características de la empresa licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Esquema Nacional de Seguridad Nivel Medio como mínimo"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "la presentación conjunta del Justificante de haber solicitado la certificación al CCN, e Informe de auditoría con resultado favorable"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the studies and certificates of the two people",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "REQUISITOS DE SOLVENCIA ECONÓMICA O FINANCIERA Y TÉCNICA O PROFESIONAL (Deberán acreditarse en el Sobre nº1)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Declaración responsable del cumplimiento del requisito, enumerando específicamente las certificaciones solicitadas que ostenta"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the services done by the two people",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "REQUISITOS DE SOLVENCIA ECONÓMICA O FINANCIERA Y TÉCNICA O PROFESIONAL (Deberán acreditarse en el Sobre nº1)"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Listado de los servicios prestados con una breve descripción e identificación de la entidad donde haya desarrollado el cargo y/o funciones"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the equipment",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "REQUISITOS DE SOLVENCIA ECONÓMICA O FINANCIERA Y TÉCNICA O PROFESIONAL (Deberán acreditarse en el Sobre nº1)"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Declaración responsable, con identificación de la maquinaria, material y equipo técnico disponible para la ejecución del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the documents have not changed",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración responsable del licitador en la que manifieste que las circunstancias reflejadas en los documentos que acreditan la personalidad jurídica y solvencia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the Social Security",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "note": "Not needed if it was sent to the same buyer in the last six months; then a declaration.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificados, originales o copia compulsada, de la AEAT y de la Tesorería General de la Seguridad Social acreditativos de estar al corriente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo IV: workers with disability and equality plan",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with 50 or more workers that don't send the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración responsable de cumplimiento en aquellas empresas de 50 o más trabajadores en su plantilla"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "los licitadores deberán aportar declaración responsable, conforme al modelo fijado en el Anexo IV al presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Written promise of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "demostrará que va a disponer de los recursos necesarios mediante la presentación a tal efecto del compromiso por escrito de dichas entidades"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Los licitadores extranjeros deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on reciprocity",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the trade agreement",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "las empresas extranjeras no pertenecientes a la Unión Europea procedentes de Estados que no hayan suscrito Acuerdo sobre Contratación Pública de la Organización Mundial del Comercio deberán aportar el correspondiente certificado de reciprocidad"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Names, shares and promise of the joint venture",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "los empresarios que deseen concurrir en una UTE deberán indicar los nombres y circunstancias de los que la constituyen y la participación de cada uno, así como que asumen el compromiso de constituirse formalmente en UTE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "At most 70 pages. Any data of Sobre nº 3 leaves the company out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En el Sobre Nº 2, los licitadores deberán presentar la documentación señalada en el punto 9.1 del Cuadro-Resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Memoria Técnica: Los licitadores deberán presentar una Propuesta de los servicios que contenga los siguientes apartados diferenciados"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "4.3. SOBRE Nº 2.- Propuesta sometida Criterios de adjudicación cuantificables mediante un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo VI: price bid and other criteria",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "A separate Excel file, signed. One clause calls it Anexo VII.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En el Sobre Nº 3, los licitadores deberán presentar la documentación señalada en el punto 9.2 del Cuadro-Resumen. El licitador deberá cumplimentar el fichero Excel que figura como Anexo VI"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "4.4. SOBRE Nº 3.- Propuesta sometida a Criterios de adjudicación cuantificables mediante la mera aplicación de fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the company and its technicians that give points",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En el Sobre Nº 3, los licitadores deberán presentar la documentación señalada en el punto 9.2 del Cuadro-Resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Documentos solicitados para valorar criterios objetivos"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "A) Certificación de la empresa licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Certificaciones del equipo técnico de la empresa licitadora"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "4.4. SOBRE Nº 3.- Propuesta sometida a Criterios de adjudicación cuantificables mediante la mera aplicación de fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the tax office",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that don't send the DEUC",
+   "note": "Not needed if it was sent to the same buyer in the last six months; then a declaration.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "4.1. Sobre Nº 1.- Documentación Administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificados, originales o copia compulsada, de la AEAT y de la Tesorería General de la Seguridad Social acreditativos de estar al corriente"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "tender": "17382084",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE); the bid carries the certificate",
+   "data": {
+    "register": "ROLECE"
+   },
+   "note": "No solvency and no guarantee is asked (page 3)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Certificado de inscripción en el Registro Oficial de Licitadores y empresas clasificadas del estado (ROLECE)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends if the budget of the hospital is cut, and only what was done is paid",
+   "data": {
+    "cause": "no se dispusiera de presupuesto suficiente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "no se dispusiera de presupuesto suficiente durante, por lo menos, uno de los ejercicios a los que se extienda la ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "constituirá causa de resolución del contrato con el carácter de causa de resolución libremente pactada entre el Centro Mancomunado y el Contratista"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "pero sin derecho alguno al percibo del precio de los que resten por realizarse, ni a la percepción de cualquier otra indemnización"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end, without notice or compensation, if the quality report gives less than 4 out of 6",
+   "data": {
+    "limit": "Cualquier calificación inferior a cuatro (4)"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Cualquier calificación inferior a cuatro (4) podrá significar la rescisión del contrato de forma unilateral y sin necesidad de previo aviso, sin que el adjudicatario tenga derecho a percibir indemnización alguna"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points of the lowest price",
+   "level": "serious",
+   "data": {
+    "first": "90 puntos",
+    "second": "80 puntos"
+   },
+   "note": "The published record says 90",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "OFERTA AUTOMÁTICA-PRECIO (puntuable hasta un máximo de 90 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "la oferta más económica recibirá 80 puntos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether it is invoiced once a year or every month",
+   "level": "minor",
+   "data": {
+    "first": "anual",
+    "second": "último día de cada mes"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La periodicidad de las facturas será anual con un PAGO FIJO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La emisión de las facturas se efectuará el último día de cada mes, y una vez se haya finalizado e informado de los servicios prestados durante el mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Pago anual fijo"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "90 points",
+    "formula": "90 x (lowest bid / bid)",
+    "abnormal": "more than 25 % below the average"
+   },
+   "note": "The formula is a picture: Po = Pm x Oe / Of",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "OFERTA AUTOMÁTICA-PRECIO (puntuable hasta un máximo de 90 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Oe = Oferta más económica Of = Oferta realizada"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se considerará oferta económica anormalmente baja aquella inferior al 25% del valor medio de las ofertas recibidas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Importe Baja Temeraria = media aritmética – (media aritmética x 0,25)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Certificado de inscripción en el Registro Oficial de Licitadores y empresas clasificadas del estado (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Multiple responsible declaration, of annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Foreign companies accept the Spanish courts in its point 5, and point 11 is about the group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable múltiple, según modelo del ANEXO I de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the company as processor of personal data, of annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Declaración responsable del encargado de datos de carácter personal, según modelo del ANEXO II de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, of annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Oferta económica, conforme el modelo del ANEXO III de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ISO 45001 certificate",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El licitador deberá acreditarlo aportando el Certificado ISO 45001 vigente"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being up to date with the taxes and the social security",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Justificante de estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the tax number of the company (CIF)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Certificación de C.I.F."
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Powers of the person who signs, and a copy of their identity card",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the register does not have them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Poderes de la persona que presenta la proposición y copia de su DNI (si no aparece en el ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the bank account",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Certificado de cuenta bancaria"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the equality plan and of its registration",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The document asks everybody for it. The law only makes it compulsory from 50 workers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Documentación que acredite que cuenta con un Plan de Igualdad en los términos del artículo 45 de la LO 3/2027 y que este Plan está inscrito en el registro correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annexes on the prevention of risks at work",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "They are the two annexes of pages 24 to 27. The papers of the workers are sent after the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Anexos de prevención de Riesgos Laborales adjuntos al PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "ARCHIVO ELECTRÓNICO ÚNICO: DOCUMENTACIÓN ACREDITATIVA DEL CUMPLIMIENTO DE LOS REQUISITOS PREVIOS Y OFERTA ECONÓMICA"
+    }
+   ]
+  }
+ ]
+}

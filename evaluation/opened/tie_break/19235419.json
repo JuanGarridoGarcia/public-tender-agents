@@ -1,0 +1,571 @@
+{
+ "tender": "19235419",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in this kind of work in the best of the last three years",
+   "data": {
+    "minimum": "383.415 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "por importe igual o superior a 383.415 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Services like these in the best of the last three years",
+   "data": {
+    "minimum": "178.927 €"
+   },
+   "note": "Companies of less than five years only prove the team (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Una relación de los principales servicios realizados de igual o similar naturaleza que los que constituyen el objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El importe anual acumulado en el año de mayor ejecución será igual o superior 178.927 €"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "people": "1",
+    "degree": "Titulación universitaria de nivel 2 MECES o superior",
+    "experience": "5 años"
+   },
+   "note": "Nobody can have two roles, and the three people must be promised for the contract (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Un/a (1) Director/a de Proyecto"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Titulación universitaria de nivel 2 MECES o superior (grado, ingeniería o equivalente)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Experiencia profesional mínima acreditada de 5 años en gestión de proyectos similares"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Analyst and programmer",
+   "data": {
+    "people": "1",
+    "degree": "Titulación universitaria nivel MECES 2 (Grado) o similar, o superior en estudios relacionados con las TIC",
+    "experience": "Cinco (5) años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Un/a (1) Analista/Programador/a Técnico"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Titulación universitaria nivel MECES 2 (Grado) o similar, o superior en estudios relacionados con las TIC"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Cinco (5) años de experiencia como analista/programador/a en proyectos similares"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technician",
+   "data": {
+    "people": "1",
+    "experience": "Tres (3) años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Un/a (1) Técnico/a de soporte"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Tres (3) años de experiencia como soporte en proyectos similares"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "A second support technician, promised for the contract",
+   "data": {
+    "people": "un (1) perfil adicional de técnico de soporte",
+    "total": "dos (2) personas"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "Over the team of the solvency. The winner proves it with the promise, the CV and certificates",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se exige la adscripción de un (1) perfil adicional de técnico de soporte, con lo cual el equipo mínimo de soporte sería de dos (2) personas"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001, or an equal one, that covers the work of the contract",
+   "data": {
+    "certificate": "ISO 9.001"
+   },
+   "note": "It has to be kept until the end of the guarantee period",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Se exigirá que el adjudicatario cuente con un sistema de calidad certificado ISO 9.001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Por los licitadores: mediante la declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the budget without VAT",
+   "data": {
+    "amount": "5%"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Garantía definitiva Importe en euros (€): 5% del presupuesto base de licitación (excluido IVA)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the final price",
+   "data": {
+    "amount": "5 por 100"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Garantía complementaria Por ofertas inicialmente incursas en presunción de anormalidad 5 por 100 del precio final ofertado por el licitador"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends if the people promised are not kept",
+   "data": {
+    "duty": "compromiso de adscripción de medios"
+   },
+   "note": "They have to be there from the day of the signing, and changing anyone needs permission in writing (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Incumplimiento del compromiso de adscripción de medios"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "NO, ES MOTIVO DE RESOLUCIÓN DEL CONTRATO"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La adscripción de los medios personales exigidos y ofertados por el adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends if what was offered in the award criteria is not kept",
+   "data": {
+    "duty": "criterios de adjudicación"
+   },
+   "note": "The other faults cost 0,60 € a day for each 1.000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Incumplimiento de criterios de adjudicación Diaria"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "euros del precio del contrato (IVA excluido) NO, ES MOTIVO DE RESOLUCIÓN DEL CONTRATO Incumplimiento de obligaciones"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Civil liability insurance, from the signing to the end of the warranty",
+   "data": {
+    "each claim": "300.000,00 euros por siniestro",
+    "each person": "150.000,00 euros por persona y siniestro"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Seguro de responsabilidad civil que cubra hasta un importe mínimo de 300.000,00 euros por siniestro y un máximo de daños de 150.000,00 euros por persona y siniestro"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Esta póliza de seguros estará en vigor desde la firma del contrato hasta la finalización del periodo de garantía"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The whole team available from the day of signing",
+   "data": {
+    "day": "desde la firma del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Estos medios personales deberán estar disponibles de forma efectiva desde la firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points for answering faster: four for each time and each priority are more than the total",
+   "level": "serious",
+   "data": {
+    "first": "Hasta 12 puntos",
+    "second": "4 puntos"
+   },
+   "note": "There are six times: two for each of the three priorities, so 24 points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Reducción de ANS. Hasta 12 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "obteniendo la máxima puntuación (4 puntos) para un concepto determinado (cada tiempo de respuesta o resolución para cada prioridad de incidencias)"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Yearly price",
+   "data": {
+    "points": "40",
+    "formula": "0.40 * (100 - 50 * (1 - (budget - bid) / (budget - lowest)) ^ n), where n is 1 if the largest discount is 5 % or less, and the largest discount / 5 if it is more",
+    "abnormal": "one bid, more than 25 points below the budget; with fewer than five bids, a discount more than 4 points over the average discount; with five or more, more than 4 points over the average of the discounts that are within one standard deviation of the average",
+    "minimum": "30 points in the technical part"
+   },
+   "note": "The discount offered is then applied to every unit price (page 26). The buyer can make the limit of 25 points a third smaller",
+   "calculated": {
+    "formula": "0,40 is 0.40"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "CRITERIO ECONÓMICO: HASTA 40 PUNTOS"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "PEi = 0,40 x (100 – 50 x (1-Bi/Bmáx)n )"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Bmáx = 100 x (1-Pmín/P0)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "n = 1 si Bmáx ≤ 5"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "n = Bmáx/5 si Bmáx > 5"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Para un número n de ofertas económicas \" contemplables \" mayor o igual que cinco ( 5 ): BO > BR + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "menor que cinco ( 5 ): BO > BM + 4"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "es inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Se estable una puntuación técnica mínima de 30 puntos del total de los criterios cualitativos como umbral"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "de conformidad con el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "12.4 Contenido sobre electrónico número 1 requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Cada una de ellas deberá presentar una declaración responsable en la que figure la información pertinente con arreglo al DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "12.4 Contenido sobre electrónico número 1 requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Se presentará una declaración responsable (DEUC) por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "12.4 Contenido sobre electrónico número 1 requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "12.4 Contenido sobre electrónico número 1 requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración de sometimiento a la jurisdicción de los Juzgados y Tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "12.4 Contenido sobre electrónico número 1 requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid for the criteria with a formula, with the model of the annex",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se incluirá en este sobre la oferta relativa a los criterios cualitativos valorables con fórmulas. A estos efectos se seguirá el modelo de oferta anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "12.5 Contenido sobre electrónico número 2 - criterios cualitativos valorables con fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration 1: experience of the project manager, with its papers",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "note": "Without all the papers (work history, certificates) there are no points. The same for the other two",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Se debe acompañar la DECLARACIÓN RESPONSABLE 1 con la documentación indicada"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "12.5 Contenido sobre electrónico número 2 - criterios cualitativos valorables con fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration 2: projects of the project manager in ports, with its papers",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Se debe acompañar la DECLARACIÓN RESPONSABLE 2 con la documentación indicada"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "12.5 Contenido sobre electrónico número 2 - criterios cualitativos valorables con fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration 3: each extra support technician, with its papers",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Se debe acompañar la DECLARACIÓN RESPONSABLE 3 (una por cada perfil adicional) con la documentación indicada"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "12.5 Contenido sobre electrónico número 2 - criterios cualitativos valorables con fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "It also has the declaration on the group of companies and the figures to break a tie",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se incluirá la proposición económica, de conformidad con el modelo anexo"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "12.6 Contenido sobre electrónico número 3 proposición económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Full list of the companies of the group",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that belong to a group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "integrado por las que se relacionan en el documento adjunto (incluir listado completo de las empresas que integran el grupo con su denominación social y CIF)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Anexo II. MODELO DE PROPOSICIÓN ECONÓMICA. SOBRE 3"
+    }
+   ]
+  }
+ ]
+}

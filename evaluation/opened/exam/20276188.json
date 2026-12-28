@@ -1,0 +1,619 @@
+{
+ "tender": "20276188",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover, insurance or net worth: one of them is enough",
+   "data": {
+    "amount": "por importe igual o superior al exigido en el anuncio de licitación"
+   },
+   "note": "The figure of the turnover is not in the documents: they send the reader to the notice, and the notice sends back to the documents. The insurance is for the budget of the tender, 10,000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "podrá acreditarse por uno o varios de los medios siguientes"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "por importe igual o superior al exigido en el anuncio de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "seguro de responsabilidad civil por riesgos profesionales por importe del presupuesto máximo de la presente licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Declaración de patrimonio neto, o bien ratio ente activo y pasivo"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years",
+   "data": {
+    "works": "tres trabajos",
+    "years": "tres años"
+   },
+   "note": "No amount is asked for",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Al menos debe haber tres trabajos en los últimos tres años"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality management",
+   "data": {
+    "certificate": "ISO 9001 o equivalente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La solvencia técnica específica se acreditará mediante la presentación de las siguientes certificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "ISO 9001 o equivalente, para el aseguramiento del sistema de gestión de calidad"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security",
+   "data": {
+    "certificate": "ISO 27001 o equivalente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "ISO 27001 o equivalente, para el aseguramiento de la seguridad de la información tratada"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security framework (ENS), basic level",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad (ENS)",
+    "level": "NIVEL BÁSICO"
+   },
+   "note": "It is in the conditions of the work, not in the chapter of solvency. The company must also have a security policy approved and in force",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "La disposición de la declaración de conformidad/certificado (NIVEL BÁSICO) vigente con el Esquema Nacional de Seguridad (ENS) será requisito imprescindible para esta contratación"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the budget without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "Another one for each extension. It cannot be kept back from the price",
+   "calculated": "0.05 * 10000 = 500",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "una garantía de un 5 por 100 del presupuesto base del contrato (duración del contrato inicial), excluido el Impuesto sobre el Valor Añadido"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Acordadas las prórrogas, se deberá presentar igualmente"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious faults, such as the platform being down too long or losing data, of the invoice of the month, each",
+   "data": {
+    "percentage": "50 por ciento"
+   },
+   "note": "Up to 5 % for minor faults and 6 to 15 % for serious ones, such as not answering an urgent fault in time",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Por infracciones muy graves: Se podrá imponer una penalidad de entre el 16 y el 50 por ciento del importe de facturación mensual correspondiente"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "More than one very serious fault",
+   "data": {
+    "times": "más de una infracción muy grave"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La comisión de más de una infracción muy grave posibilitará a la FB a rescindir el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract with one month of notice and without paying for it, if the service is not good",
+   "data": {
+    "notice": "un mes de antelación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "la FB se reserva la posibilidad de rescindir el contrato sin indemnización alguna, en el caso de que el servicio no se desarrolle de forma adecuada"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Bastará avisar con un mes de antelación al proveedor para dar por concluido el contrato"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price: 20 points for the licences (P1) and 20 for the monthly maintenance (P2)",
+   "data": {
+    "points": "40",
+    "formula": "20 * discount / largest discount, for each of the two prices",
+    "abnormal": "30 % below the average of the bids that passed the phase before, in either of the two prices; with two bidders, article 85.2 of the general regulation",
+    "minimum": "60 of 100 in the technical mark, and in each of its six blocks 18, 12, 9, 9, 6 and 6"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Precio (máximo 40 puntos) FÓRMULA DE EVALUACIÓN DEL PRECIO"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Porcentaje (%)de la baja de la oferta con mejor precio 𝑥 20 EL P2 se valora con la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La puntuación total del precio se obtendrá sumando las puntuaciones medias de los dos bloques"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "en cualquier de las categorías a ofertar un 30% inferior a la media aritmética de las ofertas que hayan pasado la fase anterior"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "serán los recogidos en el art. 85.2 del Reglamento General"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Las ofertas deberán alcanzar una puntuación técnica igual o superior a 60 sobre 100"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "No pasarán la nota de corte las ofertas que no obtengan al menos un nivel “Oferta alineada” en todos los bloques de valoración subjetiva"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "18 en “calidad funcional”, 12 en “grado de automatización”, 9 en “facilidad de configuración”, 9 en “integración”, 6 en “facilidad de uso” y 6 en “grado de madurez”"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Entry in the official register of bidders (ROLECE), or else the documents of the company",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The documents asked for in its place are the ones of points 2 and following: identity card, deeds, power, tax on economic activities and certificates",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado (ROLECE) en que se reflejen los datos que acrediten datos registrales de la entidad o en su defecto documentación que se enumera a continuación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the identity card of the bidder or its representative",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies not in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Copia del D.N.I., documento análogo o del pasaporte del candidato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the deeds of the company",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies not in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "copia de escritura de constitución o modificación, en su caso, inscrita en el Registro Mercantil"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the power of the person who signs",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies not in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Copia del poder notarial de donde resulten las facultades representativas de firmante de la proposición"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being registered in the tax on economic activities, with the last receipt or the exemption",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies not in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Copia del documento acreditativo de haber sido dado de alta en el Impuesto de Actividades Económicas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of having no debts with the tax agency",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Certificación administrativa positiva, expedida por la Agencia Tributaria"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of having no debts with the social security",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "al corriente en el cumplimiento de sus obligaciones con la Seguridad Social"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Statement of being able to contract, annex I, which also says what is confidential",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración responsable del candidato, ante el Órgano de contratación o ante notario público"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "formulario de Documento Europeo Único de Contratación y que figura en este mismo pliego como ANEXO I"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "los licitadores deberán presentar en el ANEXO I, declaración que determine qué documentos administrativos y técnicos y datos son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the economic and technical solvency, with the certificates",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Justificación de la solvencia económica, financiera y técnica o profesional de los candidatos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Statement of having no conflict of interest, annex III",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Habrán de incluirse también el ANEXO III y el ANEXO IV debidamente cumplimentados y firmados por el representante legal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to the plan against fraud and to do no harm to the environment, annex IV",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Habrán de incluirse también el ANEXO III y el ANEXO IV debidamente cumplimentados y firmados por el representante legal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Record of the real owners of the company",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "All but the self-employed",
+   "note": "It is only asked for inside annex III. Page 22 asks the winner for it again",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "se adjunta entre la documentación solicitada el Acta de Titularidad Real"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Habrán de incluirse también el ANEXO III"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Statement of each company that lends its resources",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "de cada una de ellas también deberá presentar una declaración responsable"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "The documents and annex I of each company",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "note": "The commitment to form the joint venture is only for the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "cada uno de los candidatos de la Unión Temporal vendrá obligado a justificar documentalmente que reúne los requisitos legales exigidos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Acceptance of the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "note": "Those of the European Union also prove their entry in their register, and those of other countries bring a report that Spanish companies can bid there (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A: DOCUMENTACIÓN GENERAL Y ACREDITACIÓN DE LA SOLVENCIA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "declaración formal de someterse a los Juzgados y Tribunales españoles"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, with the five cases of use",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "SOBRE B: DOCUMENTACIÓN REFERIDA A LOS CRITERIOS CUANTIFICABLES MEDIANTE JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "la documentación presentada por los licitadores en su memoria técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La memoria responderá a una serie de casos de uso comunes"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price and the criteria with a formula, annex II",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "The envelope has a password that the bidder must give at the opening, or the bid is left out (page 17)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE C: DOCUMENTACIÓN REFERIDA A LOS CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA O MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se realizará aportando el ANEXO II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the data centre: clean energy or efficiency",
+   "data": {
+    "envelope": "C"
+   },
+   "condition": "Bidders that want the two points of the data centre",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE C: DOCUMENTACIÓN REFERIDA A LOS CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA O MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El licitador deberá aportar alguno de los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Certificado emitido por el proveedor del centro de datos"
+    }
+   ]
+  }
+ ]
+}

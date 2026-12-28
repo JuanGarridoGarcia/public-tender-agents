@@ -1,0 +1,396 @@
+{
+ "tender": "17493856",
+ "requirements": [
+  {
+   "kind": "certificate",
+   "what": "Certificate of the National Security Scheme (ENS)",
+   "data": {
+    "certificate": "ENS"
+   },
+   "note": "The document does not say the category",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Los licitadores deberán aportar la certificación de conformidad con el ENS"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Distributor of the licences, with a certificate of the maker",
+   "data": {
+    "certificate": "distribuidores de las licencias"
+   },
+   "note": "If the supply is subcontracted, it is the subcontractor who has to have it. The published record asks only the winner for it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Los licitadores deberán aportar certificados que les acrediten como distribuidores de las licencias objeto del presente contrato por parte del fabricante"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not accepting the award in time, or not meeting the total deadline, of the price",
+   "data": {
+    "penalty": "10%"
+   },
+   "note": "Or the contract ends. The award is accepted in 3 days. The other penalties go up to 10 % each and 50 % in all, the limits of the law",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "o hubiere incurrido en demora respecto al cumplimiento del plazo total"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "por la imposición de una penalidad del 10% del precio total de adjudicación del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "en un plazo no superior a tres (3) días a contar desde el siguiente a aquel en que hubiera recibido la notificación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can leave the contract at any time by its own choice",
+   "data": {
+    "when": "en cualquier momento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "SEIASA podrá, en cualquier momento desistir del contrato por determinación propia, conforme a lo dispuesto en los artículos 306 y 307 de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and resources promised",
+   "data": {
+    "duty": "Tales adscripciones tienen el carácter de obligaciones esenciales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Tales adscripciones tienen el carácter de obligaciones esenciales a los efectos previstos en el 211 f) de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences active on a fixed date, whatever the day of signing",
+   "data": {
+    "date": "31 de agosto de 2025"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "será de tres (3) años, a contar desde el 31 de agosto de 2025 al 30 de agosto de 2028, el adjudicatario deberá activar las licencias en la fecha establecida y al comienzo de cada anualidad"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the solvency has to be proved",
+   "level": "serious",
+   "data": {
+    "first": "se eximirá a los licitadores de la acreditación de la solvencia",
+    "second": "deberá acreditar su solvencia"
+   },
+   "note": "The published record also asks the winner for it, with figures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "en el procedimiento abierto simplificado abreviado se eximirá a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "El licitador propuesto como adjudicatario deberá acreditar su solvencia económica, financiera y técnica o profesional por los medios que se especifiquen, en su caso, en los Apartados 10 y 11 del Cuadro Resumen"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the seven working days for the winner's papers are counted: the sending, or the day after getting it",
+   "level": "minor",
+   "data": {
+    "first": "a contar desde el envío de la comunicación",
+    "second": "a contar desde el siguiente a aquel en que hubiera recibido el requerimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "en plazo de siete (7) días hábiles, a contar desde el envío de la comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "dentro del plazo de siete (7) días hábiles, a contar desde el siguiente a aquel en que hubiera recibido el requerimiento"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the three years",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "the lowest bid wins",
+    "abnormal": "the document does not say"
+   },
+   "note": "The formula is in section 17 of the table of characteristics and the limit of the low bids in section 18. The table of characteristics (Cuadro Resumen) is another document, and it is not in the two PDFs. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El criterio de valoración será única y exclusivamente el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las ofertas se valorarán de conformidad con la fórmula establecida en el Apartado 17 del Cuadro Resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Conforme a lo indicado en el Apartado 18 del Cuadro Resumen"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Administrative papers that the table of characteristics asks for",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The table of characteristics (Cuadro Resumen) is another document, and it is not in the two PDFs. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Documentos de carácter general o administrativos mediante los que se acreditará el cumplimiento de los requisitos previos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also says what will be subcontracted, to whom, its amount and when the subcontractors will be paid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El candidato indicará en su oferta, el precio correspondiente a la totalidad del suministro, conforme al modelo que se adjunta en el Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "debiendo indicar en documento privado los nombres y circunstancias de los empresarios que la suscriban"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "MODELO DE COMPROMISO DE CONSTITUCIÓN EN UNIÓN TEMPORAL DE EMPRESAS"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "MODELO DE DECLARACIÓN DE GRUPO EMPRESARIAL"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "al objeto de participar en la licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts, annex VI",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "MODELO DE DECLARACIÓN DE SOMETIMIENTO A LA JURISDICCIÓN DE LOS JUZGADOS Y TRIBUNALES ESPAÑOLES"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to open a branch in Spain, annex VII",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union",
+   "note": "The winner also shows a report on how Spanish companies are treated in its country (page 12)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "MODELO DE COMPROMISO A ABRIR UNA SUCURSAL EN ESPAÑA"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "tengan abierta, o se comprometan a abrir, sucursal en España"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on workers with disabilities and on equality, annex VIII",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "al objeto de participar en la referida licitación, DECLARA BAJO SU RESPONSABILIDAD"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "EFECTIVA ENTRE MUJERES Y HOMBRES"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, annex IX",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Que los documentos y datos que se relacionan a continuación, presentados en el sobre único se consideran de carácter confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of distributor of the licences",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The published record asks only the winner for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Los licitadores deberán aportar certificados que les acrediten como distribuidores de las licencias objeto del presente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the National Security Scheme (ENS)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones de los licitadores estarán integradas por un Sobre Único"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Los licitadores deberán aportar la certificación de conformidad con el ENS"
+    }
+   ]
+  }
+ ]
+}

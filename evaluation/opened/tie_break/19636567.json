@@ -1,0 +1,882 @@
+{
+ "tender": "19636567",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "percentage": "50% del presupuesto base de licitación sin IVA"
+   },
+   "condition": "Only the company chosen as winner proves it; the bid declares it",
+   "note": "Half of 42,500 € is 21,250 €",
+   "calculated": {
+    "amount": "21,250 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se entiende que la solvencia es suficiente si el volumen anual de negocio declarado por la entidad en el mejor de los tres últimos ejercicios es igual o superior al 50% del presupuesto base de licitación sin IVA, 42.500,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years, in the best year",
+   "data": {
+    "amount": "igual o superior a la totalidad de una anualidad de la licitación (IVA excluido)"
+   },
+   "condition": "Only the company chosen as winner proves it; the bid declares it",
+   "note": "The contract lasts 12 months and its budget is 42,500 € without VAT",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "con un importe anual acumulado en el año de mayor ejecución igual o superior a la totalidad de una anualidad de la licitación (IVA excluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "atendiendo a tal efecto a los tres primeros dígitos de los respectivos códigos CPV, en el curso de los tres últimos años como máximo"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the algorithm for diabetic retinopathy, with the CE mark, class IIb",
+   "data": {},
+   "note": "It is sent with the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación del algoritmo de análisis automático de imágenes de retina para diagnóstico de retinopatía diabética con marcado CE class IIb"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Certificación del algoritmo de análisis automático de imágenes de retina para diagnóstico de retinopatía diabética con marcado CE class IIb"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), high level",
+   "data": {
+    "level": "nivel alto"
+   },
+   "condition": "If a part of the solution is hosted outside the buyer's own machines",
+   "note": "EyeArt analyses the pictures in the public cloud (page 11 of the technical document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "dichas infraestructuras y solución deberán estar certificadas en el nivel alto del Esquema Nacional de Seguridad"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Letter of the company Eyenuk that says that the bidder is an official implementer of EyeArt in Europe",
+   "data": {},
+   "note": "It is sent with the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Carta acreditativa, firmada por la empresa Eyenuk, de que es considerado como un implantador oficial del software EyeArt en Europa"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Deberá presentar Carta acreditativa, firmada por la empresa Eyenuk"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE), or an application sent before the bids close",
+   "data": {},
+   "note": "The box YES is marked on page 1. Foreign companies do not need it (page 33)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "se exige, en conformidad con el artículo 159.4 a) de la LCSP, que el licitador esté inscrito previamente en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "LICITACIÓN ELECTRÓNICA OBLIGATORIA SÍ NO INSCRIPCIÓN EN EL REGISTRO OFICIAL DE LICITADORES Y EMPRESAS CLASIFICADAS DEL SECTOR PÚBLICO"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the final price without VAT",
+   "data": {
+    "percentage": "5 %"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "There is no complementary guarantee: neither box is marked",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "H.1 GARANTÍA DEFINITIVA: 5 % DEL IMPORTE FINAL OFERTADO"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "la constitución de la garantía definitiva por importe del 5 % del importe final ofertado por el licitador"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Missing one of the two dates of the installation",
+   "data": {
+    "amount": "5 % del valor total del contrato"
+   },
+   "note": "The table is a picture: 5 % for the first camera later than 3 months, and 5 % for all the cameras later than 6 months. The service levels cost 3 % of the quarterly bill each one",
+   "calculated": {
+    "amount": "5 % is in the table of page 17, which is a picture"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "En caso de que se produzca el incumplimiento de cualquiera de los acuerdos de calidad de implantación (ACI), IB-Salut podrá aplicar penalizaciones económicas calculadas en base al valor total del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions of execution",
+   "data": {
+    "amount": "5% del importe total de la factura",
+    "maximum": "10% del importe total de la factura"
+   },
+   "note": "The same for making the wages or the hours of work worse; 1 % for sexist language, with the same limit",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Se penalizará el incumplimiento con un 5% del importe total de la factura del hito del contrato en que se produzca el incumplimiento por no proporcionar toda la documentación resultante en formato electrónico y con el límite del 10% del importe total de la factura"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking environmental, social or labour duties",
+   "data": {
+    "amount": "5% del precio del contrato durante los meses en que se mantenga la infracción"
+   },
+   "note": "It can be repeated month after month",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Se impondrá una penalidad equivalente al 5% del precio del contrato durante los meses en que se mantenga la infracción"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Incumplimiento de las obligaciones aplicables en materia medioambiental, social o laboral del artículo 201 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract after missing five or more of the quality agreements",
+   "data": {
+    "breaches": "5 o más"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "el incumplimiento de 5 o más de los acuerdos definidos tanto en materia de gestión de proyecto como relativos al servicio continuo podrá, si IBSALUT lo considera oportuno, ser motivo de rescisión del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what was offered for the award criteria",
+   "data": {},
+   "note": "The mark in the box is seen in the image of the page. The price is the only criterion",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Incumplimiento o cumplimiento defectuoso de la prestación que afecte a características de la misma que se hayan tenido en cuenta para definir los criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Incumplimiento de las siguientes obligaciones, que se califican como esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The availability that the system has to keep",
+   "level": "serious",
+   "data": {
+    "first": "99.5%",
+    "second": "99,9%"
+   },
+   "note": "Missing the higher one costs 3 % of the quarter's invoice (table in a picture, page 18 of the administrative document)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Debe garantizar una alta disponibilidad del servicio, con tiempo de inactividad mínimo ( 99.5% de disponibilidad)"
+    },
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "ANS-DISP-0001 > 99,9%"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the services end",
+   "level": "serious",
+   "data": {
+    "first": "31/12/2026",
+    "second": "12 meses"
+   },
+   "note": "The bids are opened at the end of May 2026 and the budget has an amount for 2027",
+   "where": [
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "Al menos 6 semanas antes de la finalización de la prestación de los servicios (prevista, como máximo, el 31/12/2026)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Duración del contrato: 12 meses"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "2027 3.025,00 € 60001 G/411B01/22722/00"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The points of a bid equal to the budget: none, or the ones of the formula, which are not zero when the bids are close to each other",
+   "level": "serious",
+   "data": {
+    "first": "0 puntos",
+    "second": "fórmula a)"
+   },
+   "note": "Formula a is a picture: 100 x lowest bid / bid. A bid equal to the budget gets more than 0 with it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se asignarán 0 puntos a la oferta que coincida con el presupuesto máximo de licitación, y 100 puntos a la proposición económica más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "es inferior a 5% se aplica la fórmula a)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the declaration of where the servers are is needed when the buyer's own servers are used",
+   "level": "minor",
+   "data": {
+    "first": "no será necesario",
+    "second": "si será necesario"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "SI X NO En caso de que utilice Servidores del Servei de Salut, no será necesario presentar el anexo sobre la ubicación de los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "En caso de que utilice Servidores del Servei de Salut, si será necesario presentar el anexo sobre la ubicación de los mismos"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 10: Declaración ubicación de servidores"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The declaration that is sent with the bid",
+   "level": "minor",
+   "data": {
+    "first": "una declaración responsable (DEUC)",
+    "second": "una declaración responsable según el modelo del Anexo I"
+   },
+   "note": "The list of the envelope only has annex 1. Page 21 says which parts of the DEUC are compulsory",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "la empresa tiene que presentar una declaración responsable (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "El licitador tiene que presentar una declaración responsable según el modelo del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 1: Modelo de declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the images leave the servers of the buyer",
+   "level": "minor",
+   "data": {
+    "first": "utilizando servidores del Servei de Salut",
+    "second": "enviadas al cloud público"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "La ejecución del contrato se hará utilizando servidores del Servei de Salut"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "de forma que las imágenes enviadas al cloud público no contengan ninguna información que pueda identificar a la persona"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there are European funds, with their own declarations",
+   "level": "minor",
+   "data": {
+    "first": "financiado íntegramente con fondos propios",
+    "second": "Plan de Recuperación, Transformación y Resiliencia"
+   },
+   "note": "Annexes 4, 5 and 6 of this document are other things: subcontracting and group of companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El presente contrato está financiado íntegramente con fondos propios del Servicio de Salud de las Islas Baleares"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "El licitador tiene que presentar en el sobre de la documentación general una declaración de compromiso de cumplimiento de principios transversales"
+    },
+    {
+     "document": "administrative",
+     "page": 80,
+     "quote": "una declaración de cesión y tratamiento de datos en relación con la ejecución de actuaciones del Plan de Recuperación, Transformación y Resiliencia, de acuerdo con los modelos que se incluyen en estos pliegos a los anexos 4 y 5"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What part of the price is the support service",
+   "level": "minor",
+   "data": {
+    "first": "10.000,00 €",
+    "second": "25% del precio ofertado"
+   },
+   "note": "25 % of 42,500 € is 10,625 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Servicio de soporte anual asociado a 13 licencias instaladas. Importe IVA excluido: 10.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Importe IVA excluido: 42.500,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "25% del precio ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the bid needs technical papers",
+   "level": "serious",
+   "data": {
+    "first": "SOBRE ÚNICO",
+    "second": "El licitador entregará en la oferta una planificación detallada"
+   },
+   "note": "The list of the envelope does not have these papers, and the price is the only criterion",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "La documentación relativa a los criterios de adjudicación que debe presentarse es la siguiente (se indica también el sobre en el que debe incluirse): Documentación SOBRE ÚNICO"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "El licitador entregará en la oferta una planificación detallada que explique el alcance de los contenidos de formación"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "El adjudicatario especificará en su oferta el régimen aplicable de protección y cesión de derechos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "the discounts are compared first. If their standard deviation is under 5 %: points * lowest / bid. If it is 5 % or more: points * (budget - bid) / (budget - lowest). A bid equal to the budget gets 0",
+    "abnormal": "one bidder, 20 % below the budget; several, 20 % below the average of all the bids"
+   },
+   "note": "The formulas are a picture. With the first one a bid equal to the budget would get points, but page 25 gives it 0",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "1.- Oferta económica Máximo 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se asignarán 0 puntos a la oferta que coincida con el presupuesto máximo de licitación, y 100 puntos a la proposición económica más baja"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Si g es inferior a 5% se aplica la fórmula a)"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "superior a 5% se aplica la fórmula b)"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "se calcula la desviación típica a partir de los porcentajes de rebaja (en %) de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cuando el importe de su oferta económica sea inferior en un 20% al presupuesto de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cuando el importe de su oferta económica sea inferior en un 20% a la media aritmética de todas las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex 1",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The table also calls it DEUC (pages 8 and 21). It already has the Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 1: Modelo de declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "El licitador tiene que presentar una declaración responsable según el modelo del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC, with the turnover of the last three years",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It is not in the list of page 27, which only has annex 1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "El sobre tendrá el siguiente título: “Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Para participar en la licitación la empresa tiene que presentar una declaración responsable (DEUC) en la cual se indique el volumen anual de negocio de los tres últimos ejercicios"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "tienen que presentarse tantas declaraciones como empresas integrantes de la unión"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex 2",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It splits the price between service and supply, and says whether the servers will be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 2: Oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "El licitador debe presentar su oferta económica según el modelo del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on taxes, environment and work duties (article 129), annex 3",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 3: Modelo de declaración responsable art. 129 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom, annex 4",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The mark in the box is seen in the image of page 15",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 4: Declaración relativa a la subcontratación"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Se exige la presentación con la oferta de una declaración sobre la parte del contrato que el licitador tenga previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex 5 or 6",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Annex 5 for those in a group, and annex 6 for the rest",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 5: Declaración positiva sobre grupo empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 6: Declaración negativa sobre grupo empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex 7",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 7: Compromiso de constitución de unión temporal de empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "El compromiso de constitución de unión temporal de empresas, si procede"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, annex 8",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 8: Declaración de confidencialidad de datos y documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Una declaración sobre los documentos y datos de carácter confidencial, si procede"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Clause on security and data protection, annex 9",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 9: Clausula de seguridad de la información y protección de datos de carácter personal"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on where the servers are, annex 10",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Page 21 says that it is not needed when the servers are the ones of the buyer",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 10: Declaración ubicación de servidores"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people and means, annex 11",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "ANEXO 11: Declaración adscripción medios"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Se presentará una declaración responsable en el momento de la licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the CE mark class IIb of the algorithm",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Certificación del algoritmo de análisis automático de imágenes de retina para diagnóstico de retinopatía diabética con marcado CE class IIb"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Letter of Eyenuk: official implementer of EyeArt in Europe",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Deberá presentar Carta acreditativa, firmada por la empresa Eyenuk"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "el licitador tendrá que aportar el resguardo de la solicitud emitido por el Registro mencionado"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Detailed plan of the training, with the hours",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only the technical document asks for it. Page 41 also asks the offer to say the licence terms of the products that are not the main object",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "El sobre tendrá el siguiente título: “Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    },
+    {
+     "document": "technical",
+     "page": 40,
+     "quote": "El licitador entregará en la oferta una planificación detallada que explique el alcance de los contenidos de formación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Rights on the products of the bid",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "Only in the technical document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "“Sobre único: Documentación general y proposición evaluable mediante la aplicación de fórmulas”"
+    },
+    {
+     "document": "technical",
+     "page": 41,
+     "quote": "El adjudicatario especificará en su oferta el régimen aplicable de protección y cesión de derechos de explotación o uso"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "tender": "19799193",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Professional-risk insurance shown when signing",
+   "data": {
+    "amount": "SETENTA Y CINCO MIL EUROS (75.000 €)"
+   },
+   "note": "In force for the whole contract and with the buyer as additional insured.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "El adjudicatario deberá acreditar, en el acto de la firma del contrato correspondiente a esta licitación, la suscripción de un contrato de seguro por riesgos profesionales"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "debiendo garantizar, dicha póliza, un importe de SETENTA Y CINCO MIL EUROS (75.000 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "debiendo figurar, en la citada póliza, la FNMT-RCM como asegurada adicional"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract in the best of the last three years, or an insurance for professional risks",
+   "data": {
+    "turnover": "75.000 €",
+    "insurance": "75.000 €",
+    "years": "tres últimos"
+   },
+   "note": "Either of them is enough. The register of companies can prove it too. The insurance can be a promise in the bid, made real in ten working days",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "mediante cualquiera de los siguientes requisitos"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Volumen anual de negocios, en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "deberá ser, al menos, de 75.000 €"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Existencia de un seguro por riesgos profesionales, referido a la actividad objeto de la licitación, que deberá cubrir un riesgo, al menos, de 75.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies done",
+   "data": {
+    "amount": "75.000 €",
+    "period": "los últimos tres ejercicios"
+   },
+   "note": "New companies prove instead the machines and the training of their technical people.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Una relación de los principales suministros, de igual o similar naturaleza que los que constituyen el objeto de la licitación, realizados en los últimos tres ejercicios, que incluya importe (la suma de los suministros acreditados deberá alcanzar al menos 75.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "registration": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+   },
+   "note": "Having applied before the closing date is enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de que la empresa que presenta la propuesta para esta licitación está inscrita en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "cada una de las empresas que formen la UTE deberán estar inscritas en el ROLECE o acreditar haber presentado la solicitud de inscripción"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "cinco por ciento (5 %) del importe adjudicado"
+   },
+   "note": "It is deposited with the buyer itself. If penalties use it up it is put back in seven calendar days, and the buyer may also keep money of other contracts.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "la constitución de la garantía definitiva, por un importe equivalente al cinco por ciento (5 %) del importe adjudicado, excluido el IVA"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the codes, policies or anti-corruption rules",
+   "data": {
+    "amount": "10% del importe de adjudicación cada incumplimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Se penalizará con el 10% del importe de adjudicación cada incumplimiento, previa audiencia al contratista y formación de expediente"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "incumplimiento comprobado de los códigos y políticas consignados en esa cláusula"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Letting out information of the buyer or its users",
+   "data": {
+    "amount": "diez mil euros (10.000 €)"
+   },
+   "note": "For each piece of data: over 13 % of the highest price. The secrecy is an essential duty and a listed cause to end the contract.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Por cada información, dato o especificación facilitados por la FNMT-RCM para la ejecución del contrato y que hayan sido indebidamente publicados, copiados, utilizados, prestados, cedidos"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "medio hayan llegado a poder de terceras personas distintas de las autorizadas en su caso: diez mil euros (10.000 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Por cada dato relativo a los usuarios del objeto de la licitación al cual haya tenido indebido acceso"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Wages late or lower than the collective agreement, or not hiring women equally",
+   "data": {
+    "amount": "diez por ciento (10%) del presupuesto base de licitación"
+   },
+   "note": "10 % of the month's invoice for late wages, 10 % of the budget for low wages and 10 % of the last invoice for the equality condition.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "generando su infracción una penalización del diez por ciento (10%) de la factura del mes en el que se produzca el incumplimiento o retraso"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "generando su infracción una penalización del diez por ciento (10%) del presupuesto base de"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "licitación. b) Se penalizará, con el diez por ciento (10 %) del importe de la última factura presentada, el incumplimiento de la condición esencial de la contratación prevista en este pliego sobre igualdad de género"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "el porcentaje de mujeres contratadas deberá ser del 50 %"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Three penalties",
+   "data": {
+    "cause": "en al menos tres ocasiones"
+   },
+   "note": "Those penalties are 1.000 € each (low quality, wrong information, not keeping the people and means promised) and 5 % of the contract if the replacement is also defective.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "El incumplimiento de las obligaciones en relación con la ejecución del contrato, cuando el mismo dé lugar a la imposición de alguna/s de las penalidades descritas en el apartado 17.2 del pliego, en al menos tres ocasiones, será causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "en al menos tres ocasiones, se consideran esenciales del contratista conforme a lo indicado en el artículo 211.1 f) de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "cuando su incumplimiento de lugar a la imposición de alguna/s de las penalidades descritas en el apartado 17.2, en al menos tres ocasiones, se consideran esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Permission to subcontract",
+   "level": "serious",
+   "data": {
+    "first": "previa autorización expresa de la FNMT-RCM",
+    "second": "Salvo que se acuerde expresamente lo contrario, el adjudicatario podrá concertar con terceros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Sólo se permitirá la subcontratación de la licitación, previa autorización expresa de la FNMT-RCM"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Salvo que se acuerde expresamente lo contrario, el adjudicatario podrá concertar con terceros la realización parcial de la prestación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "75",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bid: 35 % or more under the budget; two: 20 % or more under the other one; three or more: 20 % or more under the average"
+   },
+   "note": "The formula is a picture on the page",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "OFERTA ECONÓMICA (HASTA 75 PUNTOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "La valoración económica (75 puntos) se obtendrá puntuando el importe de la proposición económica presentada según la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "O = Importe total de la oferta más económica presentada"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Si concurre un solo licitador, se considerará valor anormal o desproporcionado aquel que suponga una minoración igual o superior a un 35 % del presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Si concurren dos empresas licitadoras, se considerará valor anormal o desproporcionado aquel que suponga una minoración igual o superior a un 20% de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Si concurren tres o más empresas licitadoras, se considerará valor anormal o desproporcionado aquel que suponga una minoración igual o superior a un 20% de la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Anexo IV: declaration",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It includes the group of companies and, for foreign companies, the Spanish courts. Who uses the means of other companies shows their written promise.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "7.10.- Sobre A “DOCUMENTACIÓN ADMINISTRATIVA REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Para formalizar dicha declaración se utilizará como modelo la que figura en el Anexo IV de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Declaración responsable de cumplimiento de las condiciones establecidas legalmente para contratar con la Administración"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ROLECE certificate",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "7.10.- Sobre A “DOCUMENTACIÓN ADMINISTRATIVA REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificación de que la empresa que presenta la propuesta para esta licitación está inscrita en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Se presentará certificación de inscripción en el ROLECE o acuse de recibo de la solicitud de inscripción"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the ROLECE application and declaration on it",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that have applied but are not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "7.10.- Sobre A “DOCUMENTACIÓN ADMINISTRATIVA REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical documents that show the technical document is met",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It can't say anything about the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Deberán incluir en este sobre la documentación técnica necesaria para valorar el cumplimiento con el Pliego Técnico (PPT)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "7.10.- Sobre A “DOCUMENTACIÓN ADMINISTRATIVA REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on workers with disability and equality plan",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies with 50 or more workers",
+   "note": "The model of Anexo IV has no text for it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "7.10.- Sobre A “DOCUMENTACIÓN ADMINISTRATIVA REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "En su caso, declaración responsable relativa al número de trabajadores con discapacidad que la empresa tenga en su plantilla"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "en el caso de empresas de más de 250 trabajadores, declaración responsable donde conste que la empresa cuenta con un plan de igualdad"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "para empresas con 50 o más trabajadores"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to set up a joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá aportarse en el sobre A, el compromiso de constitución de Unión Temporal de empresarios debiendo estar firmado por los representantes de cada una de las empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo IV of each company of the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint ventures",
+   "note": "And the ROLECE certificate of each one.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "7.10.- Sobre A “DOCUMENTACIÓN ADMINISTRATIVA REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "cada uno de los empresarios de la Unión Temporal vendrá obligado a justificar que reúne los requisitos legales exigidos para contratar con la Administración en la forma establecida en el apartado 7.10.1"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Sobre A “DOCUMENTACIÓN ADMINISTRATIVA / REQUISITOS PREVIOS” Deberán incluirse los documentos que se relacionan seguidamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo I: price and technical bid",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "The price in another envelope leaves the company out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "7.11.- Sobre B “PROPOSICIÓN RELATIVA A CRITERIOS EVALUABLES MEDIANTE FÓRMULAS”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La oferta evaluable mediante fórmulas deberá presentarse de acuerdo con el modelo que figura en este pliego como Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Oferta técnica evaluable mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Written promise of the companies that lend their means",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "It is asked inside annex IV, the declaration of envelope A",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "En caso de que se recurra a las capacidades de otras entidades (artículo 75.2 LCSP), el licitador demostrará que va a disponer de los recursos necesarios mediante la presentación del compromiso por escrito de dichas entidades"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Binding promise to take out the insurance",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that use the insurance as economic solvency and do not have it yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Este requisito se entenderá cumplido por el licitador que incluya con su oferta un compromiso vinculante de suscripción"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "éste deberá indicar expresamente aquellos documentos relativos a materias protegidas por el secreto comercial o industrial y aquellos considerados de carácter confidencial"
+    }
+   ]
+  }
+ ]
+}

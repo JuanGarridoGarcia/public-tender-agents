@@ -1,0 +1,1125 @@
+{
+ "tender": "17907831",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly sales in the field of the contract, in the best of the last four years",
+   "data": {
+    "minimum": "400.000 €",
+    "period": "cuatro últimos disponibles"
+   },
+   "note": "In a joint bid, each company has to reach it by itself.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Los licitadores deberán acreditar en el mejor ejercicio dentro de los cuatro últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "un volumen anual de negocios en el ámbito objeto del contrato por importe igual o superior a"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "400.000 €. (CUATROCIENTOS MIL EUROS)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the last four years",
+   "data": {
+    "minimum": "superior a 800.000 €",
+    "period": "últimos cuatro años (2020-2024)"
+   },
+   "note": "Proved with a list of the work and certificates of good execution.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Declaración de haber realizado trabajos similares a los definidos en este Concurso, en los últimos cuatro años (2020-2024), por un importe superior a 800.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Stock of spare parts of its own, ready within a day",
+   "data": {
+    "minimum": "nunca podrá ser inferior a 12.000 euros",
+    "available": "nunca podrá ser superior a 1 día"
+   },
+   "note": "It is not the spare material that the technical document asks to supply. Proved with an inventory certificate.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Dicho stock se mantendrá durante la vigencia del concurso y nunca podrá ser inferior a 12.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "El tiempo de disponibilidad de los repuestos nunca podrá ser superior a 1 día"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Workshop in the city of Burgos, with its own PCS7 licences",
+   "data": {
+    "what": "taller en Burgos capital",
+    "licences": "Licencias de PCS7 propias"
+   },
+   "note": "The equipment has to be only for this workshop. Proved with invoices or leasing contracts; the buyer can visit it before the award.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Deberá disponer de un taller en Burgos capital, equipado con el instrumental adecuado para la revisión, reparación o sustitución de equipos e instrumentación"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Licencias de PCS7 propias"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Ordenadores portátiles, herramientas de desarrollo, pequeñas herramientas mecánicas"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Two engineers in Burgos, specialists in PCS7",
+   "data": {
+    "number": "2",
+    "degree": "Ingenieros industriales/electrónicos/mecánicos/informáticos",
+    "experience": "mínima de dos años",
+    "speciality": "especialistas en PCS7"
+   },
+   "note": "Proved with the CV.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "contará con el siguiente personal en Burgos, con la experiencia profesional mínima de dos años que se detalla a continuación"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "2 Ingenieros industriales/electrónicos/mecánicos/informáticos, especialistas en PCS7"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Three electricians or electronics technicians in Burgos",
+   "data": {
+    "number": "3",
+    "profile": "Técnicos electricistas/electrónicos",
+    "experience": "mínima de dos años"
+   },
+   "note": "Proved with the CV.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "contará con el siguiente personal en Burgos, con la experiencia profesional mínima de dos años que se detalla a continuación"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "3 Técnicos electricistas/electrónicos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "One administrative technician in Burgos",
+   "data": {
+    "number": "1",
+    "profile": "Técnico administrativo",
+    "experience": "mínima de dos años"
+   },
+   "note": "Proved with the CV.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "contará con el siguiente personal en Burgos, con la experiencia profesional mínima de dos años que se detalla a continuación"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "1 Técnico administrativo"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Siemens certificate of training in installing and programming PCS7 controllers",
+   "data": {
+    "certificate": "certificado emitido por SIEMENS",
+    "training": "Instalación y programación de autómatas PCS7"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Instalación y programación de autómatas PCS7"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Acreditación: certificado emitido por SIEMENS"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Sign up in the buyer's own bidding platform before the bid",
+   "data": {
+    "platform": "https://perfildelcontratante.aguasdeburgos.com/"
+   },
+   "note": "It is not the platform of the State",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Las proposiciones deberán presentarse en la plataforma de contratación de Aguas de Burgos https://perfildelcontratante.aguasdeburgos.com/"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "los licitadores o sus representantes deberán estar dados de alta en el servicio de alertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the award price without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "una garantía definitiva, cuya cuantía será igual al 5 por 100 del importe de adjudicación del Contrato, I.V.A. excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Garantía definitiva: De acuerdo con lo establecido en el art. 107 y 108 de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee, of the price",
+   "data": {
+    "percentage": "5% adicional"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Garantía complementaria: 5% adicional en caso de baja anormal"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each day without meeting the duties on health and safety at work, of the whole price",
+   "data": {
+    "percentage": "0,5 %",
+    "per": "por día natural"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "podrá imponer al contratista una penalización del 0,5 % del importe total del precio del Contrato por día natural de demora en el cumplimiento de las mismas"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Each month of delay in the installation, of the amount invoiced",
+   "data": {
+    "percentage": "3%",
+    "two months": "6%",
+    "three months": "9%"
+   },
+   "note": "It also counts for the partial deadlines: the first three months for software, hardware and spare parts, and the last three for the rest (technical, page 32).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Retraso de 1 mes en la ejecución de los trabajos……….3% del importe facturado"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Retraso de 2 meses en la ejecución de los trabajos……….6% del importe facturado"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Retraso de 3 meses en la ejecución de los trabajos……….9% del importe facturado"
+    },
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "Por cada mes de retraso en la fecha de finalización de los plazos parciales, se aplicará una penalización de un 3% del precio de la factura correspondiente, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not paying the Social Security: all that is owed, plus a fifth",
+   "data": {
+    "amount": "20%"
+   },
+   "note": "If the company sends no papers, it is worked out on all the workers of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "podrá aplicar una penalización igual al importe correspondiente a todas las cuotas sociales que no se hayan satisfecho"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "del personal adscrito a su ejecución, incrementadas en un 20%"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end with more than three months of delay",
+   "data": {
+    "limit": "más de 3 meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Acumule un retraso de más de 3 meses desde la fecha fijada como entrega"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end with six warnings for not acting on a fault within two hours",
+   "data": {
+    "limit": "6 avisos",
+    "time": "inferior a 2 horas"
+   },
+   "note": "One fault solved after more than six hours is already three warnings, so two of them are enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Acumule 6 avisos por incumplimiento de actuación ante incidencias inferior a 2 horas"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Prestación del servicio tras avería superior a 6 horas desde la comunicación de la incidencia. penalización 3 avisos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end if the company stops meeting the solvency during it",
+   "data": {
+    "cause": "cumplimiento de los requisitos de solvencia"
+   },
+   "note": "So the people, the workshop, the stock and the Siemens certificate have to be kept for the 60 months.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "El adjudicatario deberá garantizar el cumplimiento de los requisitos de solvencia descritos en el presente Pliego de Cláusulas Administrativas a lo largo de la vida del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Months to supply, install and start up the system",
+   "level": "serious",
+   "data": {
+    "first": "6 meses",
+    "second": "nueve meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Suministro Instalación y puesta en marcha: 6 meses"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Deberá incluir un cronograma con los tiempos de implantación, ajustándose al requerimiento de nueve meses"
+    },
+    {
+     "document": "technical",
+     "page": 32,
+     "quote": "El suministro, instalación y puesta en marcha tendrá un plazo máximo de ejecución de 6 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Length of the warranty",
+   "level": "serious",
+   "data": {
+    "first": "seis (6) meses",
+    "second": "5 (CINCO) años"
+   },
+   "note": "There is a third length: one year from the settlement of the contract (administrative, page 21).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "El plazo de garantía será de seis (6) meses a contar desde la finalización de la ejecución de los trabajos"
+    },
+    {
+     "document": "technical",
+     "page": 33,
+     "quote": "El adjudicatario estará obligado a garantizar durante 5 (CINCO) años todos los activos objeto del presente procedimiento de contratación (hardware, software y licencias)"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "tendrá una duración de un año, a contar desde la liquidación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time to act on a fault",
+   "level": "serious",
+   "data": {
+    "first": "inferior a dos horas",
+    "second": "24 horas"
+   },
+   "note": "Six warnings can end the contract. The technical document also gives between 8 and 48 hours to solve the fault, and a telephone only from 8:00 to 15:00 on working days.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Las penalizaciones a aplicar cuando se incumpla el compromiso de actuación inferior a dos horas"
+    },
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "En caso de avería, se establece un plazo máximo de respuesta de 24 horas"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Prestación del servicio tras avería entre 4 y 2 horas desde la comunicación de la incidencia: penalización 1 aviso"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Length of the technical report",
+   "level": "serious",
+   "data": {
+    "first": "20 hojas",
+    "second": "35 páginas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Resumen ejecutivo (máximo 20 hojas) donde se incluirá la memoria técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Dicha memoria no deberá exceder de 35 páginas en formato A4"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time to justify an abnormally low bid",
+   "level": "serious",
+   "data": {
+    "first": "cinco días hábiles",
+    "second": "tres días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "concederá a los licitadores afectados un plazo de cinco días hábiles para que puedan presentar una justificación adecuada"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "concediéndose un plazo no superior a tres días hábiles computados a partir del día hábil siguiente a la publicación en el tablón de anuncios para que el licitador justifique la valoración de la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the price of the bid is for one year or for the whole contract",
+   "level": "serious",
+   "data": {
+    "first": "euros/año",
+    "second": "duración total del contrato de 60 meses"
+   },
+   "note": "The model of the bid asks for euros a year, and page 52 calls the maximum that of the first year, but the maximum is for the 60 months.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "con aceptación de las normas que rigen este contrato por la cantidad de euros/año, I.V.A. no Incluido"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Valor estimado del contrato para la duración total del contrato de 60 meses, asciende a la cantidad de UN MILLON TRESCIENTOS NOVENTA Y DOS MIL EUROS"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Las ofertas económicas que superen el importe máximo de licitación para la duración inicial del contrato de un año mencionado anteriormente"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "El precio total de la oferta corresponderá al precio del licitador propuesto"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Number of switches for the network of terminals",
+   "level": "serious",
+   "data": {
+    "first": "Trece (13)",
+    "second": "14"
+   },
+   "note": "Other quantities do not match either: four XR326-8 switches on page 7 and five in the table of page 21, and twenty-one analogue output cards adding up pages 8 to 10 and twenty in the table of page 26.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Trece (13) Switch SCALANCE XC206-2SFP-G y los correspondientes módulos SFP para el bus de terminals"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "ranura para C-PLUG; IEEE 1588v2 PTP 14"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Last day to ask questions before the bids close",
+   "level": "minor",
+   "data": {
+    "first": "doce (12) días",
+    "second": "diez días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "La fecha límite para la recepción de consultas sobre el presente procedimiento de licitación será doce (12) días antes de la fecha de presentación de ofertas"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "Los licitadores podrán solicitar información adicional sobre el presente pliego hasta diez días antes de que venza el plazo de licitación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the secret has to be kept",
+   "level": "serious",
+   "data": {
+    "first": "5 años",
+    "second": "indefinido"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "tendrá una duración de 5 años"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "manifiesta su compromiso formal e indefinido de guardar la más rigurosa reserva y confidencialidad"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "60 of 100",
+    "formula": "60 * lowest / bid",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 5 points below the average, leaving out the highest one if it is more than 10 points above it; four or more, more than 5 points below the average, worked out again without those that are more than 10 points above it"
+   },
+   "note": "With fewer than three bids left, the new average uses the three lowest. Only the lowest bid of a group of companies counts",
+   "calculated": {
+    "points": "100 is 60 + 40"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "A.1) Valoración económica: Hasta 60puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Vi = 60 • Pmin / Pi"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Valoración mediante criterios sujetos a un juicio de valor: Hasta 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al importe máximo de licitación en más de 25"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 5 unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "se excluirá para el cómputo de dicha media la oferta de cuantía más elevada cuando sea superior en más de 10 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 5 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "formulario normalizado del \"Documento Europeo Único de Contratación\" (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "presentando todos y cada uno de ellos, un formulario DEUC separado"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "un escrito de compromiso solidario en el que se indicarán"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberá también aportar el DEUC separado de dicha/s entidad/es"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on workers with disabilities and on the equality plan",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Declaración responsable, conforme al modelo fijado en el Anexo IV al presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Also the companies that are in no group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición, según el modelo que figura en el Anexo V"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "las empresas que no pertenezcan a un grupo empresarial deberán presentar declaración"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Las empresas extranjeras deberán presentar declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Yearly accounts that prove the turnover",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Acreditación: presentación de cuentas anuales aprobadas y depositadas en el Registro Mercantil"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La documentación acreditativa de la solvencia financiera y económica y técnica o profesional se incluirá en el SOBRE A"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the people and the equipment, with the CV of each one",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "se indique de forma detallada los medios humanos y materiales que se aporten"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "presentación de “curriculum vitae” profesional en el que se especifique la experiencia exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La documentación acreditativa de la solvencia financiera y económica y técnica o profesional se incluirá en el SOBRE A"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of similar work, with its certificates",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "acompañando una relación en la que se incluyan: la empresa o particular, el trabajo realizado y el importe"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "se acreditarán mediante certificados de buena ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La documentación acreditativa de la solvencia financiera y económica y técnica o profesional se incluirá en el SOBRE A"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company keeps to the technical document and has the stock of spare parts, with the certificate of the stock",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "de cumplir fielmente el contenido del Pliego de Prescripciones Técnicas del presente Concurso, así como de disponer de un stock de recambios"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "dicho stock se acreditará mediante certificado de inventario"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La documentación acreditativa de la solvencia financiera y económica y técnica o profesional se incluirá en el SOBRE A"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the training, given by SIEMENS",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Acreditación: certificado emitido por SIEMENS"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La documentación acreditativa de la solvencia financiera y económica y técnica o profesional se incluirá en el SOBRE A"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the workshop and its equipment",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "mediante facturas, leasing, etc. especificando marca y modelo de los equipos"
+    },
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "La documentación acreditativa de la solvencia financiera y económica y técnica o profesional se incluirá en el SOBRE A"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE A - \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the data in the register are still right",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies in the register",
+   "note": "The clause is the one with the papers of the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "el empresario deberá presentar en la licitación una declaración responsable sobre la vigencia de los datos anotados en el mismo, según el modelo que figura como Anexo VI"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Esta declaración es de presentación obligatoria en cada licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, with annex II bis",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "Annex II bis is not in the document. The report includes the timetable",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "Los licitadores deberán incluir en el Sobre B de sus ofertas, el Anexo II bis, junto con sus especificaciones técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Los licitadores presentarán su oferta técnica conforme al modelo establecido en el Anexo II bis"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE B \"PROPOSICIÓN RELATIVA A LOS CRITERIOS SUJETOS A UN JUICIO DE VALOR\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CV of the team, with their certificates and courses",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "se adjuntarán los CV de los integrantes del equipo, con los documentos acreditativos de certificaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE B \"PROPOSICIÓN RELATIVA A LOS CRITERIOS SUJETOS A UN JUICIO DE VALOR\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Los licitadores deberán indicar en el Sobre B"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "la parte del Contrato que tengan previsto subcontratar"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "deberá cumplimentar el modelo del Anexo IX"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE B \"PROPOSICIÓN RELATIVA A LOS CRITERIOS SUJETOS A UN JUICIO DE VALOR\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the subcontractor",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "Companies that use the solvency of a named subcontractor",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "deberá acompañar el DEUC del subcontratista"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Los licitadores deberán indicar en el Sobre B"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE B \"PROPOSICIÓN RELATIVA A LOS CRITERIOS SUJETOS A UN JUICIO DE VALOR\""
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La proposición económica se presentará redactada conforme al modelo fijado en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE C \"PROPOSICIÓN ECONÓMICA Y RELATIVA A LOS CRITERIOS CUANTIFICABLES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Tables with the unit price of each component",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Los licitadores deberán presentar las siguientes tablas con los precios unitarios de cada uno de los componentes"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "JUNTO A LA OFERTA ECONÓMICA, SE DEBE PRESENTAR EL DESGLOSE"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "SOBRE C \"PROPOSICIÓN ECONÓMICA Y RELATIVA A LOS CRITERIOS CUANTIFICABLES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En su interior se hará constar una relación numérica de los documentos que contienen"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "mediante una declaración complementaria conforme al modelo establecido en el Anexo XI"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "tender": "19845943",
+ "requirements": [
+  {
+   "kind": "authorisation",
+   "what": "Partner of Adobe",
+   "data": {
+    "authorisation": "Partner del fabricante Adobe Inc. o Adobe Systems Software Ireland Limited"
+   },
+   "note": "It is the only solvency asked for: the rest of the economic and technical solvency doesn't have to be proved.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El licitador deberá ser Partner del fabricante Adobe Inc. o Adobe Systems Software Ireland Limited, debiendo aportar a umivale Activa la oportuna copia de la certificación del fabricante en vigor para su comprobación"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "excluyéndose toda oferta que no cumpla este requisito establecido como solvencia técnica adicional"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "registration": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having applied before the closing date is enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends if the money of the award runs out",
+   "data": {
+    "cause": "agotamiento del presupuesto correspondiente al importe de adjudicación antes del vencimiento del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El agotamiento del presupuesto correspondiente al importe de adjudicación antes del vencimiento del contrato inicial"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends without compensation if there is no credit",
+   "data": {
+    "cause": "falta de crédito autorizado"
+   },
+   "note": "A change in the law that affects the credit also ends it, without liability for either side.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la imposibilidad de seguir ejecutando el contrato por falta de crédito autorizado dará lugar a la resolución del contrato, sin derecho a indemnización alguna a favor del contratista"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Without the permits or the civil liability insurance",
+   "data": {
+    "cause": "carecer la contratista de los permisos administrativos y/o autorizaciones legales que sean preceptivos"
+   },
+   "note": "The document gives no amount for the insurance.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El carecer la contratista de los permisos administrativos y/o autorizaciones legales que sean preceptivos en cada momento para la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "la inexistencia de la póliza de seguros de responsabilidad civil prevista en el presente pliego o la insuficiencia de la misma"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the technical solvency has to be proved: nobody has to, or the certificate of Adobe is asked for as such",
+   "level": "serious",
+   "data": {
+    "first": "se eximirá a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional",
+    "second": "Solvencia técnica adicional para este contrato"
+   },
+   "note": "A company that only reads page 21 would not send the certificate, and would be left out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "se eximirá a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Solvencia técnica adicional para este contrato (ver apartado 15 del cuadro resumen)"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "excluyéndose toda oferta que no cumpla este requisito establecido como solvencia técnica adicional"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The licences that will be paid for: all of them, or only those that the buyer asks for",
+   "level": "serious",
+   "data": {
+    "first": "garantiza la adquisición de todas las unidades indicadas",
+    "second": "Las estimaciones de consumo se entenderán siempre como orientativas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "umivale Activa garantiza la adquisición de todas las unidades indicadas en esta licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Las estimaciones de consumo se entenderán siempre como orientativas"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "abonando los servicios realmente solicitados a la empresa adjudicataria"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the spending covers several years",
+   "level": "minor",
+   "data": {
+    "first": "Gasto plurianual: Sí",
+    "second": "2026"
+   },
+   "note": "The whole budget goes to 2026 and is paid at once.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Gasto plurianual: Sí"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "2026 4591 216 36.989,70 €"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Los suministros objeto de este contrato se abonarán en un único pago, después del suministro de las licencias"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price: the unit prices for 36 months, by the units foreseen",
+   "data": {
+    "points": "100",
+    "formula": "points * lowest / bid",
+    "abnormal": "with one bid, none; with two, one that is more than 30 % under the other; with three or more, more than 30 % under the average"
+   },
+   "note": "The price is the only criterion. The formula is a picture on page 7. The bid compared is the sum of the unit prices by the licences foreseen. No unit price can be over its own maximum.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se establece como único criterio de adjudicación el precio"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Oferta económica (hasta 100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando concurran dos (2) licitadores, la oferta comporte una rebaja en el precio en más de un 30 % a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cuando concurran tres (3) o más licitadores, la oferta comporte una rebaja en el precio en más de un 30 % a la media aritmética de las ofertas válidas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "I.1. Oferta económica 100"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se valorará con la mayor puntuación a la oferta económica más baja. La valoración del resto de las ofertas económicas será conforme a la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "la suma de los importes unitarios ofertados multiplicados por las unidades estimadas, para cada producto"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Anexo I: declaration",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Anexo I: Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo II: price bid",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "The price is also typed into the form of the platform, and that figure wins.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "La oferta económica se incluirá en el sobre C único a través del “Anexo II–Oferta económica”, debidamente cumplimentado y firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Anexo II: Oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the bank account",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Certificado de titularidad de la Cuenta Bancaria designada para el pago de las facturas"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Certificado de titularidad de cuenta bancaria"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of partner of Adobe",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Solvencia técnica adicional para este contrato (ver apartado 15 del cuadro resumen)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "debiendo aportar a umivale Activa la oportuna copia de la certificación del fabricante en vigor para su comprobación"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Registration in the ROLECE",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Inscripción o solicitud de inscripción de la empresa en el Registro Oficial de Licitadores y Empresas Clasificadas (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Tax certificate",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "Or a declaration of not being obliged to have it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Certificación positiva, expedida por la Agencia Estatal de Administración Tributaria, de hallarse al corriente en el cumplimiento de sus obligaciones tributarias"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Estar al corriente Obligaciones tributarias"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Social Security certificate",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "Or a declaration of not being obliged to have it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Certificación, positiva expedida por la Tesorería Territorial de la Seguridad Social, de hallarse al corriente en el cumplimiento de sus obligaciones con la Seguridad Social"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Estar al corriente Obligaciones con la Seguridad Social"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to follow the code of ethics",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "The summary table doesn't name it, and the annex is not in the document.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Compromiso de asumir el cumplimiento de los principios y valores éticos que rigen en umivale Activa mediante la cumplimentación y firma del Anexo que se acompaña"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to set up a joint venture",
+   "data": {
+    "envelope": "C"
+   },
+   "condition": "Joint ventures",
+   "note": "There is only one envelope.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Los empresarios que deseen concurrir integrados en una unión temporal deberán indicar los nombres y circunstancias de los que la constituyan y la participación de cada uno, así como que asumen el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Sobre único C “art. 159.6”: Oferta Económica y evaluable automáticamente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the ROLECE application and declaration on it",
+   "data": {
+    "envelope": "C"
+   },
+   "condition": "Companies that have applied but are not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE C: Documentación administrativa, solvencia y Oferta Económica"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    }
+   ]
+  }
+ ]
+}

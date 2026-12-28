@@ -1,0 +1,785 @@
+{
+ "tender": "18126647",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, without VAT",
+   "data": {
+    "amount": "176.400,00 €"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "en los tres últimos ejercicios disponibles deberán haber alcanzado, al menos, en una de dichas anualidades, una cifra igual o superior a ciento setenta y seis mil cuatrocientos euros (176.400,00 €), IVA no incluido"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance",
+   "data": {
+    "amount": "117.600,00 €"
+   },
+   "condition": "Only the company chosen as winner, before the award",
+   "note": "A promise to take it out is enough until then",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "una póliza de seguro de responsabilidad civil por riesgos profesionales por importe igual o superior al valor estimado del contrato ciento diecisiete mil seiscientos euros (117.600,00 € IVA no incluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Copia de la Póliza de seguro de responsabilidad civil por riesgos profesionales, y copia del recibo que acredite el pago de la misma"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years, with a tool to manage buildings",
+   "data": {
+    "amount": "117.600,00 €",
+    "years": "últimos tres años",
+    "contracts": "2",
+    "users": "100 usuarios",
+    "buildings": "50 edificios",
+    "contractors": "5 contratas"
+   },
+   "note": "Each service needs the users, the buildings, the connected app and the cloud of the bidder",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "en los últimos tres años, debe ser igual o superior a ciento diecisiete mil seiscientos euros (117.600,00 €) IVA no incluido"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "con un mínimo de 100 usuarios y 50 edificios"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "para la gestión de solicitudes y órdenes de trabajo con al menos 5 contratas"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Ser en modo Cloud desde las instalaciones del licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Nº de contratos de servicios mínimos prestados, con las características descritas 2"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager, engineer, with this experience as project manager and five similar projects",
+   "data": {
+    "years": "3 años",
+    "projects": "5 proyectos"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Un jefe de proyecto Ingeniero/a, Ingeniero/a Técnico/a, para la dirección o coordinación de los servicios objeto del presente pliego, con una experiencia mínima de 3 años en ejecución de jefatura de proyectos"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "la coordinación de equipos al menos en 5 proyectos similares a este contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Specialists to set up the tool",
+   "data": {
+    "people": "dos especialistas",
+    "years": "2 años",
+    "users": "100 usuarios",
+    "buildings": "50 edificios"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Equipo de implantación, al menos dos especialistas con experiencia mínima de 2 años en ejecución de implantación de herramientas servicio de gestión de inmuebles, Servicios, Mantenimiento y gestión de espacios, con un mínimo de 100 usuarios y 50 edificios"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician for the maintenance, the only contact",
+   "data": {
+    "people": "Un técnico",
+    "years": "3 años",
+    "users": "100 usuarios",
+    "buildings": "50 edificios"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Un técnico, como interlocutor único, para la fase de explotación y mantenimiento de la herramienta, con una experiencia mínima de 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "desarrollo de software de gestión de inmuebles, Servicios, Mantenimiento y gestión de espacios, con un mínimo de 100 usuarios y 50 edificios"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001, of the company that provides the tool and of the hosting",
+   "data": {
+    "standard": "ISO 27001"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "Or an equivalent one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "que se fundamenten en estándares internacionales sobre seguridad de la"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "información según ISO 27001 para la proveedora de la herramienta y el hosting empleado"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), medium level, of the company that provides the tool and of the hosting",
+   "data": {
+    "level": "NIVEL MEDIO"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Certificación en el Esquema Nacional de Seguridad (ENS) al menos con NIVEL MEDIO para la proveedora de la herramienta y el hosting empleado"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 22301, business continuity",
+   "data": {
+    "standard": "ISO 22301"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "Or an equivalent one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Tener desarrollado, implementado y certificado los requisitos para un Sistema de Gestión de la Continuidad del Negocio (SGCN) según ISO 22301"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001, quality",
+   "data": {
+    "standard": "ISO 9001"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "Or an equivalent one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Tener desarrollado, implementado y certificado los requisitos para un Sistema de Gestión de la Calidad según ISO 9001"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 14001, environment",
+   "data": {
+    "standard": "ISO 14.001"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "note": "Or an equivalent one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Tener desarrollado, implementado y certificado los requisitos para un Sistema de Gestión Medioambiental según ISO 14.001"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate that the company follows the law on personal data",
+   "data": {
+    "subject": "protección de datos de carácter personal"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Certificado de cumplimiento en la normativa vigente en protección de datos de carácter personal aplicable en España"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate or declaration that the servers are in Spain or in the European Union, with the exact place",
+   "data": {
+    "place": "en España o dentro de la Unión Europea"
+   },
+   "condition": "Only the company chosen as winner proves it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Certificado o declaración Responsable, donde se indique que los servidores donde se aloja la información de SEGIPSA se encuentran en España o dentro de la Unión Europea"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders (ROLECE)",
+   "data": {
+    "register": "ROLECE"
+   },
+   "note": "Having applied before the last day is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través del procedimiento abierto simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El adjudicatario del contrato constituirá una garantía definitiva general del contrato por el valor correspondiente al 5% del precio final ofertado, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Not reaching the service level, of the invoice of the month",
+   "data": {
+    "percentage": "10%"
+   },
+   "note": "Solving the incidents in hours and 99.5 % of availability",
+   "where": [
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "en relación con el incumplimiento de los acuerdos de nivel de servicio (ANS), por los cuales SEGIPSA esté facultado para aplicar un porcentaje de las penalizaciones igual al 10% del importe total de la facturación mensual"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work or work not done, up to 10 % of the price",
+   "data": {
+    "limit": "Hasta el 10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "Penalidad por incumplimiento parcial o cumplimiento defectuoso por parte del contratista y por causas imputables al mismo: Hasta el 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing a lot of the buyer's information, or damage to it that cannot be put right",
+   "data": {
+    "cause": "pérdida masiva, o un daño irreparable"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "La ocurrencia de un incidente, entendido como una infracción sustancial por parte del adjudicatario, que resulte insubsanable y ocasione una pérdida masiva, o un daño irreparable"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether documents can be handed over on paper: never, which can end the contract, or printed and bound copies on request",
+   "level": "serious",
+   "data": {
+    "first": "nunca en papel",
+    "second": "copias impresas y encuadernadas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Que la totalidad de las entregas de documentación se realicen en formato y utilizando medios electrónicos, nunca en papel"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "El incumplimiento de las condiciones especiales de ejecución tendrá la consideración de causa de resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "Esta documentación se aportará en formato electrónico (Microsoft, Office y PDF) y además se aportarán las copias impresas y encuadernadas que se requieran"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the warranty lasts: two years, or nine months at least",
+   "level": "serious",
+   "data": {
+    "first": "2 años",
+    "second": "9 meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "PLAZO DE GARANTIA Duración: 2 años"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "El plazo de garantía será de 2 años y comenzará a contar desde la fecha de conformidad"
+    },
+    {
+     "document": "technical",
+     "page": 38,
+     "quote": "Como mínimo, el plazo no podrá ser inferior a los 9 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many outside users with the app are priced and how many are asked for",
+   "level": "serious",
+   "data": {
+    "first": "20 usuarios",
+    "second": "22"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Servicio de licencias externas para aplicación móvil para 20 usuarios (Accesos para contratas)"
+    },
+    {
+     "document": "technical",
+     "page": 29,
+     "quote": "USUARIOS EXTERNOS CON APP- PROVEEDORES 22"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "USUARIOS EXTERNOS CON APP- PROVEEDORES 22"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The budget without VAT: 98,000 €, or 86,000 € in the model of the price bid",
+   "level": "serious",
+   "data": {
+    "first": "98.000,00 €",
+    "second": "86.000,00 €"
+   },
+   "note": "The other 12,000 € are the bag of hours for changes (page 11), which the model asks for as a price for each hour",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "Importe de licitación (IVA excluido) 98.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "PRESUPUESTO BASE DE LICITACIÓN (IVA NO INCLUIDO) 86.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The time to solve an incident of type 1, counted from the notice: 7 hours or 5",
+   "level": "serious",
+   "data": {
+    "first": "menos de7 horas desde su notificación",
+    "second": "5 HORAS"
+   },
+   "note": "The same in the other types: 18 or 12, 26 or 20, and 44 or 36 hours. Missing them costs 10 % of the month",
+   "where": [
+    {
+     "document": "technical",
+     "page": 34,
+     "quote": "Tiempo medio de resolución de incidencia TIPO 1: menos de 5 horas a contar desde la respuesta y menos de7 horas desde su notificación"
+    },
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "TIPO 1 2 HORAS 5 HORAS"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "Tiempo de resolución: Tiempo transcurrido desde el instante en que se ha notificado por el cliente un aviso de avería"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether part of the points are given by judgement",
+   "level": "serious",
+   "data": {
+    "first": "ninguno evaluable mediante juicio de valor",
+    "second": "hasta 40 puntos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "de que entre los criterios de adjudicación previstos en el Pliego no haya ninguno evaluable mediante juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Criterios que dependen de un juicio de valor: hasta 40 puntos máximo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which appeal can be made against the documents",
+   "level": "minor",
+   "data": {
+    "first": "recurso ordinario",
+    "second": "Recurso Especial en materia de Contratación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Contrato sometido a recurso ordinario"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "procederá el Recurso Especial en materia de Contratación para los contratos de suministros y servicios que tengan un valor estimado superior a 100.000 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "VALOR ESTIMADO (IVA excluido): 117.600,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the 7 working days for the papers of the winner start",
+   "level": "minor",
+   "data": {
+    "first": "desde el envío de la comunicación",
+    "second": "desde la fecha de recepción del requerimiento"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "en el plazo de 7 días hábiles a contar desde el envío de la comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "en el plazo de siete días hábiles, a contar desde la fecha de recepción del requerimiento"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "40 of 100",
+    "formula": "points * lowest / bid",
+    "abnormal": "a discount more than 10 points above the average discount of all the bids",
+    "minimum": "20 of the 40 points that depend on a judgement"
+   },
+   "note": "The other 20 points by formula are for a module to coordinate contractors, shown in a demonstration",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Oferta económica 40 puntos Total 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Se asignará la máxima puntuación a la oferta más económica; el resto de puntuaciones se calcularán proporcionalmente de acuerdo a la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "cuando la baja correspondiente a la oferta de un licitador supere en 10 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "a la media aritmética de las bajas correspondientes a todas las ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "siendo necesario obtener al menos 20 puntos en la primera fase para que la oferta se valore en la segunda fase"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE), with a declaration that nothing has changed",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "declaración responsable de los licitadores en la que se ponga de manifiesto que las circunstancias detalladas en el certificado no han experimentado variación alguna"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that what the register says has not changed",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "declaración responsable de los licitadores en la que se ponga de manifiesto que las circunstancias detalladas en el certificado no han experimentado variación alguna"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the company, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It has the Spanish courts and who the subcontractors are",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Declaración Responsable de Cumplimiento de Requisitos Mínimos en el modelo incluido como Anexo I del PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration, annex I, and register certificate of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Anexo I de cada una de las empresas que forman la UTE"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Compromiso de constitución de Unión Temporal de Empresas (UTE)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid, of 20 pages, with the schedule",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "In the same envelope as the general documents. It also has to say where the data are, the warranty and the price of the extra modules",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Los licitadores deben incluir su memoria con la siguiente estructura"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "formato pdf con un máximo, de VEINTE (20) DINA-4"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "El contenido del sobre o archivo electrónico número 1 será el siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberán justificar mediante informe que el Estado de procedencia de la empresa extranjera admite a su vez la participación de empresas españolas"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se acompañará de la documentación que se presente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "With the price for each hour of extra work",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La oferta económica, que se ajustará al modelo que se adjunta como Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En sobre número 2 se incluirá"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the module to coordinate contractors, annex III",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Módulo de coordinación de actividades empresariales"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Documento en formato pdf conforme al modelo del Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En sobre número 2 se incluirá"
+    }
+   ]
+  }
+ ]
+}

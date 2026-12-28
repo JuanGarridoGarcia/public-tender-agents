@@ -64,7 +64,7 @@ Most differences in the price are the same formula written in another way. Juan 
 
 So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %. What both missed is not measured.
 
-The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054). A program checks them and opens the exam, only once (D-102).
+The keys of the test tenders were not in the repository until the final exam, so that nobody could adjust the agents to them. Their fingerprints were, in `evaluation/exam_keys.txt` (D-054). Since 29 December 2026 the keys are in [`evaluation/opened`](../evaluation/opened/README.md), with the ones of the tie-break. A program checks them and opens the exam, only once (D-102).
 
 **The keys of the tie-break.** The 114 closed tenders also have keys, because the exam ended in a tie (D-101). Two sessions of Claude wrote them on 27 and 28 December 2026. Each tender was read in full twice, the second time without seeing the first list, and every difference was settled with the document. They have 834 requirements, 843 serious risks, 153 minor ones, 1,294 documents and 125 prices.
 
@@ -79,7 +79,7 @@ The keys of the test tenders are not in the repository until the final exam, so 
 
 - **What a second reading gives.** The first one alone would have left out 372 lines, of any kind. In the exam, the second reader found 15.
 - **Two limits.** The two readers are the same model, so they can forget the same thing. And in 11 of the 114 tenders the second reading was not completely blind.
-- **Nobody who builds the agents has opened them.** Their fingerprints are in `evaluation/tie_break_keys.txt`, published before any system reads those tenders.
+- **Nobody who builds the agents opened them** until the three systems had read those tenders. Their fingerprints are in `evaluation/tie_break_keys.txt`, published before any system reads those tenders.
 
 ## 5. Metrics
 

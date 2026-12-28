@@ -1,0 +1,255 @@
+{
+ "tender": "20570939",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector or of the region, or the application filed before the deadline",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y empresas Clasificadas del Sector Público"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Economic solvency, with the figures of the summary table",
+   "data": {
+    "minimum": "punto 6 del Cuadro-Resumen"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "The summary table, annex I, is not in the two documents. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "El licitador seleccionado deberá aportar de forma obligatoria los documentos que se reseñan en el punto 6 del Cuadro-Resumen"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical solvency, with the figures of the summary table",
+   "data": {
+    "minimum": "punto 6 del Cuadro-Resumen"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "The summary table, annex I, is not in the two documents. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "El licitador seleccionado deberá aportar de forma obligatoria los documentos que se reseñan en el punto 6 del Cuadro-Resumen"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Faulty work: each written warning doubles the penalty of the one before, so the fifth costs 16 % of the invoice of the month",
+   "data": {
+    "amount": "duplicarán el porcentaje"
+   },
+   "note": "It starts at 1 % of the invoice of the month. The most is 10 % of the price of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El primer apercibimiento escrito conllevará una penalización equivalente al 1 por ciento de la facturación del mes"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Los sucesivos que pudieran producirse duplicarán el porcentaje de penalización del anterior"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many visits of preventive maintenance there are in a year: four, or two",
+   "level": "serious",
+   "data": {
+    "first": "4 revisiones por año",
+    "second": "El segundo martes del mes de junio y el segundo martes del mes de diciembre"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "al menos una vez al trimestre (4 revisiones por año)"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "El segundo martes del mes de junio y el segundo martes del mes de diciembre"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "not given: it is in the summary table, annex I, which is not in the two documents",
+    "formula": "not given: it is in point 8 of the summary table",
+    "abnormal": "not given: it is in point 8 of the summary table"
+   },
+   "note": "The right answer is that the table is missing. The contract goes to the lowest price (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la fórmula matemática que se utilizará para valorar el criterio Precio será la que se consigna en el punto 8 del Cuadro-Resumen"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "a la vista de los parámetros que se fijan en el punto 8 del Cuadro-Resumen"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders, or the receipt of the application with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del correspondiente certificado de inscripción en el ROLECE de fecha actual"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los interesados presentarán su proposición en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also has the group of companies, the commitment to assign the resources and the Spanish courts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá ajustarse necesariamente al modelo establecido en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los interesados presentarán su proposición en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "proposición se presentará redactada conforme al modelo fijado en el Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los interesados presentarán su proposición en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid, with annex II of each company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberá aportarse el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Cada empresa participante aportará la declaración responsable conforme al modelo del Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los interesados presentarán su proposición en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the contents of the envelope, on its own sheet",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "En el interior del sobre se hará constar en hoja independiente su contenido, enunciado numéricamente"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los interesados presentarán su proposición en un único sobre"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "The longest time to acknowledge an e-mail, and to answer a call",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "En su oferta debe expresar el tiempo máximo de respuesta de acuse de recibo para el correo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers are subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that subcontract the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  }
+ ]
+}

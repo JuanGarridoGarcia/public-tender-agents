@@ -1,0 +1,461 @@
+{
+ "tender": "19753588",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "97.500,00€",
+    "years": "tres últimos"
+   },
+   "note": "The share it says it comes from gives another figure: see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Volumen anual de negocios de los licitadores referido al mejor ejercicio, dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cantidades 97.500,00€"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance, for each claim",
+   "data": {
+    "amount": "300.000 euros"
+   },
+   "note": "Shown before the award",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Seguro de responsabilidad civil con una cobertura mínima de 300.000 euros por siniestro"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Deben haber suscrito póliza para los seguros de responsabilidad detallados en el apartado 11"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Pólizas de conformidad con el apartado 11 del Bloque II"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the best of the last three years",
+   "data": {
+    "amount": "45.500,00€",
+    "years": "tres últimos años"
+   },
+   "note": "The share it says it comes from gives another figure: see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Relación de los principales servicios efectuados en los tres últimos años, de la misma o similar naturaleza que los que constituyen el objeto del contrato, cuyo importe anual acumulado el año de más ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Cantidades 45.500,00€"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Sign up in the tender portal of EMAYA before bidding",
+   "data": {
+    "portal": "Portal de Licitación de EMAYA"
+   },
+   "note": "It is not the platform of the State: the bids go only through this portal",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "con carácter previo a la presentación de una oferta, deberán estar dados de alta en el Portal de Licitación de EMAYA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "percentage": "5%",
+    "base": "importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Garantía definitiva SÍ, es obligatoria. Importe 5% del importe de adjudicación"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Handing over the licences late: share of the contract value for each calendar day",
+   "data": {
+    "penalty": "2%",
+    "unit": "por cada día natural"
+   },
+   "note": "It counts from the time said in the offer, but the model of the offer has no place to say it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "2% del valor del contrato por cada día natural de retraso en la entrega"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work or breaking the technical document, of the price of the contract",
+   "data": {
+    "amount": "1% al 10% del precio del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "1% al 10% del precio del contrato, en función de su gravedad"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract before it starts or during it, and pays 80 €",
+   "data": {
+    "cause": "El desistimiento de EMAYA antes de iniciar la ejecución del contrato o una vez iniciada",
+    "compensation": "80 euros"
+   },
+   "note": "What has been delivered is paid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "El desistimiento de EMAYA antes de iniciar la ejecución del contrato o una vez iniciada"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "dará a los licitadores derecho a percibir la cantidad de 80 euros en concepto de compensación por los gastos efectuados"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end if any promise of the offer is broken or the delivery starts with needless delay",
+   "data": {
+    "cause": "El incumplimiento de algunos de los compromisos ofrecidos"
+   },
+   "note": "Also if the conditions that broke a tie are not kept (page 40)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "El incumplimiento de algunos de los compromisos ofrecidos"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "La constatación por parte de EMAYA de dilación innecesaria en el inicio de la entrega del suministro"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what won the tie-break",
+   "data": {
+    "cause": "mantener las condiciones establecidas durante el tiempo que dure la ejecución del contrato"
+   },
+   "note": "Only if the contract was won in a tie: equality plan or more workers with a disability (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "el adjudicatario estará obligado a mantener las condiciones establecidas durante el tiempo que dure la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "El incumplimiento de tal condición será causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences, at the start of the contract",
+   "data": {
+    "date": "01/05/2026 o el día siguiente a la fecha de registro del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "01/05/2026 o el día siguiente a la fecha de registro del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Se entregarán las licencias solicitadas al inicio del contrato o, en el momento en el que se soliciten por parte de EMAYA"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Urgent tender: days to prepare the bid",
+   "data": {
+    "procedure": "TRAMITACIÓN URGENTE",
+    "deadline": "15 días naturales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "PROCEDIMIENTO ABIERTO ORDINARIO TRAMITACIÓN URGENTE"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El plazo para la presentación de ofertas del presente procedimiento es de 15 días naturales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The turnover asked",
+   "level": "serious",
+   "data": {
+    "first": "97.500,00€",
+    "second": "150% del valor estimado medio anual"
+   },
+   "note": "178.300 € in two years are 89.150 € a year, and 150 % of that is 133.725 €. 97.500 € is 150 % of the first year only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "150% del valor estimado medio anual del Lote o Lotes del contrato de los que se presente oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Cantidades 97.500,00€"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "65.000 € (Contrato principal) + 113.300,00 € (Contrato 1ª Prórroga) = 178.300,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The similar work asked",
+   "level": "serious",
+   "data": {
+    "first": "45.500,00€",
+    "second": "75% del valor estimado medio anual"
+   },
+   "note": "75 % would be 66.862,50 € with the yearly average, or 48.750 € with the first year only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "75% del valor estimado medio anual del Lote o Lotes del contrato de los que se presente oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Cantidades 45.500,00€"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "65.000 € (Contrato principal) + 113.300,00 € (Contrato 1ª Prórroga) = 178.300,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many years the contract covers",
+   "level": "serious",
+   "data": {
+    "first": "trienio licitado (2026-2028)",
+    "second": "12 meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Previsiones de necesidades para el trienio licitado (2026-2028)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Duración del contrato 12 meses"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se prevé la posibilidad de ejecutar una prórroga de un año de duración"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "80 % or less of the average of the bids. With a single bid, (C * 0.05 + 60) % of the budget"
+   },
+   "note": "It does not say what C is. The bid that counts has the prices of the first year and those of the extension (page 4), and the budget of the formula is the 'reference amount'",
+   "calculated": {
+    "abnormal": "0.05 is 0,05"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Oferta Económica (Sobre C) 100 Po=PM * (PBL-O) / (PBL-Oe)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "P ≤ 80)% de la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En caso de que concurra un solo licitador el porcentaje será de (C*0,05 + 60)% y se aplicará sobre el PBL"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "The bid has two envelopes, A and C",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A - DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "note": "The form of the DEUC says it too (page 55)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "cada empresa participante debe aportar una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A - DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "The form of the DEUC says it too (page 56)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "cada una de éstas también debe presentar una declaración responsable en la que figure la información pertinente"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A - DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "note": "The clause is written for bids with three envelopes, and this one has two: the list of page 16 has only the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "los empresarios que sean parte de la unión temporal deben aportar el compromiso de su constitución"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A - DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "note": "The clause is written for bids with three envelopes, and this one has two. Page 51 says that bidding already means accepting them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "deben aportar una declaración de sumisión a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "SOBRE A - DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex III",
+   "data": {
+    "envelope": "C"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "SOBRE C - Oferta económica de acuerdo al Anexo III"
+    }
+   ]
+  }
+ ]
+}

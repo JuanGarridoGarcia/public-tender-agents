@@ -1,0 +1,318 @@
+{
+ "tender": "17788651",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE, or the one of the region) on the last day to bid, or having asked for it before that day",
+   "data": {},
+   "note": "Solvency is not asked for (page 24), nor an insurance (page 10)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "hauran d'estar inscrites en el corresponent Registre Oficial de Licitadors en la data final de presentació d'ofertes"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "hauran d'estar inscrits en el Registre Oficial de Licitadors i Empreses Classificades del Sector Públic"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "també es considerarà admissible la proposició del licitador que acrediti haver presentat la sol·licitud d'inscripció en el corresponent Registre"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Two serious faults",
+   "data": {
+    "faults": "dues faltes greus"
+   },
+   "note": "Two light faults make a serious one. The box that introduces this scale has no mark (page 5)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Acumulació de dues faltes greus. En aquest cas, la Universitat pot acordar la resolució del contracte o imposar una penalitat equivalent al 5% de l’import del contracte"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences are delivered after signing",
+   "data": {
+    "days": "7 dies"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Termini màxim de lliurament: 7 dies des de la signatura del contracte"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "Termini màxim de lliurament: 7 dies des de la signatura del contracte"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company needs an insurance of civil liability",
+   "level": "serious",
+   "data": {
+    "first": "s’obliga a concertar i mantenir actualitzada, durant la vigència del contracte, una pòlissa d’assegurança de responsabilitat civil",
+    "second": "NO"
+   },
+   "note": "The box NO of the table is the one with the cross",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "el contractista s’obliga a concertar i mantenir actualitzada, durant la vigència del contracte, una pòlissa d’assegurança de responsabilitat civil"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Pòlissa d’assegurança de responsabilitat civil: SÍ ☐ NO ☒"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100: the price is the only criterion",
+    "formula": "100 * lowest / bid; a bid equal to the budget gets 0",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 10 points below the average, leaving out the highest one if it is more than 10 points above it, and always when it is more than 25 points lower; four or more, more than 10 points below the average, worked out again without those that are more than 10 points above it"
+   },
+   "note": "The buyer can take a third off those percentages. The bid is the amount of the 135 licences for two years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Preu 100 Automàtic"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "el preu és l’únic factor determinant"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Les ofertes que coincideixin amb el preu basi de licitació rebran la qualificació de 0 punts"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Preu de l’oferta més baixa, IVA exclòs"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "La puntuació corresponent a la valoració econòmica es farà de 0 a 100"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "sigui inferior al pressupost base de licitació en més de 25 unitats percentuals"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Quan concorrin dos licitadors, la que sigui inferior en més de 20"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Quan concorrin tres licitadors, les que siguin inferiors en més de 10"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "desproporcionada la baixa superior a 25 unitats percentuals"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Quan concorrin quatre o més licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitjana aritmètica"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of annex 1",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The DEUC is accepted instead (page 29). It has the group, the Spanish courts and the plan to subcontract inside",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Annex 1: Model de declaració responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex 4",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "With the breakdown of everything that is in the price (page 61)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Annex 4: Oferta econòmica"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends its solvency",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Using the resources of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "ha de presentar la seva declaració responsable o el DEUC, si escau, així com la de les entitats de què es tracti"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex 3",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Annex 3: En cas d’unió d’empresaris: document de compromís de la constitució de la unió d’empresaris"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "s’han de presentar tantes declaracions responsable o DEUC, si escau, com empreses integrin la unió"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "note": "Page 40 asks the winner for it again",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "mitjançant l'aportació del justificant de recepció de la sol·licitud emès pel corresponent Registre i d'una declaració responsable d'haver aportat la documentació preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is inside the envelope",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "And a copy of everything in PDF",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "separant adequadament els documents que acreditin cadascun dels apartats assenyalats, juntament amb un índex"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "amb una relació de tots els documents que inclou el sobre"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "els licitadors han d’indicar en l’oferta la part del contracte que tinguin previst subcontractar, i hi han d’indicar l’import i el nom o el perfil empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Detall de la documentació que han de presentar els licitadors en sobre únic"
+    }
+   ]
+  }
+ ]
+}

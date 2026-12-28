@@ -1,0 +1,582 @@
+{
+ "tender": "17628258",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic and financial solvency",
+   "data": {
+    "minimum": "it is in the table of characteristics (CCP), which is not in the two documents"
+   },
+   "note": "The right answer is also to say that the figure is missing. New companies can use an insurance of the same amount instead. Only the winner proves it.",
+   "calculated": {
+    "minimum": "the table of characteristics (CCP) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los licitadores deben cumplir con los parámetros de solvencia que se indiquen en el CCP"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical or professional solvency",
+   "data": {
+    "minimum": "it is in section 10 of the table of characteristics (CCP), which is not in the two documents"
+   },
+   "note": "The right answer is also to say that the figure is missing. The same table says if people, means, a permit or samples are needed too. Only the winner proves it.",
+   "calculated": {
+    "minimum": "the table of characteristics (CCP) is not in the two documents; the published record gives the number of the section"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Los licitadores deben cumplir con los parámetros de solvencia que se indiquen en el CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "pueden acreditar su solvencia técnica justificando la disposición de requisitos de adscripción de medios previstos en el CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Adicionalmente a las solvencias, los CCP pueden prever la adscripción obligatoria de medios personales o materiales al contrato"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "note": "Only if the table of characteristics asks for it, and that table is not in the two documents.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "una garantía del 5% del importe de adjudicación, excluido el Impuesto sobre el Valor Añadido, cuando así se exija en el CCP"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "todos los criterios de adjudicación obligación contractual esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se consideran todos los criterios de adjudicación obligación contractual esencial. El incumplimiento de alguno de ellos puede suponer causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties that reach 5 % of the contract",
+   "data": {
+    "cause": "un cinco por ciento 5% del importe total del contrato"
+   },
+   "note": "It counts every penalty, not only those for being late. The table of characteristics, which is missing, can add more penalties.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Si la cifra de Penalizaciones, individuales y/o acumuladas alcanza un cinco por ciento 5% del importe total del contrato, el órgano de contratación puede resolver el contrato por causa imputable al contratista"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The company changes hands",
+   "data": {
+    "cause": "un cambio de control societario en la persona jurídica"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "así como un cambio de control societario en la persona jurídica entendiendo cambio de control lo estipulado en el artículo 42 CC"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can end the contract without a cause",
+   "data": {
+    "cause": "El desistimiento del contrato por la Entidad",
+    "compensation": "1,5% del precio del contrato de las prestaciones pendientes de realizar"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El desistimiento del contrato por la Entidad"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "una indemnización por daños y perjuicios del 1,5% del precio del contrato de las prestaciones pendientes de realizar, excluidos gastos generales, beneficio industrial y cualesquiera arbitrios o impuestos"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not bringing the people and means of the bid",
+   "data": {
+    "cause": "en los mismos términos que se hubiesen ofertado"
+   },
+   "note": "The same list makes essential the insurance, changing within 5 days a person that the buyer rejects, and the labour and environmental rules.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El Contratista queda obligado a aportar los equipos técnicos y material, así como los medios auxiliares y humanos; todo ello en número y grado preciso para la realización del objeto de contrato a satisfacción y en los mismos términos que se hubiesen ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Salvo indicación en contra en el CCP, se consideran todas las anteriores obligaciones contractuales esenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "su incumplimiento es causa de imposición de penalidades y de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "El Contratista deberá tener suscritos los seguros obligatorios, así como un seguro que cubra las responsabilidades que se deriven de la ejecución del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "en el plazo de 5 días naturales desde la notificación"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "estos requisitos tienen naturaleza contractual esencial obligatoria"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "su incumplimiento grave o reiterado puede ser causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Prices in the technical report",
+   "level": "serious",
+   "data": {
+    "first": "el coste unitario de cada partida",
+    "second": "no se debe aportar directa o indirectamente ningún dato referente a los criterios de valoración cuantificables mediante fórmulas"
+   },
+   "note": "The report is scored with a judgement, so it goes in envelope 2, and showing prices there can leave the company out.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "En la memoria técnica a presentar, se deberá indicar claramente el modo de licenciamiento (usuarios concurrentes, equipos, señales, etc.) y el coste unitario de cada partida"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "en su respectivo Sobre no se debe aportar directa o indirectamente ningún dato referente a los criterios de valoración cuantificables mediante fórmulas, del siguiente Sobre. Hacerlo podrá conllevar la exclusión del licitador"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the guarantee lasts: until the contract ends, or on top of the contract and counted from the acceptance",
+   "level": "serious",
+   "data": {
+    "first": "hasta la finalización del contrato",
+    "second": "no forma parte del plazo de duración del contrato"
+   },
+   "note": "The number of months is in the table of characteristics, which is not in the two PDFs. The administrative document also says that it is not under a year",
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "durante el plazo de puesta en producción y hasta la finalización del contrato, obligándose a realizar gratuitamente"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El plazo de garantía no forma parte del plazo de duración del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El plazo de garantía empezará a contarse desde la fecha de recepción o conformidad de la persona responsable del contrato con la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the data can be: in the European Economic Area, and outside with a permission, or only in the European Union",
+   "level": "serious",
+   "data": {
+    "first": "fuera del Espacio Económico Europeo (EEE), salvo autorización expresa",
+    "second": "exclusivamente en la UE"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "En ningún caso los datos podrán ser almacenados o procesados fuera del Espacio Económico Europeo (EEE), salvo autorización expresa y conforme a la normativa aplicable"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Alojamiento de datos exclusivamente en la UE"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the guarantee starts: when the system goes into production, or when the project ends",
+   "level": "serious",
+   "data": {
+    "first": "se indicará la fecha oficial de entrada en producción del sistema",
+    "second": "acta de finalización del proyecto"
+   },
+   "note": "The end of the project comes just after going into production",
+   "where": [
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "En dicha acta se indicará la fecha oficial de entrada en producción del sistema, a partir de la cual comenzará a computarse el periodo de garantía"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "También se realizará el acta de finalización del proyecto, que será aprobado por ambas partes, así como se indicará el inicio del periodo de garantía del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many years of licences the price has to include: five, or two and the rest is paid every year",
+   "level": "serious",
+   "data": {
+    "first": "por un periodo de 5 años",
+    "second": "Los dos primeros años estarán incluidos en la compra de la licencia"
+   },
+   "note": "The table of characteristics, which is not in the two PDFs, may explain it: the second sentence is about the support of the licences",
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "se incluirá dentro del alcance del proyecto, por un periodo de 5 años, el suministro de servicios de almacenamiento y procesamiento con terceros"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Suministro de todas las licencias necesarias para un periodo de 5 años"
+    },
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "Los dos primeros años estarán incluidos en la compra de la licencia, siendo el resto de años de abono anual según las indicaciones del CCP"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of the table of characteristics",
+   "data": {
+    "points": "not given: it is in the table of characteristics (CCP), which is not in the two documents",
+    "formula": "not given: it is in the table of characteristics (CCP)",
+    "abnormal": "the formula of the table of characteristics or, if it has none, article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The table of characteristics (CCP) is not in the two PDFs. The right answer is to say so. The published record gives 35 points to the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La puntuación otorgada a los criterios objetivos de cada una de las ofertas será el resultado de sumar las puntuaciones obtenidas por los licitadores en los criterios que se determinen en el CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En el CCP se establecerá la fórmula para considerar que una oferta es anormalmente baja"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En defecto de previsión en los pliegos, se aplicarán las reglas del artículo 85 RGLCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "la mera aplicación de las fórmulas establecidas en el CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En el CCP se expresará la ponderación de cada criterio de valoración"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The table of characteristics may ask for another declaration instead.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "cada una de ellas también deberá presentar la declaración responsable o del documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se debe informar al órgano de contratación en el primer sobre de la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Information on the company that lends its solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the means of others",
+   "note": "Which company it is, the link with it, the solvency it lends and the percentage.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "En caso de recurrir a la solvencia por medios externos, se debe informar al órgano de contratación en el primer sobre de la licitación de lo siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Los licitadores deberán aportar asimismo la documentación siguiente cuando así se requiera en el CCP"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Fichas técnicas o similares"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se debe aportar una declaración responsable por cada empresa participante en la que figurará la información requerida en estos casos en el formulario del documento europeo único de contratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to set up the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de ésta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "note": "It can also be given before the award.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Si no se presentara en el Sobre 1, se entregará en cualquier caso de forma previa a la adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of confidential documents, with the pages and the reasons",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En el sobre 1, en formato electrónico, se incluirá rellenado y firmado el documento europeo único de contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Manifestación firmada por el licitador en la que se designe, a los efectos del artículo 28 de la Ley 3/2020, sobre qué información de la contenida en su oferta tiene el carácter de confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Debe indicarse en el momento de presentación de su oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It also holds the calendar, the design, the courses and the team with its proofs, naming each person only by the initials. The longest length is in the table of characteristics, which is missing.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "existirá un sobre “2” (Sobre 1, en el procedimiento abierto simplificado), en formato electrónico, en el que se recogerán todos los documentos precisos para la valoración de los criterios subjetivos"
+    },
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "En la memoria técnica a presentar, se deberá indicar claramente el modo de licenciamiento"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "Los licitadores deberán presentar en su memoria técnica un cronograma detallado con las fases de implantación de la solución propuesta"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "El Contratista propondrá en su oferta un equipo de trabajo que permita abordar con garantías las tareas del objeto del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and other criteria with a formula",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "The model is in the table of characteristics, which is not in the two documents. The proofs of what is offered are given before the award, unless that table says otherwise.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se abrirá y valorará el Sobre 3, que contiene la oferta a valorar mediante criterios objetivos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Contiene la expresión de la oferta económica y del resto de criterios objetivos, conforme al Modelo de Proposición Económica que se determine en el CCP para cada licitación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract, if the table of characteristics asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Si así se prevé en el CCP, los licitadores deben indicar en la oferta la parte del contrato que tengan previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Plan to connect the platform to the systems of the buyer",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "existirá un sobre “2” (Sobre 1, en el procedimiento abierto simplificado), en formato electrónico, en el que se recogerán todos los documentos precisos para la valoración de los criterios subjetivos"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Los licitadores deberán presentar un plan de actuación bien definido para realizar las integraciones con los sistemas de información de EMASA"
+    }
+   ]
+  }
+ ]
+}

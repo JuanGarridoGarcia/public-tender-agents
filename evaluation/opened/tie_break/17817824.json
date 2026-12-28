@@ -1,0 +1,728 @@
+{
+ "tender": "17817824",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "10.462,58 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "note": "The company has to have it, and declares it in Annex I, but does not have to prove it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Vez y media valor anual medio del contrato (supuesto de duración superior al año) 10.462,58 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "los/as licitadores/as estarán exentos/as de la obligación de acreditar la solvencia exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Cuenta con la correspondiente clasificación, en su caso, o cumple los requisitos de solvencia económica, financiera y técnica o profesional exigidos"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance, shown before signing",
+   "data": {
+    "amount": "300.000,00 €",
+    "victim": "200.000,00 €"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "Shown five working days before signing. It covers general, employer, subsidiary, cross and after-work liability, 300,000 € each, with the city council as insured too. The excess is 600 € at most, 1,500 € in after-work liability.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Suma asegurada (límite de indemnización): 300.000,00 € Sublímite victima R.C. Patronal y cruzada: 200.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "deberá presentar con cinco (5) días hábiles de antelación a la fecha de la firma del contrato, original y fotocopia de los contratos suscritos con la entidad aseguradora"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán tener suscrita una Póliza de Responsabilidad Civil por daños y perjuicios materiales, personales y consecuenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "600,00 € general, 1.500 euros en RC postrabajos/productos"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services done",
+   "data": {
+    "amount": "4.882,54 €",
+    "period": "los últimos tres años"
+   },
+   "note": "The company has to have it, and declares it in Annex I, but does not have to prove it. It is the sum of the best year. New companies can use their technical staff or their equipment instead.",
+   "calculated": {
+    "period": "the document writes 'en los últimos tres años'"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza en los últimos tres años"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "70% sobre la anualidad media 70% sobre valor medio: 4.882,54 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "los/as licitadores/as estarán exentos/as de la obligación de acreditar la solvencia exigida"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Cuenta con la correspondiente clasificación, en su caso, o cumple los requisitos de solvencia económica, financiera y técnica o profesional exigidos"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "number": "1",
+    "experience": "más de 10 años",
+    "degree": "Licenciatura, ingeniería o grado en informática, telecomunicaciones o grado universitario equivalente"
+   },
+   "note": "Dedication of 1,11 %. The administrative document does not ask for people to be named with the bid.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Se estima necesario el siguiente equipo técnico del adjudicatario para la ejecución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Jefe de proyecto 1 1,11 Experiencia (más de 10 años) en gestión de proyectos relacionados con la Solución implementada"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Titulación: Licenciatura, ingeniería o grado en informática, telecomunicaciones o grado universitario equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior web developer",
+   "data": {
+    "number": "1",
+    "experience": "más de 10 años",
+    "degree": "Licenciatura, ingeniería o grado en informática, telecomunicaciones o grado universitario equivalente"
+   },
+   "note": "Dedication of 6,33 %.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "Se estima necesario el siguiente equipo técnico del adjudicatario para la ejecución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "WEB 1 6,33 Experiencia (más de 10 años) en administración y operación de la infraestructura que conforma la Solución implementada"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Titulación: Licenciatura, ingeniería o grado en informática, telecomunicaciones o grado universitario equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE or the register of the region",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked for it before the closing date is also accepted.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "Se encuentra inscrito o ha solicitado la inscripción en"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious breaches",
+   "data": {
+    "penalty": "de 5,01% al 10 %",
+    "base": "sobre el precio de adjudicación (IGIC excluido)"
+   },
+   "note": "For each breach or each day late. Among them: not keeping what the bid offered for points, being over 50 % late, letting the insurance lapse, breaking secrecy, or three serious breaches in a year. The same scale has 1 to 3 % for minor breaches and 3,01 to 5 % for serious ones. Going over the service times of the technical document only costs 1 % of the invoice of that work.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Incumplimientos contractuales muy graves: de 5,01% al 10 %"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "esos porcentajes se aplicarán sobre el precio de adjudicación (IGIC excluido) y se calculará la penalización por cada infracción, o día de incumplimiento de plazos totales o parciales"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Los incumplimientos de los plazos establecidos en este pliego para la realización de los sucesivos trámites cuando este incumplimiento sea superior a un 50% del plazo previsto"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Los incumplimientos de los compromisos concretos ofertados por el adjudicatario en todas las cuestiones que hayan servido como criterios de valoración de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not paying the insurance, or changing it without the buyer's agreement",
+   "data": {
+    "cause": "la inobservancia de esta obligación o la introducción de modificaciones en las Pólizas de seguros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la inobservancia de esta obligación o la introducción de modificaciones en las Pólizas de seguros, no comunicadas y aceptadas expresamente por el Ayuntamiento de Las Palmas de Gran Canaria, será causa de rescisión del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Cutting the staff that works on the contract",
+   "data": {
+    "cause": "mantener la plantilla adscrita al objeto del contrato, durante toda su vigencia"
+   },
+   "note": "Voluntary leaves, disciplinary dismissals, and changes asked by the buyer are allowed.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "La empresa adjudicataria tendrá la obligación de mantener la plantilla adscrita al objeto del contrato, durante toda su vigencia"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Este requisito constituye una obligación contractual esencial y su incumplimiento dará lugar a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Work outside office hours",
+   "data": {
+    "duty": "realizarse en horario distinto al establecido como horario laboral"
+   },
+   "note": "The buyer decides the day and the hour. The normal service is Monday to Friday, 7:30 to 15:30 in the Canary Islands.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "la implantación de las soluciones se realizará en el horario y día que se determine por parte del Ayuntamiento. Pudiendo, por tanto, ser necesario realizarse en horario distinto al establecido como horario laboral"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Warranty",
+   "level": "serious",
+   "data": {
+    "first": "Exento, por tratarse de un procedimiento abierto simplificado abreviado",
+    "second": "UN (1) año"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Exento, por tratarse de un procedimiento abierto simplificado abreviado"
+    },
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "durante un periodo de UN (1) año tal y como recoge el pliego de cláusulas administrativas particulares"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Penalty for breaking the labour special conditions",
+   "level": "serious",
+   "data": {
+    "first": "superior al 1% sin exceder del 2%",
+    "second": "3,01% y el 5,00%"
+   },
+   "note": "Clause 35 has its own scale, and clause 33 puts the same breach among the serious ones of clause 34, or among the very serious ones if repeated.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Incumplimientos graves: Una penalidad superior al 1% sin exceder del 2% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 56,
+     "quote": "Los incumplimientos de las condiciones especiales de ejecución en materia social y medioambiental que imponen en este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Incumplimientos contractuales graves: de entre el 3,01% y el 5,00%"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "First day of work",
+   "level": "serious",
+   "data": {
+    "first": "el día siguiente al de la notificación de la resolución de adjudicación",
+    "second": "plazo de 15 naturales desde la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "En los contratos tramitados por procedimiento abierto simplificado abreviado, se tomará como fecha de comienzo de los trabajos el día siguiente al de la notificación de la resolución de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El Acta de inicio de la prestación del servicio deberá formalizarse en el plazo de 15 naturales desde la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the secret has to be kept",
+   "level": "serious",
+   "data": {
+    "first": "en los cinco años siguientes",
+    "second": "continuará vigente, sin límite de tiempo"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 54,
+     "quote": "información confidencial relacionada con las prestaciones objeto del contrato, durante su ejecución y en los cinco años siguientes, en especial los que afecten a datos personales"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "a la finalización del contrato, el deber de secreto continuará vigente, sin límite de tiempo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Days the winner has to send the papers",
+   "level": "serious",
+   "data": {
+    "first": "siete en el procedimiento abierto simplificado y simplificado-abreviado",
+    "second": "diez días hábiles a contar desde el envío de la comunicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "dentro del plazo de diez días hábiles (siete en el procedimiento abierto simplificado y simplificado-abreviado)"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Todo ello en el plazo de diez días hábiles a contar desde el envío de la comunicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Days that 16 hours are, for incidents of medium priority",
+   "level": "minor",
+   "data": {
+    "first": "16 horas (día y medio)",
+    "second": "16 horas (2 días)"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "deberán ser resueltas en un plazo máximo de 16 horas (día y medio) a partir su recepción"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "16 horas (2 días)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Years of experience of the two people: more than 10 asked for, more than 5 in the price of the hour",
+   "level": "minor",
+   "data": {
+    "first": "Experiencia (más de 10 años)",
+    "second": ">5 años"
+   },
+   "note": "The top price of the hour is worked out with the wage of someone with more than 5 years. It is the same with the programmer",
+   "where": [
+    {
+     "document": "technical",
+     "page": 22,
+     "quote": "Jefe de proyecto 1 1,11 Experiencia (más de 10 años)"
+    },
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Jefe de proyecto IT Manager >5 años 53,79 €"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the hour of the project manager and of the web programmer",
+   "data": {
+    "points": "75",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "Two prices with the same formula: 16,85 points for the hour of the project manager and 58,15 for the hour of the web programmer. The formula is a picture in page 7. The top prices are 65,29 € and 47,44 € an hour (page 75).",
+   "calculated": {
+    "points": "75 is 16,85 and 58,15 together"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Importe de la oferta correspondiente al precio de una hora del perfil Jefe de proyecto 16,85"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Importe de la oferta correspondiente al precio de una hora del perfil Programador Web 58,15"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Mo = valor cuantitativo de la mejor oferta O = valor cuantitativo de la oferta que se valora"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "se aplicará lo establecido en el artículo 85 del Real Decreto 1098/2001"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se ordenan las diferentes ofertas y se asigna a la mejor oferta (menor precio) la puntuación máxima (16,85 puntos)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration, Annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has inside the companies of the same group, the joint bid, the companies that lend their means and the Spanish courts for foreign companies. The DEUC is only for the other procedures.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración Responsable Complementaria (Anexo I del PCAP)"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid, Annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also holds the projects that give points. The clause wants the tax apart and the model only has the price without tax.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Proposición económica conforme al Anexo II del PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders, with a declaration that nothing has changed",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "junto con una declaración responsable manifestando que las circunstancias reflejadas en el certificado no han sufrido variación"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register and declaration that the papers were sent",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitida por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the projects done with the same framework and components",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To win those points",
+   "note": "Projects of the last 3 years.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores presentarán una declaración responsable firmada con una lista de proyectos en que se evidencie que los diferentes perfiles han realizados trabajos similares, utilizando framework y componentes descritos en el pliego técnico"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the projects of integration with GIS or LDAP",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "los licitadores presentarán una declaración responsable firmada con una lista de proyectos que evidencie que los diferentes perfiles hayan realizados trabajos similares en los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores presentarán una declaración responsable firmada con una lista de proyectos que evidencie los diferentes perfiles que hayan realizados trabajos similares en los últimos 3 años"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "indicando los nombres y circunstancias de los empresarios que la suscriban, la participación de cada una de ellos, y que asumen el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Contendrá UN SOBRE con los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on the companies of the same group that also bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies of the group bid",
+   "note": "Annex I also asks for their names.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Las empresas pertenecientes a un mismo grupo que concurran a la misma licitación, habrán de formular el informe prevenido en el artículo 86.3"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "que se acompañará en el sobre número 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is confidential",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "los licitadores deberán indicar, en su caso, qué documentos administrativos y técnicos y datos son, a su parecer, constitutivos de ser considerados confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Who will run the servers",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the servers are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES Sobre Único"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "El licitador deberá indicar en su oferta si tiene previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    }
+   ]
+  }
+ ]
+}

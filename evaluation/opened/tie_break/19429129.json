@@ -1,0 +1,399 @@
+{
+ "tender": "19429129",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years",
+   "data": {
+    "minimum": "49.586,77euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser al menos de 49.586,77euros"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the last three years, for bodies of the social security; the best year reaches 70 % of the estimated value",
+   "data": {
+    "minimum": "70 % del valor estimado del contrato",
+    "amount": "28.925,62 €"
+   },
+   "calculated": {
+    "amount": "70 % of the estimated value, 41.322,32 € (page 28)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El importe anual acumulado en el año de mayor de mayor ejecución será igual o superior al 70 % del valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "aquellos servicios englobados dentro del CPV 72200000, Servicios de programación de software en empresas “y sean prestados a empresas cuya actividad esté dentro del CNAE 8430 “Seguridad Social Obligatoria”"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Knowing the present intranet of the buyer and its areas of business, and proving it; without that the company is left out",
+   "data": {
+    "knowledge": "conocer la intranet de Solimat y las áreas de negocio que en ella se gestionan"
+   },
+   "note": "The experience of the team, with 50 points, scores the same: 35 for the present SharePoint 2013 and 15 for the sites (page 30)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "es imprescindible conocer la intranet de Solimat y las áreas de negocio que en ella se gestionan"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Los licitadores que no demuestren fehacientemente dichas capacidades quedarán excluidos por motivos de solvencia técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "se establece un umbral mínimo de puntuación de 25 puntos en este criterio para poder continuar en el proceso selectivo"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "SharePoint solutions architect",
+   "data": {
+    "knowledge": "Administración y configuración de SharePoint Online"
+   },
+   "note": "No years of experience or degree are asked",
+   "where": [
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Arquitecto de Soluciones SharePoint Conocimientos: • Administración y configuración de SharePoint Online"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Migración de contenidos y estructuras desde entornos on-premise"
+    },
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "Los licitadores deben tener una serie de conocimientos raíz"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Programmer of Power Apps and Power Automate",
+   "data": {
+    "knowledge": "Desarrollo de aplicaciones con Microsoft Power Apps"
+   },
+   "note": "No years of experience or degree are asked",
+   "where": [
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Programador Conocimientos: • Desarrollo de aplicaciones con Microsoft Power Apps • Automatización de procesos con Microsoft Power Automate"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Microsoft certificates in the team: PL-900 and MS-900, called indispensable",
+   "data": {
+    "certificates": "PL-900, MS-900"
+   },
+   "note": "It says first that some of them is needed, with AZ-900 as the initial one, and then that these two are indispensable",
+   "where": [
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Será necesario disponer en el equipo de trabajo de alguna de estas certificaciones, considerándose como inicial la AZ-900 Microsoft Azure Fundamentals"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Certificaciones especialmente relevantes e imprescindibles: • PL-900 – Power Platform Fundamentals • MS-900 – Microsoft 365 Fundamentals"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The contract ends at once, without compensation, if the people assigned are repeatedly not available",
+   "data": {
+    "cause": "reiteradas ausencias del personal"
+   },
+   "note": "Meetings are called without notice, and one person can be asked to be in Getafe or Toledo",
+   "where": [
+    {
+     "document": "technical",
+     "page": 52,
+     "quote": "Si se detectan reiteradas ausencias del personal el proyecto y contrato será rescindido de forma inmediata, y el adjudicatario no tendrá derechos a reclamar daños y perjuicios"
+    },
+    {
+     "document": "technical",
+     "page": 52,
+     "quote": "el personal asignado al proyecto siempre tendrá que estar disponible en horario de 8:00 a 15:00"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract ends without compensation if the budget of the buyer is cut",
+   "data": {
+    "cause": "no se dispusiera de presupuesto suficiente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "no se dispusiera de presupuesto suficiente para los ejercicios durante los cuales se prevé la ejecución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "pero sin derecho alguno a percibir ninguna indemnización"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The service can end at once if the computers of the company do not keep the security asked",
+   "data": {
+    "measure": "finalización inmediata del servicio"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "se identifiquen incumplimientos de las directrices de seguridad, la GISS podrá decidir proceder el bloqueo de todo el personal de la empresa para el acceso al tenant, además de promover la adopción de otras medidas, tales como la finalización inmediata del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Los ordenadores tienen instalado un EDR certificado para nivel alto del ENS en CPSTIC"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the contract lasts",
+   "level": "serious",
+   "data": {
+    "first": "24 meses",
+    "second": "12 meses"
+   },
+   "note": "The published record says 12 months",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "El presupuesto máximo de licitación establecido es de 50.000 euros IVA incluido, por los 24 meses de contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "El plazo de ejecución del presente contrato será de 12 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the invoices are paid",
+   "level": "minor",
+   "data": {
+    "first": "a 30 días fecha de factura, siendo los días de pago los días 15 y 30 de cada mes",
+    "second": "a los 30 días de la fecha de recepción de facturas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "La forma de pago será mediante transferencia bancaria a 30 días fecha de factura, siendo los días de pago los días 15 y 30 de cada mes"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "a los 30 días de la fecha de recepción de facturas. Se efectuará el pago por transferencia bancaria los días 15 de cada mes"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The Microsoft certificates of the team: any of them, or two that are essential",
+   "level": "serious",
+   "data": {
+    "first": "alguna de estas certificaciones",
+    "second": "imprescindibles"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Será necesario disponer en el equipo de trabajo de alguna de estas certificaciones, considerándose como inicial la AZ-900 Microsoft Azure Fundamentals"
+    },
+    {
+     "document": "technical",
+     "page": 51,
+     "quote": "Certificaciones especialmente relevantes e imprescindibles: • PL-900 – Power Platform Fundamentals • MS-900 – Microsoft 365 Fundamentals"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the contract",
+   "data": {
+    "points": "50",
+    "formula": "50 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)",
+    "minimum": "25 points in the experience of the team"
+   },
+   "note": "The price is the sum of the migration and the 200 hours of the bag (page 28). The document calls the regulation by the name of an old law",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Criterio Precio: 50 puntos A la oferta más económica se le asignará la puntuación máxima"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "donde es la valoración de la Oferta; es la oferta más económica y; es el precio ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Para ofertas anormalmente bajas se estará a lo dispuesto en el artículo 85 del TRLCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "se establece un umbral mínimo de puntuación de 25 puntos en este criterio para poder continuar en el proceso selectivo"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Declaración responsable ajustada al formulario DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Sobre nº 1. Contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on similar projects",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Memoria que describa los proyectos similares"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Sobre nº 2: Experiencia en proyectos similares"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of other companies with the experience, in hours of the analysts of the contract",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "They have to show that the team knows SharePoint 2013 as Solimat has it and three of its sites (page 30)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "así como certificados emitidos por empresas en donde quede constancia la experiencia acreditada en horas de analista asignado al contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Sobre nº 2: Experiencia en proyectos similares"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price, annex 2",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Proposición económica según anexo del Pliego de condiciones Particulares"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Sobre nº 3. Oferta económica Contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Memoria técnica adaptada a las condiciones de funcionamiento exigidas en el Pliego de Condiciones Técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Sobre nº 3. Oferta económica Contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that will subcontract the servers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El licitador deberá indicar en su oferta si tiene previsto subcontratar los servidores o los servicios asociados a los mismo"
+    }
+   ]
+  }
+ ]
+}

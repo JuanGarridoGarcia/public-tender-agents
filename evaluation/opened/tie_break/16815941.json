@@ -1,0 +1,657 @@
+{
+ "tender": "16815941",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "una vez y media el valor estimado del contrato",
+    "period": "mejor ejercicio dentro de los tres (3) últimos disponibles"
+   },
+   "note": "The estimated value is 25.000 euros, so it is 37.500 euros",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración sobre el Volumen anual de negocios referido al mejor ejercicio dentro de los tres (3) últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El volumen de negocios mínimo anual exigido será al menos una vez y media el valor estimado del contrato cuando su duración no sea superior a un año"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Valor estimado IVA excluido 25.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies",
+   "data": {
+    "amount": "70 por ciento de la anualidad media del contrato",
+    "period": "tres (3) últimos años"
+   },
+   "note": "17.500 euros. Similar means the same first three digits of the CPV code. Companies under five years old do not need it: they declare their technical staff",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Relación de los principales suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de los tres (3) últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician certified by the makers",
+   "data": {
+    "number": "al menos una de las personas del equipo técnico",
+    "certificate": "certificaciones habilitadoras para el despliegue, operación e instalación de los productos involucrados"
+   },
+   "note": "The company also declares who the technical staff of the contract is",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "con al menos una de las personas del equipo técnico propuesto para la implantación en posesión de las certificaciones habilitadoras para el despliegue, operación e instalación de los productos involucrados"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "con técnicos certificados para realizar los trabajos involucrados"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of Commvault",
+   "data": {
+    "status": "“partners” oficiales y vigentes",
+    "makers": "VMWare, NetAPP y CommVault"
+   },
+   "note": "One line for each maker: the company has to be a partner of the three",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Todos los licitadores deberán acreditar ser “partners” oficiales y vigentes de todos los fabricantes involucrados (VMWare, NetAPP y CommVault)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa ofertante deberá acreditarse como “partner” de todos los fabricantes relacionados en cada suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El incumplimiento de esta acreditación supondrá la exclusión del proceso"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of VMware",
+   "data": {
+    "status": "“partners” oficiales y vigentes",
+    "makers": "VMWare, NetAPP y CommVault"
+   },
+   "note": "One line for each maker: the company has to be a partner of the three",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Todos los licitadores deberán acreditar ser “partners” oficiales y vigentes de todos los fabricantes involucrados (VMWare, NetAPP y CommVault)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa ofertante deberá acreditarse como “partner” de todos los fabricantes relacionados en cada suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El incumplimiento de esta acreditación supondrá la exclusión del proceso"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Partner of NetApp",
+   "data": {
+    "status": "“partners” oficiales y vigentes",
+    "makers": "VMWare, NetAPP y CommVault"
+   },
+   "note": "One line for each maker: the company has to be a partner of the three",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "Todos los licitadores deberán acreditar ser “partners” oficiales y vigentes de todos los fabricantes involucrados (VMWare, NetAPP y CommVault)"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa ofertante deberá acreditarse como “partner” de todos los fabricantes relacionados en cada suministro"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "El incumplimiento de esta acreditación supondrá la exclusión del proceso"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECSP",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECSP)"
+   },
+   "note": "Or having asked for it before the closing date",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECSP) o bien declaración que ha solicitado la inscripción aportando toda la documentación preceptiva en fecha anterior a la fecha fin del plazo de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "note": "The same section of the table says that it is not needed, see the contradiction",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Garantía definitiva Procede: NO Importe: 5% del importe de adjudicación. Deberá constituirse de conformidad con los modelos del Anexo al PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Su cuantía será igual al 5 por 100 del importe del precio final ofertado por el licitador, excluido el Impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping the promised people or means",
+   "data": {
+    "cause": "Incumplimiento del compromiso de adscripción de medios personales o materiales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Incumplimiento del compromiso de adscripción de medios personales o materiales"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Por incumplimiento de los compromisos de adscripción de medios Procede: NO. Es una causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties for bad work that add up to each 5 % of the price",
+   "data": {
+    "cause": "un múltiplo del 5 por 100 del precio del contrato"
+   },
+   "note": "It is in the clause on bad work, not only in the one on delays. The penalty for bad work is 0.60 € a day per 1,000 € of the price (page 13)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Cada vez que las penalidades alcancen un múltiplo del 5 por 100 del precio del contrato, IVA excluido, el órgano de contratación estará facultado para proceder a la resolución del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether civil liability insurance is needed",
+   "level": "serious",
+   "data": {
+    "first": "Procede: NO",
+    "second": "150.000,00 € por siniestro"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Seguros exigidos Procede: NO"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Seguros exigidos Procede: NO Seguro de responsabilidad civil que cubra hasta un importe de 150.000,00 € por siniestro"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether work can be subcontracted",
+   "level": "serious",
+   "data": {
+    "first": "Procede: NO",
+    "second": "procede subcontratar trabajos"
+   },
+   "note": "The section before says that there are parts that the bidder has to do itself, without saying which",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Subcontratación Procede: NO"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Subcontratación Procede: NO Dada la naturaleza del suministro, procede subcontratar trabajos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time to justify a bid that looks abnormally low",
+   "level": "serious",
+   "data": {
+    "first": "tres (3) días hábiles",
+    "second": "cinco (5) días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Plazo para la justificación de la anormalidad de la oferta: tres (3) días hábiles"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "El licitador dispondrá de un plazo máximo de cinco (5) días hábiles, a contar desde la fecha en que reciba la solicitud, para presentar sus justificaciones"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether there is a final guarantee",
+   "level": "serious",
+   "data": {
+    "first": "Procede: NO",
+    "second": "una garantía definitiva. Su cuantía será igual al 5 por 100"
+   },
+   "note": "The section of the table says at the same time that it does not apply and that it is 5 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Garantía definitiva Procede: NO Importe: 5% del importe de adjudicación. Deberá constituirse de conformidad con los modelos del Anexo al PCAP"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El licitador que presente la mejor oferta deberá constituir a disposición del órgano de contratación una garantía definitiva. Su cuantía será igual al 5 por 100 del importe del precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "10.1.Garantía provisional Procede: NO. 10.2.Garantía definitiva Procede: NO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether exactly 50 technical points are enough",
+   "level": "minor",
+   "data": {
+    "first": "superior a 50 puntos",
+    "second": "superior o igual a 50 puntos"
+   },
+   "note": "It only matters for a bid with exactly 50 points. Page 11 also says more than 50 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Únicamente serán admitidas las ofertas técnicas que obtengan una puntuación superior a 50 puntos en la puntuación técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Ofertas con calidad técnica suficiente: aquellas cuya valoración técnica (VT) sea superior o igual a 50 puntos sobre 100"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Únicamente serán admitidas las ofertas técnicas que obtengan un umbral mínimo superior al 50 por ciento de la puntuación"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the whole contract",
+   "data": {
+    "points": "75",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "with fewer than five bids, a discount more than 4 percentage points over the average discount; with five or more, more than 4 points over the average of the discounts that are within one standard deviation of the average",
+    "minimum": "more than 50 of the 100 technical points"
+   },
+   "note": "The price is scored out of 100 and then counts 75 %. The formula and the abnormal rule are pictures on pages 63 to 66. See the contradiction on the minimum",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Ponderación de los criterios evaluables mediante fórmulas (POF) (≥75%): 75 %"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Se calculará la puntuación económica de cada oferta (PEj) por interpolación lineal entre 0 puntos para una oferta igual a la oferta tipo (OEPBL) y PEmax para la oferta más económica"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "PG=0,25*POT + 0,75*POF"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "con un umbral de temeridad de 4 puntos porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 64,
+     "quote": "Para un número n de ofertas económicas admitidas menor que cinco (5)"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "Para un número n de ofertas económicas admitidas mayor o igual que cinco (5)"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Únicamente serán admitidas las ofertas técnicas que obtengan una puntuación superior a 50 puntos en la puntuación técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "La puntuación técnica (POT) se valorará sobre 100 puntos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC (European single document)",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "de conformidad con el Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 1: Documentación acreditativa del cumplimiento de los requisitos previos y los criterios cualitativos por juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Se limitarán a cumplimentar la sección a de la parte IV omitiendo cualquier otra sección de la parte IV"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex I: declaration that completes the DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It includes the Spanish courts for foreign companies, the group of companies and the e-mail for notices. The general clause (page 26) says that the DEUC is the only document allowed, but it also says that the table decides what goes in each envelope",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La declaración responsable complementaria de la DEUC, que se ajustará al modelo establecido en el ANEXO I de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el sobre electrónico número 1 se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 1: Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being in the ROLECSP",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Or the declaration of having asked for it, with the papers handed in and nothing left to correct",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECSP) o bien declaración que ha solicitado la inscripción"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el sobre electrónico número 1 se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 1: Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "With the order of Annex II.B: description of the proposal and list of improvements",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "SOBRE 1.- (criterios cualitativos valorables mediante juicio de valor)"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "El licitador presentará una memoria técnica de su oferta en la que describirá todas las características del equipamiento a suministrar"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En este sobre también se incluirá la documentación acreditativa para valorar los criterios no valorables"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company uses the solvency or means of others",
+   "note": "Annex I also declares that the written promise of those companies exists; its model is Annex VI",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información pertinente para estos casos con arreglo al formulario normalizado del Documento Europeo Único de Contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el sobre electrónico número 1 se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 1: Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If companies bid as a joint venture (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "se aportará una declaración responsable por cada empresa participante en la que figurará la información requerida en estos casos en el formulario del documento europeo único de contratación"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el sobre electrónico número 1 se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 1: Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If companies bid as a joint venture (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el sobre electrónico número 1 se incluirá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "En este caso deberá adjuntarse el compromiso de constitución"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 1: Documentación acreditativa del cumplimiento de los requisitos previos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents and why",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial, fundamentando el motivo de tal carácter"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Who runs the servers if they are subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the contract means handling personal data and the servers are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Los licitadores están obligados a indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, model of Annex III",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "de conformidad al modelo proporcionado en el Anexo III de este documento"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "8.7. Contenido sobre número 2 (criterios valorables mediante fórmulas)"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "ANEXO III: MODELO DE PROPOSICION ECONOMICA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Sobre Nº 2: Documentación acreditativa de los criterios valorables mediante fórmulas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the companies of the group",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the company belongs to a group",
+   "note": "It goes attached to Annex I",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "las que se relacionan en el documento adjunto (incluir listado completo de las empresas que integran el grupo con su denominación social y CIF)"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "En el sobre electrónico número 1 se incluirá la siguiente documentación"
+    }
+   ]
+  }
+ ]
+}

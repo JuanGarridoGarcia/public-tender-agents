@@ -1,0 +1,158 @@
+{
+ "tender": "20067609",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector, or the application filed before the deadline",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Inscripción en Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público: Procede como requisito obligatorio"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Maker of the platform, or authorised by its maker or by the owner of its rights",
+   "data": {},
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "deberá acreditar documentalmente ser el fabricante de la plataforma o estar expresamente autorizada por el fabricante o por el titular de los derechos de propiedad intelectual"
+    }
+   ]
+  }
+ ],
+ "risks": [],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "more than 15 points below the average of the bids"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "DA = Importe Total (IVA no incluido) de la oferta más ventajosa en este criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "DB = Importe Total (IVA no incluido) ofrecido por la oferta que se valora 0 - 100"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Ofertas económicas que sean inferiores en más de 15 unidades porcentuales a la media aritmética de las ofertas económicas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "declaración responsable, ajustada al formulario del Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre electrónico ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint bid",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Compromiso de constitución de Unión Temporal de Empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre electrónico ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "el sometimiento al fuero español según Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre electrónico ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "redactada conforme al modelo fijado en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre electrónico ÚNICO"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical documents that show that the bid meets the technical document, such as the proof of being the maker or authorised by it",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The technical document only asks for that proof, and of the winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "el licitador deberá incluir cualesquiera otros documentos que se indiquen expresamente en el Pliego de Prescripciones Técnicas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Sobre electrónico ÚNICO"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "tender": "17501967",
+ "requirements": [],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Any part of the work not done or badly done",
+   "data": {
+    "amount": "hasta el máximo del 10%",
+    "base": "presupuesto base de licitación"
+   },
+   "note": "Up to 1% a day for an ordinary breach, 5% or 10% if it is serious. The same scale is used for breaking the special conditions or what was offered for points. All the fines together can reach 50% of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "podrá imponérsele una penalización diaria de hasta el equivalente al 1% del presupuesto base de licitación, salvo que motivadamente el órgano de contratación estime que el incumplimiento es grave o muy grave, en cuyo caso podrán alcanzar hasta un 5% o hasta el máximo del 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "si el adjudicatario incumpliere, incluso parcialmente, cualquier prestación definida en el contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Ante el incumplimiento de las condiciones especiales de ejecución, la APA podrá optar indistintamente por la resolución del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Ante el incumplimiento de los criterios de adjudicación, la APA podrá optar indistintamente por la resolución del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From when the 30 days to pay are counted",
+   "level": "minor",
+   "data": {
+    "first": "desde su fecha de presentación por FACe",
+    "second": "siguientes a la fecha de aprobación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Todas las facturas emitidas serán abonadas dentro del plazo de treinta (30) días desde su fecha de presentación por FACe, presentación que supondrá el visado automático de las facturas"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "la APA tendrá la obligación de abonar el precio dentro de los treinta (30) días siguientes a la fecha de aprobación de las certificaciones de obra o de los documentos que acrediten la conformidad"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "one bid: 25 % under the budget. Two: 20 % under the other one. Three or more: 10 % under the average, leaving out those 10 % over it"
+   },
+   "note": "The price is the only criterion. With three bids, more than 25 % under is always abnormal. The other method of annex 3 is for tenders with several criteria",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "Precio más bajo (100 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "La oferta económica tendrá un valor máximo de 100 puntos (P)"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "pi=PxOm/Oi"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single document (DEUC)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "el Documento Europeo Único de Contratación (DEUC) (se adjuntan las instrucciones para cumplimentarlo en el Anexo nº 6)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that completes the DEUC, annex 1",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La declaración responsable complementaria del DEUC según el modelo recogido en el Anexo nº 1"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the Tax Agency",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Certificado emitido por la Agencia Tributaria acreditativo de encontrarse al corriente de sus obligaciones tributarias a efectos de contratar con el Sector Público (AEAT)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the Social Security",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Certificado emitido por la TGSS de estar al corriente en las obligaciones con la Seguridad Social (TGSS)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex 8",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En la fase de licitación, bastará un compromiso de constituirse formalmente en UTE en caso de resultar adjudicatarios"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se adjunta como Anexo nº 8 dicho modelo"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "En su caso, compromiso de constitución de unión temporal de empresas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Acceptance of the Spanish courts, annex 9",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "declaración responsable por parte de las empresas extranjeras de expresa sumisión a la jurisdicción española"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "LA PRESENTE DECLARACIÓN HA DE PRESENTARSE ÚNICAMENTE EN CASOS DE EMPRESAS EXTRANJERAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex 2",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Será formulada estrictamente con arreglo al modelo que figura como Anexo nº 2 al presente Pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies that lend their means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones constarán de un único sobre o archivo electrónico, que en la Plataforma de Contratación del Sector Público es denominado “Archivo electrónico mixto”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En caso de que el empresario recurra a la solvencia y medios de otras empresas, cada una de ellas deberá presentar una declaración responsable independiente"
+    }
+   ]
+  }
+ ]
+}

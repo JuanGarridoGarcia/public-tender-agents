@@ -1,0 +1,476 @@
+{
+ "tender": "18607694",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "47.594,05€",
+    "period": "año de mayor volumen de negocio de los tres últimos concluidos"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "El volumen anual de negocios del licitador que referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser al menos el presupuesto base de licitación, IVA excluido (47.594,05€)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "A certificate of one similar contract well done",
+   "data": {
+    "amount": "28.556,43 €",
+    "number": "al menos 1 certificado de buena ejecución"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Las empresas licitadoras deberán acreditar, al menos 1 certificado de buena ejecución de uno de los contratos incluidos en la relación anterior por un importe igual o superior al 60% del presupuesto base de licitación, IVA excluido (28.556,43 €)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Platform to mark the written exams remotely and without names",
+   "data": {
+    "means": "Plataforma de corrección remota y anonimizada de CRD",
+    "users": "hasta 14"
+   },
+   "note": "Everybody promises it in Anexo I and the winner proves it before the award.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Compromiso de adscribir los medios exigidos en el pliego de prescripciones técnicas: SI NO De acuerdo con lo establecido en el apartado 7.3 del PPT"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Plataforma de corrección remota y anonimizada de CRD, con posibilidades de adaptación dinámica a las necesidades del usuario aplicativo, así la plataforma debe permitir operar a varias personas a la vez, hasta 14"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "la documentación justificativa de que dispone efectivamente de los medios que se hubiese comprometido a dedicar o adscribir a la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar contracts of the last three years, added up in the best year",
+   "data": {
+    "minimum": "33.315,84 €",
+    "percentage": "70%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% del presupuesto base de licitación, IVA excluido (33.315,84 €)"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "registration": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having applied before the closing date is enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través de este procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 por ciento del importe de adjudicación"
+   },
+   "note": "It can't be kept back from the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El adjudicatario deberá constituir una garantía definitiva de un 5 por ciento del importe de adjudicación, excluido el impuesto sobre el Valor Añadido"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Breaking the confidentiality of the exams",
+   "data": {
+    "amount": "3% del precio del contrato, IVA excluido, por cada día de retraso"
+   },
+   "note": "If an exam leaks the company also pays the whole cost of repeating it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "para garantizar la confidencialidad establecido en el apartado 6 del PPT, se podrá establecer una penalidad del 3% del precio del contrato, IVA excluido, por cada día de retraso"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "En caso de filtración demostrada de los cuestionarios (cuadernillos de examen) objeto de este contrato por parte de la empresa o de cualquier de sus trabajadores, la empresa adjudicataria se haría cargo de todos los gastos que conllevara la repetición del ejercicio"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work: each written warning costs double the one before, up to 10 % of the price each",
+   "data": {
+    "first": "1 por ciento",
+    "maximum": "10 por ciento"
+   },
+   "note": "The fifth warning is 16 % of the invoice of the month. The warnings also count against the company in other tenders of the ministry for five years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "El primer apercibimiento escrito conllevará una penalización equivalente al 1 por ciento de la facturación del mes"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Los sucesivos que pudieran producirse duplicarán el anterior porcentaje de penalización"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "las cuantías de cada una de ellas no podrán ser superiores al 10 por ciento del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "Estos apercibimientos podrán ser tenidos en cuenta, como"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "If the exam leaks, the company pays for doing it again",
+   "data": {
+    "amount": "todos los gastos que conllevara la repetición del ejercicio"
+   },
+   "note": "No limit is set",
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "En caso de filtración demostrada de los cuestionarios (cuadernillos de examen)"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "la empresa adjudicataria se haría cargo de todos los gastos que conllevara la repetición del ejercicio de que se trate"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means asked for",
+   "data": {
+    "cause": "el carácter de obligación contractual esencial"
+   },
+   "note": "Changing them needs the permission of the buyer.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El empresario estará obligado a prestar el servicio con los medios materiales y/o personales detallados de forma expresa en el pliego de prescripciones técnicas. Al puntual, exacto y preciso cumplimiento de esta circunstancia se le atribuye el carácter de obligación contractual esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Al cumplimiento de dichos compromisos se le atribuye el carácter de obligación contractual esencial"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "The exam papers watched at any hour",
+   "data": {
+    "duty": "custodia de dichos cuestionarios durante las veinticuatro horas del día, los siete días de la semana"
+   },
+   "note": "The making of the exam papers is also filmed 24 hours a day.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "el adjudicatario deberá garantizar la correcta custodia de dichos cuestionarios durante las veinticuatro horas del día, los siete días de la semana"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Los locales estarán vigilados en todo momento por una empresa de seguridad de las incluidas en el Registro de la Dirección General de la Policía"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the servers may be",
+   "level": "serious",
+   "data": {
+    "first": "dentro del Espacio Económico Europeo (EEE) u otro espacio considerado de seguridad equivalente",
+    "second": "en el espacio de la Unión Europea"
+   },
+   "note": "The strict one is the technical document.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "la empresa que representa realizará el tratamiento de datos de carácter personal dentro del Espacio Económico Europeo (EEE) u otro espacio considerado de seguridad equivalente por la Comisión Europea"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "En el caso de tener servicios de computación en la nube (cloud computing), deben de estar ubicados en el espacio de la Unión Europea"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price: the total amount",
+   "data": {
+    "points": "75",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "more than 15 percentage points under the average, and over 70 % of the points that are not price; with one bid, more than 25 % under the budget and the same 70 %",
+    "minimum": "12,5 of the 25 points of the technical proposal"
+   },
+   "note": "The unit prices get no points, but they are what is paid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "OFERTA ECONÓMICA. Ajustada al modelo II. Hasta 75 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "(Presupuesto de licitación) –(Oferta que se valora)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "(Presupuesto de licitación) –(Oferta más económica)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "inferior en más de 15 unidades porcentuales a la media aritmética de las ofertas económicas presentadas, y simultáneamente la puntuación obtenida por los criterios cualitativos supere el 70%"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "cuando esta sea inferior en más de un 25 % al presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Será requisito necesario obtener una puntuación mínima de 12,5 puntos en este criterio para que el licitador pueda continuar en el proceso selectivo"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Anexo I: declaration",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It includes the promise of means and the group of companies.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la apertura del sobre nº 1, referido en la cláusula 9.2, que deberá contener tanto la declaración responsable como la documentación correspondiente a los criterios evaluables mediante juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Declaración responsable del licitador indicando que cumple las condiciones establecidas legalmente para contratar con la Administración"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "que deberá ajustarse necesariamente al modelo establecido en el Anexo I al presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo I bis: whether the servers will be subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "The model has a box for no. Anexo I ter, with the place of the servers, is only compulsory for the winner.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Los licitadores deberán indicar, conforme al modelo fijado en el Anexo I.bis., sí tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "With the measures of security and confidentiality. The pages over 20 are not read. Anything about the price in this envelope leaves the company out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la apertura del sobre nº 1, referido en la cláusula 9.2, que deberá contener tanto la declaración responsable como la documentación correspondiente a los criterios evaluables mediante juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Documentación relativa a la proposición evaluable mediante criterios que dependen de un juicio de valor con un índice identificativo firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "El documento no podrá exceder de 20 páginas para su impresión en A4, en letra arial, tamaño 11, interlineado 1,15"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Cada empresa licitadora deberá presentar, en su oferta técnica, una memoria explicativa especificando la forma y medios que emplearía para garantizar la seguridad en las distintas fases del procedimiento"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to set up a joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la apertura del sobre nº 1, referido en la cláusula 9.2, que deberá contener tanto la declaración responsable como la documentación correspondiente a los criterios evaluables mediante juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Cuando dos o más empresas concurran a la licitación agrupados en UTE, deberá aportarse el compromiso de constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo I of each company of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la apertura del sobre nº 1, referido en la cláusula 9.2, que deberá contener tanto la declaración responsable como la documentación correspondiente a los criterios evaluables mediante juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Cada empresa participante aportara la declaración responsable conforme al modelo del Anexo I al presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the ROLECE application and declaration on it",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that have applied but are not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Anexo II: price bid",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "la apertura del sobre nº 2 relativo a la Proposición evaluable mediante aplicación de fórmulas"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "La proposición económica se presentará redactada conforme al modelo fijado en el Anexo II al presente pliego, firmada en todas sus páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Three samples of each printed item",
+   "data": {
+    "envelope": "por registro físico"
+   },
+   "note": "The rest of the bid is only electronic.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "los licitadores deberán aportar por registro físico la siguiente documentación: Tres ejemplares de cuadernillo de examen, cuadernillo de respuesta de desarrollo, hoja de respuesta, bolsa de fuelle y sobre"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "La empresa licitadora deberá presentar en su propuesta técnica tres originales del cuadernillo de examen con el sistema de precinto y apertura que utilizaría"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Sheet with the contents of the envelope",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "En el interior de cada sobre se hará constar en hoja independiente su contenido, enunciado numéricamente"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Un ÍNDICE firmado por el licitador en el que se reseñe que la documentación incluida en el sobre se refiere a «Oferta técnica»"
+    }
+   ]
+  }
+ ]
+}

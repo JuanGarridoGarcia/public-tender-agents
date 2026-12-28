@@ -1,0 +1,874 @@
+{
+ "tender": "19965330",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, compared with the average yearly value of the contract",
+   "data": {
+    "times": "una vez y media"
+   },
+   "note": "The contract lasts two years, so the yearly value is enough. The document gives no figure in euros. With the whole estimated value (118,513.25 €) it would be 177,769.88 €",
+   "calculated": "1.5 * 49380.52 / 2 = 37035.39",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "equivalente a una vez y media el valor estimado del contrato o al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Insurance for damages to others, shown before the award",
+   "data": {
+    "minimum": "143.401,03 €"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "Page 53 says 100.000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "con una cobertura mínima de 143.401,03 €"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "El contratista deberá presentar previamente a la adjudicación copia de la póliza de seguro"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the best of the last three years, compared with the average yearly value of the contract",
+   "data": {
+    "percentage": "70 por ciento"
+   },
+   "note": "Companies less than five years old show instead an average of 30 workers in the last year (page 17)",
+   "calculated": "0.70 * 49380.52 / 2 = 17283.18",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "people": "1",
+    "years": "3 años",
+    "certificate": "Liferay Application Developer o Frontend Developer Certification"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "1 director de proyecto"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El primero deberá tener una experiencia mínima de 3 años, los programadores senior de 2 años y el junior de 1 año"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Todos ellos deberán contar con certificación “Liferay Application Developer” o “Frontend Developer Certification”"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior programmers",
+   "data": {
+    "people": "2",
+    "years": "2 años",
+    "certificate": "Liferay Application Developer o Frontend Developer Certification"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "2 programadores Senior"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El primero deberá tener una experiencia mínima de 3 años, los programadores senior de 2 años y el junior de 1 año"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Todos ellos deberán contar con certificación “Liferay Application Developer” o “Frontend Developer Certification”"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Junior programmer",
+   "data": {
+    "people": "1",
+    "years": "1 año",
+    "certificate": "Liferay Application Developer o Frontend Developer Certification"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "1 programador Junior"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El primero deberá tener una experiencia mínima de 3 años, los programadores senior de 2 años y el junior de 1 año"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Todos ellos deberán contar con certificación “Liferay Application Developer” o “Frontend Developer Certification”"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS), for the making and support of applications",
+   "data": {
+    "level": "nivel medio"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la Certificación en el Esquema Nacional de Seguridad nivel medio, al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Diseño, desarrollo, instalación, soporte y mantenimiento de aplicaciones"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National security scheme (ENS), for the data centre and its services",
+   "data": {
+    "level": "nivel medio"
+   },
+   "note": "Page 22 also treats the two certificates apart",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Centro de Proceso de Datos y servicios asociados de instalación, operación, asistencia técnica y soporte"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "la Certificación en el Esquema Nacional de Seguridad nivel medio, al menos"
+    },
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "Certificación de Conformidad con el Esquema Nacional de Seguridad, de categoría MEDIA"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Quality, or equivalent",
+   "data": {
+    "standard": "ISO 9.001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 9.001 (calidad)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Environment, or equivalent",
+   "data": {
+    "standard": "ISO 14.001"
+   },
+   "note": "Page 78 also asks for it as a special condition of the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 14.001 (gestión ambiental)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Making of computer applications, or equivalent",
+   "data": {
+    "standard": "ISO 15.504"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 15.504 (diseño y desarrollo aplicaciones informáticas)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Management of computer services, or equivalent",
+   "data": {
+    "standard": "ISO 20.000"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 20.000 (gestión del servicio TI)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Information security, or equivalent",
+   "data": {
+    "standard": "ISO 27.001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 27.001 (gestión de la seguridad)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Management of privacy, or equivalent",
+   "data": {
+    "standard": "ISO 27.701"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 27.701 (Sistema de Gestión de Información de Privacidad)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Security in the cloud, or equivalent",
+   "data": {
+    "standard": "ISO 27.017"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 27.017 (seguridad en la nube)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Privacy in the cloud, or equivalent",
+   "data": {
+    "standard": "ISO 27.018"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 27.018 (privacidad en la nube)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Making of software, or equivalent",
+   "data": {
+    "standard": "ISO 33.000"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "El contratista deberá estar en posesión de determinadas certificaciones ISO o equivalentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "ISO 33.000 (desarrollo de software)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "The main data centre",
+   "data": {
+    "level": "TIER III"
+   },
+   "note": "The sentence goes on from page 18 to page 19",
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "El Datacenter Principal deberá disponer, como mínimo, de la certificación"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "TIER III. El Datacenter secundario deberá cumplir, al menos, las especificaciones de TIER III"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Register of bidders of the public sector",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the bid without VAT",
+   "data": {
+    "percentage": "5 por 100"
+   },
+   "condition": "Only the company chosen as winner",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "una garantía por importe del 5 por 100 del precio final ofertado por aquellos, excluido el IVA"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior technician for the support, always the same one",
+   "data": {
+    "people": "un técnico",
+    "level": "perfil senior"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Dentro del equipo de soporte y mantenimiento deberá existir un técnico, con perfil senior, asignado de forma permanente a Diputación de Segovia"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "The platform is down for longer than allowed, of the monthly fee",
+   "data": {
+    "percentage": "15%",
+    "worst": "50%"
+   },
+   "note": "The 50 % is for two months with faults in six. It must be up 99.95 % of the month (technical, page 37)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "se establecerá una penalización del 15% sobre la cuota mensual correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "Diputación de Segovia tendrá potestad de incrementar el porcentaje de penalización hasta aplicar un 50%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "10 % of the incidents of a month answered or solved late, of the monthly fee",
+   "data": {
+    "percentage": "10%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "Penalización mensual = Importe mensual del servicio alojamiento, soporte y mantenimiento x 10%"
+    },
+    {
+     "document": "administrative",
+     "page": 76,
+     "quote": "sobre el total de incidencias reportadas en un mes (se computa por meses naturales), al menos el 10% no alcanza los niveles de servicio fijados"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "10 % of the incidents of a month about the platform being down answered or solved late, of the monthly fee",
+   "data": {
+    "percentage": "15%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "Penalización mensual = Importe mensual de los servicios de alojamiento, soporte y mantenimiento y alojamiento x 15%"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Pages that take too long to load on three days of the month or more, of the monthly fee",
+   "data": {
+    "percentage": "15%"
+   },
+   "note": "The limit is 2 seconds (technical, page 38)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "Si el número de días del mes con esas circunstancias fuera de 3 o más días, se aplicará una penalización del 15% sobre el importe mensual"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The platform down for longer than allowed in two months out of six",
+   "data": {
+    "months": "2 meses",
+    "period": "6 meses"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "en un periodo de 6 meses se produjeran incumplimientos por indisponibilidad de la plataforma en 2 meses o más"
+    },
+    {
+     "document": "administrative",
+     "page": 77,
+     "quote": "o bien rescindir el contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the team or the certificates promised",
+   "data": {
+    "cause": "falta de adscripción de medios materiales o personales"
+   },
+   "note": "They are the team and the ISO certificates of pages 19 and 20",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "La falta de adscripción de medios materiales o personales"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Tienen el carácter de obligación esencial, a los efectos previstos en el art. 76.2 LCSP, el compromiso de dedicar o adscribir a la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "People on call all day and all year for when the platform is down",
+   "data": {
+    "hours": "24x7"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 37,
+     "quote": "ofrecerá soporte en modalidad 24x7. Este retén continuo deberá incluir un servicio a nivel de sistemas permanente"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The minimum of the insurance",
+   "level": "serious",
+   "data": {
+    "first": "143.401,03 €",
+    "second": "100.000 €"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "con una cobertura mínima de 143.401,03 €"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "seguro de responsabilidad civil por cuantía mínima de: 100.000 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What the silence of the buyer means when another company is going to handle personal data: a no, or a yes",
+   "level": "minor",
+   "data": {
+    "first": "La no respuesta a dicha solicitud equivale a oponerse",
+    "second": "si la Diputación de Segovia no manifiesta su oposición"
+   },
+   "note": "Page 59 speaks of changing the subcontractor, and page 65 of taking one on with five working days of notice",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "La no respuesta a dicha solicitud equivale a oponerse a dicho cambios"
+    },
+    {
+     "document": "administrative",
+     "page": 65,
+     "quote": "La subcontratación podrá llevarse a cabo si la Diputación de Segovia no manifiesta su oposición en el plazo establecido"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "30",
+    "formula": "30 * lowest bid / bid; a bid equal to the budget gets 0",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three, more than 10 below the average, and always over 25; four or more, more than 10 below the average. Without improvements offered: 28, 25, 15 (and always over 28) and 15"
+   },
+   "note": "The formula is a picture on page 21. Saying that it cannot be read, with its page, is also right",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Oferta económica: 30 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "se le asignarán 0 puntos sin necesidad de aplicar la fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "cuando concurran 2 licitadores, la que sea inferior en más de 20 unidades porcentuales de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "sea inferior al presupuesto base de licitación en más de 28 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "inferiores en más de 15 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Certificado de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado (ROLECE)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Declaración responsable realizada conforme al modelo establecido en el Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration about personal data, annex III",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Declaración responsable sobre tratamiento de datos personales (Anexo III)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical project, 40 pages at most",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It must have eleven sections, one of them the plan of work with a chart (page 24; technical, page 41)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Documentación relativa a criterios evaluables mediante un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Este documento tendrá una extensión máxima de 40 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CVs and certificates of the team",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "They go with the section of the project about the team",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se completará con los currículums laborales de los perfiles aportados, y los certificados profesionales"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "Documentación relativa a criterios evaluables mediante un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company and the commitment to form the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "cada empresa participante aportará declaración responsable al respecto"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "deberá aportarse el compromiso de constituir la unión temporal"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the same group, in annex I",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies of the same group that send different bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "El SOBRE \"A\" deberá incluir la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "deberán presentar declaración en la que hagan constar esta condición, conforme al Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, unit prices and improvements, annex II",
+   "data": {
+    "envelope": "B"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE “B”. OFERTA ECONÓMICA Y CRITERIOS OBJETIVOS EVALUABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "redactada conforme al modelo de oferta económica y mejoras, fijado en el Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Security certificates (ENS) of high level",
+   "data": {
+    "envelope": "B"
+   },
+   "condition": "If the company has them and wants those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "SOBRE “B”. OFERTA ECONÓMICA Y CRITERIOS OBJETIVOS EVALUABLES MEDIANTE FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Certificado ENS nivel alto del Centro de Proceso de Datos y servicios asociados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work that will be subcontracted, its amount and the companies",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If part of the work is subcontracted",
+   "note": "Annex I, in envelope A, has a place for it (page 87)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Los licitadores deberán indicar en su oferta la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Servers that will be used",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "El adjudicatario deberá identificar en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Los servidores utilizados y si los mismos fuesen objeto de subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents, with the reason",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "If part of the bid is confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1052 @@
+{
+ "tender": "18670630",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance, valid until the last day to bid",
+   "data": {
+    "amount": "100.000.00€"
+   },
+   "note": "The amount is written that way in the document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Seguro de responsabilidad civil por riegos profesionales, vigente hasta el fin del plazo de presentación de oferta, por importe igual o superior a (100.000.00€)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se presentará copia de la póliza y declaración responsable del compromiso de renovación"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years",
+   "data": {
+    "amount": "98.366,94€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "por importe igual o superior al valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "VALOR ESTIMADO 98.366,94€"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Three certificates of good execution of similar services of the last three years",
+   "data": {
+    "number": "tres",
+    "years": "tres (3) últimos años"
+   },
+   "note": "No minimum amount. Companies less than five years old prove it with an ISO 9001 quality certificate or an equivalent one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres (3) últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "través de tres certificados de conformidad/de buena ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se atenderá a los tres primeros dígitos del CPV"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director, specialist in territory, town planning and landscape",
+   "data": {
+    "number": "1",
+    "experience": "Mínimo 5 años de experiencia en la coordinación de estudios"
+   },
+   "note": "The academic training is only 'desired'. One person can cover several profiles if they have the training and experience of each (page 11)",
+   "calculated": {
+    "number": "The table describes one person for each post"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "DIRECTOR/A DEL PROYECTO"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Mínimo 5 años de experiencia en la coordinación de estudios para el sector público/privado, en España o en UE"
+    },
+    {
+     "document": "technical",
+     "page": 12,
+     "quote": "Experiencia específica en proyectos de análisis territorial, ordenación del te-rritorio, urbanismo o paisaje de características similares, desarrollados en Es-paña"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "El adjudicatario deberá disponer de un equipo técnico multidisciplinar"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician in environment, sustainability and geographic information systems",
+   "data": {
+    "number": "1",
+    "experience": "Mínimo 3 años de experiencia en proyectos similares, en España"
+   },
+   "note": "The academic training is only 'desired'. One person can cover several profiles if they have the training and experience of each (page 11)",
+   "calculated": {
+    "number": "The table describes one person for each post"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "TÉCNICO/A EN MEDIOAMBIENTE, SOSTENIBILIDAD Y SISTEMAS DE INFORMACIÓN GEOGRÁFICA"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Mínimo 3 años de experiencia en proyectos similares, en España"
+    },
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "Será imprescindible el manejo solvente de sistemas de informa-ción geográfica"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "El adjudicatario deberá disponer de un equipo técnico multidisciplinar"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician in tourism, public use and control of visitors",
+   "data": {
+    "number": "1",
+    "experience": "Mínimo 3 años de experiencia en proyectos similares, en España"
+   },
+   "note": "The academic training is only 'desired'. One person can cover several profiles if they have the training and experience of each (page 11)",
+   "calculated": {
+    "number": "The table describes one person for each post"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 13,
+     "quote": "TÉCNICO/A EN TURISMO, USO PÚBLICO Y CONTROL DE FLUJOS/ACCESOS"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Mínimo 3 años de experiencia en proyectos similares, en España"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "El adjudicatario deberá disponer de un equipo técnico multidisciplinar"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician in participation, governance and communication",
+   "data": {
+    "number": "1",
+    "experience": "Mínimo 3 años de experiencia en proyectos similares, en España"
+   },
+   "note": "The academic training is only 'desired'. One person can cover several profiles if they have the training and experience of each (page 11)",
+   "calculated": {
+    "number": "The table describes one person for each post"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "TÉCNICO/A EN PARTICIPACIÓN, GOBERNANZA Y COMUNICACIÓN"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Deberá contar con conocimientos en di-námicas participativas, análisis social, técnicas de encuesta y comunicación institucio-nal"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Mínimo 3 años de experiencia en proyectos similares, en España"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "El adjudicatario deberá disponer de un equipo técnico multidisciplinar"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technician in the legal, economic and tax framework of public management",
+   "data": {
+    "number": "1",
+    "experience": "Mínimo 5 años de experiencia en proyectos similares, en el ámbito nacional"
+   },
+   "note": "With knowledge of the tax rules of the Canary Islands. The academic training is only 'desired'. One person can cover several profiles if they have the training and experience of each (page 11).",
+   "calculated": {
+    "number": "The table describes one person for each post"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "TÉCNICO/A EN MARCO JURÍDICO, ECONÓMICO Y FISCAL DE LA GESTIÓN PÚBLICA"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Mínimo 5 años de experiencia en proyectos similares, en el ámbito nacional"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "con especial conocimiento del Régimen Económico y Fiscal de Canarias (REF)"
+    },
+    {
+     "document": "technical",
+     "page": 11,
+     "quote": "El adjudicatario deberá disponer de un equipo técnico multidisciplinar"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) or in the one of the Canary Islands",
+   "data": {
+    "when": "en la fecha final de presentación de ofertas"
+   },
+   "note": "The simplified procedure asks for it. Page 28 has a way out for those who are not obliged to be registered",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "se acreditará mediante la inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "deberán concurrir en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Que la entidad se halla inscrita en el Registro de Licitadores"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 por 100 del precio final ofertado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "la constitución de la garantía definitiva por importe del 5 por 100 del precio final ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "DEFINITIVA: [SI/NO] SI ASCIENDE A 5%"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "The buyer loses its funding because of the company",
+   "data": {
+    "amount": "una cantidad igual a la que éste tenga que reintegrar"
+   },
+   "note": "No ceiling. The company that does not keep what it offered also pays the difference with the next bid (page 40)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "tuviese como consecuencia la perdida de la financiación para la Consejería de Turismo y Empleo, este vendrá obligado a aportar a la entidad una cantidad igual a la que éste tenga que reintegrar"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "si la ejecución del proyecto no se hubiera terminado en plazo el contratista vendrá obligado a ejecutarla a su propio coste"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "A delay in the total time: the buyer can end the contract, keep the guarantee and get back all that it has paid",
+   "data": {
+    "amount": "pérdida de garantía definitiva y reintegro al órgano de contratación de las cantidades abonadas"
+   },
+   "note": "Or the legal 0.60 € a day for each 1,000 €, which the buyer can choose",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "por la resolución del contrato con pérdida de garantía definitiva y reintegro al órgano de contratación de las cantidades abonadas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing the solvency or falling into a ban on contracting during the contract",
+   "data": {
+    "cause": "incurrir en causa de prohibición de contratar, o falta de solvencia",
+    "days to correct it": "10 días"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "(falta de capacidad de obrar, incurrir en causa de prohibición de contratar, o falta de solvencia según la exigida por este pliego para licitar)"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "requerirá al contratista para su subsanación por plazo de 10 días, de no hacerlo se tramitará expediente de resolución"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "requerirá al contratista para su subsanación por plazo de 10 días"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Mantener los requisitos de aptitud para contratar (capacidad de obrar, no estar incurso en causa de prohibición de contratar de las previstas en LCAP 2017 y solvencia) exigidos por este Pliego para poder licitar"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means promised in the bid",
+   "data": {
+    "cause": "cuya efectiva adscripción se considera obligación esencial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "los licitadores deberán asumir el compromiso de adscribir a la ejecución del contrato los medios personales y materiales suficientes para llevarla a cabo adecuadamente, medios que deberán detallar en su oferta, y cuya efectiva adscripción se considera obligación esencial"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "cuya efectiva adscripción se considera obligación esencial"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Losing a licence or permit needed for the work",
+   "data": {
+    "cause": "la pérdida de vigencia de las mismas durante la ejecución obligará a tramitar expediente de resolución"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "mantener durante toda la vigencia del contrato las autorizaciones administrativas, permisos y licencias que la ejecución del proyecto demande, sin exclusión alguna, de manera que la pérdida de vigencia de las mismas durante la ejecución obligará a tramitar expediente de resolución"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "la pérdida de vigencia de las mismas durante la ejecución obligará a tramitar expediente de resolución"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether all the criteria are formulas or 25 points depend on a judgement",
+   "level": "serious",
+   "data": {
+    "first": "exclusivamente mediante la mera aplicación de fórmulas",
+    "second": "Criterios sujetos a juicios de valor ( 25 puntos)"
+   },
+   "note": "The number of envelopes depends on it: one if all are formulas, two if not (pages 23 and 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "con arreglo a criterio/s cuantificable/s exclusivamente mediante la mera aplicación de fórmulas"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "todos ellos por aplicación de fórmula matemática"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Criterios sujetos a juicios de valor ( 25 puntos)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many points a bid at the maximum price gets: none, or the ones of the formula",
+   "level": "serious",
+   "data": {
+    "first": "cero a la que iguale el presupuesto de licitación",
+    "second": "Px= Pm * Mo / Ox"
+   },
+   "calculated": {
+    "second": "The formula is drawn as an image on page 19 of the administrative document. It gives points to every bid, also to one at the maximum price"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Se otorgará la máxima puntuación a la oferta más baja que no haya sido rechazada y cero a la que iguale el presupuesto de licitación y al resto de las ofertas de acuerdo con la siguiente fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "“Mo” es la mejor oferta (precio más bajo)"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Px= Pm * Mo / Ox"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What is paid: a closed price for the study, or only the units ordered, without a minimum",
+   "level": "serious",
+   "data": {
+    "first": "el contrato no se adjudicará de manera global",
+    "second": "Importe total de la oferta"
+   },
+   "note": "The model of the bid has no unit prices and the work is one study for each island",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "el contrato no se adjudicará de manera global y que GESPROTUR no queda obligada a demandar una determinada cuantía de servicios"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "GESPROTUR abonará al adjudicatario el resultante de las unidades realmente ejecutadas"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Importe total de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "tomar a su cargo el citado contrato con estricta sujeción a los requisitos y condiciones exigidos en la convocatoria, por la cantidad de"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "por la cantidad de euros en cuyo precio deben entenderse incluidos todos los conceptos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the buyer can change the contract by up to 20%",
+   "level": "serious",
+   "data": {
+    "first": "IMPORTE DE LAS MODIFICACIONES PREVISTAS (IGIC EXCLUIDO): NO",
+    "second": "hasta un límite máximo del 20% del precio"
+   },
+   "note": "In the table of page 7 the box of the changes is ticked NO",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "IMPORTE DE LAS MODIFICACIONES PREVISTAS (IGIC EXCLUIDO): NO"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "durante la vigencia del contrato el órgano de contratación podrá acordar modificaciones de los proyectos y del contrato para cada Lote adjudicado hasta un límite máximo del 20% del precio, al alza o a la baja"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Estas modificaciones son aceptadas de manera incondicional por el contratista por el mero hecho de participar en la licitación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The budget with tax: the tax in the table is not the 7% and the sum does not give the total",
+   "level": "serious",
+   "data": {
+    "first": "21.154,18€",
+    "second": "105.770,90€"
+   },
+   "note": "7% of 98.366,94 is 6.885,69 and the total would be 105.252,63; 98.366,94 plus 21.154,18 would be 119.521,12",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "98.366,94€ 21.154,18€ 105.770,90€"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "CIENTO CINCO MIL SETECIENTOS SETENTA EUROS CON NOVENTA CÉNTIMOS (105.770,90 €)"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "TIPO DE IGIC APLICABLE: 7%"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "NOVENTA CÉNTIMOS (105.770,90 €). (IGIC INCLUIDO)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can be extended",
+   "level": "serious",
+   "data": {
+    "first": "se aplique la prórroga bilateral sometida a condición",
+    "second": "TOTAL: 5 meses"
+   },
+   "note": "Clause 8 and the table say that there is no extension",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "sin perjuicio de que se aplique la prórroga bilateral sometida a condición"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "TOTAL: 5 meses"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La adjudicación se realiza por el plazo de CINCO MESES"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "a contar desde la formalización del acta de inicio de la prestación del servicio, NO pudiéndose prorrogar"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The envelope of the price: number two, or A",
+   "level": "serious",
+   "data": {
+    "first": "sobre nº DOS",
+    "second": "SOBRE O ARCHIVO ELECTRÓNICO «A»"
+   },
+   "note": "A price in the envelope number one means that the company is out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "En el sobre nº DOS, denominado “Oferta económica y propuesta sujeta a evaluación posterior” deberá introducirse la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO «A» PROPOSICIÓN ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the five months start: the day of the starting act or the day after signing",
+   "level": "serious",
+   "data": {
+    "first": "desde la formalización del acta de inicio",
+    "second": "a partir del día siguiente a la formalización"
+   },
+   "note": "The technical document (page 17) allows both",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "por el plazo de CINCO MESES a contar desde la formalización del acta de inicio de la prestación del servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "El cómputo del plazo de ejecución del contrato comenzará a contarse a partir del día siguiente a la formalización del mismo"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The penalty for breaking the rules about subcontracting: up to a half, or a half",
+   "level": "minor",
+   "data": {
+    "first": "hasta un 50 por 100",
+    "second": "50 % del importe de lo subcontratado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "La imposición al contratista de una penalidad de hasta un 50 por 100 del importe del subcontrato"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "conllevará una penalización del 50 % del importe de lo subcontratado"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "35",
+    "formula": "35 * lowest / bid",
+    "abnormal": "one bidder, more than 25 points below the budget; two, more than 20 points below the other bid; three, more than 10 points below the average, leaving out the highest one if it is more than 10 points above, and always from 25 points below; four or more, more than 10 points below the average, worked out again without those that are more than 10 points above it"
+   },
+   "note": "The page also says that a bid equal to the budget gets zero, and the formula does not give that",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Mejor oferta económica. (35 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Px= Pm * Mo / Ox"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "sea inferior al presupuesto base de licitación en más de 25 unidades de porcentaje"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "la que sea inferior en más de 20 unidades de porcentaje a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "las que sean inferiores en más de 10 unidades de porcentaje a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades de porcentaje"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single procurement document (DEUC), annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "1º .DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC). A cumplimentar conforme a las indicaciones incluidas en el Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex X",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "2º .COMPROMISO DE CONSTITUCIÓN DE UNIÓN TEMPORAL DE EMPRESARIOS, EN SU CASO (Anexo X)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of the other companies to lend their means, annex XV",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "note": "Only the model is in the document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "MODELO COMPROMISO PARA LA INTEGRACIÓN DE LA SOLVENCIA CON MEDIOS EXTERNOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of belonging or not to a group of companies, annex XII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "3º. DECLARACIÓN DE PERTENENCIA A GRUPO EMPRESARIAL, (Personas Jurídicas). Conforme al modelo que se acompaña como Anexo XII. En caso de no pertenecer a ningún grupo empresarial, la declaración se realizará en ese sentido"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment of people and means, annex XIII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "se deberá presentar el Anexo XIII debidamente cumplimentado, de acuerdo con los perfiles del PPT"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "ADSCRIPCIÓN OBLIGATORIA DE MEDIOS ☒ SI"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "COMPROMISO DE ADSCRIPCIÓN DE MEDIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "note": "The declaration of accepting the Spanish courts is already in the model of the price bid, annexes II and III",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of reciprocity",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration, annex VII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "7º MODELO DECLARACIÓN RESPONSABLE ( Anexo VII)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the data in the register of bidders are up to date, annex VIII",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "8º DECLARACIÓN RESPONSABLE DE VIGENCIA DE DATOS ROLECE ( Anexo VIII)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the confidential documents, annex IX",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The list asks everybody for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "9º CONFIDENCIALIDAD DE DATOS ( Anexo IX)"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Los licitadores deberán indicar qué documentos (o parte de los mismos) o datos de los incluidos en las ofertas tienen la consideración de confidenciales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration under the general law on subsidies, annex XIV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "10º LEY GENERAL DE SUBVENCIONES (Anexo XIV)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Memory for the criteria that depend on a judgement",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Three criteria: team and organisation, method and timetable, and similar works; font 11, at most 10 pages each",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "junto con la documentación cuya valoración dependa de los juicios de valor relacionados en el presente pliego"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Para CADA criterio estipulado se deberá realizar una memoria que podrá entregarse por separado o en conjunto"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "Límite de CADA MEMORIA: 10 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Límite de cada memoria: 10 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "se deberá realizar una memoria que podrá entregarse por separado o en conjunto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex II (annex III for companies that are not Spanish)",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It also says if the visual presentation and the layout of the study are offered, 20 points each",
+   "calculated": {
+    "envelope": "DOS is 2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "En el sobre nº DOS, denominado “Oferta económica y propuesta sujeta a evaluación posterior” deberá introducirse la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La oferta económica será formulada conforme al modelo que se adjunta como Anexos II o III de este Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "PRESENTACIÓN DEL ESTUDIO EN SOPORTE VISUAL SI/ NO MAQUETACIÓN DEL ESTUDIO SI/ NO"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se consignará en el modelo de proposición económica la expresión SI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En estos casos cada una de las empresas deberá presentar asimismo su DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company whose means are used",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "If the bid uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "En caso de que la solvencia o adscripción de medios exigida se cumpla con medios externos al licitador, deberá presentarse un DEUC por el licitador y por cada uno de los medios adscritos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the content",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "En su interior se hará constar en hoja independiente su contenido, ordenado numéricamente. El sobre nº UNO"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se deberán presentar los documentos originales, sellados y firmados junto con índice de todos ellos"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "El sobre nº UNO, denominado “Documentación Administrativa y propuesta sujeta a evaluación previa” contendrá los documentos 1º a 10º del apartado A)"
+    }
+   ]
+  }
+ ]
+}

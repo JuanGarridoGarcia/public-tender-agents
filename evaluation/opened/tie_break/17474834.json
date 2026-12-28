@@ -1,0 +1,936 @@
+{
+ "tender": "17474834",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "186.200,00€",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "El licitador deberá disponer un volumen anual de negocios, referido al mejor ejercicio dentro de los tres últimos disponibles, en función de las fechas de constitución o del inicio de actividades del empresario y de presentación de las ofertas, de, al menos, el valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Valor estimado del contrato: 186.200,00€"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance",
+   "data": {
+    "amount": "500.000 euros"
+   },
+   "note": "The document contradicts itself: the double of the estimated value is 372.400 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "se justifica exigir un seguro de responsabilidad civil por importe de 500.000 euros, el doble del valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "Justificante de la existencia de un seguro de responsabilidad civil por riesgos por importe equivalente al doble del valor estimado"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies done",
+   "data": {
+    "amount": "el indicado en el artículo 89.3 LCSP",
+    "period": "los tres últimos años"
+   },
+   "note": "The document gives no figure, only the article of the law. Companies less than 5 years old may show samples and videos of the tool and their technical staff instead.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Una relación de los principales suministros realizados de igual o similar naturaleza de los que constituyen el objeto del contrato en el curso de, como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "El importe anual acumulado en el año de mayor ejecución será el indicado en el artículo 89.3 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "The tool already installed in Spanish research centres",
+   "data": {
+    "amount": "5 centros de investigación"
+   },
+   "note": "Companies less than 5 years old may show samples and videos of the tool and their technical staff instead.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "se deberá acreditar la instalación de la herramienta en, al menos, 5 centros de investigación que formen parte del Sistema Español de Ciencia, Tecnología e Innovación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager",
+   "data": {
+    "number": "un/a",
+    "experience": "experto en la herramienta"
+   },
+   "note": "No degree or years of experience are given. The team of the bid has to do the work.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "personal clave que se adscribiría al contrato, que estaría formado al menos por un/a responsable de proyecto, un/a analista funcional y dos programadores/as"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Deberá ser personal técnico experto en la herramienta y en los entornos tecnológicos y funcionales descritos dentro del alcance del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional analyst",
+   "data": {
+    "number": "un/a",
+    "experience": "experto en la herramienta"
+   },
+   "note": "No degree or years of experience are given. The team of the bid has to do the work.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "personal clave que se adscribiría al contrato, que estaría formado al menos por un/a responsable de proyecto, un/a analista funcional y dos programadores/as"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Deberá ser personal técnico experto en la herramienta y en los entornos tecnológicos y funcionales descritos dentro del alcance del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Programmers",
+   "data": {
+    "number": "dos",
+    "experience": "experto en la herramienta"
+   },
+   "note": "No degree or years of experience are given. The team of the bid has to do the work.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "personal clave que se adscribiría al contrato, que estaría formado al menos por un/a responsable de proyecto, un/a analista funcional y dos programadores/as"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Deberá ser personal técnico experto en la herramienta y en los entornos tecnológicos y funcionales descritos dentro del alcance del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001",
+   "data": {
+    "certificate": "ISO 9001 (o similar)"
+   },
+   "note": "New companies need it too.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Norma ISO 9001 (o similar) par gestión de la calidad"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "27001 (o similar)"
+   },
+   "note": "New companies need it too.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Certificación 27001 (o similar) para l gestión de seguridad de la información"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Esquema Nacional de Seguridad of the company",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad",
+    "level": "nivel medio"
+   },
+   "note": "New companies need it too.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 61,
+     "quote": "Acreditación del licitador conforme al Esquema Nacional de Seguridad (nivel medio)"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Esquema Nacional de Seguridad of the cloud",
+   "data": {
+    "certificate": "Esquema Nacional de Seguridad (ENS)"
+   },
+   "note": "The document gives no level for the cloud. Another valid proof is accepted.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "Dicho entorno deberá cumplir con los requisitos del Esquema Nacional de Seguridad (ENS), de acuerdo con el Real Decreto 311/2022, de 3 de mayo, debiendo el licitador acreditar dicho cumplimiento mediante certificación vigente u otro medio válido en Derecho"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5 % del precio final ofertado"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Garantía definitiva: 5 % del precio final ofertado, excluido el IVA"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Garantía Definitiva correspondiente al 5 % del precio final ofertado, sin IVA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "5 % del precio final ofertado"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "note": "The characteristics table says there is no extra guarantee.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "el importe de la garantía se incrementará un 5 % del precio final ofertado, excluido el IVA"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "The tool does not work on 1 January 2026",
+   "data": {
+    "cause": "no se pudieran cumplir para poder funcionar con la nueva herramienta de gestión en la fecha prevista, siendo ésta el 1 de enero de 2026"
+   },
+   "note": "The penalties are the legal ones, 0,60 € a day for each 1.000 €.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "En caso de que los trabajos de migración de datos e implantación no se pudieran cumplir para poder funcionar con la nueva herramienta de gestión en la fecha prevista, siendo ésta el 1 de enero de 2026, el contratista asumirá las penalizaciones correspondientes y, en último término, el Consorcio quedará facultado para instar a la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "What is supplied does not match the bid",
+   "data": {
+    "cause": "La concordancia de los bienes suministrados"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "La concordancia de los bienes suministrados, salvo previa conformidad escrita del órgano de contratación, con las muestras, documentación técnica o referencias aportadas en la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "son causas de resolución del contrato las establecidas en el punto “17.2. Condiciones esenciales y especiales de ejecución” de este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Incidents of the cloud are also solved out of working hours",
+   "data": {
+    "critical": "12 no laborales"
+   },
+   "note": "The important ones in 24 hours out of working time and the small ones in 72. The help for the users is only in working hours (page 24)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 24,
+     "quote": "Incidencia crítica. Prioridad Alta: 3 horas laborales o 12 no laborales"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Handing over the tool and its licences",
+   "data": {
+    "deadline": "7 días desde la formalización del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Entrega de la herramienta y licencias 7 días desde la formalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "La entrega de la herramienta y sus licencias se hará en el plazo de siete días desde la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Amount of the insurance",
+   "level": "serious",
+   "data": {
+    "first": "equivalente al doble del valor estimado",
+    "second": "500.000 euros"
+   },
+   "note": "The double of 186.200 € is 372.400 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "un seguro de responsabilidad civil por riesgos por importe equivalente al doble del valor estimado"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "exigir un seguro de responsabilidad civil por importe de 500.000 euros, el doble del valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Valor estimado del contrato: 186.200,00€"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Extra guarantee for an abnormally low bid",
+   "level": "serious",
+   "data": {
+    "first": "Garantía complementaria: NO",
+    "second": "se incrementará un 5 %"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 53,
+     "quote": "Garantía complementaria: NO"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "el importe de la garantía se incrementará un 5 % del precio final ofertado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the warranty starts: with the delivery, or when the contract ends",
+   "level": "serious",
+   "data": {
+    "first": "a contar desde la entrega y recepción de los distintos bienes",
+    "second": "a contar desde la finalización del contrato"
+   },
+   "note": "The contract lasts about two years and three months",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "a contar desde la entrega y recepción de los distintos bienes"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Se establece un plazo de garantía de 3 meses, o el superior que el adjudicatario hubiera ofertado, a contar desde la finalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the price is set: a fixed price for all, or prices for each unit",
+   "level": "serious",
+   "data": {
+    "first": "Tanto alzado: SÍ",
+    "second": "Precios unitarios: SÍ"
+   },
+   "note": "The model of the bid only asks for one total. With prices for each unit, the guarantee would be worked out on the budget (page 26)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "a. Tanto alzado: SÍ b. Tanto alzado con precio cerrado (sin variación aun con modificaicones) c. Precios unitarios: SÍ"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the tool has to be working",
+   "level": "serious",
+   "data": {
+    "first": "3 meses desde la formalización del contrato",
+    "second": "1 de enero de 2026"
+   },
+   "note": "They only agree if the contract is signed on or before 1 October 2025.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "3 meses desde la formalización del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 21,
+     "quote": "en la fecha prevista, siendo ésta el 1 de enero de 2026, el contratista asumirá las penalizaciones correspondientes"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "38",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bid: more than 25 points below the budget; two: more than 20 points below the other; three or more: more than 10 points below the average"
+   },
+   "note": "The formula is written P = 38 * (1 - (1 - mo/O)). With three bids, also more than 25 points below",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Criterio 1 Oferta Económica: Ponderación hasta 38 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "“mo” es la mejor oferta “O” es el valor cuantitativo de la oferta que se valora"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It has to give an e-mail address for the notices.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "según DEUC para los procedimientos de licitación cuyo valor estimado sea superior a 140.000,00 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Valor estimado del contrato: 186.200,00€"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Declaración responsable acreditativa del cumplimiento de los requisitos previos conforme al artículo 140 y 141 de la LCSP, según DEUC"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of SME and group of companies, Annex 4",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Declaración de PYME y/o pertenencia a un grupo de empresas: las empresas deberán aportar el documento cumplimentado según modelo del ANEXO 4"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información pertinente"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "se deberá cumplimentar un documento por la empresa licitadora y otro por la empresa cuyos medios se adscriben"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each member of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 58,
+     "quote": "Cuando concurra a la licitación agrupado en una UTE, se deberá cumplimentar un documento por cada una de las empresas que constituyan la UTE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of joint venture, Annex 5",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se aportará una declaración responsable conforme al modelo del ANEXO 5"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts, Annex 11",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "según modelo del ANEXO 11 de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Las empresas extranjeras, en los casos en que el contrato vaya a ejecutarse en España, deberán aportar una"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that having helped to prepare the tender does not harm the others",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that helped to prepare the tender",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "deberá aportar una declaración de que dicha participación no vulnera el principio de igualdad de trato con otros licitadores ni falsea la competencia"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of why the company does not need an equality plan",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that do not have to have the plan",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "deberá remitirse una declaración responsable en la que se detalle el motivo de la no obligación"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se aportará la declaración que se indique en el ANEXO 3 de este pliego en relación a “otra documentación”"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "En el caso de tratarse de una empresa de 50 o más trabajadores, deberá aportar un Plan de Igualdad vigente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Descriptive report of the project and the systems",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "El licitador incluirá en su propuesta (Sobre nº 2) una memoria descriptiva del proyecto y de la arquitectura de sistemas"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "La inclusión de catálogos u otro tipo de documentación no exime de la presentación de la memoria descriptiva"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Summary table of the supply, Annex 7 bis",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 2"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Presenta el siguiente cuadro resumen de la documentación técnica presentada para la acreditación de los requisitos técnicos mínimos"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "SÍ y se cumplimentará según lo establecido en el Anexo 7 y 7 Bis"
+    },
+    {
+     "document": "administrative",
+     "page": 68,
+     "quote": "Se cumplimentarán los siguientes cuadros y se aportará, además, la Memoria Descriptiva del Suministro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Disaster recovery plan",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "Deberá presentarse un plan de recuperación ante desastres (Disaster Recovery Plan)"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "El licitador incluirá en su propuesta (Sobre nº 2)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List, CVs and hours of the team",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Los licitadores deberán presentar la relación, curriculum vitae y horas de dedicación del personal clave"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "que se presente detalle de la dedicación en horas de cada uno de los profesionales asignados al proyecto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Video that shows the tool in four situations",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 20,
+     "quote": "los ofertantes deberán proporcionar al menos un video demostrativo de la funcionalidad de la herramienta en las siguientes situaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 67,
+     "quote": "Se valorará la claridad y adaptación a los requisitos solicitados de las cuatro situaciones"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, Annex 9",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 3"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "La proposición económica, debidamente firmada y fechada, deberá ajustarse al modelo que figura en el ANEXO 9"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid for the other criteria with a formula, Annex 9 bis",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 3"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "deberá cumplimentarse el modelo conforme al ANEXO 9 Bis"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "ANEXO A INCLUIR EN EL SOBRE 3"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "UNE 166002 certificate",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "To win those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 3"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Se darán 2 puntos por acreditar la certificación vigente de la UNE 166002 (o similar)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "En el interior de cada uno de los sobres o archivos se hará constar, en hoja independiente, un índice de su contenido"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of confidential documents, Annex 6",
+   "data": {
+    "envelope": "each one"
+   },
+   "condition": "Companies with something confidential",
+   "note": "The model speaks only of envelope 2.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "una declaración a incluir en cada sobre, designando qué documentos administrativos y técnicos y datos presentados son, a su parecer, constitutivos de ser considerados confidenciales"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "De no aportarse esta declaración se considerará que ningún documento o dato posee carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Equality plan and proof that it is registered",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with 50 or more workers",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "11.1 SOBRE O ARCHIVO 1 (DOCUMENTACIÓN ACREDITATIVA DE CUMPLIMIENTO DE LOS REQUISITOS PREVIOS)"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "En el caso de tratarse de una empresa de 50 o más trabajadores, deberá aportar un Plan de Igualdad vigente"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "será necesario aportar también la acreditación de que dicho Plan de Igualdad se encuentra debidamente inscrito"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "se aportará la declaración que se indique en el ANEXO 3 de este pliego en relación a “otra documentación”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Plans, rules and certificates on data protection and security, with the proof of the ENS of the cloud",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "ESTA DOCUMENTACIÓN DEBERÁ PRESENTARSE EN EL SOBRE 2"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "En la propuesta técnica deben especificarse los planes, la normativa y las certificaciones en materia de protección de datos y seguridad informática"
+    },
+    {
+     "document": "technical",
+     "page": 18,
+     "quote": "debiendo el licitador acreditar dicho cumplimiento mediante certificación vigente u otro medio válido en Derecho"
+    }
+   ]
+  }
+ ]
+}

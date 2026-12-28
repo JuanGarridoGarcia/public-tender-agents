@@ -1,0 +1,712 @@
+{
+ "tender": "20359050",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years, the budget with VAT",
+   "data": {
+    "amount": "122.000,00"
+   },
+   "note": "The published record says that it is the budget of the lots of the bid: with VAT, 62.000, 21.000, 24.000 and 15.000 €. The document does not say it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "referido al año de mayor volumen de negocio de los últimos tres concluidos, sea al menos, equivalente al presupuesto de licitación (I.V.A. incluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "es de CIENTO VEINTIDÓS MIL EUROS (122.000,00.-Euros)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the best of the last three years",
+   "data": {
+    "amount": "70% del presupuesto de licitación (I.V.A. incluido)",
+    "years": "tres últimos años"
+   },
+   "note": "Similar means the same CPV code. The published record says it is the budget of the lots of the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "en el indicado plazo de los tres últimos años, de una experiencia mínima acreditada en la prestación de servicios de similares características"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% del presupuesto de licitación (I.V.A. incluido)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "efectuados durante los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE)"
+   },
+   "note": "The register of Andalusia is valid too, and so is having applied before the last day for bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "las empresas licitadoras deberán estar inscritas en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE) o, en su caso, en el Registro Oficial de Licitadores de la Comunidad Autónoma de Andalucía"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del presupuesto base de licitación, excluido el IVA"
+   },
+   "note": "It can be kept back from the first payment",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "La garantía definitiva será del 5% del presupuesto base de licitación, excluido el IVA"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Very serious fault: missing a deadline or a duty, starting late or repeated failures",
+   "data": {
+    "penalty": "10% del precio del contrato, IVA excluido"
+   },
+   "note": "Minor faults cost 1% and serious faults 5%",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Incumplimientos muy graves: 1. El incumplimiento de los plazos y obligaciones establecidos"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "la resolución podrá sustituirse por una penalidad del 10% del precio del contrato, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means offered",
+   "data": {
+    "cause": "El incumplimiento de esta obligación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "El contratista se compromete a adscribir a la ejecución del contrato los medios materiales, tecnológicos y humanos ofrecidos en su propuesta, obligándose a su mantenimiento durante el tiempo de duración del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "El incumplimiento de esta obligación podrá ser determinante de la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Very serious breaches, such as more than three serious ones",
+   "data": {
+    "limit": "más tres ocasiones"
+   },
+   "note": "Missing a deadline or starting late is also a very serious breach, and the guarantee is lost",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "La reiteración en los incumplimientos considerados graves en más tres ocasiones"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Los incumplimientos muy graves producirán la resolución del contrato y, en su caso, la reclamación de daños y perjuicios ocasionados"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Los incumplimientos reiterados en la entrega de los materiales y albaranes en tiempo y forma, según lo dispuesto en el Pliego Técnico, superiores a los considerados como graves en la misma anualidad"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "cause": "El incumplimiento de los criterios que sirvieron de base para la valoración de las ofertas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El incumplimiento de los criterios que sirvieron de base para la valoración de las ofertas tendrá carácter de obligación esencial y su incumplimiento dará lugar a la imposición de las penalidades previstas en la cláusula 34 del presente pliego, o a los efectos previstos en el artículo 211.1,f) de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the 60 days to deliver start",
+   "level": "serious",
+   "data": {
+    "first": "a partir de la fecha de formalización",
+    "second": "desde la fecha de adjudicación"
+   },
+   "note": "The contract cannot be signed until 15 working days after the award, and a late delivery can end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SESENTA DÍAS contados a partir de la fecha de formalización del mismo"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El material ofertado deberá ser entregado en un plazo máximo de 60 días desde la fecha de adjudicación del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Number of servers of lot 4",
+   "level": "serious",
+   "data": {
+    "first": "Cantidad exacta a suministrar: 2",
+    "second": "mayor número de unidades a las indicadas como cantidades mínimas"
+   },
+   "note": "A bid with the exact number gets no points",
+   "calculated": {
+    "second": "The sentence starts on page 12 and ends on page 13"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 6,
+     "quote": "Cantidad exacta a suministrar: 2"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "La oferta que presente un precio unitario que supongan la misma cantidad de unidades indicadas como mínimas en la documentación técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "de las que resulten un mayor número de unidades a las indicadas como cantidades"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "mínimas, que cumpla todas las condiciones de los Pliegos"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Lote 4 UDS MÍNIMAS UDS OFERTADAS"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Penalty of the minor faults",
+   "level": "serious",
+   "data": {
+    "first": "1% del precio del contrato",
+    "second": "5% del precio del contrato"
+   },
+   "note": "The second sentence closes the list of the serious faults, so it is probably about them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Los incumplimientos leves se penalizarán económicamente con el 1% del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Los incumplimientos leves se penalizarán económicamente con el 5% del precio del contrato, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the contract lasts",
+   "level": "serious",
+   "data": {
+    "first": "un año",
+    "second": "SESENTA DÍAS"
+   },
+   "note": "Page 5 says two months",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "según la duración inicial de un año, I.V.A. y demás gastos incluidos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "El plazo de duración inicial del contrato será de SESENTA DÍAS"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The costs do not add up to the budget",
+   "level": "minor",
+   "data": {
+    "first": "85.438,95 € + 2.520,66 € + 12.886,84 €",
+    "second": "100.826,45 €"
+   },
+   "note": "They add up to 100,846.45 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EVENTUALES.. 85.438,95 € B.- COSTES INDIRECTOS.. 2.520,66 € C.- GTOS GRLES/BENEFICIO INDUSTRIAL.. 12.886,84 € PRESUPUESTO LICITACIÓN SIN IVA.. 100.826,45 €"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many award criteria there are",
+   "level": "minor",
+   "data": {
+    "first": "UN ÚNICO CRITERIO DE ADJUDICACIÓN",
+    "second": "varios criterios de adjudicación"
+   },
+   "note": "The price has the 100 points (page 12)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "CON UN ÚNICO CRITERIO DE ADJUDICACIÓN"
+    },
+    {
+     "document": "administrative",
+     "page": 41,
+     "quote": "mediante procedimiento abierto con varios criterios de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "From how many workers the company needs an equality plan",
+   "level": "serious",
+   "data": {
+    "first": "50 o más personas trabajadoras",
+    "second": "más de 100 personas trabajadoras"
+   },
+   "note": "The model of annex VI is out of date",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Las personas licitadoras que tengan 50 o más personas trabajadoras deberán acreditar la elaboración, inscripción en el Registro Laboral correspondiente y aplicación efectiva del plan de igualdad"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Que emplea a más de 100 personas trabajadoras y cumple con lo establecido en el apartado 2 del artículo 45"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Unit price of each lot",
+   "data": {
+    "points": "100",
+    "formula": "100 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The price is the only criterion and each lot is scored on its own. A bid with the highest price gets no points. The whole budget of each lot is spent: a lower price means more units.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Oferta económica: hasta 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se valorará con la máxima puntuación la oferta que menor precio unitario por equipo presente de cada uno de los lotes"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "OFERTA MENOR P = 100 X .. OFERTA A VALORAR"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se estará a lo dispuesto en el artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se valorará con 0 puntos, valorándose las demás ofertas de forma"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "European single document (DEUC)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "1.- Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of not being banned, annex I, or DEUC, of the companies that lend their means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the bidder uses the means of other companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "se aportará declaración responsable de la empresa que presta su solvencia, haciendo constar que no se halla incursa en ninguna de las prohibiciones para contratar"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of being allowed to do the work in their own country",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of other countries of the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "2.- En el caso de las empresas no españolas de Estados miembros de la Unión Europea deberán declarar que se encuentran habilitadas para realizar la prestación de que se trate"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy, with the report of reciprocity",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán acreditar su capacidad de obrar mediante informe expedido por la Misión Diplomática Permanente u Oficina Consular de España"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "acompañado del informe de reciprocidad a que se refiere el artículo 68 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration accepting the Spanish courts",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "4.- Las empresas no españolas deberán presentar una declaración de sumisión a la jurisdicción de los Juzgados y Tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the same group",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If companies of the same group also bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "5.- Declaración a los efectos previstos en el artículo 86 del RGLCAP referida a la presentación de proposiciones a esta licitación por empresas pertenecientes a un mismo grupo, en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "documento indicando los nombres y circunstancias de las empresas que constituyan la unión temporal y la participación de cada una de ellas, así como que asumen el compromiso de constituirse formalmente en unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Contact details, annex 0",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "7.- Escrito firmado por la empresa licitadora, en el que conste la dirección de correo electrónico, el número de teléfono, fax y nombre y apellidos de la persona a la que se dirigirán las comunicaciones"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register and declaration of having sent the papers",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the company has applied to the register and is not in it yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "La acreditación de esta circunstancia tendrá lugar mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "One for each lot, with the units and the unit price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "la proposición económica que se ajustará al modelo contenido en el ANEXO II del presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report of the equipment offered",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It gives no points, but it shows that the equipment meets the document",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "9.- Memoria técnica. Los licitadores deberán presentar junto con su oferta económica, una memoria descriptiva de los equipos ofertados"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "se acreditarán aportando la documentación técnica pertinente, tal como: fotografías, catálogos, folletos"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "una memoria descriptiva de los equipos ofertados, que permita verificar el cumplimiento de los requisitos técnicos establecidos en el apartado 1 del PPT"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "fotografías, catálogos, folletos, descripción técnica adecuada o cualquier otra documentación técnica justificativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate about the register or the activity of the company",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies from outside the European Union",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "El archivo electrónico ÚNICO contendrá la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Las proposiciones se presentarán en un ARCHIVO ELECTRÓNICO ÚNICO cerrado denominado “Documentación administrativa y Proposición económica”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "cada una de las empresas que constituyan la unión temporal deberá presentar la correspondiente declaración responsable o, en su caso, el DEUC"
+    }
+   ]
+  }
+ ]
+}

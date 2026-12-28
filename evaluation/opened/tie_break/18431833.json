@@ -1,0 +1,804 @@
+{
+ "tender": "18431833",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "55.600,00 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Volumen anual de negocios referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de las actividades del empresario y de presentación de las ofertas por importe mínimo 55.600,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years",
+   "data": {
+    "amount": "32.000,00 €",
+    "period": "in the year with the most work of the last three years"
+   },
+   "note": "Similar means the same first three figures of the CPV code. Companies less than five years old do not have to show it, only the two ISO certificates.",
+   "calculated": {
+    "period": "Page 15 says that the amount is the one of the year with the most work; page 14 says that the list covers the last TRES years."
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de los últimos TRES años"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El importe mínimo anual que el empresario deberá acreditar como ejecutado durante el año de mayor ejecución del periodo citado será de 32.000,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se tomará como referencia los tres primeros dígitos del CPV"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graduate in chemistry, biology or pharmacy",
+   "data": {
+    "people": "1",
+    "degree": "Licenciado en Ciencias Químicas, Biológicas o Farmacia",
+    "experience": "5 años"
+   },
+   "note": "The experience is in managing databases of SINAC applications. Part-time. The technical document also accepts an equivalent degree. More experience earns points.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Licenciado en Ciencias Químicas, Biológicas o Farmacia 1 5 años de experiencia en gestión de bases de datos en aplicaciones SINAC"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "UN (1) LICENCIADO EN CIENCIAS QUÍMICAS, BIOLÓGICAS O FARMACÉUTICO, o equivalente, con experiencia demostrable de CINCO (5) años en trabajos similares"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La acreditación de los medios personales establecidos se realizará únicamente por el licitador propuesto como adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technical computer engineer",
+   "data": {
+    "people": "1",
+    "degree": "Ingeniero Técnico informático",
+    "experience": "2 años"
+   },
+   "note": "The experience is in creating and maintaining software for SINAC applications. Part-time. More experience earns points.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Ingeniero Técnico informático 1 2 años de experiencia en creación y mantenimiento de software de aplicaciones SINAC"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "UN (1) INGENIERO TÉCNICO INFORMÁTICO, o equivalente, con experiencia mínima de DOS (2) años"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La acreditación de los medios personales establecidos se realizará únicamente por el licitador propuesto como adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graduate in environmental sciences",
+   "data": {
+    "people": "1",
+    "degree": "Graduado en Ciencias Ambientales",
+    "experience": "2 años"
+   },
+   "note": "The experience is in managing incidents of SINAC applications. Part-time. More experience earns points.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Graduado en Ciencias Ambientales 1 2 años de experiencia en gestión de incidencias para aplicaciones SINAC"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "UN (1) GRADUADO EN CIENCIAS AMBIENTALES, o equivalente, con experiencia demostrable de DOS (2) años en trabajos similares"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La acreditación de los medios personales establecidos se realizará únicamente por el licitador propuesto como adjudicatario"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001",
+   "data": {
+    "certificate": "EN ISO 9001"
+   },
+   "note": "An equivalent rule is accepted. Section 15.4 of the same table says that it does not apply.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Disponer de la Norma Internacional EN ISO 9001, u otra norma equivalente o justificar, mediante cualquier otro medio adecuado, que se cumplan los requisitos de gestión de calidad"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se deberá disponer de un certificado basado en la Norma Internacional EN ISO 9001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "TODOS LOS SEÑALADOS A CONTINUACIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 14001",
+   "data": {
+    "certificate": "EN ISO 14001"
+   },
+   "note": "An equivalent certificate is accepted. Section 15.3 of the same table says that it does not apply.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Plan de Gestión Ambiental. Norma EN ISO 14001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "emitido por el organismo certificador, y en estado de vigencia"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "TODOS LOS SEÑALADOS A CONTINUACIÓN"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "Certificate of the National Security Framework (ENS)",
+   "data": {
+    "certificate": "certificación oficial de cumplimiento del ENS"
+   },
+   "note": "The level is not fixed: it depends on what is offered. Whoever does not have it when signing has to commit to getting it within 4, 8 or 12 months.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "La entidad adjudicataria deberá estar en posesión de la certificación oficial de cumplimiento del ENS recogida en la mencionada Instrucción, en el nivel adecuado en base a los productos y/o servicios ofertados"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "debe aportarse un compromiso de obtención de la certificación en un plazo máximo de 4 meses para la categoría BÁSICA, 8 meses para la categoría MEDIA y 12 meses para la categoría ALTA"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "On the last day for bids. A company that applied before that day is accepted with the receipt and a declaration. The register of its autonomous community is also accepted.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "todos los licitadores que se presenten a licitaciones realizadas a través de este procedimiento simplificado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del presupuesto base de licitación"
+   },
+   "note": "The box ticked is the one of the base budget, not the one of the award price: 5 % of 91.912,56 € is 4.595,63 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "el 5% del presupuesto base de licitación (Artículo 107.3 de la LCSP), impuestos indirectos excluidos"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "5% del presupuesto base de licitación"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Para este contrato se exige una garantía complementaria del 5% del presupuesto base de licitación, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Si la oferta del adjudicatario hubiera resultado inicialmente incursa en presunción de anormalidad"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Special conditions, defective work, partial breach, people not assigned or wages",
+   "data": {
+    "amount": "10% del precio del contrato"
+   },
+   "note": "Each of the five breaches has the same 10 %. The special conditions ticked are health and safety, wages, keeping the people promised and five years of secrecy. Those for special conditions and defective work cannot add up to more than 50 %.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "de acuerdo con el artículo 192.1 de la LCSP la imposición de las penalidades en cuantía del 10% del precio del contrato (con un máximo para cada una de ellas de hasta un 10% del precio del contrato, impuestos indirectos excluidos), para aquellas condiciones especiales"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "29.2. POR CUMPLIMIENTO DEFECTUOSO De acuerdo con el artículo 192.1 de la LCSP la imposición de las penalidades en cuantía del 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "la imposición de las penalidades en cuantía del 10% del precio del contrato (con un máximo de hasta un 10% del precio del contrato impuestos indirectos excluidos)"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "en consecuencia no constituya motivo de resolución del contrato, la imposición de las penalidades en cuantía del 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "aplicación de condiciones salariales inferiores a las derivadas de los convenios colectivos que sea grave y dolosa, dará lugar a la imposición de las penalidades en cuantía del 10% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 38,
+     "quote": "El incumplimiento o retraso reiterado en el pago de los salarios"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The service is centralised by the Ministry of Finance",
+   "data": {
+    "cause": "sea declarada la centralización del servicio"
+   },
+   "note": "The contract stops before its time, and no compensation is mentioned",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 83,
+     "quote": "salvo que con anterioridad a la finalización de su plazo de vigencia sea declarada la centralización del servicio por la autoridad competente del Ministerio de Hacienda"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Number of envelopes and where each part of the bid goes",
+   "level": "serious",
+   "data": {
+    "first": "tres sobres",
+    "second": "dos sobres"
+   },
+   "note": "Pages 30 and 72 to 74 put the technical proposal in envelope 1 and the price and formulas in envelope 2. Something of envelope 2 inside envelope 1 can mean being left out.",
+   "calculated": {
+    "first": "Pages 23 and 27 put the technical proposal in envelope 2 and the proof of experience in envelope 3, in none of the two before it: three envelopes."
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Estos criterios se evaluarán en base a la PROPOSICIÓN TÉCNICA presentada por los licitadores (SOBRE O ARCHIVO ELECTRÓNICO Nº2)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "La acreditación de estos criterios se deberá incluir en el sobre o archivo electrónico nº3"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Dicha documentación acreditativa, no podrá incorporarse en ninguno de los dos sobres anteriores"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Documentación necesaria para valorar los criterios de adjudicación cuya cuantificación dependa de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "En caso contrario, la oferta se presentará en dos sobres o archivos electrónicos"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "SI EN EL SOBRE (ARCHIVO ELECTRÓNICO) NÚMERO 1 FIGURASE DOCUMENTACIÓN CORRESPONDIENTE AL SOBRE (ARCHIVO ELECTRÓNICO) NÚMERO 2"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the ISO 9001 and ISO 14001 certificates have to be shown",
+   "level": "serious",
+   "data": {
+    "first": "se deberá disponer de un certificado basado en la Norma Internacional EN ISO 9001",
+    "second": "NO PROCEDE"
+   },
+   "note": "They are marked as technical solvency on pages 15 and 17, and the sections about the same rules say that they do not apply",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Para acreditarlo, se deberá disponer de un certificado basado en la Norma Internacional EN ISO 9001 o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "ACREDITACIÓN DEL CUMPLIMIENTO DE LAS NORMAS DE GARANTÍA DE CALIDAD (Artículo 93 de la LCSP). EL LICITADOR DEBERÁ JUSTIFICAR LO SIGUIENTE: NO PROCEDE"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "ACREDITACIÓN DEL CUMPLIMIENTO DE LAS NORMAS DE GESTIÓN MEDIOAMBIENTAL (Artículo 94 de la LCSP). EL LICITADOR DEBERÁ JUSTIFICAR LO SIGUIENTE: NO PROCEDE"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Plan de Gestión Ambiental. Norma EN ISO 14001 o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the warranty of twelve months starts: with the acceptance, or when the services end",
+   "level": "serious",
+   "data": {
+    "first": "a partir de la recepción",
+    "second": "a partir de la finalización de los servicios planteados"
+   },
+   "note": "There are partial acceptances, and each part starts its own warranty (pages 39 and 92)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "SÍ se establece: DOCE (12) meses a partir de la recepción"
+    },
+    {
+     "document": "technical",
+     "page": 19,
+     "quote": "contados a partir de la finalización de los servicios planteados"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The profiles and experience of the team: in the bid, or only from the winner",
+   "level": "serious",
+   "data": {
+    "first": "únicamente por el licitador propuesto como adjudicatario",
+    "second": "las entidades licitantes deben incluir en sus propuestas"
+   },
+   "note": "The experience of the team gives up to 30 points by formula. Page 27 says that its proof cannot go in the other envelopes, and page 73 leaves out whoever shows it before.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "La acreditación de los medios personales establecidos se realizará únicamente por el licitador propuesto como adjudicatario"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "las entidades licitantes deben incluir en sus propuestas los datos y perfiles profesionales completos de los miembros del equipo de trabajo"
+    },
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "Las cualificaciones, acreditaciones y experiencia de cada miembro del equipo deben quedar detalladas en la propuesta"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Dicha documentación acreditativa, no podrá incorporarse en ninguno de los dos sobres anteriores"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "DE SU CONTENIDO SE PUDIERA DEDUCIR INFORMACIÓN QUE DEBIERA ESTAR INCLUIDA EN ESTE ÚLTIMO SOBRE (ARCHIVO ELECTRÓNICO), EL LICITADOR PODRÁ SER EXCLUIDO DEL PROCEDIMIENTO"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The experience of the team: with SINAC applications, or in similar work",
+   "level": "serious",
+   "data": {
+    "first": "aplicaciones SINAC",
+    "second": "trabajos similares"
+   },
+   "note": "The same with the graduate in Environmental Sciences. For the computer engineer the technical document only says two years",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "5 años de experiencia en gestión de bases de datos en aplicaciones SINAC"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "con experiencia demostrable de CINCO (5) años en trabajos similares a los descritos en el presente pliego"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "70",
+    "formula": "with the discounts in %, and reference = average discount - 5: 70 for the highest discount; if discount < reference, 75 * discount / reference * 70 / 100; if more, (75 + (discount - reference) * 25 / (highest discount - reference)) * 70 / 100",
+    "abnormal": "one bid: more than 25 points under the budget; two: more than 20 under the other one; three: more than 5 under the average; four or more: more than 2.5 under the average, leaving out the bids 2.5 above it"
+   },
+   "note": "70 of the 100 points given by formula, and that part is 60 % of the total: at most 42 points of the final 100. The box marked in the image is option B. With three bids, the highest one is left out of the average if it is more than 5 points above it.",
+   "calculated": {
+    "formula": "25 is 100 less 75",
+    "abnormal": "2.5 is written 2,5"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se asigna un máximo de 100 puntos a estos criterios y se les atribuye una ponderación (ppe) del SESENTA POR CIENTO (60%)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se asignan SETENTA (70) (Pmax) puntos a la oferta admitida con precio más bajo"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "PEi = Pref x (BOi)/ (Bref) x Pmax / 100"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "PEi = [ Pref + (BOi – Bref) x (100 – Pref) / (Bmax – Bref)] x Pmax / 100"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Para esta licitación el valor de Pref será de 75"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "Bref = Bmed - 5 unidades"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "el precio ofertado sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "las que sean inferiores en más de CINCO (5) unidades porcentuales a la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "las que sean inferiores en más de DOS CON CINCO (2,5) unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration on meeting the conditions (annex I)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It already includes the promise of people and means, the group of companies, whether something will be subcontracted and, for foreign companies, accepting the Spanish courts. The separate subcontracting form (annex VII.1) is not ticked.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Declaración responsable (Anexo I)"
+    },
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "La declaración responsable a la que se refiere el artículo 159.4 c) de la LCSP redactada conforme al modelo fijado en el Anexo I"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal for the criteria that are judged",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "No more than 50 pages. Page 23 calls it envelope 2.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Documentación necesaria para valorar los criterios de adjudicación cuya cuantificación dependa de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 73,
+     "quote": "La proposición que incluya la oferta que permita valorar los criterios de adjudicación cuya cuantificación dependa de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "no podrá exceder de 50 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and other criteria by formula (annex V)",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 2 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Proposición económica y resto de criterios evaluables mediante fórmula (Anexo V)"
+    },
+    {
+     "document": "administrative",
+     "page": 74,
+     "quote": "La proposición que incluya la oferta del precio y de los restantes criterios evaluables de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates that prove the extra experience of the team, with the declaration of authenticity and the certified degrees",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "To win those points",
+   "note": "Pages 27 and 28 call it envelope 3, but the bid has two envelopes and the formulas go in the second one.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 2 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Proposición económica y resto de criterios evaluables mediante fórmula (Anexo V)"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "se acreditará mediante certificados de ejecución emitidos por empresas o administraciones contratantes y certificado de la empresa que detalle la experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Declaración responsable de autenticidad de la documentación presentada"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "La acreditación de estos criterios se deberá incluir en el sobre o archivo electrónico nº3. Su no inclusión supondrá la NO valoración de los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Confidentiality declaration (annex IX)",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Confidencialidad (Anexo IX)"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "tiene carácter confidencial a los efectos determinados en el artículo 133 de la Ley 9/2017 de Contratos del Sector Público, la siguiente información"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form a joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Compromiso de constitución de unión temporal de empresas (UTE), en su caso"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register and declaration that the papers were sent",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies not yet in the register of bidders",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "el acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "En caso de no estar inscrito en el ROLECE o Registro Oficial de la Comunidad Autónoma, el acuse de recibo de la solicitud"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies that lend their solvency",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "el empresario podrá basarse en la solvencia y medios de otras entidades (que deberán presentar sus propias declaraciones responsables)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Names, profiles, qualifications, experience and hours of each member of the team",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it, without saying the envelope.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 16,
+     "quote": "las entidades licitantes deben incluir en sus propuestas los datos y perfiles profesionales completos de los miembros del equipo de trabajo, así como las dedicaciones al proyecto comprometidas para cada miembro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "How the products and services meet the data protection, security and interoperability rules, with activities and costs",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "Only the technical document asks for it, without saying the envelope. If the bid has software that handles personal data, security products or data kept outside the buyer's offices, it has to explain that too (pages 15 and 17).",
+   "where": [
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Las entidades licitantes deberán incluir en su propuesta información detallada sobre las características de los productos y/o servicios ofertados en relación con estos marcos normativos"
+    },
+    {
+     "document": "technical",
+     "page": 15,
+     "quote": "Las entidades licitantes deberán incluir en su propuesta información detallada sobre las actividades que la MCT debería desarrollar para conseguir el cumplimiento total con estos marcos normativos"
+    },
+    {
+     "document": "technical",
+     "page": 14,
+     "quote": "Las entidades licitantes deberán incluir en sus ofertas las actividades necesarias para que la MCT cumpla plenamente el RGPD"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "each one"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 1 (incluirá la siguiente documentación) Índice de la documentación aportada por el licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE (ARCHIVO ELECTRÓNICO) Nº 2 (incluirá la siguiente documentación) Índice de la documentación aportada por el licitador"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "tender": "19821292",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "50% del valor estimado del contrato",
+    "period": "año de mayor volumen de negocio de los tres últimos concluidos"
+   },
+   "note": "Half of 41.000 € is 20.500 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "El requisito mínimo será que el volumen anual de negocios del licitador, que referido al año de mayor volumen de negocio de los tres últimos concluidos deberá ser igual o superior al 50% del valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Importe Valor Estimado: 41.000,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies done",
+   "data": {
+    "amount": "50% de la anualidad media del contrato",
+    "period": "los tres últimos años"
+   },
+   "note": "The first three digits of the CPV code are compared. It may be proved instead with samples, descriptions and photographs of the products, and companies less than five years old do not need it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "El requisito mínimo será que el importe anual acumulado en el año de mayor ejecu-ción sea igual o superior al 50% de la anualidad media del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "se atenderá a los tres primeros dígitos de los respectivos códigos CPV"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Experience installing the Smart Plan of Avigilon Unity",
+   "data": {
+    "experience": "experiencia demostrable en la implantación del SMART PLAN AVIGILON UNITY"
+   },
+   "note": "No number of years or works is given.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "La empresa adjudicataria deberá contar con experiencia demostrable en la implantación del SMART PLAN AVIGILON UNITY"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Technicians who know the Avigilon Unity platform",
+   "data": {
+    "qualification": "técnicos cualificados en la plataforma de Avigilon Unity"
+   },
+   "note": "No number is given. The team also needs a project manager. The CVs go in the bid.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "a ejecutar por técnicos cualificados en la plataforma de Avigilon Unity"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Listado del técnico o técnicos disponibles para la realización de los trabajos y certificación de su competencia técnica (CV)"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Jefe de Proyecto/Servicio"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "registration": "Registro Oficial de Licitadores y Empresas Clasificadas"
+   },
+   "note": "Having applied is enough.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los licitadores deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas o haber solicitado la inscripción en el mismo"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Installing the updates late",
+   "data": {
+    "amount": "2% del importe de adjudicación"
+   },
+   "note": "The same for one day as for a month. Other breaches cost 2 % or 5 % of the award: 5 % if the cameras stop for more than 72 hours, for not keeping the people offered or for breaking the special condition, and up to 5 % if the shorter time offered is not kept.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "El incumplimiento de los plazos de instalación de las actualizaciones del sistema CCTV en alguno de los centros INTA objeto del presente expediente de contrata-ción, según cronograma de ejecución de trabajos presentado por la empresa adjudi-cataria, conllevará una penalidad del 2% del importe de adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "8 semanas tras la formalización del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and means promised",
+   "data": {
+    "cause": "teniendo tal compromiso el carácter de obligación esencial"
+   },
+   "note": "The table also puts a penalty of 5 % of the award on it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Que se compromete a dedicar o adscribir a la ejecución del contrato los medios personales y materiales suficientes para ello, conforme a lo dispuesto en el artículo 76.2 de la LCSP, teniendo tal compromiso el carácter de obligación esencial a los efectos previstos en el artículo 211 de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Phone of technical help at any time, and faults solved in 72 hours",
+   "data": {
+    "schedule": "24h/7días",
+    "hours": "72 horas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "La empresa adjudicataria deberá contar con un teléfono de asistencia técnica en horario 24h/7días"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "deberá iniciar las acciones correctivas en las 24 siguientes a la comunicación de incidencias, debiendo resolver las mismas en las 72 horas posteriores"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "An insurance: none is compulsory, or an all-risk one for the whole value has to come with the goods",
+   "level": "serious",
+   "data": {
+    "first": "Póliza de seguro obligatoria: No",
+    "second": "Póliza de Seguro a todo riesgo ICC(A), cubriendo el 100% del valor de la factura"
+   },
+   "note": "The insurance for the transport is in the general clauses. Almost everything here is licences, but some hard disks have to be sent too",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "Póliza de seguro obligatoria: No"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Póliza de Seguro a todo riesgo ICC(A), cubriendo el 100% del valor de la factura"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the supply is delivered",
+   "level": "serious",
+   "data": {
+    "first": "Lugar de entrega: Sede Central Torrejón de Ardoz (Madrid)",
+    "second": "en todos los centros INTA"
+   },
+   "note": "The other two centres are in San Martín de la Vega (Madrid) and Mazagón (Huelva).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "Lugar de entrega: Sede Central Torrejón de Ardoz (Madrid)"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "actualización licencias SW sistemas CCTV en todos los centros INTA"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "La ubicación de los centros donde se realizarán las actualizaciones son"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the update (75) and price of an hour of a technician (20)",
+   "data": {
+    "points": "95",
+    "formula": "points * lowest / bid",
+    "abnormal": "a bid more than 20 percentage points under the average of the bids; the bids more than 10 percentage points over the average are left out of it"
+   },
+   "note": "Two prices with the same formula: 75 points for the update and 20 for an hour of a technician. The two formulas are pictures. The update can cost up to 31.000 € without tax. A bid without the price of the hour is left out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Criterio 1.- Económico: 95%"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se valorará, con un máximo de 75 puntos, el precio ofertado por los licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Se valorará, con un máximo de 20 puntos, el precio por hora de técnico"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Omín= precio de la oferta de menor importe Oi= precio de la oferta considerada"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "baja en precio cuyo porcentaje exceda en 20.00 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "aquellas ofertas que superen en más de 10.00 unidades porcentuales a la media aritmética"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of the previous requirements",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also holds the group of companies, the part to subcontract and the declaration of foreign companies about the Spanish courts.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE ELECTRÓNICO ÚNICO. Documentación Administrativa y Proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deben aportar la declaración responsable ajustada al modelo del ANEXO: MODELO DE DECLARACIÓN RESPONSABLE REQUISITOS PREVIOS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It also gives the weeks taken off the time to install.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE ELECTRÓNICO ÚNICO. Documentación Administrativa y Proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "la proposición económica ajustada al modelo ANEXO: MODELO PROPOSICIÓN ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List and CVs of the technicians",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE ELECTRÓNICO ÚNICO. Documentación Administrativa y Proposición económica"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "9.1. Documentación a entregar con la oferta ✓ Listado del técnico o técnicos disponibles para la realización de los trabajos y certificación de su competencia técnica (CV)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Structure of the team",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE ELECTRÓNICO ÚNICO. Documentación Administrativa y Proposición económica"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Estructura organizativa que tendrá el equipo de trabajo que realizará los trabajos de actualización de software de los sistemas de CCTV"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "9.1. Documentación a entregar con la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Work programme",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE ELECTRÓNICO ÚNICO. Documentación Administrativa y Proposición económica"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Las empresas licitadoras deberán entregar en su oferta un programa de los trabajos a realizar, conforme a lo estipulado en el apartado 3.2.3, detallando la duración del tiempo que requerirá la implantación total de la actualización"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "9.1. Documentación a entregar con la oferta"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "The declaration of the previous requirements has a box for it. The one on the servers does not apply, because the contract has no personal data (page 30)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE ELECTRÓNICO ÚNICO. Documentación Administrativa y Proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Los licitadores deberán indicar la parte del contrato que tengan previsto subcontratar, señalando su importe, y el nombre o el perfil empresarial"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "tender": "20060698",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Register of bidders, or the application filed before the deadline",
+   "data": {},
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "deberán estar inscritos en el correspondiente Registro Oficial de licitadores en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "deadline",
+   "what": "Handing over the licences, from the day after accepting the award",
+   "data": {
+    "days": "15 días"
+   },
+   "note": "The technical document counts from the signing. They can be the same act (administrative, page 17)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Las licencias se suministrarán en el plazo máximo de 15 días a contar desde el día siguiente al de aceptación de la resolución de adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 1,
+     "quote": "en el plazo máximo de 15 días a contar desde la fecha de firma del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not giving the improvements offered, of the price without VAT",
+   "data": {
+    "percentage": "20%"
+   },
+   "note": "This tender scores no improvements, only the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "En el supuesto de incumplimiento de las mejoras se impondrá una sanción equivalente al 20% del precio del contrato, IVA excluido"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "100",
+    "formula": "lowest bid * 100 / bid",
+    "abnormal": "article 85 of the general regulation"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Oferta económica Hasta 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "Valoración de la oferta = Oferta más baja * 100 / Oferta a valorar"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "siendo los límites para apreciar dicha circunstancia, los criterios recogidos en el artículo 85 RGLCAP"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration and economic bid, in the model of the annex",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The model has two parts, A for the declaration and B for the price (pages 41 and 45)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La oferta se entregará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Declaración responsable realizada conforme al Modelo declaración responsable y oferta de criterios valorables en cifras o porcentajes anexo al presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "note": "All of them sign one declaration and bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La oferta se entregará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberá aportarse el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of the companies of the same group",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of the same group that send different bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La oferta se entregará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "deberán presentar declaración conforme al modelo Anexo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of confidential documents, with the reason",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If part of the bid is confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La oferta se entregará en un único sobre o archivo electrónico"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los licitadores deberán incorporar en cada uno de los sobres la relación de documentación para los que propongan ese carácter confidencial"
+    }
+   ]
+  }
+ ]
+}

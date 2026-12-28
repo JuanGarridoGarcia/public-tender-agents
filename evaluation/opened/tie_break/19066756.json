@@ -1,0 +1,521 @@
+{
+ "tender": "19066756",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years: one and a half times the average value of a year of the contract",
+   "data": {
+    "minimum": "una vez y media el valor anual medio del contrato",
+    "amount": "54.000 €"
+   },
+   "calculated": {
+    "amount": "1.5 x 36.000 €; 36.000 € is the estimated value, 180.000 €, over two years and three extensions of one year (pages 2 and 3)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "al menos una vez y media el valor anual medio del contrato si su duración es superior a un año"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Liability insurance for the work, of at least the estimated value, in force during the whole contract",
+   "data": {
+    "minimum": "importe no inferior al valor estimado del contrato",
+    "amount": "180.000€"
+   },
+   "note": "A declaration that promises to take it out is enough with the bid",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Justificante de la existencia de un seguro de responsabilidad civil, el cual deberá estar en vigor durante toda la duración del contrato, que cubra las actividades objeto de la licitación y por importe no inferior al valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Ciento ochenta mil euros (180.000€), IVA no incluido"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar work in the last three years; the best year reaches 70 % of the average value of a year of the contract, with certificates",
+   "data": {
+    "minimum": "70 por ciento de la anualidad media del contrato",
+    "amount": "25.200 €"
+   },
+   "calculated": {
+    "amount": "70 % of 36.000 €, the value of one year (page 3)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Relación de las principales obras/servicios/suministros realizados en los últimos tres años similares al solicitado"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "superior al 70 por ciento de la anualidad media del contrato"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each day late in the times to respond, or without the means offered",
+   "data": {
+    "penalty": "0,20% del precio del contrato por cada día de retraso"
+   },
+   "note": "It is 2 € a day for each 1.000 €",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "imposición de una penalidad del 0,20% del precio del contrato por cada día de retraso"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "imposición de una penalidad del 0,20% del precio del contrato por cada día de incumplimiento"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "un tiempo máximo de respuesta de veinticuatro (24) horas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The contract can end when the penalties add up to 10 % of its amount",
+   "data": {
+    "limit": "diez por ciento (10%) del importe total del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "Si la cifra de penalidades individuales y/o acumuladas alcanzase un diez por ciento (10%) del importe total del contrato, el órgano de contratación podrá resolverlo"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people and resources promised",
+   "data": {
+    "cause": "incumpliera el compromiso de la adscripción de medios"
+   },
+   "note": "The buyer chooses between ending the contract and the daily penalty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En el caso de que la adjudicataria incumpliera el compromiso de la adscripción de medios, ENSA podrá optar por la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Missing the answer times or the deadlines, even once",
+   "data": {
+    "cause": "los plazos de respuesta indicados en el Pliego de Prescripciones Técnicas",
+    "answer": "veinticuatro (24) horas"
+   },
+   "note": "The buyer chooses between ending the contract and the daily penalty. It says the same of bad work",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En el caso de que por causas imputables a la adjudicataria se incumpliera los plazos de respuesta indicados en el Pliego de Prescripciones Técnicas, establecidos en los pliegos o que fueran comprometidos en su oferta, ENSA podrá optar por la resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "un tiempo máximo de respuesta de veinticuatro (24) horas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the share of workers with disabilities that won the tie",
+   "data": {
+    "cause": "mantener la vigencia del porcentaje de contratos de trabajadores fijos discapacitados"
+   },
+   "condition": "Only if the contract was won in a tie",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "el adjudicatario estará obligado a mantener la vigencia del porcentaje de contratos de trabajadores fijos discapacitados durante el tiempo que dure la ejecución del contrato adjudicado"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "El incumplimiento de tal condición será causa de resolución del contrato adjudicado"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How long the platform can take to be working",
+   "level": "serious",
+   "data": {
+    "first": "cuatro semanas",
+    "second": "30 días"
+   },
+   "note": "The points accept 60 days and even more, and both limits are below that",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "El plazo máximo de activación es de cuatro semanas"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "en el plazo máximo de treinta (30) días naturales desde la formalización del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Superior a 30 días e igual o inferior a 60 días naturales"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Superior a 60 días naturales: cero (0) puntos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who settles the disputes about the contract",
+   "level": "minor",
+   "data": {
+    "first": "jurisdicción civil",
+    "second": "arbitraje de equidad"
+   },
+   "note": "The arbitration would be in Santander",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "los efectos, cumplimiento y extinción de los contratos será competente la jurisdicción civil"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "mediante un arbitraje de equidad"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "45",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bid, more than 25 points below the budget; two, more than 20 points below the other; three, more than 10 points below the average or more than 25 below the budget; four or more, more than 10 points below the average; and any price below the minimum wages"
+   },
+   "note": "The average leaves out the bids more than 10 points over it. The bid also gives the price of each of the three extensions, and the document does not say if the total has them",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se otorgará un total de cuarenta y cinco (45) puntos aquella propuesta que ofrezca un menor importe total"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "45∗Precio oferta de menor importe Precio oferta valorada"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "sea inferior al presupuesto base de licitación en más de veinticinco (25) unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "la que sea inferior en más de veinte (20) unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "las que sean inferiores en más de diez (10) unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "se considerará desproporcionada la baja superior a veinticinco (25) unidades porcentuales del presupuesto máximo de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "la indicación de un precio inferior a los costes salariales mínimos por categoría profesional"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The bid goes through the buyer's own portal, contratacion.ensa.es (page 25)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Declaración responsable de conformidad al formulario de documento europeo único de contratación (DEUC), firmada y con la correspondiente identificación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "6.1 Sobre número 1. Documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Cada empresa integrante de la unión temporal de empresas deberá presentar su DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "6.1 Sobre número 1. Documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "también deberá presentarse un DEUC por cada empresa cuya solvencia se integre"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "6.1 Sobre número 1. Documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Se indicarán los nombres y circunstancias de los que la constituyan y la participación de cada uno, así como que asumen el compromiso de constituirse formalmente en unión temporal de empresas"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "6.1 Sobre número 1. Documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Declaración responsable de pertenencia a grupo empresarial. La empresa deberá aportar igualmente declaración responsable, conforme al Anexo I"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "6.1 Sobre número 1. Documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of what is confidential, with the reason",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "note": "Each confidential document has to say it too. Calling everything confidential does not count",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "En su caso, declaración de confidencialidad"
+    },
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "indicando los motivos que lo justifique"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "6.1 Sobre número 1. Documentación administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Index of the envelope 2",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "Índice de contenido. b. Documentación relativa a los criterios de valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "6.2 Sobre número 2. Documentación relativa a los criterios cuya ponderación dependa de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Las empresas presentarán una memoria técnica descriptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "En este sobre se incluirá, en el caso de ser aplicable, la Memoria Técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "6.2 Sobre número 2. Documentación relativa a los criterios cuya ponderación dependa de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Implementation plan, with its phases and times",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It can be a part of the technical report. The bid also says how much of the old data can be moved, if not all of it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "el licitador deberá presentar en su oferta un plan de implantación detallado, incluyendo las fases de configuración, integración, migración de datos, formación y puesta en producción"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Se valorará la calidad y viabilidad del plan de implantación propuesto"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "6.2 Sobre número 2. Documentación relativa a los criterios cuya ponderación dependa de un juicio de valor"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price, time to have it working and price of the extensions, annex II",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "En la proposición económica se incluirá necesariamente la información requerida por el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "6.3 Sobre número 3. Proposición de criterios cuantificables de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Every expense of the contract, one by one",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Junto con el modelo de proposición económica, los licitadores indicarán de forma explícita todos los gastos que pudieran ser imputables al objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "6.3 Sobre número 3. Proposición de criterios cuantificables de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that are going to subcontract",
+   "note": "Only for tasks that help, and up to 20 % of the price (pages 8 and 9)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "se incluirá en la oferta la parte del contrato que tengan previsto subcontratar señalando su importe y el nombre o perfil empresarial de los subcontratistas"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "6.3 Sobre número 3. Proposición de criterios cuantificables de forma automática"
+    }
+   ]
+  }
+ ]
+}

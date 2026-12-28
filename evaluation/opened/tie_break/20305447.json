@@ -1,0 +1,382 @@
+{
+ "tender": "20305447",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Similar work in the best of the last three years",
+   "data": {
+    "amount": "9.750,00€",
+    "years": "tres últimos años"
+   },
+   "note": "The company has to have it, but does not have to prove it (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El importe anual de los trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el año de mayor ejecución en los tres últimos años deberá ser igual o superior al presupuesto base de licitación (sin IVA) 9.750,00€"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Se exime a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Webinars organised in the last three years",
+   "data": {
+    "number": "mínimo de diez (10) seminarios web o webinar",
+    "years": "últimos 3 años"
+   },
+   "note": "The company has to have it, but does not have to prove it (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Realización de un mínimo de diez (10) seminarios web o webinar en los últimos 3 años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project director",
+   "data": {
+    "degree": "titulación técnica universitaria, a nivel de Titulado Superior o equivalente, relacionada con las TIC"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Director de Proyecto, con titulación técnica universitaria, a nivel de Titulado Superior o equivalente, relacionada con las TIC"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "en la oferta se incluirán los nombres y la cualificación profesional del personal responsable de ejecutar la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Support technician",
+   "data": {
+    "number": "Un profesional",
+    "degree": "titulación técnica mínima a nivel de Formación Profesional de Grado medio relacionada con las TIC"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Un profesional, como personal de soporte, con titulación técnica mínima a nivel de Formación Profesional de Grado medio relacionada con las TIC"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001",
+   "data": {
+    "certificate": "ISO 9001:2015"
+   },
+   "note": "Equivalent certificates or other proof of equal measures are accepted. The company has to have it, but does not have to prove it (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El licitador deberá estar en posesión de las siguientes certificaciones vigentes"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Certificación ISO 9001:2015"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 27001",
+   "data": {
+    "certificate": "ISO 27001:2013"
+   },
+   "note": "Equivalent certificates or other proof of equal measures are accepted. The company has to have it, but does not have to prove it (page 15)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El licitador deberá estar en posesión de las siguientes certificaciones vigentes"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Certificación ISO 27001:2013"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Official register of bidders (ROLECE)",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked for it before the closing date is enough",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "los licitadores deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Requisito de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público para este contrato: Si"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "contradiction",
+   "what": "How long the secrecy lasts",
+   "level": "serious",
+   "data": {
+    "first": "No procede",
+    "second": "5 años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Plazo en el que se deberá mantener el deber de confidencialidad: No procede"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Plazo en que se deberá mantener el deber de confidencialidad: 5 años"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the solvency has to be proved",
+   "level": "serious",
+   "data": {
+    "first": "Se exime a los licitadores de la acreditación de la solvencia",
+    "second": "deberá ser igual o superior al presupuesto base de licitación (sin IVA), 9.750,00€"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Se exime a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Se exime a los licitadores de la acreditación de la solvencia económica y financiera y técnica o profesional"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "en el año de mayor ejecución en los tres últimos años deberá ser igual o superior al presupuesto base de licitación (sin IVA), 9.750,00€"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El licitador deberá estar en posesión de las siguientes certificaciones vigentes"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "La señalada en la cláusula 11 de este pliego (capacidad de obrar, habilitación empresarial o profesional, medios personales y materiales, solvencia con medios externos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Data that the company will handle",
+   "level": "minor",
+   "data": {
+    "first": "Nombre, apellidos, DNI, email",
+    "second": "mínima información relacionada con versiones de productos o sistemas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Información de carácter personal referente a los participantes de cada uno de los Webinars: Nombre, apellidos, DNI, email, nombre de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "la mínima información relacionada con versiones de productos o sistemas, parches instalados"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of each web seminar",
+   "data": {
+    "points": "all: the price is the only criterion",
+    "formula": "points * lowest / bid",
+    "abnormal": "more than 20 percentage points below the average of the bids; with one bidder, more than 25 points below the unit price of the tender"
+   },
+   "note": "The document does not say how many points there are: the most for the lowest bid and the rest in inverse proportion. A bid equal to the unit price of the tender, 325 €, gets zero.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Se ha optado por utilizar el precio como único criterio"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Se otorgará la máxima puntuación a la oferta de menor cuantía, puntuándose el resto de ofertas económicas inversamente proporcional"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "si el importe de la oferta económica fuera igual al importe del precio unitario de licitación (sin IVA) la puntuación será cero"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Que el precio resulte inferior en 20 unidades porcentuales a la media de las ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "aquella cuyo precio resulte inferior en 25 unidades porcentuales del precio unitario de licitación"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Bid, responsible declaration and permission to check data, annex 1",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "One form of the platform. It already has the names and degrees of the team, the group of companies, what will be subcontracted, the servers and the Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En el sobre único los licitadores deberán completar en la plataforma VORTAL las cuestiones indicadas en el anexo 1"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Oferta, declaración responsable, autorización expresa y los nombres y la cualificación profesional del personal responsable de ejecutar la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture, annex 2",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Contenido del sobre ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "en el caso de la constitución en unión temporal de empresas deberá incluirse el compromiso de constitución (anexo 2)"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Sobre único Oferta, declaración responsable, autorización expresa y los nombres y la cualificación profesional del personal responsable de ejecutar la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with a declaration that nothing is missing",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not yet in the register",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Contenido sobre único (oferta, declaración responsable y autorización expresa)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "se adjunta acreditación de haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "mediante la aportación del acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Sobre único Oferta, declaración responsable, autorización expresa y los nombres y la cualificación profesional del personal responsable de ejecutar la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of the changes in the data of the register",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the data in the register have changed",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "Contenido sobre único (oferta, declaración responsable y autorización expresa)"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "hayan sufrido variaciones, indicar la documentación que se adjunta acreditativa de dicha variación"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Sobre único Oferta, declaración responsable, autorización expresa y los nombres y la cualificación profesional del personal responsable de ejecutar la prestación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reasons why a document is confidential",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "debiendo presentarse además la motivación que justifique tal consideración"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "Contenido del sobre ÚNICO"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Sobre único Oferta, declaración responsable, autorización expresa y los nombres y la cualificación profesional del personal responsable de ejecutar la prestación"
+    }
+   ]
+  }
+ ]
+}

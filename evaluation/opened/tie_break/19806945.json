@@ -1,0 +1,581 @@
+{
+ "tender": "19806945",
+ "requirements": [
+  {
+   "kind": "registration",
+   "what": "Registered in the register of bidders of the public sector (ROLECE) on the last day to bid",
+   "data": {},
+   "note": "No solvency is asked for, nor a guarantee, an insurance (page 55) or a security clearance (page 45)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Certificado ROLECE - Anexo II de Declaración responsable"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Each day of delay, for every 1,000 € of the price",
+   "data": {
+    "amount": "hasta 2 euros por cada 1.000 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "se podrá imponer una penalidad diaria en proporción desde 0,60 € hasta 2 euros por cada 1.000 euros del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Not paying the subcontractors, of the price of the contract",
+   "data": {
+    "percentage": "50%"
+   },
+   "note": "Breaking the rules of subcontracting costs up to 50 % of the subcontract, and other breaches up to 10 % of the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por incumplimiento de los pagos a los subcontratistas Resolución contractual o imposición de penalidades con el límite del 50% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "con el límite del 50% del precio del subcontrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Bad work, not keeping what was offered, or not paying for damage to others: up to 10 % of the price",
+   "data": {
+    "limit": "10%"
+   },
+   "note": "Also for breaking work, social and environment duties, and the rules of the military catalogue",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Resolución contractual o imposición de penalidades con el límite del 10% del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por incumplimiento de los criterios de adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por incumplimiento de la obligación de indemnización de daños y perjuicios causados a terceros"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking the special conditions: up to 10 % of the price",
+   "data": {
+    "limit": "10%"
+   },
+   "note": "Waste, wages, paying the subcontractors, and goods not made in countries that limit exports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por incumplimiento de las condiciones especiales de ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Imposición de penalidades con el límite del 10% del precio del contrato, IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Se considerará de carácter muy grave no cumplir con la condición especial de origen y restricción de exportación e importación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what was offered can end the contract",
+   "data": {
+    "duty": "incumplimiento de los criterios de adjudicación"
+   },
+   "note": "The same table also says it for other breaches",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por incumplimiento de los criterios de adjudicación Resolución contractual o imposición de penalidades con el límite del 10% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "Everything has to be delivered, installed and working by 30 June 2026",
+   "data": {
+    "date": "30 de junio de 2026"
+   },
+   "note": "Bids are accepted until 15 June 2026 (record), so there are fewer than 15 days",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El adjudicatario deberá realizar el suministro, instalación, configuración y puesta en funcionamiento del sistema objeto del contrato con plazo máximo el 30 de junio de 2026"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Desde el día siguiente a la formalización del contrato hasta el 30/06/2026"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The highest penalty for one breach: 10 % of the price, or 50 % for not paying the subcontractors",
+   "level": "serious",
+   "data": {
+    "first": "10 por ciento",
+    "second": "50%"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "las cuantías de cada una de ellas no podrán ser superiores al 10 por ciento del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por incumplimiento de los pagos a los subcontratistas Resolución contractual o imposición de penalidades con el límite del 50% del precio del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many conditions make a bid abnormally low: it says two, and lists three",
+   "level": "serious",
+   "data": {
+    "first": "DOS",
+    "second": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Supuesto 1: Cuando se cumplan, simultáneamente, los DOS siguientes requisitos"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "3. Puntuación total de la partida “formación” asignado al contrato igual o superior al 75% de la puntuación máxima (12 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Supuesto 2: Cuando se cumplan, simultáneamente, los DOS siguientes requisitos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the equipment is delivered: at the medical centre of the buyer, or at the offices of the company",
+   "level": "minor",
+   "data": {
+    "first": "Instalaciones del CIMA",
+    "second": "las instalaciones del contratista"
+   },
+   "note": "It has to be installed at the medical centre in any case (page 4)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Lugar de entrega Instalaciones del CIMA"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "en las instalaciones del contratista en el lugar que este indique con su oferta y sea aceptado por la Administración"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "La recepción de las entregas (o de las certificaciones, en su caso) tendrá lugar en las instalaciones del Ejército del Aire"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The share of the price that is installation",
+   "level": "minor",
+   "data": {
+    "first": "34,00%",
+    "second": "No procede"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Suministro 66,00% Instalación 34,00%"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "En caso de necesitar instalación, porcentaje del coste total que supondrá la misma. No procede"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the certificate of the register is sent: with the bid, or only the winner",
+   "level": "minor",
+   "data": {
+    "first": "Certificado ROLECE",
+    "second": "se requerirá a la empresa que ha obtenido la mejor puntuación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "- Certificado ROLECE - Anexo II de Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se requerirá a la empresa que ha obtenido la mejor puntuación mediante comunicación electrónica para que aporte en el plazo de 7 días hábiles, la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "1. Certificado inscripción del Registro Oficial de Licitadores y Empresas Clasificadas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What happens if the wages are not paid: the contract ends, or only a penalty",
+   "level": "serious",
+   "data": {
+    "first": "será causa de resolución del contrato",
+    "second": "La aplicación de las penalidades"
+   },
+   "note": "Paying the wages is the special condition number 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "también durante la ejecución del contrato será causa de resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "El incumplimiento de las condiciones especiales de ejecución supone ☒ La aplicación de las penalidades"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the five other tests are new software to supply or only have to be updated",
+   "level": "serious",
+   "data": {
+    "first": "EPP6, IBF, PST, RAVEN y WAFG",
+    "second": "mantenimiento y actualización de otras pruebas ya instaladas"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "A3DW, DT, SIMKAP, EPP6, IBF, PST, RAVEN y WAFG"
+    },
+    {
+     "document": "technical",
+     "page": 10,
+     "quote": "se procederá al mantenimiento y actualización de otras pruebas ya instaladas en los equipos"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of the two sets of equipment",
+   "data": {
+    "points": "60",
+    "formula": "60 * (1 - (bid - lowest bid) / highest bid)",
+    "abnormal": "in both cases, one bidder, more than 25 points below the budget; two, more than 20 below the other bid; three or more, more than 10 below the average, or any discount over 25. In the first case, also 18 points or more in warranty and 12 or more in training. In the second case, also 6 points or fewer in warranty and 4 or fewer in training"
+   },
+   "note": "With three bids or more, the highest is left out of the average if it is more than 10 points above it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "P1 = Puntuación Máxima asignada al criterio, que será 60"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "precio oferta POND 𝑖 − oferta más barata POND Precio Oferta Máx. POND"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "inferior en más de 25 unidades porcentuales al Precio Máximo de Licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "inferior en más de 20 unidades porcentuales respecto de la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "inferior en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "igual o superior al 75% de la puntuación máxima (18 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "igual o superior al 75% de la puntuación máxima (12 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "igual o inferior al 25% de la puntuación máxima (6 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "igual o inferior al 25% de la puntuación máxima (4 puntos)"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of the company, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "It has the Spanish courts for foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Anexo II de Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable, conforme al modelo fijado en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company of the joint bid, annex II",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "cada empresa participante aportará la Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture, annex IV",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "se deberá presentar una declaración, conforme al modelo establecido en el Anexo IV"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex V",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The list of page 49 does not have it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "DECLARACIÓN DE PERTENENCIA A GRUPO EMPRESARIAL conforme al modelo que se acompaña como Anexo V"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of the register of bidders (ROLECE)",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "- Certificado ROLECE - Anexo II de Declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid, annex III",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "With the longer warranty and the days of training",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Anexo III de Proposición económica"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La OFERTA ECONÓMICA será formulada conforme al modelo fijado en el Anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "junto con declaración de confidencialidad de la parte de la oferta que proceda"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom, annex VII",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies that are going to subcontract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Indicación de Subcontratistas, si procede (Anexo VII)"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "los licitadores deben indicar en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the origin of the goods and the limits to exports, annex XI",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Declaración responsable sobre origen y restricciones de exportación e importación"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical sheet of the product",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Ficha técnica del producto ofertado"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Las proposiciones constarán de UN (1) SOBRE que incluirá preceptivamente los siguientes documentos"
+    }
+   ]
+  }
+ ]
+}

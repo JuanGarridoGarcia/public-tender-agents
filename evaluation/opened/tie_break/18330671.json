@@ -1,0 +1,826 @@
+{
+ "tender": "18330671",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the best of the last three years",
+   "data": {
+    "amount": "990.550,32 €",
+    "years": "tres últimos concluidos"
+   },
+   "note": "Proved with a declaration of the company",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Dicho volumen de negocios anual debe ser superior a 990.550,32 €, que supone una vez y media el valor anual del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Declaración sobre el volumen anual de negocios del licitador referido al año de mayor volumen de negocio de los tres últimos concluidos"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years, in the best year",
+   "data": {
+    "amount": "198.110,06 €",
+    "years": "últimos tres años"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "habiendo de ser el importe anual acumulado en el año de mayor ejecución igual o superior a 198.110,06 €"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "Relación de los principales servicios o trabajos que constituyen el objeto del contrato en el curso de los últimos tres años"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project leader",
+   "data": {
+    "degree": "Nivel MECES 2 en el ámbito de la ingeniería, la gestión",
+    "experience": "48 meses"
+   },
+   "note": "360 hours a year. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Nivel MECES 2 en el ámbito de la ingeniería, la gestión o afín a alguno de ellos. 48 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "360 (0,2 FTE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "UI/UX designer",
+   "data": {
+    "degree": "Nivel MECES 1 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín",
+    "experience": "36 meses"
+   },
+   "note": "1,800 hours a year. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "Nivel MECES 1 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín. 36 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "UI/UX 1.800 (1 FTE)"
+    },
+    {
+     "document": "administrative",
+     "page": 48,
+     "quote": "36 meses de experiencia aplicando los conocimiento y habilidades del perfil"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior UI/UX designer",
+   "data": {
+    "degree": "Nivel MECES 2 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín",
+    "experience": "60 meses"
+   },
+   "note": "900 hours a year. A degree in another field also works with a master's degree or the CADI programme in design. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Nivel MECES 2 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín."
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "60 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "UI/UX senior 900 (0,5 FTE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Service designer",
+   "data": {
+    "degree": "Nivel MECES 1 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín",
+    "experience": "36 meses"
+   },
+   "note": "3,600 hours a year, two full-time people. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Nivel MECES 1 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín. 36 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "Diseñador de servicios 3.600 (2 FTE)"
+    },
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "36 meses de experiencia aplicando los conocimiento y habilidades del perfil"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Senior service designer",
+   "data": {
+    "degree": "Nivel MECES 2 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín",
+    "experience": "60 meses"
+   },
+   "note": "3,600 hours a year, two full-time people. A degree in another field also works with a master's degree or the CADI programme in design. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Nivel MECES 2 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín."
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "60 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Diseñador de servicios senior 3.600 (2 FTE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Communication manager",
+   "data": {
+    "degree": "Nivel MECES 2 en el ámbito de comunicación, marketing",
+    "experience": "48 meses"
+   },
+   "note": "900 hours a year. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Nivel MECES 2 en el ámbito de comunicación, marketing o afín a alguno de ellos. 48 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "Gestor de comunicación 900 (0,5 FTE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Graphic designer and photographer",
+   "data": {
+    "experience": "60 meses"
+   },
+   "note": "180 hours a year. No degree is asked. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "60 meses de experiencia aplicando los conocimiento y habilidades del perfil concreto (diseño gráfico o fotografía)"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Diseño gráfico y fotografía 180 (0,1 FTE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "SEO specialist",
+   "data": {
+    "degree": "Nivel MECES 1 en el ámbito de comunicación, marketing, gestión",
+    "experience": "36 meses"
+   },
+   "note": "540 hours a year. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Nivel MECES 1 en el ámbito de comunicación, marketing, gestión o afín a alguno de ellos. 36 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "SEO 540 (0,3 FTE)"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Layout designer",
+   "data": {
+    "degree": "Nivel MECES 1 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín",
+    "experience": "36 meses"
+   },
+   "note": "900 hours a year. Proved by the winner before the award, with degrees, certificates of experience and working life reports",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "deberán adscribir obligatoriamente para la ejecución de este contrato, como criterio de solvencia, los siguientes medios"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Nivel MECES 1 en el ámbito de ingeniería, diseño, multimedia, bellas artes o afín. 36 meses de experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "Maquetador 900 (0,5 FTE)"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "36 meses de experiencia aplicando los conocimiento y habilidades del perfil"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Definitive guarantee",
+   "data": {
+    "amount": "5 % del importe de adjudicación"
+   },
+   "note": "It cannot be taken from the invoices (box ticked on page 4)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "5 % del importe de adjudicación IVA excluido"
+    },
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "No se admite constitución mediante retención en precio"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Not keeping the people promised",
+   "data": {
+    "duty": "Compromiso de adscripción de medios"
+   },
+   "note": "Somebody who leaves has to be replaced within 15 days (technical document, page 34)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Por este motivo, deberán ser mantenidos por la empresa adjudicataria durante todo el tiempo de realización de este servicio"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Su incumplimiento podrá ser causa de: Resolución del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Se consideran obligaciones esenciales del contrato: Compromiso de adscripción de medios"
+    },
+    {
+     "document": "administrative",
+     "page": 52,
+     "quote": "Estos medios personales y materiales formarán parte de la propuesta presentada por los licitadores"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Compromiso de adscripción de medios (artículo 76.2 LCSP)"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping what the bid offered for points",
+   "data": {
+    "duty": "Criterios de adjudicación de las ofertas"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "Criterios de adjudicación de las ofertas (artículo 122.3 LCSP)"
+    },
+    {
+     "document": "administrative",
+     "page": 29,
+     "quote": "serán causas de resolución del contrato las establecidas como obligaciones esenciales por el órgano de contratación en el Anexo XIV"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Work out of hours and at weekends when asked",
+   "data": {
+    "duty": "fuera de estos horarios o incluso en fines de semana"
+   },
+   "note": "The buyer also decides, with 48 hours' notice, which work is done at its offices",
+   "where": [
+    {
+     "document": "technical",
+     "page": 35,
+     "quote": "Excepcionalmente, para determinados trabajos planificados, podrán requerirse actuaciones fuera de estos horarios o incluso en fines de semana si fuera necesario"
+    },
+    {
+     "document": "technical",
+     "page": 35,
+     "quote": "en casos puntuales que se puedan producir fuera del horario de servicio, fuera posible la intervención o colaboración del algún técnico"
+    },
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Deberá contar con plena disponibilidad horaria para poder atender cualquier cuestión imprevista"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Project leader with full availability",
+   "data": {
+    "duty": "plena disponibilidad horaria"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 23,
+     "quote": "Deberá contar con plena disponibilidad horaria para poder atender cualquier cuestión imprevista que surgiera dentro del servicio"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When a bid is abnormally low",
+   "level": "serious",
+   "data": {
+    "first": "la baja media más 15 puntos porcentuales",
+    "second": "inferior en más del 15% a la media aritmética de las ofertas presentadas"
+   },
+   "note": "One counts points of discount and the other a percentage of the average price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Se considerará desproporcionada o anormal cualquier oferta económica cuya baja sea superior a la baja media más 15 puntos porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Se considerará anormal o desproporcionada la oferta cuya cuantía sea inferior en más del 15% a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "un 14% de la media aritmética de las ofertas presentadas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the technical bid is sent",
+   "level": "serious",
+   "data": {
+    "first": "única y necesariamente a través del sistema electrónico",
+    "second": "en papel y en formato electrónico"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Las proposiciones se presentarán única y necesariamente a través del sistema electrónico señalado en el cuadro resumen del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Toda la documentación se presentará redactada en castellano, en papel y en formato electrónico de tipo PDF"
+    },
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "Toda la documentación se presentará redactada en castellano, en papel y en formato electrónico de tipo PDF"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which people the extra hours are for",
+   "level": "serious",
+   "data": {
+    "first": "Diseñador de servicios o diseñador UI/UX",
+    "second": "Jefe de proyecto 1,82 horas/bolsa"
+   },
+   "note": "With the table, an hour of a service designer takes 2.17 hours of the pool, and all nine profiles can use it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "Bolsa de horas adicionales en la categoría Diseñador de servicios o diseñador UI/UX"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "El consumo de horas de la bolsa se realizará según el peso que tenga el coste laboral de cada categoría profesional en el contrato"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "Jefe de proyecto 1,82 horas/bolsa"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "Diseñador de servicios 2,17 horas/bolsa"
+    },
+    {
+     "document": "technical",
+     "page": 36,
+     "quote": "Gestor de comunicación 1,39 horas/bolsa"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Length of the contract",
+   "level": "serious",
+   "data": {
+    "first": "24 meses desde el 1 de enero de 2026 o desde la formalización si ésta es posterior",
+    "second": "hasta el 31 de diciembre de 2027"
+   },
+   "note": "If it is signed after 1 January 2026, the 24 months end after 31 December 2027",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "Duración del contrato: 24 meses desde el 1 de enero de 2026 o desde la formalización si ésta es posterior hasta el 31 de diciembre de 2027"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "La duración inicial del contrato es de 24 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time to report a security problem",
+   "level": "serious",
+   "data": {
+    "first": "en un periodo inferior a 24 horas",
+    "second": "antes del plazo máximo de 72 horas"
+   },
+   "note": "The first is for every security incident and the second for those with personal data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "en un periodo inferior a 24 horas desde su detección"
+    },
+    {
+     "document": "administrative",
+     "page": 75,
+     "quote": "sin dilación indebida, y en cualquier caso antes del plazo máximo de 72 horas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "23",
+    "formula": "23 * 3 * (budget - bid) / budget",
+    "abnormal": "a discount over the average discount plus 15 percentage points (page 62); a bid more than 15 % below the average of the bids, or at least 14 % below it if it offers extra hours (page 63)",
+    "minimum": "more than 24 of the 49 points of the technical bid"
+   },
+   "note": "If the biggest discount is over 1/3 of the budget, the formula is 23 * (budget - bid) / (budget - lowest). The two rules for abnormal bids clash.",
+   "calculated": {
+    "minimum": "the total of 49 is on page 58",
+    "abnormal": "page numbers"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "1. Oferta económica 23"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Pi=Pmax* Bi*K"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "Coeficiente K=3. Pero si Bmax > 1/3 Coeficiente K = 1/Bmax"
+    },
+    {
+     "document": "administrative",
+     "page": 62,
+     "quote": "cualquier oferta económica cuya baja sea superior a la baja media más 15 puntos porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "inferior en más del 15% a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 63,
+     "quote": "inferior en al menos un 14% de la media aritmética"
+    },
+    {
+     "document": "administrative",
+     "page": 59,
+     "quote": "deberá ser superior a 24 puntos"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Single responsible declaration (DRU), with the DEUC inside",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It includes the group of companies, the commitment of people and means, the joint venture and the companies that will be subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A. TÍTULO: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "DECLARACIÓN RESPONSABLE ÚNICA (DRU). Cumplimentado conforme a las indicaciones contenidas en el Anexo III"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that accepts the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A. TÍTULO: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales Españoles de cualquier orden"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of capacity from the Spanish embassy or consulate",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies from outside the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A. TÍTULO: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Informe que acredite la capacidad de obrar expedido por la Misión Diplomática Permanente u Oficina Consular de España"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report that their country admits Spanish companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies from outside the European Economic Area",
+   "note": "Not needed for countries of the World Trade Organization agreement on public contracts",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A. TÍTULO: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical bid, with an executive summary",
+   "data": {
+    "envelope": "B"
+   },
+   "note": "It can also have an annex of up to 20 A3 sheets with pictures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "SOBRE B. TÍTULO: PROPUESTA SUJETA A JUICIO DE VALOR"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "El licitador deberá presentar una oferta técnica con los apartados a valorar, de acuerdo a la siguiente estructura"
+    },
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "no podrá exceder de 70 páginas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid, on the model of annex VII",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "It includes the declaration with the degrees and years of the team, and the extra hours",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "SOBRE C. TÍTULO: OFERTA ECONÓMICA Y PROPUESTA SUJETA A VALORACIÓN AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "La OFERTA ECONÓMICA será formulada conforme al modelo que se adjunta como Anexo VII de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 55,
+     "quote": "Declaración responsable, indicando para cada perfil adscrito al contrato la titulación"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers or their services will be subcontracted, and the company or its profile",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "If the servers or their services are subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "los licitadores deberán indicar en su oferta si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Confidential information, in a separate file",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that mark something as confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "deberá presentarse de forma individualizada en un archivo electrónico diferenciado del resto"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Part of the contract to be subcontracted",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that will subcontract",
+   "note": "The box is marked as yes",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Obligación de indicar en la oferta la parte del contrato que tenga previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DRU of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If several companies bid together (UTE)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A. TÍTULO: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "presentando todas y cada una de ellas un formulario normalizado de la DRU"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DRU of each company that lends its means",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "If the company uses the solvency or the people of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "SOBRE A. TÍTULO: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "deberá presentarse una DRU por el licitador y por cada uno de los medios adscritos a la ejecución del contrato"
+    }
+   ]
+  }
+ ]
+}

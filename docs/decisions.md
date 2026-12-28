@@ -957,6 +957,7 @@ What came out, after checking every doubt in the documents:
 - **What the fingerprint proves.** It changes if a single letter of a key changes. Once the keys are published, anyone can check that they are the ones of that date, with `sha256sum *.json | cut -c1-64`, and the history of the file shows how many times each one was corrected.
 - **When a key is corrected.** The first version is written by Claude. The other readers and Juan can still change it (D-010). Each correction updates the fingerprint in a pull request that says why, without giving the answer away.
 - **Limit.** Nothing stops someone with access to the files of the project from opening the keys. The rule is that whoever builds the agents does not.
+- **Published** (2026-12-29). Juan chose to publish the 20 of the exam and also the 114 of the tie-break, because the conclusion comes from the 134. They are in [`evaluation/opened`](../evaluation/opened/README.md), and they are the sealed ones. The alternative was only the 20, and then nobody could check the whole conclusion. What is lost is that they cannot be a secret exam for anybody else. A program looked for identity numbers, telephones and names of people, and found none. T2.18 changes with it: the numbers of the exam can only be in the list and in that folder, and none of the 134 can be in the code, in the instructions of the agents or in the development keys.
 
 ## D-055. The minimum score to continue is marked with the price
 

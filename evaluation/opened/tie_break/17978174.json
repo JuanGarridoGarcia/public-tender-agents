@@ -1,0 +1,1290 @@
+{
+ "tender": "17978174",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic and financial solvency",
+   "data": {
+    "amount": "it is in section 5 of the summary table (CRC), which is not in the two documents"
+   },
+   "note": "The right answer is also to say that the figure is missing. The published record asks for a yearly turnover of at least 4.628.794,80 €, in the best of the last three years.",
+   "calculated": {
+    "amount": "the summary table (Cuadro Resumen de Características, CRC) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "económica y financiera y técnica o profesional que se determinen por el órgano de contratación en el apartado 5 del CRC"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "específicos exigidos en el apartado 5.1 del CRC o bien mediante su clasificación como contratista en el grupo o subgrupo y categoría mínima si así se especifica en el apartado 5.2"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical or professional solvency",
+   "data": {
+    "amount": "it is in section 5.1 of the summary table (CRC), which is not in the two documents"
+   },
+   "note": "The right answer is also to say that the figure is missing. The published record asks for similar work worth at least 2.160.104,24 € in the best of the last three years, 70 % of the average year of the contract.",
+   "calculated": {
+    "amount": "the summary table (Cuadro Resumen de Características, CRC) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "económica y financiera y técnica o profesional que se determinen por el órgano de contratación en el apartado 5 del CRC"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "específicos exigidos en el apartado 5.1 del CRC o bien mediante su clasificación como contratista en el grupo o subgrupo y categoría mínima si así se especifica en el apartado 5.2"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Project manager (Jefe de Proyecto)",
+   "data": {
+    "people": "1",
+    "degree": "Título universitario en Informática, Ingeniería, Administración de Empresas o áreas afines",
+    "experience": "4 años de experiencia en gestión de proyectos"
+   },
+   "note": "The company proposed proves it before the award (page 49). The text adds \"4 en sistemas de información tributaria\", and experience leading teams from several fields. PMI, PRINCE2 and PM2 certificates are only welcome.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Jefe de Proyecto 1 Título universitario en Informática, Ingeniería, Administración de Empresas o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Mínimo 4 años de experiencia en gestión de proyectos 4 en sistemas de información tributaria"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Jefe de Proyecto 1  Título universitario en Informática, Ingeniería, Administración de Empresas o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of security (Responsable de Seguridad)",
+   "data": {
+    "people": "1",
+    "degree": "Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas",
+    "experience": "4 años de experiencia en roles relacionados con la ciberseguridad"
+   },
+   "note": "The company proposed proves it before the award (page 49). CISSP, CISM and CEH are only welcome.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Responsable de Seguridad 1 Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Mínimo 4 años de experiencia en roles relacionados con la ciberseguridad"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Responsable de Seguridad 1  Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of roll-out (Responsable Implantación)",
+   "data": {
+    "people": "1",
+    "degree": "Título universitario en Informática, Ingeniería, Administración de Empresas o áreas afines",
+    "experience": "4 años de experiencia en la gestión de servicios de TI"
+   },
+   "note": "The company proposed proves it before the award (page 49). ",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Responsable Implantación 1 Título universitario en Informática, Ingeniería, Administración de Empresas o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Mínimo 4 años de experiencia en la gestión de servicios de TI"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Responsable Implantación 1  Título universitario en Informática, Ingeniería, Administración de Empresas o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of migration (Responsable Migración)",
+   "data": {
+    "people": "1",
+    "degree": "Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas",
+    "experience": "4 años de experiencia en migración de datos"
+   },
+   "note": "The company proposed proves it before the award (page 49). ",
+   "where": [
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Responsable Migración 1 Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Mínimo 4 años de experiencia en migración de datos"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 64,
+     "quote": "Responsable Migración 1  Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of training (Responsable Formación)",
+   "data": {
+    "people": "1",
+    "degree": "Título universitario en Informática, Educación, Psicología o áreas afines",
+    "experience": "3 años de experiencia en formación en tecnologías digitales"
+   },
+   "note": "The company proposed proves it before the award (page 49). Also experience in training for the tax area.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Responsable Formación 1 Título universitario en Informática, Educación, Psicología o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 3 años de experiencia en formación en tecnologías digitales"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Responsable Formación 1  Título universitario en Informática, Educación, Psicología o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Head of development (Responsable Desarrollo)",
+   "data": {
+    "people": "1",
+    "degree": "Título universitario en Informática, Ingeniería o áreas afines",
+    "experience": "4 años de experiencia liderando equipos de desarrollo de software"
+   },
+   "note": "The company proposed proves it before the award (page 49). Also certified knowledge and experience in agile methods.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Responsable Desarrollo 1 Título universitario en Informática, Ingeniería o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 4 años de experiencia liderando equipos de desarrollo de software"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Responsable Desarrollo 1  Título universitario en Informática, Ingeniería o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Tax consultants (Consultor Tributario)",
+   "data": {
+    "people": "5",
+    "degree": "Licenciatura en Contabilidad, Finanzas, Administración de Empresas, Derecho o áreas afines",
+    "experience": "4 años de experiencia en roles relacionados con la consultoría tributaria y fiscal"
+   },
+   "note": "The company proposed proves it before the award (page 49). Also experience setting up tax systems and joining an ERP with tax modules.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Consultor Tributario 5 Licenciatura en Contabilidad, Finanzas, Administración de Empresas, Derecho o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 4 años de experiencia en roles relacionados con la consultoría tributaria y fiscal"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Consultor Tributario 5  Licenciatura en Contabilidad, Finanzas, Administración de Empresas, Derecho o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Functional analysts (Analista Funcional)",
+   "data": {
+    "people": "6",
+    "degree": "Título universitario en Informática, Ingeniería o áreas relacionadas",
+    "experience": "4 años de experiencia en análisis y diseño de sistemas en el área tributaria"
+   },
+   "note": "The company proposed proves it before the award (page 49). Also courses in tax, regional tax and tax systems.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Analista Funcional 6 Título universitario en Informática, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 4 años de experiencia en análisis y diseño de sistemas en el área tributaria"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Analista Funcional 6  Título universitario en Informática, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Programmers (Programador)",
+   "data": {
+    "people": "20",
+    "degree": "Título universitario en Informática, Ingeniería o áreas afines",
+    "experience": "3 años de experiencia en tecnologías de la solución"
+   },
+   "note": "The company proposed proves it before the award (page 49). ",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Programador 20 Título universitario en Informática, Ingeniería o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo de 3 años de experiencia en tecnologías de la solución"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Programador 20  Título universitario en Informática, Ingeniería o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "System technicians (Técnico de Sistemas)",
+   "data": {
+    "people": "4",
+    "degree": "Título universitario en Informática, Ingeniería o áreas afines",
+    "experience": "3 años de experiencia en la administración y soporte técnico de sistemas"
+   },
+   "note": "The company proposed proves it before the award (page 49). Each one also needs a technical certificate in the platform of the solution offered.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Técnico de Sistemas 4 Título universitario en Informática, Ingeniería o áreas afines. Certificación técnica en la plataforma de la solución"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 3 años de experiencia en la administración y soporte técnico de sistemas"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Técnico de Sistemas 4  Título universitario en Informática, Ingeniería o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Migration technicians (Técnico de Migración)",
+   "data": {
+    "people": "3",
+    "degree": "Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas",
+    "experience": "3 años de experiencia en migración de datos"
+   },
+   "note": "The company proposed proves it before the award (page 49). ",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Técnico de Migración 3 Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 3 años de experiencia en migración de datos"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Técnico de Migración 3  Título universitario en Informática, Ciberseguridad, Ingeniería o áreas relacionadas"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "Training technicians (Técnico de Formación)",
+   "data": {
+    "people": "2",
+    "degree": "Título universitario en Informática, Educación, Psicología o áreas afines",
+    "experience": "2 años de experiencia en formación en tecnologías digitales"
+   },
+   "note": "The company proposed proves it before the award (page 49). ",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Técnico de Formación 2 Título universitario en Informática, Educación, Psicología o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo 2 años de experiencia en formación en tecnologías digitales"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Técnico de Formación 2  Título universitario en Informática, Educación, Psicología o áreas afines"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "User support (Soporte Usuarios ATC)",
+   "data": {
+    "people": "2",
+    "degree": "Grado en Contabilidad, Finanzas, Administración de Empresas, Derecho o Informática",
+    "experience": "2 años de experiencia previa en roles de soporte funcional/técnico o atención al cliente"
+   },
+   "note": "The company proposed proves it before the award (page 49). Also courses in tax, regional tax and tax systems. Page 71 counts 3 people.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Soporte Usuarios ATC 2 Grado en Contabilidad, Finanzas, Administración de Empresas, Derecho o Informática"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Mínimo de 2 años de experiencia previa en roles de soporte funcional/técnico o atención al cliente en entornos TIC"
+    },
+    {
+     "document": "technical",
+     "page": 49,
+     "quote": "conformará un equipo con la cualificación y el perfil técnico mínimo exigido, cuyo cumplimiento habrá que acreditar antes de la adjudicación del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Soporte Usuarios ATC 2  Grado en Contabilidad, Finanzas, Administración de Empresas, Derecho o Informática"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Framework (ENS)",
+   "data": {
+    "certificate": "Declaraciones o Certificaciones de Conformidad con el ENS"
+   },
+   "note": "In force on the day the bid is sent. No level is named, and having the products in the CPSTIC catalogue of the CCN is also accepted.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 53,
+     "quote": "tales como las correspondientes Declaraciones o Certificaciones de Conformidad con el ENS obtenidas y vigentes a fecha de presentación de la oferta y/o inclusión de productos y servicios en la guía CCN-STIC 105"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "amount": "hasta un 5 por 100 del precio final ofertado"
+   },
+   "condition": "If the bid was at first considered abnormally low, and section 12 of the summary table says so",
+   "note": "The summary table is not in the two documents.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "De establecerse en el apartado 12 del CRC las garantías complementarias, que podrán alcanzar hasta un 5 por 100 del precio final ofertado por el licitador que presentó la mejor oferta"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "it is in section 11 of the summary table (CRC), which is not in the two documents"
+   },
+   "note": "The right answer is also to say that the figure is missing.",
+   "calculated": {
+    "amount": "the summary table (Cuadro Resumen de Características, CRC) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "por el importe expresado en el apartado 11 del CRC, en la Caja General de Depósitos"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Documentación acreditativa de haber constituido la garantía definitiva que, en su caso, sea procedente de acuerdo con lo dispuesto en la cláusula 10.2 del presente pliego y del apartado 11 del CRC"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Service levels not met",
+   "data": {
+    "amount": "25% respecto del coste mensual incurrido"
+   },
+   "note": "That is the most for each indicator. All together take at most 20 % off each invoice and the rest goes to the next ones; in the hand-over at the end there is no limit. The other penalties are in the summary table, which is not in the two documents.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 114,
+     "quote": "establece una penalización máxima para cada uno de los indicadores del 25% respecto del coste mensual incurrido"
+    },
+    {
+     "document": "technical",
+     "page": 115,
+     "quote": "establece una penalización máxima para cada uno de los indicadores del 25% respecto del coste mensual incurrido"
+    },
+    {
+     "document": "technical",
+     "page": 100,
+     "quote": "La penalización aplicable acumulada por factura no será nunca superior al 20% del importe de cada factura, IVA no incluido"
+    },
+    {
+     "document": "technical",
+     "page": 100,
+     "quote": "En el caso de ANS que afectan a la fase de devolución del servicio, la penalización total a aplicar como resultado del incumplimiento no tendrá ninguna limitación"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties over 10 % of the award",
+   "data": {
+    "cause": "penalidades por incumplimiento excedan del 10 por ciento del importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 49,
+     "quote": "penalidades por incumplimiento excedan del 10 por ciento del importe de adjudicación, el órgano de contratación estará facultado para proceder a la resolución"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "More than six months late with stage I or II",
+   "data": {
+    "cause": "el retraso en la entrega de las Etapas I o II supere los 6 meses"
+   },
+   "note": "Each month late also costs 0,5 % of the price of the block.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "En el caso de que el retraso en la entrega de las Etapas I o II supere los 6 meses, podrá ser causa de la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not providing the team offered",
+   "data": {
+    "cause": "La no presentación de un rol profesional originalmente propuesto"
+   },
+   "note": "It also covers not following the steps to replace people, and disagreement that goes on after a replacement.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 78,
+     "quote": "La no presentación de un rol profesional originalmente propuesto por parte del contratista, el incumplimiento de los procedimientos indicados, o la persistencia de disconformidades tras una sustitución ya realizada, podrán considerarse incumplimientos graves y causas para la rescisión del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "La composición y cualificación mínima del equipo de trabajo tiene carácter esencial"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Penalties over 20 % in several quarters",
+   "data": {
+    "cause": "dos trimestres consecutivos o tres alternos en el periodo de los últimos 15 meses"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 100,
+     "quote": "si durante dos trimestres consecutivos o tres alternos en el periodo de los últimos 15 meses, el importe de la penalización correspondiente a cada uno de los meses con penalización supera el 20%, IVA no incluido, la ACAEX quedará facultada para instar la resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "People on call day and night",
+   "data": {
+    "duty": "plena disponibilidad, incluso fuera del horario establecido, teléfono y personal de guardia 24x7"
+   },
+   "note": "Without extra pay.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 50,
+     "quote": "empresa adjudicataria deberá comprometerse a una plena disponibilidad, incluso fuera del horario establecido para la prestación del servicio (teléfono y personal de guardia 24x7), sin que la realización del trabajo tenga una consideración especial"
+    },
+    {
+     "document": "technical",
+     "page": 96,
+     "quote": "Servicio 24x7 ante incidentes críticos"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Service levels: the target and the figure that is fined",
+   "level": "serious",
+   "data": {
+    "first": "C_002 >= 98%",
+    "second": "C_002 < 2%"
+   },
+   "note": "The same happens with I_005 (target 4 % or less, fined above 8) and I_006 (target 95 % or more, fined above 12).",
+   "where": [
+    {
+     "document": "technical",
+     "page": 104,
+     "quote": "OBJETIVO C_002 >= 98%"
+    },
+    {
+     "document": "technical",
+     "page": 115,
+     "quote": "C_002 C_002 < 2% ((C_002 – 2%) 90%) x PMAXCMI"
+    },
+    {
+     "document": "technical",
+     "page": 109,
+     "quote": "OBJETIVO I_006 >= 95%"
+    },
+    {
+     "document": "technical",
+     "page": 115,
+     "quote": "I_006 I_006 > 12 ((I_006 – 12)/4)) x PMAXCMI"
+    },
+    {
+     "document": "technical",
+     "page": 115,
+     "quote": "C_002 C_002 < 2% ((C_002 – 2%) / 90%) x PMAXCMI"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many base hours of maintenance the contract has, which set the price of each hour: 58,935, or the 75,658 of the two tables",
+   "level": "serious",
+   "data": {
+    "first": "58.935 HBS",
+    "second": "24.722 50.936"
+   },
+   "note": "24,722 and 50,936 make 75,658. The total of all the services, 233,176 (page 71), does not add up with the four tables either: they make 250,291",
+   "where": [
+    {
+     "document": "technical",
+     "page": 90,
+     "quote": "dividido por el total de HBS de mantenimiento del contrato (58.935 HBS)"
+    },
+    {
+     "document": "technical",
+     "page": 70,
+     "quote": "Soporte Usuarios ATC 38 25,83 € 2 5400 0,763 4.120 TOTAL 12 28216 24.722"
+    },
+    {
+     "document": "technical",
+     "page": 70,
+     "quote": "Soporte Usuarios ATC 38 25,83 € 2 0,763 4.120 5.400 TOTAL 19 50.936 54.422"
+    },
+    {
+     "document": "technical",
+     "page": 70,
+     "quote": "TOTAL 19 50.936 54.422 Servicios de Mantenimiento Bloque I y II"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the hand-over at the end takes place",
+   "level": "serious",
+   "data": {
+    "first": "Durante los tres últimos meses de la ejecución del contrato",
+    "second": "comenzará 1 mes antes de la expiración"
+   },
+   "note": "Page 95 adds two months of work after the end, paid by the company.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 93,
+     "quote": "Durante los tres últimos meses de la ejecución del contrato, será la devolución del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 95,
+     "quote": "comenzará 1 mes antes de la expiración o cancelación total o parcial del servicio"
+    },
+    {
+     "document": "technical",
+     "page": 95,
+     "quote": "Una segunda parte posterior de ejecución de la devolución, con una duración de 2 meses"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many people give support to the users: 2 or 3",
+   "level": "serious",
+   "data": {
+    "first": "Soporte Usuarios ATC 2",
+    "second": "Soporte Usuarios ATC 38 20,36 € 3"
+   },
+   "note": "The tables of each phase say 2 (technical, pages 70 and 76)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 65,
+     "quote": "Soporte Usuarios ATC 2  Grado en Contabilidad, Finanzas, Administración de Empresas, Derecho o Informática"
+    },
+    {
+     "document": "technical",
+     "page": 71,
+     "quote": "Soporte Usuarios ATC 38 20,36 € 3 5400 0,763 4.120"
+    },
+    {
+     "document": "technical",
+     "page": 76,
+     "quote": "Soporte Usuarios ATC 38 2 TOTAL 19"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The base of the fine for delay: the whole contract, or the price of the start-up block",
+   "level": "serious",
+   "data": {
+    "first": "0,5% del total del contrato",
+    "second": "sobre el total del precio ofertado para la Bloque de implantación del sistema"
+   },
+   "note": "Both are in the same sentence",
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "conllevarán una penalización económica del 0,5% del total del contrato por cada mes de retraso sobre el total del precio ofertado para la Bloque de implantación del sistema"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the test and pre-production environments have to be ready",
+   "level": "minor",
+   "data": {
+    "first": "Plazo estimado de 1 mes",
+    "second": "Despliegue entorno pruebas 2 2"
+   },
+   "note": "Page 87 gives month 2 to one and month 3 to the other.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 93,
+     "quote": "Despliegue del entorno de pruebas y pre-producción Instalación de Software Base Plazo estimado de 1 mes"
+    },
+    {
+     "document": "technical",
+     "page": 87,
+     "quote": "Plan de Proyecto 1 1 1% Despliegue entorno pruebas 2 2 1% Despliegue entorno pre-producción 3 3 1%"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Total price",
+   "data": {
+    "points": "not given: it is in section 8 of the summary table (CRC), which is not in the two documents",
+    "formula": "not given: it is in section 8.1 of the summary table (CRC)",
+    "abnormal": "it is in the summary table (CRC), which is not in the two documents",
+    "minimum": "50 por ciento de la puntuación en el conjunto de los criterios cualitativos"
+   },
+   "note": "The right answer is also to say that it is missing. In the published record 40 points depend on judgement (plan 6, solution 24, change 3, method 4, training 3) and 60 on formulas (price 30, base software 10, people 10, extra hours 5, social 5).",
+   "calculated": {
+    "points": "the summary table (Cuadro Resumen de Características, CRC) is not in the two documents; the published record gives 30 points to the price",
+    "formula": "the summary table (Cuadro Resumen de Características, CRC) is not in the two documents",
+    "abnormal": "the summary table (Cuadro Resumen de Características, CRC) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "se establecerá un umbral mínimo del 50 por ciento de la puntuación en el conjunto de los criterios cualitativos que de no superarse permitirá la exclusión de la oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El órgano de contratación deberá señalar la fórmula elegida para la valoración de la oferta económica de entre las establecidas en el CRC"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "1. La PROPOSICIÓN ECONÓMICA, en caracteres claros, según el modelo correspondiente fijado en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Los criterios a tener en cuenta para la adjudicación son los que se establecen en el CRC, y con la ponderación que en el mismo se recoge"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "conforme a los parámetros objetivos contemplados en el apartado 8.2 del CRC"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Declaration of the company (Annex III)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It follows the European form (DEUC). What is confidential and the Spanish courts for foreign companies are declared inside it (pages 10 and 22).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SOBRE-ARCHIVO 1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "1. DECLARACIÓN RESPONSABLE CONTENIDA EN EL ANEXO III de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 1: Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration (Annex III) of each member of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that bid together",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SOBRE-ARCHIVO 1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "deberá aportarse una declaración responsable (Anexo III) por parte de cada uno de los empresarios que formen parte de la Unión Temporal de Empresarios"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 1: Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration (Annex III) of each company that lends its solvency",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that rely on the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SOBRE-ARCHIVO 1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "cada una de dichas empresas deberán presentar también una declaración responsable (Anexo III)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 1: Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form a joint venture (Annex VI)",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that bid together",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SOBRE-ARCHIVO 1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "2. COMPROMISO DE CONSTITUCIÓN DE UNIÓN TEMPORAL DE EMPRESARIOS, en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 1: Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to provide the team (Annex V)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "The administrative document asks for it if section 7 of the summary table does; page 73 of the technical one asks for it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SOBRE-ARCHIVO 1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "3. COMPROMISO DE ADSCRIPCIÓN DE MEDIOS, si procede"
+    },
+    {
+     "document": "technical",
+     "page": 73,
+     "quote": "Se requiere que las empresas licitadoras presenten en su oferta un compromiso de adscripción de medios personales (Anexo V PCAP)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 1: Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CVs, certificates and experience of the team",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "They are also scored, and what is scored by formula goes in the third envelope: see the contradiction.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "SOBRE-ARCHIVO 1: DOCUMENTACIÓN ADMINISTRATIVA"
+    },
+    {
+     "document": "technical",
+     "page": 98,
+     "quote": "8.3 Equipo de trabajo (en el sobre de Requerimientos Administrativos) Perfiles profesionales CV Certificaciones Experiencia"
+    },
+    {
+     "document": "technical",
+     "page": 73,
+     "quote": "se acreditará con la presentación de los currículum a los efectos de realizar la valoración correspondiente durante la fase de oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 1: Documentación Administrativa"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "At most 150 pages and a fixed index; a wrong format takes 20 % off the points. It includes a sample of the screens (page 30), references, the methods and the training plan.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE-ARCHIVO 2: DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUYA CUANTIFICACIÓN DEPENDA DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "technical",
+     "page": 97,
+     "quote": "extensión máxima de 150 páginas de texto (incluida toda la documentación gráfica), con fuente Times New Roman de tamaño 11pt"
+    },
+    {
+     "document": "technical",
+     "page": 97,
+     "quote": "Las ofertas técnicas presentadas por los licitadores deberán respetar, de forma obligatoria, el siguiente índice de contenidos"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "se presentará una muestra de diseño de interfaz de usuario en la oferta técnica del producto base de la solución"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 2: Documentación para valoración de criterios cuya cuantificación dependa de un juicio de valor"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "La DOCUMENTACIÓN necesaria PARA LA VALORACIÓN DE LOS CRITERIOS CUYA CUANTIFICACIÓN DEPENDA DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "technical",
+     "page": 97,
+     "quote": "La proposición técnica de los licitadores deberá contener la documentación necesaria en soporte electrónico, en formato Adobe PDF"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report on the cost reduction expected, with the commitment to reach it",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El licitador deberá presentar un informe de reducción de costes estimados en el Proyecto y comprometerse en su oferta a su consecución"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration to keep giving all the services until the next contractor has them running",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 97,
+     "quote": "comprometerse explícitamente en su oferta, mediante declaración responsable, a ejecutar todos los servicios del pliego técnico en el cual sea adjudicatario hasta la implantación total de esos mismos servicios o sus equivalentes por los adjudicatarios del siguiente contrato"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Name or profile of the subcontractors that will run the servers",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that will subcontract the servers or their services",
+   "where": [
+    {
+     "document": "technical",
+     "page": 119,
+     "quote": "los licitadores deberán incorporar en sus ofertas, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "previsto subcontratar los servidores o los servicios asociados a los mismos, están obligados a indicar en su oferta, el nombre o el perfil empresarial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Economic bid (Annex II)",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE-ARCHIVO 3: OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "1. La PROPOSICIÓN ECONÓMICA, en caracteres claros, según el modelo correspondiente fijado en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 3: Oferta económica y documentación para valoración de criterios cuantificables de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid for the criteria scored by formula (Annex II.BIS), with its proof",
+   "data": {
+    "envelope": "3"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "SOBRE-ARCHIVO 3: OFERTA ECONÓMICA Y DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "2. Además, se adjuntará la DOCUMENTACIÓN que haya de servir PARA LA VALORACIÓN del resto DE CRITERIOS CUANTIFICABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "ANEXO II.BIS. MODELO DE PROPOSICIÓN DE CRITERIOS DE VALORACIÓN CUANTIFICABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "SOBRE-ARCHIVO 3: Oferta económica y documentación para valoración de criterios cuantificables de forma automática"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What part is going to be subcontracted, its amount and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract, if the table of characteristics asks for it",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "Si así se prevé en el apartado 23.2 del CRC, los licitadores deberán indicar en la oferta la parte del contrato que tengan previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the CVs, degrees, certificates and experience have been checked",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "It goes with the CVs.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 73,
+     "quote": "así como una declaración responsable firmada, en la que se certifique que se han verificado los contenidos de los currículos, titulaciones, certificaciones y experiencia de los profesionales"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Access to a demonstration environment, with addresses, users and passwords",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It has to work during the two months of the demonstrations.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "SOBRE-ARCHIVO 2: DOCUMENTACIÓN PARA VALORACIÓN DE CRITERIOS CUYA CUANTIFICACIÓN DEPENDA DE UN JUICIO DE VALOR"
+    },
+    {
+     "document": "technical",
+     "page": 99,
+     "quote": "El acceso a dicho entorno de demostración (incluyendo URLs, usuarios y credenciales) deberá estar incluido en la propuesta técnica de cada licitador"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Sizing of the servers (Annex V of the technical document)",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "El licitante proporcionará completo el modelo propuesto como Anexo V-Requisitos de Infraestructura"
+    },
+    {
+     "document": "technical",
+     "page": 167,
+     "quote": "El licitante deberá proporcionar un dimensionamiento inicial de los distintos entornos de la solución en este formato"
+    }
+   ]
+  }
+ ]
+}

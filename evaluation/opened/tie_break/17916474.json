@@ -1,0 +1,645 @@
+{
+ "tender": "17916474",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover of the best of the last three years",
+   "data": {
+    "minimum": "22.860 €",
+    "joint_bid": "11.430 €"
+   },
+   "note": "In a joint bid each company proves the smaller figure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "por un importe igual o superior al especificado en este pliego y anuncio de licitación: 22.860 €"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "se exigirá que cada miembro de la U.T.E acredite una cifra anual de negocio de 11.430 € como mínimo"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Professional liability insurance: a copy of the policy and the last receipt before signing",
+   "data": {
+    "insurance": "póliza de seguro de responsabilidad civil (por riesgos profesionales)"
+   },
+   "condition": "Winner only",
+   "note": "No minimum amount is given",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "El contratista estará obligado a suscribir, a su cargo, una póliza de seguro de responsabilidad civil (por riesgos profesionales) que cubra la actividad general de la empresa. Antes de formalizar el contrato administrativo, deberá entregarse al Servicio de Contratación copia de la póliza"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar services in the last three years; the best year reaches the minimum",
+   "data": {
+    "minimum": "10.668 €"
+   },
+   "note": "With certificates of good work. It also asks a declaration of the equipment and people for the service",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Una relación de los principales servicios/suministros prestados en los últimos tres años relacionados con servicios objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "Deberá acreditarse, en el año de mayor ejecución, un importe anual acumulado de al menos 10.668 €"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "deberán coincidir los tres primeros dígitos de los códigos CPV"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registered in the official register of bidders (ROLECE) on the last day for bids",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas"
+   },
+   "note": "Having applied for it is enough, with the proof",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Justificante de Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas, en base a lo previsto en el art. 159.4 a) LCSP. Deberá figurar inscrito como máximo en la fecha final de presentación de ofertas"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price of the contract without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Winner only",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Definitiva: 5% del precio de adjudicación, excluido el IVA"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "A very serious breach, of the tender budget",
+   "data": {
+    "amount": "5,01% al 10%"
+   },
+   "note": "Serious ones, 1 % to 5 %. Missing the deadlines for the third time is a serious one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Sanciones muy graves: se impondrá una multa pecuniaria desde el 5,01% al 10% respecto del PBL"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La utilización de medios materiales y humanos inadecuados y/o inferiores en número y/o características técnicas a los exigidos y/o ofertados"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "La reiteración o reincidencia de dos incumplimientos graves"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether auxiliary tasks can be subcontracted",
+   "level": "serious",
+   "data": {
+    "first": "salvo lo que se refiera a cuestiones meramente auxiliares",
+    "second": "No procede"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "No se permite la subcontratación, salvo lo que se refiera a cuestiones meramente auxiliares"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Se estará a la regulación genérica de la subcontratación prevista en el art. 215"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "No se permite la subcontratación dado que las características específicas del personal adscrito al contrato son determinantes en la adjudicación"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "SUBCONTRATACIÓN. No procede"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How much time there is to do the work",
+   "level": "serious",
+   "data": {
+    "first": "4 meses",
+    "second": "antes del 15 de diciembre de 2025"
+   },
+   "note": "From 1 September to 15 December there are three and a half months, and bids were taken until 16 September. The published record says 3 months",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 1,
+     "quote": "El presupuesto base de licitación para un la ejecución del contrato, 4 meses, asciende a 15.240 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "deberá estar finalizado y entregado al director del contrato antes del 15 de diciembre de 2025"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El plazo de ejecución será desde el 1 de septiembre o fecha de firma del contrato al 15 de diciembre de 2025"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the promise of the companies that lend their means is sent",
+   "level": "minor",
+   "data": {
+    "first": "SOBRE ELECTRÓNICO Nº 1",
+    "second": "dentro del plazo de SIETE DÍAS HÁBILES"
+   },
+   "note": "Page 7 also asks for it with the bid. Sending it with the bid is right for both",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "SOBRE ELECTRÓNICO Nº 1 (APARTADO Nº 1): \"DOCUMENTACIÓN ADMINISTRATIVA\""
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "5.- Declaración responsable de disponer de medios ajenos en caso de integrar la solvencia con medios externos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "La mesa requerirá al adjudicatario, para que dentro del plazo de SIETE DÍAS HÁBILES"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "si la empresa recurre a capacidades de otras entidades que aporte el compromiso por escrito de las mismas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who has to send the declaration on the group of companies",
+   "level": "minor",
+   "data": {
+    "first": "Únicamente, las empresas pertenecientes a un mismo grupo",
+    "second": "En caso de no pertenecer a ningún grupo empresarial"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Únicamente, las empresas pertenecientes a un mismo grupo"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "En caso de no pertenecer a ningún grupo empresarial, la declaración se realizará en este sentido"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "51 of 100",
+    "formula": "51 * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)",
+    "minimum": "12 of the 25 points of the criteria by judgement"
+   },
+   "note": "The bid is a discount in % and an amount. Five working days to explain a low bid",
+   "calculated": {
+    "points": "100 is 75 + 25"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "8.1.- Oferta económica: hasta 51 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Vmax es la máxima puntuación asignada a la oferta económica (51 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "empleando una fórmula proporcional inversa sin correcciones"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Total criterios objetivos Hasta 75 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Total criterios subjetivos Hasta 25 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Para determinar la posible temeridad de las ofertas se estará a los criterios y porcentajes del art. 85"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Se requiere como mínimo la obtención de 12 puntos en los criterios detallados a continuación dependientes de juicio de valor"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Responsible declaration, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "In a joint bid each company sends its own. It has inside the disabled workers' share and the e-mail for notices",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "Deberán presentar: 1.- Declaración responsable prevista en el Anexo I del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proof of being in the official register of bidders (ROLECE)",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Of each company in a joint bid, and of the ones that lend their means",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "2.- Justificante de Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to the register, with the papers of annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "deberán demostrar documentalmente que han presentado la correspondiente solicitud de inscripción y habrán de justificar las condiciones previstas en el Anexo II"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Statement that the company is in the database of another Member State",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies in a database of another Member State",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "3.- Manifestación expresa del licitador de su inscripción en el Registro o base de datos correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Cuando el empresario figure en una base de datos nacional de un Estado miembro de la Unión Europea"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Declaración de someterse a la jurisdicción de los Juzgados y Tribunales Españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Report of the Spanish embassy or consulate on the company",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Informe expedido por la Misión Diplomática Permanente u Oficina Consular de España del lugar del domicilio de la empresa"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Reciprocity report",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies from outside the European Union and the European Economic Area",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Informe de reciprocidad a que se refiere el artículo 68 LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means, annex III",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Both companies also promise to answer together for the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "presentará compromiso previsto en el art. 75 LCSP de disponer de medios ajenos en caso de integrar la solvencia con medios externos, conforme a modelo de anexo III"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Se exigirá compromiso suscrito por ambas entidades de responsabilizarse solidariamente del buen fin del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "5.- Declaración responsable de disponer de medios ajenos en caso de integrar la solvencia con medios externos"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Responsible declaration of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "En caso de que el empresario recurra a la solvencia y medios de otra empresa cada una de ellas presentará la Declaración responsable conforme al modelo de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Adicionalmente a la declaración, se aportará el compromiso de constituir la unión temporal"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies of the same group that bid separately",
+   "note": "Annex I (page 31) also wants a declaration from the companies that belong to no group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "que presenten distintas proposiciones para concurrir individualmente a la adjudicación, deberán presentar declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "deben aportar junto con este anexo declaración en la que hagan constar esta condición"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical proposal, ten pages at most",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Part 2 of the envelope. Confidential parts are marked in the document itself, with the reason (page 4)",
+   "calculated": {
+    "what": "ten is 10"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En este sobre se incluirá la documentación que deba ser valorada conforme a los criterios cuya ponderación depende de un juicio de valor (Memoria técnica)"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La extensión máxima de la memoria técnica será de 10 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "CVs of the team, with proof of the experience",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Para la valoración de este apartado, se deberán presentar currículum, con documentación que acredite la experiencia"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "La documentación a presentar vendrá referida a los criterios de valoración de ofertas recogidos en el PCAP que rige el concurso (apartados 8.3 a 8.5)"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº1 contendrá un apartado 1 con la DOCUMENTACIÓN ADMINISTRATIVA, y otro apartado 2 con CRITERIOS NO VALORABLES EN CIFRAS O PORCENTAJES"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Which documents of the bid are confidential, and why",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 4,
+     "quote": "Los licitadores deberán indicar qué documentos (o parte de los mismos) o datos incluidos en las ofertas tienen la consideración de “confidenciales”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid with the price",
+   "data": {
+    "envelope": "2"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En concreto se incluirá en el sobre la oferta económica del apartado 8.1 y experiencia en proyectos similares del apartado 8.2"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº2 contendrá la DOCUMENTACIÓN RELATIVA A CRITERIOS VALORABLES EN CIFRAS O PORCENTAJES, EN SU CASO, Y PROPOSICIÓN ECONÓMICA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificates of the similar projects of the coordinator",
+   "data": {
+    "envelope": "2"
+   },
+   "condition": "Companies that want those points",
+   "note": "4 points for each project over 12,000 €, up to 24",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Se acreditarán con certificados de buena ejecución o similar"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "En concreto se incluirá en el sobre la oferta económica del apartado 8.1 y experiencia en proyectos similares del apartado 8.2"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "EL SOBRE ELECTRÓNICO Nº2 contendrá la DOCUMENTACIÓN RELATIVA A CRITERIOS VALORABLES EN CIFRAS O PORCENTAJES, EN SU CASO, Y PROPOSICIÓN ECONÓMICA"
+    }
+   ]
+  }
+ ]
+}

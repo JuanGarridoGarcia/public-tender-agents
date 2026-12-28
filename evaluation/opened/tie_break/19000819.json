@@ -1,0 +1,678 @@
+{
+ "tender": "19000819",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "149.063,46€",
+    "period": "año de mayor volumen de negocio de los tres últimos concluidos"
+   },
+   "note": "Companies under five years old that don't reach it prove instead that they are registered in the tax census and promise a professional-risk insurance of at least the estimated value.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Quedará acreditada la solvencia económica cuando resulte que referido al año de mayor volumen de negocio de los tres últimos concluidos ésta deberá ser una vez y media el valor estimado del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Importe mínimo a acreditar= [(198.751,28€ IVA excluido/24) x 12] *1,5= 149.063,46€ IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies in the best of the last three years, without VAT",
+   "data": {
+    "amount": "69.562,95€",
+    "percentage": "70%"
+   },
+   "note": "Shown with certificates of the clients. A company less than five years old names instead its technical people, with their training and experience (Model 1, page 20)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Relación de los suministros o trabajos ejecutados de naturaleza análoga en el curso de los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "cuando el importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% del valor estimado del contrato, o de su anualidad media"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "12] * 0,70 = 69.562,95€ IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Distributor authorised by the maker of MATLAB",
+   "data": {
+    "authorisation": "Distribuidor autorizado por The MathWorks, Inc"
+   },
+   "note": "The certificate goes in envelope A and the winner shows the original.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Certificados exigidos: Distribuidor autorizado por The MathWorks, Inc"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "El adjudicatario garantiza que dispone de los derechos, licencias, permisos y autorizaciones de los titulares de patentes"
+    },
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Sólo se valorarán aquellos certificados que estén en vigor"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificados exigidos: Distribuidor autorizado por The MathWorks, Inc"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del importe de adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "5% del importe de adjudicación (IVA excluido)"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Being late or defective work",
+   "data": {
+    "amount": "Hasta un 10% del importe de adjudicación"
+   },
+   "note": "1 % as a rule, up to 5 % if it is serious and up to 10 % if it is very serious.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Por incumplimiento del plazo de ejecución o cumplimiento defectuoso del contrato. Hasta un 10% del importe de adjudicación"
+    }
+   ]
+  },
+  {
+   "kind": "duty",
+   "what": "Civil liability insurance",
+   "data": {
+    "duty": "SEGURO DE RESPONSABILIDAD CIVIL",
+    "amount": "240.500 euros"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "33.1 SEGURO DE RESPONSABILIDAD CIVIL"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SI, al menos por un importe de 240.500 euros"
+    },
+    {
+     "document": "administrative",
+     "page": 66,
+     "quote": "El contratista deberá tener suscritos los seguros obligatorios, así como un seguro que cubra las responsabilidades que se deriven de la ejecución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences and their activation keys ready, in a contract that starts the day after signing if it is signed late",
+   "data": {
+    "time": "24 horas siguientes a la solicitud",
+    "start": "26 de abril de 2026 o, de ser posterior, el día siguiente a la firma del Contrato"
+   },
+   "note": "A delay without a good reason can end the contract (technical document, page 3)",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El producto deberá estar disponible en las 24 horas siguientes a la solicitud"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "de forma inmediata a la entrada en vigor del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "26 de abril de 2026 o, de ser posterior, el día siguiente a la firma del Contrato"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El producto y las claves de activación deberán estar disponibles en las 24 horas siguientes a la solicitud"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the warranty starts to count",
+   "level": "serious",
+   "data": {
+    "first": "a contar desde la firma del mismo",
+    "second": "desde la fecha del acto formal y positivo de recepción"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "tendrán una garantía de actualización tecnológica de todo el software contratado durante una duración igual al del contrato, a contar desde la firma del mismo"
+    },
+    {
+     "document": "administrative",
+     "page": 69,
+     "quote": "El plazo de garantía del presente contrato será el fijado en el Apartado 25 del Cuadro Resumen y comenzará a contar desde la fecha del acto formal y positivo de recepción"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The budget and the estimated value, without VAT",
+   "level": "serious",
+   "data": {
+    "first": "198.751,28€ IVA excluido",
+    "second": "198.741,28 euros IVA excluido"
+   },
+   "note": "The two years, 104,605.94 € and 94,145.34 €, add up to 198,751.28 €, the figure of the table. A bid over the budget is excluded",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "PRESUPUESTO DE LICITACIÓN: 198.751,28€ IVA excluido"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "El valor estimado del contrato es de 198.741,28 euros IVA excluido"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "TOTALES 198.741,28 €"
+    },
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "4.1. VALOR ESTIMADO DEL CONTRATO: 198.751,28€ IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the company has to go on after the two years",
+   "level": "serious",
+   "data": {
+    "first": "La prórroga de los plazos únicamente podrá ser otorgada en los supuestos",
+    "second": "continuará en la prestación del contrato hasta que se produzca una nueva adjudicación"
+   },
+   "note": "The table marks that there is no extension (the mark is seen in the image of page 5), and the general clause keeps the company working, with no end date, at the price of the last year",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 5,
+     "quote": "NO La prórroga de los plazos únicamente podrá ser otorgada en los supuestos y los requisitos exigidos en el art. 195.2 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "el adjudicatario continuará en la prestación del contrato hasta que se produzca una nueva adjudicación y en las mismas condiciones económicas"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Economic bid",
+   "data": {
+    "points": "100",
+    "formula": "points * lowest / bid",
+    "abnormal": "one bid: more than 25 points below the budget; two: more than 20 points below the other; three or more: more than 10 points below the average, and with three also any bid more than 25 points below the budget"
+   },
+   "note": "The formula is a picture on page 11 and is written on page 12. If some bids are more than 10 points above the average, it is worked out again without them. A bid over the budget is excluded",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Oferta económica: Hasta 100 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se valorará con 100 puntos a la oferta económica que presente un precio más bajo"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando, concurriendo un solo licitador, sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "se considerará desproporcionada la baja superior a 25 unidades porcentuales sobre el presupuesto base de licitación"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Annex III.1 or III.2: declaration on the previous requirements",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It can be replaced by the DEUC together with Annexes I, II, XV and XVIII.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La declaración se ajustará al modelo establecido en el Anexo III.1 para personas jurídicas y Anexo III.2 para personas físicas, firmada, sellada y rubricada en todas sus páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Certificate of authorised distributor of The MathWorks",
+   "data": {
+    "envelope": "A"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificados exigidos: Distribuidor autorizado por The MathWorks, Inc"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex XXII: data protection and where the servers are",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "It names the company that runs the servers if they are subcontracted.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Debe cumplimentarse el anexo nºXXII relativo a la normativa vigente en materia de Protección de Datos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex XV: email address for the notifications",
+   "data": {
+    "envelope": "A"
+   },
+   "note": "Only the general clause asks for it; the summary table does not name it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Los licitadores deberán incluir en el Sobre o archivo electrónico “A” los siguientesdocumentos"
+    },
+    {
+     "document": "administrative",
+     "page": 42,
+     "quote": "Declaración indicando una dirección de correo electrónico habilitada en la que se autoriza a efectuar las notificaciones por medios electrónicos cumplimentando el modelo recogido en el ANEXO XV de este pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex VIII: commitment to set up the joint venture",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "asumen el COMPROMISO DE CONSTITUIRSE FORMALMENTE EN UTE en caso de resultar adjudicatarios del contrato, según modelo del anexo VIII"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex IV bis: foreign companies accept the Spanish courts",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "En el caso de empresas extranjeras, en los casos en que el contrato vaya a ejecutarse en España, deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y tribunales españoles"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration or DEUC of the companies that lend their solvency",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that rely on the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Los licitadores deberán incluir en el Sobre o archivo electrónico “A” los siguientesdocumentos"
+    },
+    {
+     "document": "administrative",
+     "page": 39,
+     "quote": "Cuando los empresarios recurran a la solvencia y medios de otras empresas de conformidad con el artículo 75 de la LCSP, cada una de ellas también deberá presentar una declaración responsable y/o DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of being registered in the tax census",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies under five years old that don't reach the solvency",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Declaración de alta en el Censo de Empresarios, Profesionales y Retenedores o equivalente"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Model 1: solvency of new companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies under five years old that don't reach the solvency",
+   "note": "With the papers that prove it.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Modelo 1 y Modelo 2, a los efectos de determinar la solvencia económica-financiera y técnica-profesional y deberá acompañarlo de los documentos justificativos"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex VII: price",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "Showing the price in envelope A leaves the bidder out.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "16.- DOCUMENTACIÓN A INCLUIR EN EL SOBRE O ARCHIVO ELECTRÓNICO C: PROPOSICIÓN ECONÓMICA Y DOCUMENTACIÓN RELATIVA A CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dicha propuesta económica deberá aportarse exclusivamente en el sobre o archivo electrónico “C”"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "conforme al modelo del ANEXO VII que incluirá los siguientes aspectos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Breakdown of the price of each product",
+   "data": {
+    "envelope": "C"
+   },
+   "note": "That list is not in the documents.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "16.- DOCUMENTACIÓN A INCLUIR EN EL SOBRE O ARCHIVO ELECTRÓNICO C: PROPOSICIÓN ECONÓMICA Y DOCUMENTACIÓN RELATIVA A CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Se adjuntará a esta oferta un desglose detallado del importe de cada producto según listado que se aporta"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Dicha propuesta económica deberá aportarse exclusivamente en el sobre o archivo electrónico “C”"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC, with the declarations on the group of companies, workers with disabilities and equality plan (annexes XVIII, I and II)",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies that send the DEUC instead of the declaration",
+   "note": "The declaration of annex III.1 already has the three.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "si es sustituida por el DEUC, se acompañará de la documentación que se indica en el apartado"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Relación de empresas pertenecientes a un mismo grupo"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "Declaración relativa a las empresas que estén obligadas a tener en su plantilla trabajadores con discapacidad"
+    },
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "de elaboración y aplicación de un Plan de Igualdad efectiva de mujeres y hombres, según modelo del Anexo II"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "mediante la presentación a tal efecto del compromiso por escrito de dichas entidades"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Joint bids",
+   "note": "The documents say it for the bids that use the DEUC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 40,
+     "quote": "deberá presentarse un DEUC separado, en el que figure la información requerida en las partes II a V, por cada entidad participante"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "SOBRE O ARCHIVO ELECTRÓNICO A Incluirá la documentación que se relaciona en el apartado 14 de este Cuadro"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Annex IV: identity, powers and certificates of foreign companies",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Foreign companies",
+   "note": "Papers of the company and powers translated into Spanish, proof of not being banned and of being up to date with taxes. Companies from outside the European Union add a report on reciprocity.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 93,
+     "quote": "Las empresas no españolas de Estados miembros de la Unión Europea deberán aportar, en el sobre o archivo electrónico \"A\", la documentación siguiente"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Model 2: promise to take out the professional-risk insurance",
+   "data": {
+    "envelope": "A"
+   },
+   "condition": "Companies under five years old that don't reach the solvency",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "Contenido del sobre o archivo electrónico “A” en Contratos no sujetos a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Modelo 1 y Modelo 2, a los efectos de determinar la solvencia económica-financiera y técnica-profesional y deberá acompañarlo de los documentos justificativos"
+    }
+   ]
+  }
+ ]
+}

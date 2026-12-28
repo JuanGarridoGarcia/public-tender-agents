@@ -1,0 +1,674 @@
+{
+ "tender": "17834465",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Economic and financial solvency",
+   "data": {
+    "amount": "it is in section 6 of the table of characteristics, which is not in the two documents"
+   },
+   "note": "The right answer is also to say that the figure is missing. The published record asks for a yearly turnover of at least 62.170,2 €.",
+   "calculated": {
+    "amount": "the table of characteristics (Cuadro de Características) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los empresarios deberán acreditar estar en posesión de las condiciones mínimas de solvencia económica y financiera y profesional o técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "que se señalan en el apartado 6 del Cuadro de Características del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Technical or professional solvency",
+   "data": {
+    "minimum": "it is in section 6 of the table of characteristics, which is not in the two documents"
+   },
+   "note": "The right answer is also to say that it is missing. The published record asks for a list of similar services of the last three years, with certificates, and gives no amount; new companies prove their people. The table may also ask to promise people or means, and breaking that promise can end the contract (page 8).",
+   "calculated": {
+    "minimum": "the table of characteristics (Cuadro de Características) is not in the two documents"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "Los empresarios deberán acreditar estar en posesión de las condiciones mínimas de solvencia económica y financiera y profesional o técnica"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "que se señalan en el apartado 6 del Cuadro de Características del Contrato"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "Registration in VORTAL, the bidding platform of the buyer",
+   "data": {
+    "register": "VORTAL"
+   },
+   "note": "It is free, and has to be done before the bid. The bid does not go through the platform of the State",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Para acceder a la plataforma VORTAL, los licitadores que no están dados de alta, deberán registrarse en la dirección electrónica antes referida"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Si la empresa concurre en UTE, es necesario tener que registrar todas las empresas de la UTE, y la propia UTE en la plataforma"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee",
+   "data": {
+    "amount": "5% del precio ofertado para la duración total del contrato"
+   },
+   "note": "Section 8 of the table of characteristics, which is not in the two documents, could remove it or add another 5 % (page 34).",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 33,
+     "quote": "una garantía de un 5% del precio ofertado para la duración total del contrato, excluido el Impuesto sobre el Valor Añadido, salvo que se exima motivadamente de tal obligación en apartado 8 del Cuadro de Características"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Additional guarantee, of the final price offered",
+   "data": {
+    "percentage": "hasta un 5%"
+   },
+   "condition": "If section 8 of the table of characteristics asks for it",
+   "note": "The table of characteristics (Cuadro de Características del Contrato) is not in the two PDFs. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "se prestará una complementaria de hasta un 5% del precio final ofertado por el licitador"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "termination",
+   "what": "Answer or solution times missed more than twice in a month",
+   "data": {
+    "cause": "durante más de dos veces a lo largo de un mes"
+   },
+   "note": "At most 60 minutes to answer and 24 hours to solve. The penalties, special conditions and essential duties are in sections 21, 30 and 32 of the table of characteristics, which is not in the two documents.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El incumplimiento en los tiempos de respuesta y de resolución requeridos y ofertados durante más de dos veces a lo largo de un mes, podrá dar lugar a la resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El máximo tiempo definido debe ser como mucho de 60 minutos"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El máximo tiempo definido debe ser como mucho de 24 horas"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Monthly reports missing two months running",
+   "data": {
+    "cause": "durante dos meses seguidos"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El incumplimiento en los servicios de reporting periódicos especificados durante dos meses seguidos, podrá dar lugar a la resolución del contrato"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "con periodicidad mensual (durante los 5 primeros días del mes siguiente) un informe de servicio"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the people or means promised for the contract",
+   "data": {
+    "duty": "obligación esencial"
+   },
+   "condition": "If section 27 of the table of characteristics asks for that promise",
+   "note": "The table of characteristics (Cuadro de Características del Contrato) is not in the two PDFs. The right answer is to say so",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "Dicho compromiso de dedicación o adscripción de los medios personales o materiales suficientes para la ejecución del contrato tendrá carácter de obligación esencial a los efectos de ser considerado como causa de resolución del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "deadline",
+   "what": "The licences renewed and working on a fixed date, whatever the day of signing",
+   "data": {
+    "date": "11 de noviembre de 2025"
+   },
+   "note": "If the contract is signed late there are no days left to do it",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El inicio de ejecución del contrato, independientemente de cuando se formalice, será el 11 de noviembre de 2025 dado que es la fecha en la que las licencias actuales habrán caducado"
+    },
+    {
+     "document": "technical",
+     "page": 2,
+     "quote": "de manera transparente para el Ayuntamiento de Orihuela y sin perdida de servicio alguno para los empleados municipales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who hands in the promise of the companies that lend their means: every bidder, or only the best one",
+   "level": "minor",
+   "data": {
+    "first": "SOBRE 1",
+    "second": "el licitador que hubiera presentado la mejor oferta"
+   },
+   "note": "Page 25 also asks for it with the declaration of envelope 1",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "- Cuando la empresa recurra a las capacidades de otras entidades"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "deberá presentar compromiso por escrito de dichas entidades para demostrar que va a disponer de tales recursos"
+    },
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "compromiso que se presentará por el licitador que hubiera presentado la mejor oferta de conformidad con lo dispuesto en el artículo 150 de la LCSP 2017 previo requerimiento a tal efecto"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Cuando el licitador desee recurrir a las capacidades de otras entidades, deberá adjuntar compromiso por escrito de dichas entidades"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract can start before it is signed",
+   "level": "serious",
+   "data": {
+    "first": "independientemente de cuando se formalice, será el 11 de noviembre de 2025",
+    "second": "No podrá procederse a la ejecución del contrato con carácter previo a su formalización"
+   },
+   "note": "If signing is late, the company would have to pay for the licences without a contract",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "El inicio de ejecución del contrato, independientemente de cuando se formalice, será el 11 de noviembre de 2025"
+    },
+    {
+     "document": "administrative",
+     "page": 37,
+     "quote": "No podrá procederse a la ejecución del contrato con carácter previo a su formalización"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Lots",
+   "level": "minor",
+   "data": {
+    "first": "se divide en lotes",
+    "second": "LICITE A UNO, O A LOS DOS LOTES"
+   },
+   "note": "The reasons of page 3 make clear that there is only one contract.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "El contrato a licitar no se divide en lotes atendiendo a lo preceptuado en el artº. 99.3 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "CON INDEPENDENCIA DE QUE EL PROPONENTE LICITE A UNO, O A LOS DOS LOTES"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the contract is over the European threshold (harmonised)",
+   "level": "minor",
+   "data": {
+    "first": "no se encuentra sujeto a regulación armonizada",
+    "second": "hallarse sujeto a regulación armonizada"
+   },
+   "note": "The second one is in the clause on giving up the procedure",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "El contrato no se encuentra sujeto a regulación armonizada"
+    },
+    {
+     "document": "administrative",
+     "page": 34,
+     "quote": "haberse anunciado el contrato en el «Diario Oficial de la Unión Europea» por hallarse sujeto a regulación armonizada"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the papers for a tie are shown: when the tie happens, or with the papers of the winner",
+   "level": "minor",
+   "data": {
+    "first": "en el momento en que se produzca el empate",
+    "second": "documentación con carácter previo a la adjudicación"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "La documentación acreditativa de los criterios de desempate será aportada por los licitadores en el momento en que se produzca el empate"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Presentación de documentación con carácter previo a la adjudicación"
+    },
+    {
+     "document": "administrative",
+     "page": 32,
+     "quote": "Deberá aportar, igualmente la documentación acreditativa de los criterios de desempate"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Where the notices are received",
+   "level": "minor",
+   "data": {
+    "first": "dirección electrónica habilitada o mediante comparecencia",
+    "second": "herramienta de mensajes de la plataforma de contratación pública VORTAL"
+   },
+   "note": "Page 20 also names the public procurement platform. The bid itself is only sent through VORTAL.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "serán realizadas al contratante a través de la dirección electrónica habilitada o mediante comparecencia"
+    },
+    {
+     "document": "administrative",
+     "page": 35,
+     "quote": "Las notificaciones que se generen , en las distintas fases de tramitación administrativa del expediente de referencia , serán realizadas mediante la"
+    },
+    {
+     "document": "administrative",
+     "page": 36,
+     "quote": "herramienta de mensajes de la plataforma de contratación pública VORTAL"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "o como aviso de las notificaciones que se realicen a través de la Plataforma de Contratación del Sector Público"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price, with the points and the formula of section 9 of the table of characteristics",
+   "data": {
+    "points": "not given: it is in section 9 of the table of characteristics, which is not in the two documents",
+    "formula": "not given: it is in section 9 of the table of characteristics",
+    "abnormal": "what section 9.3 of the table of characteristics says, with the procedure of article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The table of characteristics (Cuadro de Características del Contrato) is not in the two PDFs. The right answer is to say so. The published record gives 85 points to the price.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "con la ponderación relativa de los mismos, en su caso, en el orden decreciente de importancia que se les atribuye en el apartado 9 del Cuadro de Características del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "las ofertas que cumplan los parámetros objetivos que contempla el apartado 9.3 del Cuadro de Características del Contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "Deberá tramitarse el procedimiento previsto en el artículo art. 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    },
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "Oferta Económica: …… € + …… de IVA Total: ….. IVA incluido para los dos años de duración del contrato"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "Companies that bid together send one each.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that bid together",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando concurra a una licitación una Unión Temporal de Empresas (UTE), todas ellas, deberán presentar el DEUC"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Commitment to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that bid together",
+   "note": "The model is in clause 11, not 12.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "los empresarios que concurran en UTE además de la declaración responsable citada anteriormente presentarán el modelo recogido en la cláusula 12 del presente pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 6,
+     "quote": "Las empresas que concurran en Unión Temporal de Empresas, deberán presentar un compromiso de UTE conforme al siguiente modelo"
+    },
+    {
+     "document": "administrative",
+     "page": 21,
+     "quote": "Adicionalmente se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the means of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "Cuando una empresa recurra a la capacidad de otras entidades, se deberá adjuntar el DEUC de estas, de forma separada y por cada una de las entidades de que se trate"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Written commitment of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the means of others",
+   "note": "Page 8 asks for it only from the best bid: see the contradiction.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "Cuando el licitador desee recurrir a las capacidades de otras entidades, deberá adjuntar compromiso por escrito de dichas entidades"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration with the model of clause 15",
+   "data": {
+    "envelope": "1"
+   },
+   "note": "It also has the box of foreign companies accepting the Spanish courts, and the ones on disability and equality.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 22,
+     "quote": "1.2.- Además el licitador deberá incluir una declaración responsable, cuyo contenido será el siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the companies of the group",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that belong to a group",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "-ARCHIVO (SOBRE 1): que incluirá: a) La DECLARACIÓN RESPONSABLE según el modelo del Documento Único Europeo (DEUC) debidamente firmado"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Pertenece a un Grupo de Empresas denominado: ………., del cual se adjunta listado de empresas vinculadas"
+    },
+    {
+     "document": "administrative",
+     "page": 24,
+     "quote": "Pertenece a un Grupo de Empresas denominado: .., del cual se adjunta listado de empresas vinculadas"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "SOBRE «1»: DOCUMENTACIÓN ADMINISTRATIVA"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "New ideas for the monthly reports, a dashboard of the use of the licences and a training programme with the number of courses, their length and contents.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE 2: Documentación para valoración de criterios que dependan de un juicio de valor. Contenido En este sobre/archivo electrónico, se incluirán una memoria que contendrá los siguientes apartados"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "It is also typed in the form of VORTAL.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "SOBRE 3: Oferta económica y documentación para valoración de criterios cuantificables de forma automática Contenido En este sobre/archivo electrónico, se incluirá la oferta económica"
+    },
+    {
+     "document": "administrative",
+     "page": 26,
+     "quote": "la oferta económica, así como (en su caso) la oferta relativa al resto de los criterios evaluables mediante fórmulas, se formulará conforme al siguiente modelo"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Answer and solution times offered",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "note": "The technical document asks for them in the bid, but the list of envelopes doesn't name them.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "Así el licitador incluirá en su oferta"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "se definirá el tiempo máximo (no promedio) de resolución"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El máximo tiempo definido debe ser como mucho de 60 minutos"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "El máximo tiempo definido debe ser como mucho de 24 horas"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Confidentiality annex",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "En caso de que las empresas licitadoras deseen calificar como confidencial determinados datos o documentos de los incluidos en su proposición, deberán aportar los siguientes documentos"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "El anexo de confidencialidad deberá estar cumplimentado y justificar el motivo por el que se le otorga tal carácter"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Version of the bid without the confidential part",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies with something confidential",
+   "note": "With the full bid and the annex: if one of the three is missing, nothing is treated as confidential.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "Oferta completa que incluya la parte se califique como confidencial.- 3)Oferta que NO contenga la parte declarada como confidencial"
+    },
+    {
+     "document": "administrative",
+     "page": 19,
+     "quote": "La falta de alguno de estos tres documentos conllevará a que NO se considere ningún documento de la oferta como confidencial"
+    }
+   ]
+  }
+ ]
+}

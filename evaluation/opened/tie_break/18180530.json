@@ -1,0 +1,777 @@
+{
+ "tender": "18180530",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Turnover in the field of the contract, in the best of the last three years",
+   "data": {
+    "amount": "92.218,61€",
+    "times": "una vez y media el valor estimado del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "mediante declaración del volumen anual de negocios en el ámbito al que se refiere el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "por importe igual o superior a 92.218,61€ (una vez y media el valor estimado del contrato)"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Three or more similar supplies in the last three years",
+   "data": {
+    "supplies": "3 o más suministros"
+   },
+   "note": "No minimum amount. A company under five years old does not need them (page 24)",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Una relación de 3 o más suministros realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo, los tres últimos años"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "The system already connected, before the award, with the other systems of the town hall, and certificates of it",
+   "data": {
+    "moment": "en el momento previo a la adjudicación del contrato"
+   },
+   "condition": "Only the company chosen as winner",
+   "note": "The systems are on page 7: the data platform of the State (PID), the register of residents, RIVIA and Gestiona",
+   "where": [
+    {
+     "document": "technical",
+     "page": 8,
+     "quote": "El sistema presentado por el licitador tendrá que estar integrado con los sistemas relacionados en el momento previo a la adjudicación del contrato, para lo cual deberá presentar las certificaciones u otros documentos que se exijan"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "what": "One person with a degree in computer engineering, for the migration and the technical help",
+   "data": {
+    "degree": "Ingeniería Informática, Licenciatura Informática, Grado en Ingeniería Informática, o equivalente"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Una persona con titulación en Ingeniería Informática, Licenciatura Informática, Grado en Ingeniería Informática, o equivalente"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), of the company, for police software in the cloud",
+   "data": {
+    "level": "categoría alta"
+   },
+   "note": "Page 10 wants the certifier accredited by the CCN; the technical document, page 4, by ENAC",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificado de Conformidad con el Esquema Nacional de Seguridad de categoría alta obtenido por el licitador"
+    },
+    {
+     "document": "technical",
+     "page": 26,
+     "quote": "se deberá disponer de Certificado de Conformidad con el Esquema Nacional de Seguridad de categoría alta para sistemas de información de gestión policial en modalidad cloud"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "National Security Scheme (ENS), of the data centre",
+   "data": {
+    "level": "nivel alto"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Debe ser un Data Center con alta disponibilidad del servicio, mínimo del 99,98% y obligatoriamente dispondrá de la certificación ENS nivel alto"
+    }
+   ]
+  },
+  {
+   "kind": "certificate",
+   "what": "ISO 9001, for services in IT or similar",
+   "data": {
+    "standard": "ISO 9001"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Certificado de Sistema de Gestión de la Calidad UNEEN ISO 9001 que garantice su aplicación para al menos las actividades de “Prestación de servicios en áreas TIC” o similar"
+    }
+   ]
+  },
+  {
+   "kind": "authorisation",
+   "what": "Recognised as a point of presence in the SARA network, with a certificate",
+   "data": {
+    "proof": "certificado o documento legal emitido a su favor"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "la empresa proveedora de la aplicación debe estar reconocida como Punto de presencia en Red SARA"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "La empresa debe proporcionar certificado o documento legal emitido a su favor"
+    },
+    {
+     "document": "technical",
+     "page": 7,
+     "quote": "la empresa proveedora de la aplicación debe estar reconocida como Punto de presencia en Red SARA"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Final guarantee, of the price without VAT",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "Winner only",
+   "note": "It cannot be taken from the price",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "se requiere constitución de garantía definitiva por el 5% del importe de adjudicación, IVA excluido"
+    }
+   ]
+  },
+  {
+   "kind": "guarantee",
+   "what": "Extra guarantee",
+   "data": {
+    "percentage": "5%"
+   },
+   "condition": "If the bid was at first considered abnormally low",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 9,
+     "quote": "hubiera resultado adjudicataria del contrato de establecer una garantía complementaria del 5%"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Second time in a year that a serious fault is not solved in time: 10 % of the invoices of the year",
+   "data": {
+    "percentage": "10% de la facturación anual",
+    "fault": "Tipo 1"
+   },
+   "note": "Of the part of the services with the fault. The other two types cost 5 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "En caso de producirse la segunda falta, se le notificará pérdida de derecho al cobro del 10% de la facturación anual en el que se ha producido esta última falta en la parte correspondiente a los servicios afectados"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "Tipo 1: En la primera falta por incumplimiento del nivel de calidad del servicio estipulado en este pliego"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "Breaking a special condition of the contract",
+   "data": {
+    "percentage": "del 10 al 50% del precio del contrato"
+   },
+   "note": "They are on page 16: data protection, health at work, pay agreements, and keeping the people and their training. It can also end the contract",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "El incumplimiento de las condiciones especiales de ejecución dará lugar a la incoación de un expediente de imposición de penalidades que irá, atendiendo a su proporcionalidad, del 10 al 50% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Disponer de los medios personales y materiales definidos en el apartado 16 durante toda la duración del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "penalty",
+   "what": "A very serious fault, such as not keeping what was offered, 15 days of delay or lack of people",
+   "data": {
+    "percentage": "entre el 5,01% y el 10% del precio"
+   },
+   "note": "Up to 3 % the minor ones and up to 5 % the serious ones",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "La falta muy grave será sancionada con un importe de entre el 5,01% y el 10% del precio del adjudicación del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "cuando se incumplan alguno o algunos de los compromisos asumidos en su oferta"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "El retraso o suspensión en la prestación del contrato igual o superior a quince días"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Third time in a year that a fault is not solved in time",
+   "data": {
+    "times": "La tercera falta"
+   },
+   "note": "Also with the small faults of types 2 and 3. The times are on page 29 of the technical document: from 6 to 48 hours",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "La tercera falta podrá ser causa de resolución de contrato por incumplimiento contractual imputable al contratista"
+    },
+    {
+     "document": "technical",
+     "page": 30,
+     "quote": "La tercera falta podrá ser causa de resolución de contrato por incumplimiento contractual imputable al contratista"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the team that was committed",
+   "data": {
+    "duty": "obligaciones esenciales"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "A estos compromisos se les atribuye el carácter de obligaciones esenciales a los efectos previstos en el artículo 211 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "podrá ser causa de resolución, o dará lugar, en su caso a la imposición de las penalidades señaladas en el presente pliego"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "Not keeping the jobs of the people of the contract until the end",
+   "data": {
+    "duty": "mantenimiento de la plantilla adscrita al objeto del contrato durante toda su vigencia"
+   },
+   "note": "Page 53 says that essential duties end the contract. The other ones of this clause are about work, wages and personal data",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 44,
+     "quote": "La empresa adjudicataria tiene la obligación del mantenimiento de la plantilla adscrita al objeto del contrato durante toda su vigencia"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "las condiciones especiales de ejecución que se relacionan en la presente cláusula que tendrá la consideración de obligaciones contractuales esenciales"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "The envelope of the price: number 2, together with what is judged by experts, or number 3",
+   "level": "serious",
+   "data": {
+    "first": "Sobre n.º 2 Criterios cuantificables mediante fórmula",
+    "second": "SOBRE N.º 3 CRITERIOS CUANTIFICABLES POR FÓRMULAS"
+   },
+   "note": "The price seen in envelope 2 leaves the company out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Sobre n.º 2 Criterios cuantificables mediante fórmula (automáticos)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 3 CRITERIOS CUANTIFICABLES POR FÓRMULAS"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "En ningún caso se deberá contener en este sobre la oferta económica, ni documentos relevantes de su oferta económica"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "What is paid if the promised people are missing",
+   "level": "serious",
+   "data": {
+    "first": "del 10 al 50% del precio del contrato",
+    "second": "entre el 5,01% y el 10% del precio"
+   },
+   "note": "It is a special condition and a very serious fault at the same time. Page 50 also has the lack of people among the serious faults, up to 5 %",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Disponer de los medios personales y materiales definidos en el apartado 16 durante toda la duración del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 43,
+     "quote": "imposición de penalidades que irá, atendiendo a su proporcionalidad, del 10 al 50% del precio del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 50,
+     "quote": "No disponer de los medios personales y materiales suficientes"
+    },
+    {
+     "document": "administrative",
+     "page": 51,
+     "quote": "La falta muy grave será sancionada con un importe de entre el 5,01% y el 10% del precio"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When the promise of the companies that lend their means is handed in",
+   "level": "minor",
+   "data": {
+    "first": "Sobre nº 1",
+    "second": "el licitador que hubiera presentado la mejor oferta"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "1.- Sobre nº 1 Documentación administrativa"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo VI. Modelo de compromiso para la integración de la solvencia con medios externos (En su caso)"
+    },
+    {
+     "document": "administrative",
+     "page": 25,
+     "quote": "El compromiso a que se refiere el párrafo anterior se presentará por el licitador que hubiera presentado la mejor oferta"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether the data can be moved by another company",
+   "level": "serious",
+   "data": {
+    "first": "con el personal propio",
+    "second": "no se observan tareas críticas que no puedan ser objeto de subcontratación"
+   },
+   "where": [
+    {
+     "document": "technical",
+     "page": 27,
+     "quote": "La empresa adjudicataria realizará con el personal propio destinado al proyecto, el traspaso de los datos existentes en el sistema actual"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "no se observan tareas críticas que no puedan ser objeto de subcontratación"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether changes of up to 20 % are planned",
+   "level": "serious",
+   "data": {
+    "first": "una posible modificación de hasta el 20%",
+    "second": "modificaciones no previstas"
+   },
+   "note": "The estimated value can only count the changes that the document plans, and the section of the changes plans none",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 8,
+     "quote": "El valor estimado del contrato, teniendo en cuenta una posible modificación de hasta el 20%"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Por lo que se refiere a las posibles modificaciones no previstas que se planteen se regirán por lo establecido en el articulo 205 de la LCSP"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Who accredits the company that gives the ENS certificate",
+   "level": "minor",
+   "data": {
+    "first": "acreditada por el Centro Criptográfico Nacional (CCN)",
+    "second": "acreditada por la Entidad Nacional de Acreditación (ENAC)"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "emitido por una Entidad de Certificación acreditada por el Centro Criptográfico Nacional (CCN)"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "expedido por una entidad certificadora acreditada por la Entidad Nacional de Acreditación (ENAC)"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price",
+   "data": {
+    "points": "30 of 100",
+    "formula": "points * lowest / bid",
+    "abnormal": "article 85 of the general regulation (RGLCAP)"
+   },
+   "note": "The formula is a picture. 15 more points are for a demonstration in front of the police",
+   "calculated": {
+    "points": "100 is 40 + 60"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "1.- Valoración económica del suministro (30 puntos)"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "ascienden a un valor máximo de 40 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "ascienden a un valor máximo de 60 puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Pmin.- Precio de la mejor oferta económica (sin IVA)"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "se tendrá en cuenta lo dispuesto en el artículo 85 del Real Decreto 1098/2001"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "DEUC, annex I",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo I. Documento Europeo Único de Contratación (DEUC)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration for the ties, annex II",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo II. Modelo de declaración responsable para determinar los criterios de desempate"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, annex IV",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo IV. Modelo de declaración de empresas vinculadas"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the people for the contract, annex V",
+   "data": {
+    "envelope": "1"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo V. Modelo de compromiso de adscripción a la ejecución del contrato de medios personales y/o materiales"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise of the companies that lend their means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "note": "Page 25 says that only the winner hands it in",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo VI. Modelo de compromiso para la integración de la solvencia con medios externos (En su caso)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company that lends its means",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies that use the solvency of others",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 72,
+     "quote": "facilítese un formulario DEUC separado por cada una de las entidades consideradas"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "note": "The model is annex VIII, on page 66",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Anexo VII. Compromiso constitución unión temporal de empresas (UTE) (En su caso)"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "DEUC of each company of the joint bid",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Joint bids",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 27,
+     "quote": "En caso de constituir una unión de empresarios, cada una de ellas deberá presentar la declaración responsable"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration that the company accepts the Spanish courts",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Foreign companies",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles de cualquier orden"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of the confidential documents, with the reason",
+   "data": {
+    "envelope": "1"
+   },
+   "condition": "Companies with something confidential",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 28,
+     "quote": "En su caso, declaración de confidencialidad en los términos indicados en el presente Pliego"
+    },
+    {
+     "document": "administrative",
+     "page": 31,
+     "quote": "mediante una declaración complementaria motivada"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 1 DECLARACIÓN RESPONSABLE"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Whether the servers will be subcontracted, and to whom",
+   "data": {
+    "envelope": "the document does not say"
+   },
+   "condition": "Companies that are going to subcontract the servers",
+   "note": "Page 26 calls it an essential duty",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "La obligación de los licitadores de indicar en su oferta, si tienen previsto subcontratar los servidores o los servicios asociados a los mismos"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Technical report, 70 pages at most",
+   "data": {
+    "envelope": "2"
+   },
+   "note": "It cannot tell the hours of the technical help or the extra training: they are criteria by formula, and the bid would be out",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Se presentará un único documento tipo memoria para su valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Esta memoria de no más de 70 páginas"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 2 CRITERIOS SOMETIDOS A JUICIO DE VALOR"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Price bid and improvements, annex III",
+   "data": {
+    "envelope": "3"
+   },
+   "note": "The table calls this envelope number 2",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Anexo III. Modelo de proposición de criterios cuantificables mediante fórmula"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 3 CRITERIOS CUANTIFICABLES POR FÓRMULAS"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Proofs of the criteria by formula",
+   "data": {
+    "envelope": "3"
+   },
+   "condition": "Companies that want those points",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "el licitador deberá presentar la documentación acreditativa que se requiere para su comprobación y valoración"
+    },
+    {
+     "document": "administrative",
+     "page": 30,
+     "quote": "SOBRE N.º 3 CRITERIOS CUANTIFICABLES POR FÓRMULAS"
+    }
+   ]
+  }
+ ]
+}

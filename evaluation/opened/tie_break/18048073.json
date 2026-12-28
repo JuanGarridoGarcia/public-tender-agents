@@ -1,0 +1,808 @@
+{
+ "tender": "18048073",
+ "requirements": [
+  {
+   "kind": "economic solvency",
+   "what": "Civil liability insurance",
+   "data": {
+    "amount": "cuantía suficiente para cubrir cualquier contingencia"
+   },
+   "note": "It is shown before signing, with the buyer as an additional insured. The boxes of the table that ask for an insurance with an amount are empty.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "Documentación justificativa de disponer de póliza de seguros por cuantía suficiente para cubrir cualquier contingencia que pudiera producirse durante la ejecución del contrato de responsabilidad civil"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "antes de finalizar el plazo para la formalización del contrato, presente la siguiente documentación"
+    },
+    {
+     "document": "administrative",
+     "page": 60,
+     "quote": "así como responsabilidad civil patronal y responsabilidad civil productos / post-trabajos"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "3.820,50 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles",
+    "field": "en suministros de igual o similar naturaleza"
+   },
+   "lot": "1",
+   "note": "The company has to have it and says so in Annex VI, but it only proves it if the buyer asks.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "el criterio se aplicará en relación con cada uno de los lotes, en suministros de igual o similar naturaleza que los que constituyen el objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Lote N.º 1: 3.820,50 €"
+    },
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "la empresa a la que represento cumple los requisitos de solvencia económica y financiera y profesional o técnica"
+    }
+   ]
+  },
+  {
+   "kind": "economic solvency",
+   "what": "Yearly turnover",
+   "data": {
+    "amount": "9.150,00 €",
+    "period": "mejor ejercicio dentro de los tres últimos disponibles",
+    "field": "en suministros de igual o similar naturaleza"
+   },
+   "lot": "2",
+   "note": "The company has to have it and says so in Annex VI, but it only proves it if the buyer asks.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "el criterio se aplicará en relación con cada uno de los lotes, en suministros de igual o similar naturaleza que los que constituyen el objeto del contrato"
+    },
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "Lote N.º 2: 9.150,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "la empresa a la que represento cumple los requisitos de solvencia económica y financiera y profesional o técnica"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies done",
+   "data": {
+    "amount": "1.782,90 €",
+    "period": "los tres últimos años",
+    "similar": "los tres primeros dígitos de la CPV"
+   },
+   "lot": "1",
+   "note": "The company has to have it and says so in Annex VI, but it only proves it if the buyer asks. New companies prove it with papers that show they can supply the licences.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El importe mínimo anual que el empresario deberá acreditar como ejecutado durante el año de mayor ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se tomará como referencia los tres primeros dígitos de la CPV"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Lote N.º 1: 1.782,90 €"
+    },
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "la empresa a la que represento cumple los requisitos de solvencia económica y financiera y profesional o técnica"
+    }
+   ]
+  },
+  {
+   "kind": "technical solvency",
+   "what": "Similar supplies done",
+   "data": {
+    "amount": "4.270,00 €",
+    "period": "los tres últimos años",
+    "similar": "los tres primeros dígitos de la CPV"
+   },
+   "lot": "2",
+   "note": "The company has to have it and says so in Annex VI, but it only proves it if the buyer asks. New companies prove it with papers that show they can supply the licences.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 10,
+     "quote": "en el curso de como máximo, los tres últimos años"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "El importe mínimo anual que el empresario deberá acreditar como ejecutado durante el año de mayor ejecución"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "se tomará como referencia los tres primeros dígitos de la CPV"
+    },
+    {
+     "document": "administrative",
+     "page": 11,
+     "quote": "Lote N.º 2: 4.270,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "la empresa a la que represento cumple los requisitos de solvencia económica y financiera y profesional o técnica"
+    }
+   ]
+  },
+  {
+   "kind": "registration",
+   "what": "ROLECE",
+   "data": {
+    "register": "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+   },
+   "note": "Having asked for it before the closing date is also accepted.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Todos los licitadores deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas"
+    }
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "kind": "penalty",
+   "what": "Being late",
+   "data": {
+    "penalty": "20 euros por cada día de demora"
+   },
+   "note": "On a contract of 2.547 € (lot 1) it is about 7,85 € a day for each 1.000 €, and on 6.100 € (lot 2) about 3,28 €.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 23,
+     "quote": "acordar la imposición de las penalidades diarias en la proporción de 20 euros por cada día de demora"
+    }
+   ]
+  },
+  {
+   "kind": "termination",
+   "what": "The buyer can stop the contract for good and pay only the work done",
+   "data": {
+    "cause": "suspender total o parcialmente y con carácter provisional o definitivo la ejecución del contrato"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 71,
+     "quote": "La Fundación podrá suspender total o parcialmente y con carácter provisional o definitivo la ejecución del contrato, sin más derecho para el contratista que reclamar el importe de los trabajos efectivamente realizados"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Time for the winner to send its papers",
+   "level": "serious",
+   "data": {
+    "first": "siete días hábiles",
+    "second": "diez días hábiles"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 57,
+     "quote": "Esta documentación se presentará en el plazo de siete días hábiles a contar desde el envío de la comunicación"
+    },
+    {
+     "document": "administrative",
+     "page": 91,
+     "quote": "se compromete a la acreditación de lo anterior al ser requerido por la Fundación en un plazo improrrogable de diez días hábiles"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Whether upkeep is included",
+   "level": "serious",
+   "data": {
+    "first": "MANTENIMIENTO DE LOS BIENES A SUMINISTRAR",
+    "second": "soporte, mantenimiento y actualizaciones"
+   },
+   "note": "In the table the box ticked is the one that says it is not included.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "1.7. MANTENIMIENTO DE LOS BIENES A SUMINISTRAR SÍ NO"
+    },
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "el proveedor se compromete a proporcionar soporte, mantenimiento y actualizaciones dentro del plazo acordado, sin costos adicionales durante la vigencia del contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Points for the price in lot 1",
+   "level": "serious",
+   "data": {
+    "first": "máximo de cien (100) puntos",
+    "second": "PEi = PEfi + PEvi"
+   },
+   "lot": "1",
+   "note": "The fixed part gives up to 100 points and the variable part another 100, so the sum reaches 200 and nobody says how much each part weighs.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Se valorará hasta un máximo de cien (100) puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "PEi = PEfi + PEvi Donde"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "que es de 1.698,00 €, I.V.A. excluido. Parte variable"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Parte fija: 𝑃𝑃𝑃𝑃𝑓𝑓𝑓𝑓 = 100 𝑥𝑥"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Parte variable: 𝑃𝑃𝑃𝑃𝑣𝑣 = 100 𝑥𝑥"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "Which simplified procedure it is",
+   "level": "minor",
+   "data": {
+    "first": "artículo 159.6 de la LCSP",
+    "second": "artículo 159.1 de la LCSP"
+   },
+   "note": "The short one is ticked at the start and the ordinary one in the section on the envelopes. The envelope and its papers are the same in both.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 2,
+     "quote": "Procedimiento abierto simplificado abreviado: artículo 159.6 de la LCSP"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Abierto Simplificado: artículo 159.1 de la LCSP (Cláusula 8.2) Se deberán seguir las indicaciones establecidas en la Cláusula 8.2 del PCP"
+    },
+    {
+     "document": "administrative",
+     "page": 7,
+     "quote": "No se exige (Artículo 159.6 de la LCSP)"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How many lots there are",
+   "level": "minor",
+   "data": {
+    "first": "Dos (2) lotes",
+    "second": "tres lotes diferenciados"
+   },
+   "note": "The technical document speaks of three and describes two.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 3,
+     "quote": "SÍ: Dos (2) lotes"
+    },
+    {
+     "document": "technical",
+     "page": 3,
+     "quote": "todo ello estructurado en tres lotes diferenciados, con fechas de inicio distintas"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "When lot 2 starts",
+   "level": "minor",
+   "data": {
+    "first": "Inicio 11 de septiembre de 2025",
+    "second": "a contar desde la orden de inicio"
+   },
+   "lot": "2",
+   "note": "That date is earlier than the last day to send the bid, 10 October 2025.",
+   "where": [
+    {
+     "document": "technical",
+     "page": 4,
+     "quote": "Lote 2: Inicio 11 de septiembre de 2025"
+    },
+    {
+     "document": "administrative",
+     "page": 18,
+     "quote": "DOCE (12) meses, a contar desde la orden de inicio que emitirá la Fundación"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "Cada lote de la contratación dará comienzo con la orden de inicio a emitir por la Fundación, tras la formalización de cada contrato"
+    }
+   ]
+  },
+  {
+   "kind": "contradiction",
+   "what": "How the variable part is invoiced",
+   "level": "minor",
+   "data": {
+    "first": "con periodicidad mensual",
+    "second": "con facturación anual tanto para la parte fija como la variable"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 20,
+     "quote": "se establece un sistema de certificaciones, con periodicidad mensual, para las unidades demandadas"
+    },
+    {
+     "document": "technical",
+     "page": 5,
+     "quote": "tienen un carácter anual con facturación anual tanto para la parte fija como la variable"
+    }
+   ]
+  }
+ ],
+ "price": [
+  {
+   "kind": "price",
+   "what": "Price of lot 1, fixed part and variable part",
+   "data": {
+    "points": "100",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "more than twenty-five points below the budget with one bid, more than twenty below the other with two, more than fifteen below the average with three or more; worked out apart for the fixed and the variable part"
+   },
+   "lot": "1",
+   "note": "The price is the only criterion. The formula is used in each part, over 1.698,00 € and 849,00 €. A unit price above the maximum of the document means exclusion.",
+   "calculated": {
+    "abnormal": "the document copies article 85 without its number"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 12,
+     "quote": "Solo criterio precio. Para el lote 1"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "Se valorará hasta un máximo de cien (100) puntos"
+    },
+    {
+     "document": "administrative",
+     "page": 13,
+     "quote": "PEi = PEfi + PEvi"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "es la baja del precio en la oferta de parte fija (i). Medida en valor absoluto con relación al importe máximo para este concepto, que es de 1.698,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Cuando, concurriendo un solo licitador, el precio ofertado sea inferior al presupuesto base de licitación en más de veinticinco unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de quince unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Lo anterior se realizará de manera por separado para la parte fija y la parte variable"
+    }
+   ]
+  },
+  {
+   "kind": "price",
+   "what": "Price of lot 2",
+   "data": {
+    "points": "65",
+    "formula": "points * (budget - bid) / (budget - lowest)",
+    "abnormal": "more than twenty-five points below the budget with one bid, more than twenty below the other with two, more than fifteen below the average with three or more; worked out apart for the fixed and the variable part"
+   },
+   "lot": "2",
+   "calculated": {
+    "abnormal": "the document copies article 85 without its number"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "Parte fija: 𝑃𝑃𝑃𝑃𝑓𝑓𝑓𝑓 = 65 𝑥𝑥"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "es la baja del precio en la oferta de parte fija (i). Medida en valor absoluto con relación al importe máximo para este concepto, que es de 6.100,00 €"
+    },
+    {
+     "document": "administrative",
+     "page": 15,
+     "quote": "Cuando, concurriendo un solo licitador, el precio ofertado sea inferior al presupuesto base de licitación en más de veinticinco unidades porcentuales"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de quince unidades porcentuales a la media aritmética de las ofertas presentadas"
+    },
+    {
+     "document": "administrative",
+     "page": 16,
+     "quote": "Lo anterior se realizará de manera por separado para la parte fija y la parte variable"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "LOTE 2: RENOVACIÓN LICENCIA SIMAPRO – EXPERT PLAN Parte fija"
+    },
+    {
+     "document": "administrative",
+     "page": 14,
+     "quote": "que es de 6.100,00 €, I.V.A. excluido. Justificación de la elección de la fórmula"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "kind": "document",
+   "what": "Index of the documents",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The clause asks for it, but its box in the table is empty.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Un índice de documentos en el que se hará constar el contenido del fichero electrónico"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "ROLECE certificate",
+   "data": {
+    "envelope": "single"
+   },
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Certificado de Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Receipt of the application to ROLECE and declaration that the papers were sent",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies not registered yet",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "el acuse de recibo de la solicitud emitido por el correspondiente Registro y de una declaración responsable de haber aportado la documentación preceptiva"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Bid, Annex V of each lot",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "In lot 2 it also holds the answers to the other criteria.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Proposición que incluya (ANEXOS V): las ofertas del precio del lote correspondiente"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration, Annex VI, or the DEUC",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "As the solvency changes with the lot, one for each lot.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable (Anexo VI), a que se refiere la letra c del número 4 del artículo 159"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Esta declaración podrá ser sustituida por el DEUC a elección del licitador"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "se aportará una declaración responsable por cada lote"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "La declaración responsable a que se refiere la letra c del número 4 del artículo 159 de la LCSP redactada conforme al modelo fijado en el Anexo VI"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each member of the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "se aportará una declaración responsable por cada empresa participante"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Promise to form the joint venture",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Joint ventures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Compromiso de constitución de unión temporal de empresas (UTE), en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    },
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "se aportará el compromiso de constituir la unión temporal por parte de los empresarios que sean parte de la misma"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration of each company that lends its means",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If the company relies on the means of another one",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "cada una de ellas también deberá presentar una declaración responsable en la que figure la información pertinente para estos casos"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on the group of companies, Annex IV",
+   "data": {
+    "envelope": "single"
+   },
+   "note": "The clause asks everybody for it; the table says 'en su caso'.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 46,
+     "quote": "Declaración ajustada al Anexo IV de pertenencia o no a grupo empresarial"
+    },
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración de pertenencia a grupo empresarial (Anexo IV), en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "What will be subcontracted, Annex VII.1",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "If something is subcontracted",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Subcontratación (Anexo VII.1), en su caso"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    },
+    {
+     "document": "administrative",
+     "page": 47,
+     "quote": "Cuando proceda, declaración ajustada al modelo del Anexo VII sobre la parte de la oferta que el licitador tenga previsto subcontratar"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "List of what is confidential, Annex IX",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies with something confidential",
+   "note": "Its box in the table is empty.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "tiene carácter confidencial a los efectos determinados en el artículo 133 de la Ley 9/2017 de Contratos del Sector Público, la siguiente información"
+    },
+    {
+     "document": "administrative",
+     "page": 78,
+     "quote": "de conformidad con el Anexo IX"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    },
+    {
+     "document": "administrative",
+     "page": 99,
+     "quote": "Que de la documentación integrante del SOBRE ÚNICO (ARCHIVO ELECTRÓNICO), tiene carácter confidencial"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Declaration on Spanish courts, Annex VIII",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Foreign companies",
+   "note": "Annex VI already has the sentence, but the document asks for this form apart.",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 17,
+     "quote": "Declaración responsable en caso de empresa extranjera (Anexo VIII)"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  },
+  {
+   "kind": "document",
+   "what": "Copy of the exemption from the quota of workers with a disability, and the measures taken",
+   "data": {
+    "envelope": "single"
+   },
+   "condition": "Companies of 50 or more workers that use the other measures",
+   "where": [
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "Copia de la declaración de excepcionalidad y"
+    },
+    {
+     "document": "administrative",
+     "page": 92,
+     "quote": "deberá presentarse como documentación adjunta a esta declaración lo siguiente"
+    },
+    {
+     "document": "administrative",
+     "page": 45,
+     "quote": "Constará de un único SOBRE (ARCHIVO ELECTRÓNICO)"
+    }
+   ]
+  }
+ ]
+}
