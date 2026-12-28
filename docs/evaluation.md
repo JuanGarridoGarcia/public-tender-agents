@@ -599,7 +599,7 @@ Reading in groups passed the maximum of 0.03 $ per tender (D-020) in that trial.
 
 It was opened on 27 December 2026, only once ([public mark](../evaluation/results/exam_opened.json), D-102). The three systems read 20 tenders that none of them had seen, three times each. These are the only figures of the agents that can be quoted as a result of the project. They are in [`evaluation/results/exam.json`](../evaluation/results/exam.json).
 
-**The answer.** The team is clearly better than the single agent. It ties with the reinforced single agent, which is one agent that spends as much as the team. So reading better is proved, and that it comes from working as a team is not.
+**The answer.** The team is clearly better than the single agent. It ties with the reinforced single agent, which is one agent that spends as much as the team. So reading better is proved, and that it comes from working as a team is not. The tie was broken with 114 more tenders ([section 13](#13-the-tie-break)), and the reinforced agent stays.
 
 ### What a company gets
 
@@ -684,3 +684,93 @@ The 26 different advices about the winners were checked in the same way. Two wer
 - **Some documents were corrected by their buyer after they were downloaded:** the technical one in 1 of the 20 tenders, and the administrative one in 4 of the 19 of the companies that were left out (E-070). The three systems and the keys had the same version, so the comparison is fair.
 
 **What it cost.** 5.14 $: 3.59 $ for the 256 reports and 1.54 $ for the judge. It took an hour, and no report failed.
+
+## 13. The tie-break
+
+It was opened on 28 December 2026, only once ([public mark](../evaluation/results/tie_break_opened.json)). The three systems read the 114 closed tenders: the team once, and the single agent twice, because the reinforced one joins those two readings. The systems are the ones of the exam, without a change. The rules were written before the exam (D-101), and the conclusion comes from the 134 tenders together. The figures are in [`evaluation/results/tie_break.json`](../evaluation/results/tie_break.json).
+
+**The answer. The team does not win, and the reinforced agent stays.** The team is clearly better in serious risks, and it meets six of the seven conditions of section 9. The one it fails is the veto of the business (D-093): it misses something that leaves the company out in more tenders. In 100 tenders, that happens in 22 with the team and in 14 with the reinforced agent. The rule allowed a difference of 5. Why it is left like this, and what can be said with it, is in D-104.
+
+### The 134 tenders
+
+| | Single agent | Reinforced | Team | Team less reinforced, 98.75 % | Reinforced less single, 97.5 % |
+|---|---|---|---|---|---|
+| Nothing missed | 75.1 % | 85.8 % | 77.6 % | -17.2 to +0.7 | **+5.6 to +16.2** |
+| All of it right | 15.3 % | 19.9 % | 20.2 % | -4.5 to +5.2 | **+2.0 to +7.7** |
+| **Requirements** | 83.7 % | 87.2 % | 84.5 % | -8.6 to +1.1 | **+2.2 to +5.1** |
+| **Serious risks** | 44.3 % | 53.1 % | 56.9 % | **+0.4 to +7.0** | **+7.3 to +10.5** |
+| Requirements that exclude a bidder | 83.0 % | 86.5 % | 83.6 % | -8.9 to +0.8 | **+2.1 to +5.4** |
+| Precision | 97.0 % | 95.5 % | 95.4 % | -2.4 to +2.0 | **-2.5 to -0.6** |
+| Quotes on their page | 97.2 % | 97.2 % | 97.6 % | -0.3 to +0.9 | -0.2 to +0.2 |
+| True warnings | 83.2 % | 80.0 % | 87.8 % | **+4.0 to +11.6** | **-5.0 to -1.3** |
+| Documents to send | 80.7 % | 87.8 % | 90.3 % | -2.1 to +5.6 | **+5.8 to +8.6** |
+| Price | 72.5 % | 78.5 % | 79.9 % | -3.5 to +6.5 | **+4.0 to +8.4** |
+| Says what the tender does not ask for | 78.9 % | 74.4 % | 73.6 % | -5.8 to +4.1 | **-6.8 to -2.2** |
+| Minor risks | 28.6 % | 33.9 % | 32.8 % | -7.5 to +5.2 | **+1.9 to +8.8** |
+| Cost per tender | 0.0146 $ | 0.0298 $ | 0.0266 $ | | |
+| Time per tender | 2 min 27 s | 4 min 45 s | 4 min 9 s | | |
+
+In bold, the differences that are proved. The two marks that decide are also in bold.
+
+- **Each one is better in one thing.** The team sees more serious risks, and more of its warnings are true. The reinforced agent misses fewer requirements. A missed requirement can leave the company out, so the rule gives it more weight.
+- **A likely reason.** Both look for the requirements twice. The reinforced agent makes the whole report two times, and one reading finds what the other missed: alone, they miss 57 of 806 on average, and together 29. In the team, one general reader and one specialist look for them, and they miss 39. The specialist was not better than a second whole reading. This explains the figures, but it has not been tried apart.
+- **The veto does not need a proof.** The interval of "nothing missed" touches zero, so that difference can still be luck. The rule was written as a maximum and not as a proof, and it is not changed after seeing the result.
+- **It is not because of the two empty reports.** In two tenders the reader of the requirements failed, and the team gave no report (E-072). Without those two tenders the rule says the same: something is missed in 21 of each 100 with the team, and in 14 with the reinforced agent.
+- **What the reinforced agent gains and loses against the single one.** It is clearly better in requirements and in serious risks. But fewer of its warnings are true, and with 20 tenders that could not be proved. If the rule of section 9 were applied to the 134 it would fail the condition of the false warnings, and the team would meet the seven against the single agent. D-101 says that the exam already answered both comparisons, so they are not judged twice. It is a weak point of the system that stays.
+- **What each better reading costs.** The reinforced agent costs 1.52 $ more than the single one in 100 tenders, and it misses nothing in 10.7 more. That is **0.14 $** each.
+- **With the companies that really won.** The 114 tenders have 123 with a tax number. "Bid, if you confirm this" was said to all of them that way in 96 and 100 with the two readings of the single agent, 94 with the reinforced one and 88 with the team. No one was told "do not bid". Nobody has checked these advices one by one, as was done in the exam.
+
+### What this result does and does not say
+
+- **It judges this way of sharing the work, and not every team.** The specialists do count: what the reader of the money finds goes to the serious risks, one of the two marks that decide, and there the team wins. But the veto only looks at the requirements. There, two whole readings are compared with one whole reading and one specialist. The next subsection looks at a team with two whole readings.
+- **The veto leans to one side.** It protects the requirements, and there is no veto like it for the serious risks. Without it, the team would have won: it meets the other six conditions. The reason is that a company that is left out loses the whole contract, and a risk only costs money if the company wins and the risk happens. But it is a preference, chosen before the team was built (D-093), and somebody who gives the same weight to both would choose the team.
+- **The reinforced agent is almost a small team.** It is one agent that reads twice, a program that joins the two readings, and the same reviewer as the team. The purely single agent is the first column, and it costs half.
+- **What a published study says.** [Tran and Kiela](https://arxiv.org/abs/2604.02460) (a preprint of April 2026, not reviewed yet) compared one agent with five kinds of team that could spend the same on reasoning. The single agent was as good or better, and many advantages of the teams came from spending more. This result agrees in one part: the team beats the single agent when it spends 1.8 times as much, and it does not win when the rival spends about the same.
+- **Where it does not agree.** In that study, several separate readings and somebody who decides are called an ensemble, and count as a team. It was usually behind their single agent, and here the most similar system is the one that stays. A possible reason, not tested: their questions have one short answer, and here the answer is a list from a long document, where a second reading adds what the first one missed. So this project does not confirm that study. They also made the reasoning equal, and here it is the money.
+
+### An idea that is not proved: two whole readings and the reader of the money
+
+The question came from Juan after the result: what if the team also read everything twice? With the answers already paid of the 20 development tenders, the lines of the reader of the money were added to the reports of the reinforced agent, three readings of each. It was free. **These are development figures and not a result.**
+
+| 60 reports of 20 development tenders | Reinforced | Team | Reinforced and money | Reinforced and money, less reinforced (97.5 %) |
+|---|---|---|---|---|
+| Nothing missed | 86.7 % | 93.3 % | 86.7 % | the same |
+| Requirements | 95.4 % | 96.8 % | 95.4 % | the same |
+| Serious risks | 83.3 % | 86.3 % | 89.3 % | +1.3 to +11.7 |
+| True warnings | 75.5 % | 82.6 % | 75.6 % | -1.8 to +2.3 |
+| Price | 90.4 % | 89.4 % | 92.4 % | 0.0 to +5.1 |
+| Documents to send | 95.2 % | 97.1 % | 95.2 % | the same |
+
+- **What is good.** It cannot miss more requirements than the reinforced agent, because it has the same ones. It would only have to prove that it sees more risks.
+- **Why it is not adopted.** Development was already wrong once: there the team was ahead in the requirements, and in the 134 tenders it was behind. The reviewer did not see the joined report either: what it had thrown out before was used. And it would cost some 0.034 $ per tender with the prices of the 114, over the maximum of 0.03 $.
+- **It answers another question.** It has the whole rival inside, and one more reader, so it is better almost by construction. It would show that spending more helps, and not that sharing out the work does, which is what this comparison asks (D-090). That is why Juan left it here (D-104).
+- **What it would need.** New tenders with their keys, because the 134 are used.
+
+### Why the marks are lower than in the exam
+
+The team saw 72.6 % of the serious risks in the exam, and 55.0 % in the 114. The keys of the 114 were written with two complete readings, and they find more: 8.7 risks in each tender, and 5.3 in the exam. In serious risks:
+
+| | Lines in the exam, and how much the team got | Lines in the 114, and how much the team got |
+|---|---|---|
+| Penalties | 28, 84 % | 166, 82 % |
+| Duties | 10, 87 % | 54, 83 % |
+| Reasons to end the contract | 30, 70 % | 239, 56 % |
+| Contradictions | 27, 54 % | 338, 34 % |
+| Deadlines | 4, 100 % | 46, 77 % |
+
+- **The contradictions are what the systems see worst, and now they are 40 % of the serious risks.** They were 27 %. Penalties and duties get nearly the same marks as before.
+- **In the requirements, what is missing is mostly a datum and not the line.** The team did not see 8.0 % of the requirements, and 5 points without the two empty reports. In another 24.5 % it saw the requirement and some datum is not right. In the exam it was 6.8 %.
+- **Part of that is the key and not the system.** The new keys write the name of the register or the period of the experience as data, in more cases than the labelling guide asks for. Without those two data the requirements of the team would be 85.3 % in the 114, and not 82.7 %. The three systems gain the same, 2.6 points, and the veto does not change, because it only looks at requirements that were not seen.
+- **So the figures of the exam were too good.** Its keys were less complete. What can be quoted is the 134 tenders, and the difference between systems is more solid than each mark.
+
+### Who settled the doubts of the tie-break
+
+The judge answered nearly 9,600 questions. The 96 that it left open and still counted were asked again, and it closed 78. Claude, in a session that wrote the keys and without knowing which system had written each line, proposed the last 17. Juan approved them before knowing the result, so that it could not lean his answer.
+
+### Limitations of the tie-break
+
+- **One reading of each tender,** so how much each system changes from one reading to the next was only seen with the single agent: it sees the same requirements in 93 % of the cases.
+- **The two readers of the keys are the same model,** and in 11 of the 114 the second reading was not completely blind (section 4).
+- **These 134 tenders are used.** An idea that comes from them, such as joining the best of both systems, needs new tenders to be proved.
+
+**What it cost.** 13.97 $: 7.35 $ for the 456 reports and 6.62 $ for the judge. It had been calculated as 8.20 $ (E-073).

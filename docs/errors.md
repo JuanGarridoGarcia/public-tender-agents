@@ -74,6 +74,9 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-068](#e-068-an-answer-with-two-versions-was-thrown-away) | 2026-12-27 | An answer with two versions was thrown away | Solved, found in the rehearsal |
 | [E-069](#e-069-the-no-of-a-box-refused-good-answers-of-the-judge) | 2026-12-27 | The "no" of a box refused good answers of the judge | Solved before the exam |
 | [E-070](#e-070-some-documents-had-been-corrected-by-the-buyer) | 2026-12-28 | Some documents had been corrected by the buyer | Solved before the tie-break |
+| [E-071](#e-071-the-name-of-a-standard-stopped-the-program-of-the-marks) | 2026-12-28 | The name of a standard stopped the program of the marks | Solved |
+| [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are, and not corrected yet |
+| [E-073](#e-073-the-cost-of-the-tie-break-was-told-too-low) | 2026-12-28 | The cost of the tie-break was told too low | Solved, with two permissions more |
 
 ## E-001. Old document links are refused
 
@@ -661,3 +664,27 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** Juan decided that the tie-break uses the last version before the closing day: 17907831, 18034001, 18516808, 19066756 and 20305447. Their addresses and fingerprints were changed in `evaluation/tenders.csv`, and the old documents are kept apart. No system had read them, so nothing is measured again.
 - **What was not touched.** The exam. The three systems and the keys had the same document, so the comparison is fair, but in that tender the key does not say what was finally asked for.
 - **What is left.** The program that downloads still takes the first version. In real use the system has to read the last one, and that belongs to phase F6. An approved report already stops being valid if the documents change (D-098).
+
+## E-071. The name of a standard stopped the program of the marks
+
+- **What happened.** The program that marks the reports stopped in the tie-break, before giving any mark.
+- **Why.** For each wrong figure, its annex says how far it is from the right one. A tender asks for a certificate of the standard 17024:2012, and the program tried to use that name as an amount.
+- **Why it had not been seen.** In the tenders marked until then, no wrong datum had a name like that.
+- **What was done.** Between two names there is no distance, so the annex leaves it empty. No mark uses that distance, so no mark changes.
+
+## E-072. Two reports of the team came out empty
+
+- **What happened.** In 19035005 and 19579787, the reader of the requirements wrote an answer that is not well formed. It was asked again, as always, and it failed again. Without that reader there is no report (D-094). The same happened in one of the 228 readings of the single agent, in 18184140.
+- **Another fault.** In 15875871 the team worked without its reviewer. The documents have 1.1 million characters, and the 0.10 $ of the report were not enough.
+- **What it changed.** Those two tenders had 28 of the 834 requirements, and the team lost all of them. The conclusion is the same without them ([section 13](evaluation.md#13-the-tie-break)).
+- **The readings stopped by themselves,** because a fourth fault in the same round is taken for a problem of the provider. It was not one, so the same order went on with what was missing.
+- **What was done.** Nothing in the agents, because they were frozen. The faults count, as they would in real use.
+- **What is left.** The version that stays also depends on well-formed answers. How to avoid it has to be decided before it is used.
+
+## E-073. The cost of the tie-break was told too low
+
+- **What happened.** Juan was told 8.20 $, then 10 $, and then 13.60 $ and 14.20 $ with the work already started. It cost 13.97 $. He had to raise the limit twice.
+- **Why.** Three things were counted wrong: the reviewer of the reinforced agent costs more than twice as much in longer documents, each question of the judge cost 0.0007 $ and not 0.0005 $, and the answers of the judge open new questions, about 660, that were not in the sum. That last one was already known from the exam.
+- **What stopped it from being worse.** The limits. Each part stopped by itself when it got to its own, and nothing was spent over what Juan had approved.
+- **Another mistake.** To save money for the two rivals, the judge was stopped while it worked, and 1,558 answers already paid, about 1.07 $, were not written in its results. They were recovered from the recordings without paying again.
+- **What changes.** A cost is calculated with a small real sample of the same tenders before asking for permission, and it includes the second round of the judge.

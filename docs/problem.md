@@ -117,7 +117,7 @@ The two disagreements in this table came from reading one tender. The [data audi
 | The PDF text is damaged | Formulas and tables are misread. The price formula of the example comes out garbled with `pdftotext` | Choose the PDF reader by measuring it (step 2.4) |
 | The user trusts the recommendation too much | A bad business decision | Show reasons and pages, mark it as not directly measurable, require approval |
 | Hidden instructions inside a document | The report is manipulated | Treat document text as data, and test attacks (step 5.6) |
-| The team of agents does not beat a single agent | More cost for nothing | Compare both with the same budget and publish the result either way |
+| The team of agents does not beat a single agent | More cost for nothing | Compare both with the same budget and publish the result either way. It happened against the agent with the same budget (D-104) |
 
 ## 8. Legal concepts
 

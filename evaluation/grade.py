@@ -167,7 +167,10 @@ def how_far(known: str, said: str) -> float | None:
     figures = [_numbers(value)[0] for value in (known, said)]
     if any(len(one) != 1 for one in figures):
         return None
-    ours, theirs = (float(one[0].replace(".", "").replace(",", ".")) for one in figures)
+    try:
+        ours, theirs = (float(one[0].replace(".", "").replace(",", ".")) for one in figures)
+    except ValueError:  # the name of a standard, such as 17024:2012, is not an amount
+        return None
     return round(theirs / ours - 1, 3) if ours else None
 
 

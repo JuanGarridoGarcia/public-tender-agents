@@ -13,7 +13,7 @@ How the system is built and where each thing is. The reasons are in [decisions.m
 | Client of the paid model | Calls Qwen with a limit of money | Works, and its accounts match the invoice |
 | Data store | Tenders as they were known on each date | The monthly files are loaded and checked (steps 2.1 and 2.2). They are read as they were known on each date (step 2.3) |
 | Model of competition and price | Estimates a single bid and the winning discount | What it learns from and its two rivals are ready (step 3.1). The model comes in step 3.2 |
-| Agents | Read the documents and write the report | There is a single agent (phase F4). The team is being built, and it has its tools (step 5.1) |
+| Agents | Read the documents and write the report | The single agent (phase F4), the reinforced one and the team (phase F5) work and have been compared. The reinforced one stays (D-104), and it is still in `evaluation/` |
 | Cloud | Runs the system on AWS without servers | Planned, phase F6 |
 
 ## 2. Where each thing is
@@ -336,6 +336,8 @@ uv run python -m tender_agents.mcp_server data/store MODELS DOCUMENTS
 ```
 
 ## 14. The team
+
+It was compared with the reinforced agent and did not win, so it is not the system that goes on (D-104). It stays here with its tests.
 
 | File | What it does |
 |---|---|
