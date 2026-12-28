@@ -722,10 +722,28 @@ In bold, the differences that are proved. The two marks that decide are also in 
 
 ### What this result does and does not say
 
-- **It judges this way of sharing the work, and not every team.** The specialists do count: what the reader of the money finds goes to the serious risks, one of the two marks that decide, and there the team wins. But the veto only looks at the requirements. There, two whole readings are compared with one whole reading and one specialist. A team with two whole readings and the reader of the money has not been tried, and it would need new tenders.
+- **It judges this way of sharing the work, and not every team.** The specialists do count: what the reader of the money finds goes to the serious risks, one of the two marks that decide, and there the team wins. But the veto only looks at the requirements. There, two whole readings are compared with one whole reading and one specialist. The next subsection looks at a team with two whole readings.
+- **The veto leans to one side.** It protects the requirements, and there is no veto like it for the serious risks. Without it, the team would have won: it meets the other six conditions. The reason is that a company that is left out loses the whole contract, and a risk only costs money if the company wins and the risk happens. But it is a preference, chosen before the team was built (D-093), and somebody who gives the same weight to both would choose the team.
 - **The reinforced agent is almost a small team.** It is one agent that reads twice, a program that joins the two readings, and the same reviewer as the team. The purely single agent is the first column, and it costs half.
 - **What a published study says.** [Tran and Kiela](https://arxiv.org/abs/2604.02460) (a preprint of April 2026, not reviewed yet) compared one agent with five kinds of team that could spend the same on reasoning. The single agent was as good or better, and many advantages of the teams came from spending more. This result agrees in one part: the team beats the single agent when it spends 1.8 times as much, and it does not win when the rival spends about the same.
 - **Where it does not agree.** In that study, several separate readings and somebody who decides are called an ensemble, and count as a team. It was usually behind their single agent, and here the most similar system is the one that stays. A possible reason, not tested: their questions have one short answer, and here the answer is a list from a long document, where a second reading adds what the first one missed. So this project does not confirm that study. They also made the reasoning equal, and here it is the money.
+
+### An idea that is not proved: two whole readings and the reader of the money
+
+The question came from Juan after the result: what if the team also read everything twice? With the answers already paid of the 20 development tenders, the lines of the reader of the money were added to the reports of the reinforced agent, three readings of each. It was free. **These are development figures and not a result.**
+
+| 60 reports of 20 development tenders | Reinforced | Team | Reinforced and money | Reinforced and money, less reinforced (97.5 %) |
+|---|---|---|---|---|
+| Nothing missed | 86.7 % | 93.3 % | 86.7 % | the same |
+| Requirements | 95.4 % | 96.8 % | 95.4 % | the same |
+| Serious risks | 83.3 % | 86.3 % | 89.3 % | +1.3 to +11.7 |
+| True warnings | 75.5 % | 82.6 % | 75.6 % | -1.8 to +2.3 |
+| Price | 90.4 % | 89.4 % | 92.4 % | 0.0 to +5.1 |
+| Documents to send | 95.2 % | 97.1 % | 95.2 % | the same |
+
+- **What is good.** It cannot miss more requirements than the reinforced agent, because it has the same ones. It would only have to prove that it sees more risks.
+- **Why it is not adopted.** Development was already wrong once: there the team was ahead in the requirements, and in the 134 tenders it was behind. The reviewer did not see the joined report either: what it had thrown out before was used. And it would cost some 0.034 $ per tender with the prices of the 114, over the maximum of 0.03 $.
+- **What it needs.** New tenders with their keys, because the 134 are used.
 
 ### Why the marks are lower than in the exam
 
