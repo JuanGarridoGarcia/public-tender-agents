@@ -66,6 +66,21 @@ So one reader alone had missed or misplaced 8 of the 142 requirements, about 6 %
 
 The keys of the test tenders are not in the repository until the final exam, so that nobody can adjust the agents to them. Their fingerprints are, in `evaluation/exam_keys.txt` (D-054). A program checks them and opens the exam, only once (D-102).
 
+**The keys of the tie-break.** The 114 closed tenders also have keys, because the exam ended in a tie (D-101). Two sessions of Claude wrote them on 27 and 28 December 2026. Each tender was read in full twice, the second time without seeing the first list, and every difference was settled with the document. They have 834 requirements, 843 serious risks, 153 minor ones, 1,294 documents and 125 prices.
+
+| Lines | |
+|---|---|
+| The same in both readings | 2,113 |
+| In both, with some different data | 607 |
+| Right, and missing in the first reading | 372 |
+| Right, and missing in the second reading | 185 |
+| Wrong or out of place in the first reading | 191 |
+| Wrong or out of place in the second reading | 339 |
+
+- **What a second reading gives.** The first one alone would have left out 372 lines, of any kind. In the exam, the second reader found 15.
+- **Two limits.** The two readers are the same model, so they can forget the same thing. And in 11 of the 114 tenders the second reading was not completely blind.
+- **Nobody who builds the agents has opened them.** Their fingerprints are in `evaluation/tie_break_keys.txt`, published before any system reads those tenders.
+
 ## 5. Metrics
 
 Chosen in D-011, and changed in D-072.
@@ -666,5 +681,6 @@ The 26 different advices about the winners were checked in the same way. Two wer
 - **The companies that won are not a proof of good advice by themselves.** All of them could bid, so a system that always says "bid" would look right. The ones that were left out are the other half, and only 9 of them lacked something that can be seen in public data.
 - **The 25 that were left out are not 25 different companies.** Three of them are in two tenders each. And 3 of the 25 have no public contracts, one of them among the 9 of experience: without contracts the program never says "bid" (D-083), so that one is easy.
 - **One of the 20 tenders has an annex that was published blank.** Juan decided, before opening the exam, that it counts like the others.
+- **Some documents were corrected by their buyer after they were downloaded:** the technical one in 1 of the 20 tenders, and the administrative one in 4 of the 19 of the companies that were left out (E-070). The three systems and the keys had the same version, so the comparison is fair.
 
 **What it cost.** 5.14 $: 3.59 $ for the 256 reports and 1.54 $ for the judge. It took an hour, and no report failed.

@@ -73,6 +73,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-067](#e-067-the-reinforced-agent-repeated-the-documents-of-envelope-a) | 2026-12-27 | The reinforced agent repeated the documents of envelope "A" | Solved. No conclusion changes |
 | [E-068](#e-068-an-answer-with-two-versions-was-thrown-away) | 2026-12-27 | An answer with two versions was thrown away | Solved, found in the rehearsal |
 | [E-069](#e-069-the-no-of-a-box-refused-good-answers-of-the-judge) | 2026-12-27 | The "no" of a box refused good answers of the judge | Solved before the exam |
+| [E-070](#e-070-some-documents-had-been-corrected-by-the-buyer) | 2026-12-28 | Some documents had been corrected by the buyer | Solved before the tie-break |
 
 ## E-001. Old document links are refused
 
@@ -640,3 +641,23 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** For the judge, a "no" that ends something does not count: one with a sign after it, or one that follows a box or a full stop and has a new sentence behind. 21 of the 83 are accepted now. The "no" of "NO SE EXIGE SEGURO" and of "poder no adjudicador" still count.
 - **How it was checked.** With the 3,926 places of the documents already measured where a sentence follows a "no". It accepts 203, and in a sample of about 50 all are boxes or ends of a sentence.
 - **What is left.** The agents have the same check, and it was not changed, because they are frozen until the exam. It is the same for the three systems. A sentence of theirs just after a box can be told as badly quoted.
+
+## E-070. Some documents had been corrected by the buyer
+
+- **What happened.** The documents that were downloaded are the ones of the first announcement (D-028). Some buyers correct them before the last day to send an offer, and the corrected ones are the valid ones. In 17907831 the first technical document was even the one of another contract.
+- **How it was found.** 18034001 did not have its administrative document: the platform answered with error 500 three times. The record of the tender says why: 17 days later the buyer had replaced it. Until then the error had been taken for a fault of the platform. One of the sessions that write the keys of the tie-break then found four more, by comparing the versions of the record.
+- **How many.** All the tenders that have been used were looked at:
+
+| Tenders | With a document corrected later |
+|---|---|
+| Exam | 1 of 20 |
+| Companies left out, exam | 4 of 19 |
+| Development | 0 of 20 |
+| Practice with companies | 2 of 43. They have no documents, so they were never measured |
+| Companies left out, practice | 1 of 21 |
+| Rehearsal | 1 of 5 |
+| Tie-break | 5 of 114 |
+
+- **What was done.** Juan decided that the tie-break uses the last version before the closing day: 17907831, 18034001, 18516808, 19066756 and 20305447. Their addresses and fingerprints were changed in `evaluation/tenders.csv`, and the old documents are kept apart. No system had read them, so nothing is measured again.
+- **What was not touched.** The exam. The three systems and the keys had the same document, so the comparison is fair, but in that tender the key does not say what was finally asked for.
+- **What is left.** The program that downloads still takes the first version. In real use the system has to read the last one, and that belongs to phase F6. An approved report already stops being valid if the documents change (D-098).

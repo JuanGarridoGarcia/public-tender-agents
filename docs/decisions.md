@@ -1583,6 +1583,9 @@ Conditions:
 - **Done** (2026-12-27, after the exam). The team beat the single agent and tied with the reinforced one ([section 12](evaluation.md#12-the-exam)), so Juan started the tie-break. With the advantage seen in the exam, a simulation says that it would be proved 45 % of the times. If there were none, the team would win by luck 2 % of the times.
 - **Changed in the same day.** Juan asked for the best possible keys, so each tender has two readers and not one, which was the weak point. Two sessions of Claude write half of the keys each, and then read the other half without seeing what was written. The differences are settled with the document. Neither of them builds the agents or has seen what each system got wrong. The two readers are the same model, so they can still forget the same thing. Adding other models, as in the exam (D-056), would cost about 20 $.
 - **How it is opened.** By a program, only once, as the exam ([`evaluation/tie_break.py`](../evaluation/tie_break.py)). It needs the 114 keys sealed, and that no program of the agents has changed since the exam was opened.
+- **Which documents.** The last version before the closing day (Juan, 2026-12-28). In 109 of the 114 it is the first one, and in five the buyer had corrected it (E-070).
+- **Sealed** (2026-12-28). The 114 keys are closed, and their fingerprints are in `evaluation/tie_break_keys.txt`. What the two readings gave is in [section 4](evaluation.md#4-the-answer-keys).
+- **The cost, calculated again before spending.** About 5.40 $ for the readings and 4.70 $ for the judge, some 10 $ in all. After the exam, Juan had been told 8.20 $. The judge had been counted too low: with one reading of each system, the exam left it about 1,560 questions in 20 tenders, so in 114 there will be almost 9,000.
 
 ## D-102. The exam is opened by a program, only once
 
