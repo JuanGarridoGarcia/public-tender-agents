@@ -1586,6 +1586,7 @@ Conditions:
 - **Which documents.** The last version before the closing day (Juan, 2026-12-28). In 109 of the 114 it is the first one, and in five the buyer had corrected it (E-070).
 - **Sealed** (2026-12-28). The 114 keys are closed, and their fingerprints are in `evaluation/tie_break_keys.txt`. What the two readings gave is in [section 4](evaluation.md#4-the-answer-keys).
 - **The cost, calculated again before spending.** About 5.40 $ for the readings and 4.70 $ for the judge, some 10 $ in all. After the exam, Juan had been told 8.20 $. The judge had been counted too low: with one reading of each system, the exam left it about 1,560 questions in 20 tenders, so in 114 there will be almost 9,000.
+- **The result** (2026-12-28). The team does not win: the veto of the business stops it, and the reinforced agent stays ([section 13](evaluation.md#13-the-tie-break)). It cost 13.97 $, and Juan raised the limit twice, from 13 $ to 14 $ and to 14.50 $ (E-073).
 
 ## D-102. The exam is opened by a program, only once
 

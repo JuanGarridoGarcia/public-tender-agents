@@ -154,6 +154,20 @@ def test_the_annex_says_how_far_each_wrong_figure_was() -> None:
     assert (row["mark"], row["the report says"], row["how far"]) == (0, [], {})
 
 
+# T4.14
+def test_the_annex_gives_no_distance_between_two_standards() -> None:
+    """20845616 asks for ISO/IEC 27017. The name of a standard is not an amount (E-071)."""
+    key = REAL["20845616"]
+    report = copy.deepcopy(key)
+    (asked,) = [
+        line for line in report["requirements"] if line["data"].get("standard") == "ISO/IEC 27017"
+    ]
+    asked["data"]["standard"] = "ISO/IEC 27018:2019"
+    (row,) = _mark("20845616", report, lambda _: "wrong").mistakes
+    assert (row["mark"], row["not right"]) == (0.5, {"standard": "wrong"})
+    assert row["how far"] == {"standard": None}
+
+
 def _spoiled(tender: str) -> Report:
     """A report with doubts of every kind."""
     report = copy.deepcopy(REAL[tender])

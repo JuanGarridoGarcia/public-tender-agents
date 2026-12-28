@@ -6,19 +6,20 @@ A small company that wants to work for the public sector has to read long docume
 
 ## Status
 
-The project is being built, phase by phase. The agents have already been tried with 20 tenders that they had never seen, against two rivals: one agent alone, and the same agent spending as much as the team.
+The project is being built, phase by phase. The agents have been tried with 134 tenders that they had never seen: 20 in an exam, and 114 more to break its tie. The team had two rivals: one agent alone, and the reinforced one, which is that same agent reading twice, with a reviewer, for about the same money as the team.
 
-**The team is clearly better than the single agent, and it ties with the one that spends the same.**
+**The team did not win, and the reinforced agent stays.** The team sees more serious risks, but it misses a requirement in more tenders, and the rules written before the exam do not allow that.
 
-| 20 new tenders, three readings of each | Single agent | Single agent, same budget as the team | Team |
+| 134 new tenders | Single agent | Reinforced | Team |
 |---|---|---|---|
-| Tenders where nothing that leaves the company out is missed | 83 % | 90 % | 90 % |
-| Serious risks that it sees | 57 % | 69 % | 73 % |
-| Documents that have to be sent | 83 % | 88 % | 94 % |
-| Warnings that are true | 90 % | 88 % | 90 % |
-| Cost per tender | 0.012 $ | 0.023 $ | 0.023 $ |
+| Tenders where nothing that leaves the company out is missed | 75 % | 86 % | 78 % |
+| Requirements that it reads right | 84 % | 87 % | 85 % |
+| Serious risks that it sees | 44 % | 53 % | 57 % |
+| Documents that have to be sent | 81 % | 88 % | 90 % |
+| Warnings that are true | 83 % | 80 % | 88 % |
+| Cost per tender | 0.015 $ | 0.030 $ | 0.027 $ |
 
-The rules were written before opening the exam. How sure each figure is, what each better reading costs and the limitations are in the [protocol](docs/evaluation.md#12-the-exam). Which system stays is not decided yet. The rules for a tie were also written before (D-101).
+How sure each figure is, what each better reading costs and the limitations are in the protocol: [the exam](docs/evaluation.md#12-the-exam) and [the tie-break](docs/evaluation.md#13-the-tie-break).
 
 | Phase | Content | Status |
 |---|---|---|
@@ -38,7 +39,7 @@ The rules were written before opening the exam. How sure each figure is, what ea
 |---|---|
 | [Problem](docs/problem.md) | Who uses it, what they receive and what it does not do |
 | [Data audit](docs/data_audit.md) | What the public data contains and which defects it has |
-| [Evaluation](docs/evaluation.md) | How it is judged, written before any agent existed, and the result of the exam |
+| [Evaluation](docs/evaluation.md) | How it is judged, written before any agent existed, and the results of the exam and of the tie-break |
 | [Labelling guide](docs/labelling_guide.md) | How the correct answers are written and marked |
 | [Technical document](docs/technical.md) | How it is built, and where each thing is |
 | [Card of the price model](docs/model_card.md) | What it is for, how much it misses and when not to use it |
