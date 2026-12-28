@@ -666,5 +666,6 @@ The 26 different advices about the winners were checked in the same way. Two wer
 - **The companies that won are not a proof of good advice by themselves.** All of them could bid, so a system that always says "bid" would look right. The ones that were left out are the other half, and only 9 of them lacked something that can be seen in public data.
 - **The 25 that were left out are not 25 different companies.** Three of them are in two tenders each. And 3 of the 25 have no public contracts, one of them among the 9 of experience: without contracts the program never says "bid" (D-083), so that one is easy.
 - **One of the 20 tenders has an annex that was published blank.** Juan decided, before opening the exam, that it counts like the others.
+- **Some documents were corrected by their buyer after they were downloaded:** the technical one in 1 of the 20 tenders, and the administrative one in 4 of the 19 of the companies that were left out (E-070). The three systems and the keys had the same version, so the comparison is fair.
 
 **What it cost.** 5.14 $: 3.59 $ for the 256 reports and 1.54 $ for the judge. It took an hour, and no report failed.
