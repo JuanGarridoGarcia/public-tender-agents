@@ -111,6 +111,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-101](#d-101-how-a-tie-in-the-exam-is-broken) | 2026-12-27 | 5.5 | How a tie in the exam is broken | Active |
 | [D-102](#d-102-the-exam-is-opened-by-a-program-only-once) | 2026-12-27 | 5.5 | The exam is opened by a program, only once | Active |
 | [D-103](#d-103-who-settles-the-doubts-that-the-judge-leaves-open-in-the-exam) | 2026-12-27 | 5.5 | Who settles the doubts that the judge leaves open in the exam | Active |
+| [D-104](#d-104-the-reinforced-agent-stays) | 2026-12-29 | 5.5 | The reinforced agent stays | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1483,6 +1484,7 @@ Conditions:
 - **Why.** Juan wants the business figures to be the result that is shown and compared. The rule of before had a gap: the single agent with two readings joined would win, with 30 % of its warnings false instead of 19 %.
 - **Alternatives.** Only the business figures decide: with 20 tenders, a team that is right in all of them would still tie with an agent that is right in 17. Leaving them at the side: a version that is worse for the company could win.
 - **How the result is told.** The business figures go first, and the technical ones after them.
+- **What was not said when it was chosen** (written on 2026-12-29). The second condition protects only the requirements, and nothing like it protects the serious risks. Juan was told that the team would have it harder, and not that the rule leaned to one side. In the tie-break it decided the result (D-104).
 - **It does not look back.** With this veto, the second look of the single agent (D-068) would not have been accepted, because it gave clearly more false warnings. Juan kept it knowing that, and it stays. The veto is for the comparisons from now on.
 
 ## D-094. What the team does when one of its agents fails
@@ -1615,3 +1617,22 @@ Conditions:
 - **What it does not show.** 19 of 21 is a small sample. It can be anything from 71 % to 97 %.
 - **Alternatives.** Accepting the answer without its sentence: of the 35 that could be checked, 27 were right. All of them for Juan: between 45 and 70 technical questions. Asking again without a note.
 - **What it means for the exam.** About 5 doubts for Juan instead of 45 to 70. The judge costs some cents more, inside its limit of 2 $.
+
+## D-104. The reinforced agent stays
+
+2026-12-29 · Step 5.5 · Active. It closes the comparison of D-090
+
+- **Decision.** The system that goes on is the reinforced agent: the same agent reads the whole tender twice, a program joins the two readings, and a reviewer checks the warnings. Juan chose to leave the result as it is: the rule is not changed, and no other team is tried now.
+- **Why.** The rules were written before the exam, and the team fails one of them. In 100 tenders, it misses something that leaves the company out in 22, and the reinforced agent in 14. The team is better in serious risks and in true warnings, and that is told next to it ([section 13](evaluation.md#13-the-tie-break)).
+- **What Juan asked before accepting it.** The three questions are the ones that anybody can ask about this result:
+  1. *Is it fair to compare two whole readings with one whole reading and some specialists?* It is, for what a company gets: both spend about the same, and each one shares it out as it wants. But the result judges this way of sharing the work, and not every team.
+  2. *Was the team spread over other marks, while the agent was made for the requirements?* In part. The reinforced agent was not made for the requirements: it makes the whole report twice. And the team also looks for them twice, once with a specialist. But the team pays for a reader of the money, and the veto gives nothing for what that reader finds. If the veto did not exist, the team would have won.
+  3. *Then, why not two whole readings and the reader of the money?* With the development tenders it sees more serious risks than the reinforced agent, 89.3 % against 83.3 %. Juan himself gave the reason not to go that way: a team that has the whole rival inside, and one more reader, is going to be better almost by construction. It would show that spending more helps, and not that sharing out the work does. The question of the project was the second one.
+- **The team already has half of its rival inside.** Its general reader has the instructions of the single agent (D-095). It was added because the team made only of specialists was behind the reinforced agent with the development tenders. Without that reader, the serious risks seen go down there from 84.9 % to 61.5 %. So sharing out the work, by itself, was not enough.
+- **A question and a product are not the same.** The mix does not answer if sharing out the work wins. To give a company the best report it could still be a good improvement, once it is tested.
+- **What can be said.** With about the same money, sharing out the work among specialists did not beat reading everything twice, because it missed more requirements. It did find more serious risks, with fewer false warnings.
+- **What cannot be said.** That teams of agents are worse than one agent. That the difference in the requirements is proved: its interval touches zero. Or that this confirms the study of section 13, because there a system like the reinforced agent counts as a team.
+- **Alternatives.** Taking the veto away after seeing the result: it would be choosing the winner by hand. Using the mix without testing it: its figures come from tenders that were used to improve the agents. Testing it now: about 10 $, new tenders and new keys, more than the 340 tenders of D-008, and a higher maximum of cost, because it would be some 0.034 $ per tender.
+- **What stays from the team.** Its code, its tests and its measures stay in the repository. The reviewer is the one that the reinforced agent uses.
+- **What is left.** The reinforced agent was built as a rival, so it lives in `evaluation/`, and it has to move to the system before phase F6. The reports that come out empty (E-072) and the boxes marked with a "no" (E-069) are not corrected yet.
+- **What it costs.** Nothing, and nothing has to be measured again.

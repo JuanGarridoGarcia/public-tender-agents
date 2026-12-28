@@ -689,7 +689,7 @@ The 26 different advices about the winners were checked in the same way. Two wer
 
 It was opened on 28 December 2026, only once ([public mark](../evaluation/results/tie_break_opened.json)). The three systems read the 114 closed tenders: the team once, and the single agent twice, because the reinforced one joins those two readings. The systems are the ones of the exam, without a change. The rules were written before the exam (D-101), and the conclusion comes from the 134 tenders together. The figures are in [`evaluation/results/tie_break.json`](../evaluation/results/tie_break.json).
 
-**The answer. The team does not win, and the reinforced agent stays.** The team is clearly better in serious risks, and it meets six of the seven conditions of section 9. The one it fails is the veto of the business (D-093): it misses something that leaves the company out in more tenders. In 100 tenders, that happens in 22 with the team and in 14 with the reinforced agent. The rule allowed a difference of 5.
+**The answer. The team does not win, and the reinforced agent stays.** The team is clearly better in serious risks, and it meets six of the seven conditions of section 9. The one it fails is the veto of the business (D-093): it misses something that leaves the company out in more tenders. In 100 tenders, that happens in 22 with the team and in 14 with the reinforced agent. The rule allowed a difference of 5. Why it is left like this, and what can be said with it, is in D-104.
 
 ### The 134 tenders
 
@@ -743,7 +743,8 @@ The question came from Juan after the result: what if the team also read everyth
 
 - **What is good.** It cannot miss more requirements than the reinforced agent, because it has the same ones. It would only have to prove that it sees more risks.
 - **Why it is not adopted.** Development was already wrong once: there the team was ahead in the requirements, and in the 134 tenders it was behind. The reviewer did not see the joined report either: what it had thrown out before was used. And it would cost some 0.034 $ per tender with the prices of the 114, over the maximum of 0.03 $.
-- **What it needs.** New tenders with their keys, because the 134 are used.
+- **It answers another question.** It has the whole rival inside, and one more reader, so it is better almost by construction. It would show that spending more helps, and not that sharing out the work does, which is what this comparison asks (D-090). That is why Juan left it here (D-104).
+- **What it would need.** New tenders with their keys, because the 134 are used.
 
 ### Why the marks are lower than in the exam
 
