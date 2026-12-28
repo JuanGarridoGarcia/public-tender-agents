@@ -73,6 +73,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-067](#e-067-the-reinforced-agent-repeated-the-documents-of-envelope-a) | 2026-12-27 | The reinforced agent repeated the documents of envelope "A" | Solved. No conclusion changes |
 | [E-068](#e-068-an-answer-with-two-versions-was-thrown-away) | 2026-12-27 | An answer with two versions was thrown away | Solved, found in the rehearsal |
 | [E-069](#e-069-the-no-of-a-box-refused-good-answers-of-the-judge) | 2026-12-27 | The "no" of a box refused good answers of the judge | Solved before the exam |
+| [E-070](#e-070-a-document-was-replaced-by-the-buyer-and-the-old-one-was-gone) | 2026-12-28 | A document was replaced by the buyer, and the old one was gone | Solved before the tie-break |
 
 ## E-001. Old document links are refused
 
@@ -640,3 +641,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What was done.** For the judge, a "no" that ends something does not count: one with a sign after it, or one that follows a box or a full stop and has a new sentence behind. 21 of the 83 are accepted now. The "no" of "NO SE EXIGE SEGURO" and of "poder no adjudicador" still count.
 - **How it was checked.** With the 3,926 places of the documents already measured where a sentence follows a "no". It accepts 203, and in a sample of about 50 all are boxes or ends of a sentence.
 - **What is left.** The agents have the same check, and it was not changed, because they are frozen until the exam. It is the same for the three systems. A sentence of theirs just after a box can be told as badly quoted.
+
+## E-070. A document was replaced by the buyer, and the old one was gone
+
+- **What happened.** One of the 114 closed tenders, 18034001, did not have its administrative document. The platform answered with error 500 on 25, 26 and 28 December 2026. Without it, its key could not be written and the tie-break could not be opened (D-101).
+- **Why.** The list of documents has the ones of the first announcement (D-028). On 10 October 2025, 17 days later, the buyer published a corrected document, and the first one stopped being available. The record of the tender says so, but nobody had looked: the error had been taken for a fault of the platform.
+- **How it was found.** Counting the files of the 114 before writing the program that reads them.
+- **What was done.** Juan decided to use the corrected document. It is the one that was valid when the companies sent their offers. Its address and its fingerprint are now in `evaluation/tenders.csv`. No system had read that tender, so nothing is measured again.
+- **What is left.** It is the only one of the 114 that does not use the first documents that were published. Three more documents, of three tenders that are not used in any measurement, give the same error. They were not looked at.
