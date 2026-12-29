@@ -114,6 +114,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-104](#d-104-the-reinforced-agent-stays) | 2026-12-29 | 5.5 | The reinforced agent stays | Active |
 | [D-105](#d-105-a-third-chance-and-the-report-says-what-was-lost) | 2026-12-29 | 5.5 | A third chance, and the report says what was lost | Active |
 | [D-106](#d-106-the-system-knows-the-boxes-of-a-form) | 2026-12-29 | 5.5 | The system knows the boxes of a form | Active |
+| [D-107](#d-107-each-pdf-is-opened-in-a-process-of-its-own) | 2026-12-29 | 5.6 | Each PDF is opened in a process of its own | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1665,3 +1666,16 @@ Conditions:
 - **Alternatives.** Leaving it: one of each six warnings of a sentence not found would be false. Calculating the published figures again too: see above.
 - **What it does not cover.** A form with a shape that nobody has seen. Its sentence is told as not found, which is the safe mistake.
 - **What it costs.** Nothing, and nothing has to be measured again.
+
+## D-107. Each PDF is opened in a process of its own
+
+2026-12-29 · Step 5.6 · Active. It closes E-075
+
+- **Decision.** Juan chose it. The system opens each document in a separate process, with limits and without the keys. If something goes wrong there, only that process ends. The system says that the document cannot be read, and goes on.
+- **Example.** A file of 736 bytes, made for this test, has a drawing that contains itself. Opening it fills the memory and closes the whole program, with the reports of everybody else inside.
+- **The limits.** 1,000 pages, 3 million letters, 3 GB of memory, and one minute plus ten seconds for each page, up to 30 minutes.
+- **Where they come from.** The 542 documents of the project. The largest one has 245 pages, the longest one 0.7 million letters, and none needs 0.4 GB. The slowest one is 184 pages without their text, and it takes 140 seconds in a machine that does nothing else. With a maximum of 10 minutes and the machine busy, that document was left out, so the maximum is higher.
+- **The keys.** The process receives only the few variables that it needs to start, and not a list of what is forbidden. So a new key stays out too.
+- **Alternatives.** Looking only at the size before opening: the most harmful file is the smallest one. Leaving it for phase F6: the fault would stay open until then.
+- **What it does not cover.** A file that takes control of its process. It would have the same permissions as the system in that machine. In phase F6, the documents have to be read in a function of AWS without keys or permissions.
+- **What it costs.** Some tenths of a second for each document. No money, and nothing has to be measured again: the text that the agents get is the same.

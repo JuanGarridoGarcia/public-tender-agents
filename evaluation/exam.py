@@ -29,7 +29,7 @@ from typing import Any
 from evaluation.companies import Case, Excluded, made_by, read_cases, read_excluded, write_cases
 from evaluation.keys import fingerprint
 from evaluation.run import READING, REINFORCED, REPOSITORY, TEAM, Job, Round
-from tender_agents.pdf import pages_of
+from tender_agents.apart import pages_of
 from tender_agents.settings import read_settings
 
 HERE = Path(__file__).parent

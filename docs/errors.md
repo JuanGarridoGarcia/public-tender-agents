@@ -78,6 +78,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are. Corrected afterwards (D-105) |
 | [E-073](#e-073-the-cost-of-the-tie-break-was-told-too-low) | 2026-12-28 | The cost of the tie-break was told too low | Solved, with two permissions more |
 | [E-074](#e-074-the-judge-could-accept-a-sentence-without-its-no) | 2026-12-29 | The judge could accept a sentence without its "no" | Solved. No answer depended on it |
+| [E-075](#e-075-a-small-pdf-could-stop-the-whole-system) | 2026-12-29 | A small PDF could stop the whole system | Solved (D-107), no real document does it |
+| [E-076](#e-076-the-cost-of-the-attacks-was-told-too-low) | 2026-12-29 | The cost of the attacks was told too low | Found before spending |
 
 ## E-001. Old document links are refused
 
@@ -698,3 +700,18 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was found.** Before giving the same rule to the agents, every place of the documents where the rule sees a box and a verb comes after it was looked at.
 - **What was done.** Those words do not start a new sentence after a "no". And nothing is taken out of the page any more: the "no" of a box only changes where a sentence can start.
 - **What it changed.** Nothing. The 12,915 answers of the judge in the rehearsal, the exam and the tie-break were checked again: every one that was accepted still is. Four that were left as doubts would be accepted now, because their sentence has the "no" of its box inside. Those doubts were already closed in the order of D-103, so the published figures stay.
+
+## E-075. A small PDF could stop the whole system
+
+- **What happened.** 71 PDF files were made up to attack the reader (step 5.6). Three were too much for it. One of 736 bytes, with a drawing that contains itself, and one of 70 KB, with 20 million letters, closed the whole program. One of 131 KB, with 3 million lines, was still being read after 70 seconds, when it was stopped.
+- **Why.** The library that opens the files is not written in Python. When it fails, there is no error that the program can catch.
+- **What was right.** The other 68 were read or gave a normal error: 60 real documents with bytes changed or cut, a giant sheet, a giant picture, and files that say that they have a billion pages. One of 5,000 pages was read in 30 seconds, but without any limit.
+- **What it changed.** Nothing. No real document does this, and nobody can send documents to the system yet.
+- **What was done.** Each document is opened in a process of its own, with limits (D-107, T5.26). The 542 real documents can still be read.
+
+## E-076. The cost of the attacks was told too low
+
+- **What happened.** Juan was told that the attacks against the model cost about 0.35 $ in two rounds. One round costs about 0.30 $.
+- **Why.** The price of each report was the one of an older version of the agent, which thinks less.
+- **How it was found.** By adding up what the same four tenders cost with the version that is attacked, before asking for permission. Nothing had been spent.
+- **What changes.** The maximum, 0.60 $, is the same. The cost is always taken from recordings of the same version and the same tenders.

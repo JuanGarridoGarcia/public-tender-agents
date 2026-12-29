@@ -220,6 +220,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/frameworks.py` | Adds ten framework agreements to the list, in groups of their own (D-028) |
 | `src/tender_agents/documents.py` | Downloads that list with the limits of D-008 |
 | `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
+| `src/tender_agents/apart.py` | Opens each document in a process of its own, with limits and without the keys (D-107). The system reads the tenders through it |
 | `src/tender_agents/ocr.py` | Reads the letters of a page from its picture (D-052) |
 | `src/tender_agents/alphabet.py` | Puts back the accented letters of the documents that do not say their alphabet (E-031) |
 | `audit/documents.py` | Compares every page with a second reader, `pdftotext` |
@@ -229,7 +230,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 - **The register.** It has a line for each request, also for the failed ones. The limits of each day and of the total are counted with it, so they hold when the program starts again. Two programs cannot download at the same time.
 - **Three failures in a row.** Everything stops, also the next time. A person looks at what happened and then uses `--after-stop`.
 - **The fingerprint.** The platform publishes the SHA-1 of each document. A file with another one is not saved, and a document that is already in the folder is not asked for again. The register adds its SHA-256.
-- **A page.** `read_document` gives its number, its text and its three marks, `unread`, `recognised` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text.
+- **A page.** `read_document` gives its number, its text and its three marks, `unread`, `recognised` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text. So does one that passes the limits of `apart.py`, or that makes the reader fail.
 - **What is not seen.** The stamps of electronic signatures are not part of the text. A table drawn with lines and letters as shapes, on a page that has more text than table, has no mark.
 
 ## 10. The answer keys

@@ -21,9 +21,9 @@ from evaluation.grade import ANSWERS, FALSE, RIGHT, SAME, WRONG
 from evaluation.keys import KEYS, Pages, read_key
 from evaluation.readers import GUIDE, shown
 from evaluation.score import UNSURE
+from tender_agents.apart import pages_of
 from tender_agents.budget import Budget, LimitReachedError
 from tender_agents.model import Message, Model, ModelError
-from tender_agents.pdf import pages_of
 from tender_agents.quotes import is_across_columns, is_quoted
 from tender_agents.recordings import Recordings
 from tender_agents.report import ReportError

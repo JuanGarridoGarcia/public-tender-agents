@@ -21,9 +21,9 @@ from typing import Any
 
 from evaluation.compare import Comparison, Line, compare
 from evaluation.keys import EXTRA, KEYS, KINDS, Pages, line_problems, read_key
+from tender_agents.apart import pages_of
 from tender_agents.budget import Budget, LimitReachedError
 from tender_agents.model import Message, Model, ModelError
-from tender_agents.pdf import pages_of
 from tender_agents.quotes import is_on_page
 from tender_agents.recordings import NotRecordedError, Recordings
 from tender_agents.settings import Settings, read_settings

@@ -5,6 +5,7 @@ import json
 import shutil
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -88,7 +89,10 @@ def test_both_doors_give_the_same(record: Record, folder: Path) -> None:
 def test_several_tenders_are_opened_at_the_same_time(
     record: Record, folder: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """The library of the PDF files stops the whole program with two at once (E-063)."""
+    """The library of the PDF files stops the whole program with two at once (E-063).
+
+    The server opens each file in its own process. Whoever reads here waits for its turn.
+    """
     tenders = (8027306, 16051904, 16559659, 17275270)
     for tender in tenders:
         shutil.copytree(folder / str(TENDER), tmp_path / str(tender))
@@ -113,9 +117,11 @@ def test_several_tenders_are_opened_at_the_same_time(
             return await asyncio.gather(*(client.call_tool("search_tender", one) for one in given))
 
     answers = asyncio.run(talk())
-    assert len(most) == 2 * len(tenders)
-    assert max(most) == 1
-    documents = {name: read_pages(ANNOUNCEMENT) for name in ("administrative", "technical")}
+    assert most == [], "the server opened a file in its own process"
+    with ThreadPoolExecutor(4) as pool:
+        texts = list(pool.map(read_pages, [ANNOUNCEMENT] * 4))
+    assert most == [1] * 4
+    documents = dict.fromkeys(("administrative", "technical"), texts[0])
     assert {one.content[0].text for one in answers} == {found_by(documents, "contrato")}
 
 

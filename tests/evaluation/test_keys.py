@@ -12,7 +12,7 @@ import pytest
 
 from evaluation import keys
 from evaluation.keys import KEYS, KINDS, REHEARSAL, fingerprint, problems, read_key
-from tender_agents.pdf import DOCUMENTS, pages_of
+from tender_agents.apart import DOCUMENTS, pages_of
 from tests.documents.pages import ANNOUNCEMENT
 
 REAL = read_key(KEYS / "20876891.json")

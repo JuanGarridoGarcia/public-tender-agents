@@ -18,8 +18,9 @@ import pytest
 from evaluation import companies, run, score
 from evaluation.companies import made_by, practice, read_cases, read_excluded, rehearsal
 from evaluation.keys import KEYS, KINDS, REHEARSAL, line_problems, read_key
+from tender_agents.apart import pages_of
 from tender_agents.company import BID, NOT_ENOUGH, PLAN, PURPOSE
-from tender_agents.pdf import pages_of, read_pages
+from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
 from tender_agents.single import MOST_TURNS, WAYS, groups, prompt, read_tender

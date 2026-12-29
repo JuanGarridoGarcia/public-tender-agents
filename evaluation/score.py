@@ -40,7 +40,7 @@ from evaluation.grade import (
     same_thing,
 )
 from evaluation.keys import KEYS, KINDS, Line, Pages, read_key
-from tender_agents.pdf import pages_of
+from tender_agents.apart import pages_of
 from tender_agents.quotes import pieces
 
 VERDICTS = Path(__file__).with_name("verdicts.json")

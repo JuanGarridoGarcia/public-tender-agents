@@ -16,8 +16,9 @@ from mcp.server import MCPServer
 from mcp.server.mcpserver import exceptions
 from mcp.types import ToolAnnotations
 
+from tender_agents.apart import pages_of
 from tender_agents.engine import LIBRARY
-from tender_agents.pdf import pages_of
+from tender_agents.pdf import DocumentError
 from tender_agents.record import Record
 from tender_agents.report import Documents, shown
 from tender_agents.tools import ToolError, found_by, places_of
@@ -55,6 +56,8 @@ def serve(record: Record, folder: Path) -> MCPServer:
             return pages_of(folder / str(tender))
         except FileNotFoundError:
             raise ToolError(f"The documents of {tender} are not here.") from None
+        except DocumentError:
+            raise ToolError(f"The documents of {tender} cannot be read.") from None
 
     @tool
     def search_tender(tender: int, words: str) -> str:
