@@ -113,6 +113,7 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-103](#d-103-who-settles-the-doubts-that-the-judge-leaves-open-in-the-exam) | 2026-12-27 | 5.5 | Who settles the doubts that the judge leaves open in the exam | Active |
 | [D-104](#d-104-the-reinforced-agent-stays) | 2026-12-29 | 5.5 | The reinforced agent stays | Active |
 | [D-105](#d-105-a-third-chance-and-the-report-says-what-was-lost) | 2026-12-29 | 5.5 | A third chance, and the report says what was lost | Active |
+| [D-106](#d-106-the-system-knows-the-boxes-of-a-form) | 2026-12-29 | 5.5 | The system knows the boxes of a form | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1651,3 +1652,16 @@ Conditions:
 - **What is not known.** If the third answer will be good. It was not asked to the model, because one case would prove nothing. That is why the warning is there.
 - **Alternatives.** A program that repairs the answer: it could change what the model said. Asking the provider to force the shape of the answer: it changes every answer, so everything would have to be measured again. Only the warning, without a third chance.
 - **What it costs.** Less than 0.01 $ for a reading, and only when two answers are bad. Nothing has to be measured again.
+
+## D-106. The system knows the boxes of a form
+
+2026-12-29 · Step 5.5 · Active. It closes what was left of E-069
+
+- **Decision.** Juan chose it. A sentence that starts just after the "no" of a box is accepted by the agents, by the reviewer and in the approval of the person, as the judge already did. The program of the marks does not change.
+- **Example.** 19965168 says "Habilitación empresarial o profesional. ☒ SI ☐ NO Se exigirá certificado expedido por ESRI". The agent quoted the requirement well, and the program said that its sentence was not on the page.
+- **Why.** In the 114 reports of the tie-break, the reinforced agent has 234 sentences that are told as not found, and 40 of them, in 15 tenders, only because of a box. A person who sees too many false warnings stops reading them.
+- **What it changes in the reports.** 179 reports of the reinforced agent were made again with their recorded answers, for free. 175 are the same. In two, of the same exam tender, one page is corrected. In 17501967 the reviewer can take out a false contradiction, because its proof is just after a box. The other one, of the rehearsal, cannot be made again because its question changed with E-068.
+- **Why the marks stay as they were.** Changing the rule after seeing the exam would be choosing the figure. With the new rule the good citations of the reinforced agent would go up some 0.4 points. The marks are a little lower than they should be, with the same rule for the three systems.
+- **Alternatives.** Leaving it: one of each six warnings of a sentence not found would be false. Calculating the published figures again too: see above.
+- **What it does not cover.** A form with a shape that nobody has seen. Its sentence is told as not found, which is the safe mistake.
+- **What it costs.** Nothing, and nothing has to be measured again.

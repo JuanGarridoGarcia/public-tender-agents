@@ -10,7 +10,6 @@ doubts of a tender at once. Without it, it gets one doubt and the pages around i
 
 import argparse
 import json
-import re
 import sys
 from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor
@@ -25,7 +24,7 @@ from evaluation.score import UNSURE
 from tender_agents.budget import Budget, LimitReachedError
 from tender_agents.model import Message, Model, ModelError
 from tender_agents.pdf import pages_of
-from tender_agents.quotes import is_across_columns, is_on_page
+from tender_agents.quotes import is_across_columns, is_quoted
 from tender_agents.recordings import Recordings
 from tender_agents.report import ReportError
 from tender_agents.settings import Settings, read_settings
@@ -38,15 +37,6 @@ UNTRUE = {FALSE, WRONG}
 SECTIONS = {"requirements": (1, 2, 3, 5), "risks": (5, 7), "price": (3, 5, 8), "documents": (5, 9)}
 FAILURES = 3  # questions without an answer before it stops: something is wrong, and it costs
 LEAST = 0.90  # of what deserves the mark, and of what does not
-
-# A "no" that ends something, as in a form: "¿Más de 50 trabajadores? SI NO Si la empresa tiene".
-# What comes after it is another sentence. It is not the "no" of "no se exige seguro" or of "poder
-# no adjudicador": without that one, the sentence would say something else.
-_ANSWERED = re.compile(
-    r"\bno\b(?=\s*[.:;)\]☐☒□✓√])"
-    r"|(?:(?<=[.:?)\]☐☒□✓√/])|(?<=\bs[ií]))\s*\bno\b(?=\s+(?-i:[A-ZÁÉÍÓÚÑ][a-záéíóúñ]|\d{1,2}[.)]))",
-    re.IGNORECASE,
-)
 
 type Doubt = dict[str, Any]
 type Verdict = dict[str, Any]
@@ -137,9 +127,7 @@ def _was_read(place: dict[str, Any], pages: Pages) -> bool:
     if not 1 <= number <= len(texts):
         return False
     text = texts[number - 1]
-    return is_across_columns(quote, text) or any(
-        is_on_page(quote, one) for one in (text, _ANSWERED.sub(" ", text))
-    )
+    return is_across_columns(quote, text) or is_quoted(quote, text)
 
 
 def _verdict(said: dict[str, Any], doubt: Doubt, lines: list[Any], pages: Pages) -> Verdict:

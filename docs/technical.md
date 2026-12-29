@@ -242,7 +242,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/opened/` | The 134 keys that have judged, published when nobody could use them any more. Its README says how to check their seals. They are not used to improve the agents |
 | `evaluation/exam_excluded.txt` | The fingerprint of the list of excluded companies of the test. The list is published after the final exam (D-084) |
 | `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
-| `src/tender_agents/quotes.py` | Says if a page has a sentence |
+| `src/tender_agents/quotes.py` | Says if a page has a sentence. The system also accepts one just after the "no" of a box (D-106), and the marks do not |
 | `evaluation/compare.py` | Pairs the lines of two lists of the same tender, and says which ones agree, differ or are only in one |
 | `evaluation/readers.py` | A paid reader looks for what is missing in a key (D-056). **It spends money** |
 | `evaluation/readers/` | The model, the price and the brakes of the reader, and what it is asked |

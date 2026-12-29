@@ -77,6 +77,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-071](#e-071-the-name-of-a-standard-stopped-the-program-of-the-marks) | 2026-12-28 | The name of a standard stopped the program of the marks | Solved |
 | [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are. Corrected afterwards (D-105) |
 | [E-073](#e-073-the-cost-of-the-tie-break-was-told-too-low) | 2026-12-28 | The cost of the tie-break was told too low | Solved, with two permissions more |
+| [E-074](#e-074-the-judge-could-accept-a-sentence-without-its-no) | 2026-12-29 | The judge could accept a sentence without its "no" | Solved. No answer depended on it |
 
 ## E-001. Old document links are refused
 
@@ -643,7 +644,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was found.** Juan asked if the judge should get instructions before answering again. Looking for what to tell it, the 83 sentences were compared with their pages. Claude had just told him that one of them was not on its page, and it was.
 - **What was done.** For the judge, a "no" that ends something does not count: one with a sign after it, or one that follows a box or a full stop and has a new sentence behind. 21 of the 83 are accepted now. The "no" of "NO SE EXIGE SEGURO" and of "poder no adjudicador" still count.
 - **How it was checked.** With the 3,926 places of the documents already measured where a sentence follows a "no". It accepts 203, and in a sample of about 50 all are boxes or ends of a sentence.
-- **What is left.** The agents have the same check, and it was not changed, because they are frozen until the exam. It is the same for the three systems. A sentence of theirs just after a box can be told as badly quoted.
+- **What was left.** The agents have the same check, and it was not changed, because they were frozen until the exam. It was the same for the three systems. It was corrected after it (D-106).
 
 ## E-070. Some documents had been corrected by the buyer
 
@@ -689,3 +690,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What stopped it from being worse.** The limits. Each part stopped by itself when it got to its own, and nothing was spent over what Juan had approved.
 - **Another mistake.** To save money for the two rivals, the judge was stopped while it worked, and 1,558 answers already paid, about 1.07 $, were not written in its results. They were recovered from the recordings without paying again.
 - **What changes.** A cost is calculated with a small real sample of the same tenders before asking for permission, and it includes the second round of the judge.
+
+## E-074. The judge could accept a sentence without its "no"
+
+- **What happened.** The correction of E-069 had two holes. "MODIFICACIONES PREVISTAS. No Procede" let "Procede" be quoted without its "no", and the same with "No Aplica" and "I.V.A. no Incluido", which are in real tenders. And the "no" of a box was taken out of the page before comparing, so with "Seguro: NO. Garantía definitiva: SÍ" the sentence "Seguro: Garantía definitiva: SÍ" was accepted.
+- **Why.** E-069 was checked with a sample of about 50 of the 203 places that it accepted, and these were not in it.
+- **How it was found.** Before giving the same rule to the agents, every place of the documents where the rule sees a box and a verb comes after it was looked at.
+- **What was done.** Those words do not start a new sentence after a "no". And nothing is taken out of the page any more: the "no" of a box only changes where a sentence can start.
+- **What it changed.** Nothing. The 12,915 answers of the judge in the rehearsal, the exam and the tie-break were checked again: every one that was accepted still is. Four that were left as doubts would be accepted now, because their sentence has the "no" of its box inside. Those doubts were already closed in the order of D-103, so the published figures stay.

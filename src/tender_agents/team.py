@@ -27,7 +27,7 @@ from langsmith import tracing_context
 from tender_agents.budget import LimitReachedError, RoundLimitError
 from tender_agents.citations import on_their_pages
 from tender_agents.joining import add_lines
-from tender_agents.quotes import is_on_page
+from tender_agents.quotes import is_quoted
 from tender_agents.report import (
     LISTS,
     Documents,
@@ -197,7 +197,7 @@ def _proof(one: dict[str, Any], documents: Documents) -> dict[str, Any] | None:
     place: dict[str, Any] = report.lists["risks"][0]["where"][0]
     pages = documents.get(place["document"], [])
     there = 1 <= place["page"] <= len(pages)
-    return place if there and is_on_page(place["quote"], pages[place["page"] - 1]) else None
+    return place if there and is_quoted(place["quote"], pages[place["page"] - 1]) else None
 
 
 @cache

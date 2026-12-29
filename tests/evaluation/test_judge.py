@@ -244,6 +244,9 @@ def test_what_cannot_be_believed_is_unsure(
             False,
         ),
         ("sin No. Seguro de vida ni Seguro de daños propios", "Seguro de daños propios", False),
+        # E-074
+        ("PREVISTAS. No Procede 15.- PENALIDADES.", "Procede 15.- PENALIDADES", False),
+        ("Seguro: NO. Garantía definitiva: SÍ", "Seguro: Garantía definitiva: SÍ", False),
     ],
 )
 def test_the_no_of_a_box_is_not_part_of_the_next_sentence(

@@ -232,6 +232,19 @@ def test_a_warning_is_only_thrown_out_with_a_sentence_of_the_tender(
 
 
 # T5.10
+@pytest.mark.parametrize(
+    ("printed", "dropped"), [("☐ SI ☒ NO Se paga una vez", 1), ("No Se paga una vez", 0)]
+)
+def test_the_reviewer_can_prove_it_with_the_sentence_after_a_box(
+    openrouter: Imitation, desk: Callable[..., Trace], printed: str, dropped: int
+) -> None:
+    documents = DOCUMENTS | {"technical": [printed]}
+    proof = _wrong(quote="Se paga una vez", document="technical")
+    Agents(openrouter, review={"checked": [proof]})
+    assert len(read_as_team(desk(), documents).dropped) == dropped
+
+
+# T5.10
 def test_the_reviewer_has_the_whole_tender_and_every_warning(
     openrouter: Imitation, desk: Callable[..., Trace]
 ) -> None:

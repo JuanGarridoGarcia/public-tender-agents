@@ -367,6 +367,15 @@ def test_a_sentence_that_is_not_in_the_tender_is_told(tmp_path: Path) -> None:
     assert file.case().unproven == {"requirements/1", "dropped/1"}
     file.correct("requirements/1", said, documents, "Ana", NOW)
     assert file.case().unproven == {"dropped/1"}
+    # The "no" of a box is not of the next sentence (E-069), and any other "no" is.
+    boxes = documents | {"technical": ["☒ SI ☐ NO Se exigirá certificado. No Procede el seguro"]}
+    after = {"document": "technical", "page": 1}
+    asked = said | {"where": [after | {"quote": "Se exigirá certificado"}]}
+    file.correct("requirements/1", asked | {"data": {}}, boxes, "Ana", NOW)
+    assert file.case().unproven == {"dropped/1"}
+    hidden = said | {"where": [after | {"quote": "Procede el seguro"}]}
+    with pytest.raises(NotPossibleError):
+        file.correct("requirements/1", hidden | {"data": {}}, boxes, "Ana", NOW)
 
 
 # T5.16

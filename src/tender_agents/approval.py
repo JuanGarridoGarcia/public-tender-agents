@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 from tender_agents.company import Contract, Tender, advice, compare
 from tender_agents.journal import alone, write
-from tender_agents.quotes import is_across_columns, is_on_page
+from tender_agents.quotes import is_across_columns, is_quoted
 from tender_agents.report import LISTS, OPTIONAL, Documents, Report, read_line
 from tender_agents.trace import Trace
 
@@ -331,7 +331,7 @@ def _not_there(line: Line, documents: Documents) -> list[Line]:
         if not 1 <= place["page"] <= len(pages):
             return False
         page = pages[place["page"] - 1]
-        return is_on_page(place["quote"], page) or is_across_columns(place["quote"], page)
+        return is_quoted(place["quote"], page) or is_across_columns(place["quote"], page)
 
     return [place for place in line["where"] if not is_there(place)]
 

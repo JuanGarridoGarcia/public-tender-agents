@@ -8,7 +8,7 @@ it costs nothing. Only the number of the page changes, and every change is told.
 from dataclasses import replace
 from typing import Any
 
-from tender_agents.quotes import is_on_page
+from tender_agents.quotes import is_quoted
 from tender_agents.report import Documents, Report
 
 type Moved = list[dict[str, Any]]
@@ -24,9 +24,9 @@ def on_their_pages(report: Report, documents: Documents) -> tuple[Report, Moved]
 
     def check(place: dict[str, Any]) -> dict[str, Any]:
         number, pages = place["page"], documents.get(place["document"], [])
-        if 1 <= number <= len(pages) and is_on_page(place["quote"], pages[number - 1]):
+        if 1 <= number <= len(pages) and is_quoted(place["quote"], pages[number - 1]):
             return place
-        found = [other for other, page in enumerate(pages, 1) if is_on_page(place["quote"], page)]
+        found = [other for other, page in enumerate(pages, 1) if is_quoted(place["quote"], page)]
         if len(found) != 1:
             return place
         moved.append({"document": place["document"], "from": number, "to": found[0]})
