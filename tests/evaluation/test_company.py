@@ -672,8 +672,8 @@ def test_an_answer_without_a_list_for_each_lot_is_asked_again(lots: Any, ask: As
     turned = _again(good, len(WATCHED))
     _, advised, questions = _in_two_lots(ask, bad, good, turned)
     assert (advised, len(questions)) == ({"1": BID, "2": NOT_ENOUGH}, 3)
-    # Once more, and not for ever. Then nothing is shown, also if it is the second look.
-    for said, asked in (((bad, bad), 2), ((good, bad, bad), 3)):
+    # Twice more, and not for ever. Then nothing is shown, also if it is the second look.
+    for said, asked in (((bad,) * 3, 3), ((good, *(bad,) * 3), 4)):
         _, advised, questions = _in_two_lots(ask, *said)
         assert (advised, len(questions)) == ({"1": NOT_ENOUGH, "2": NOT_ENOUGH}, asked)
 

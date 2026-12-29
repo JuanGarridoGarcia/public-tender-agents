@@ -300,7 +300,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 
 - **Nothing is paid twice.** A run that is finished is not repeated. One that was cut goes on with the answers that it had already paid.
 - **It stops** when the limit of all the runs is reached, when the provider does not answer, or when more than three runs fail.
-- **A useless answer has one more chance.** Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
+- **A useless answer has two more chances (D-105).** The last one starts from the original question, without the bad answers in front. Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
 - **What the agent did** is in `FOLDER/runs/<way>/traces/`: the pages, the tokens and the cost of each step, without the text of the tender. The answers of the model are in `FOLDER/answers`, out of the repository.
 - **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` and `evaluation/excluded.json` with `--companies` (D-078, D-084).
 - **The business figures** come out with `python -m evaluation.business FOLDER/runs/<way> --checked FILE`. FILE says, for each company, if a person found the advice right. With `--excluded` and the folder of the excluded companies, it also says one by one which ones were helped.

@@ -76,9 +76,9 @@ def test_without_some_agents_the_report_says_what_nobody_did(
     assert done.report.lists["requirements"] == SAID["access"]["requirements"]
     assert done.report.absent == ["team"]
     assert done.dropped == []
-    # Who fails is asked again once, and nobody else is. Without warnings there is no review.
+    # Who fails is asked again twice, and nobody else is. Without warnings there is no review.
     working = {*READERS, *(["review"] if kept else [])}
-    assert agents.asked == {name: 2 if name in useless else 1 for name in working}
+    assert agents.asked == {name: 3 if name in useless else 1 for name in working}
 
 
 # T5.8
@@ -121,7 +121,7 @@ def test_without_the_reader_of_the_access_there_is_no_report(
     agents = Agents(openrouter, access=USELESS)
     with pytest.raises(ReportError, match="requirements"):
         read_as_team(desk(), DOCUMENTS)
-    assert agents.asked == {"access": 2, "money": 1, "general": 1, "contradictions": 1}
+    assert agents.asked == {"access": 3, "money": 1, "general": 1, "contradictions": 1}
 
 
 # T5.8

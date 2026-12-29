@@ -38,9 +38,21 @@ def join(readings: list[dict[str, Any]]) -> Report:
 
 
 def read_reinforced(trace: Trace, documents: Documents, readings: list[dict[str, Any]]) -> Done:
-    """One report from the reports of two readings. Only the reviewer is asked."""
-    report = asdict(join(readings))
+    """One report from two readings, with what each one lost. Only the reviewer is asked."""
+    report = asdict(join([one["report"] for one in readings]))
     trace.note("join", lines={part: len(lines) for part, lines in report["lists"].items()})
     done = review(report, Desk(trace, documents))
     checked = Report(**done.get("report", report))
-    return Done(checked, done["dropped"], sorted(done.get("lost", {})))
+    return Done(checked, done["dropped"], sorted({*done.get("lost", {}), *_not_done(readings)}))
+
+
+def _not_done(readings: list[dict[str, Any]]) -> list[str]:
+    """What was not looked at twice. The person has to know it before approving (D-105)."""
+    good = [one for one in readings if "requirements" in one["report"]]
+    without = sum("contradictions" in one["lost"] for one in good)
+    missing = ["second reading"] if len(good) < len(readings) else []
+    if without == len(good):
+        missing.append("contradictions")  # nobody looked only for them
+    elif without:
+        missing.append("second look at the contradictions")
+    return missing

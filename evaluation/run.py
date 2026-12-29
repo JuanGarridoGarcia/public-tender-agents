@@ -94,7 +94,7 @@ def run(
             report = done_by_all.report
             extra = {"dropped": done_by_all.dropped, "missing": done_by_all.missing}
         elif job.way == REINFORCED:
-            checked = read_reinforced(trace, documents, [one["report"] for one in before])
+            checked = read_reinforced(trace, documents, before)
             report = checked.report
             extra = {"dropped": checked.dropped, "missing": checked.missing}
         else:

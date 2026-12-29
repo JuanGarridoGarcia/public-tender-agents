@@ -52,6 +52,7 @@ ONE = KEY | {"requirements": [VALUE], "risks": [FIRST], "absent": [*ABSENT, "reg
 OTHER = KEY | {"requirements": [VALUE, SENT], "risks": [FIRST, SECOND], "absent": ABSENT}
 NO_MORE = _says({"contradictions": []})
 READINGS = [_says(ONE), NO_MORE, _says(OTHER), NO_MORE]
+LOST = [USELESS] * 3
 ALL_GOOD = _says({"checked": []})
 SECOND_IS_WRONG = _says(
     {"checked": [{"number": 2, "wrong": True, "why": "It is not", "where": SECOND["where"][0]}]}
@@ -218,27 +219,46 @@ def test_if_one_reading_failed_the_other_one_is_used_and_it_is_told(
     which: int, openrouter: Imitation, launch: Launch, desk: Path
 ) -> None:
     good = [_says(OTHER), NO_MORE]
-    openrouter.plan = [USELESS, USELESS, *good] if which == 0 else [*good, USELESS, USELESS]
+    openrouter.plan = [*[USELESS] * 3, *good] if which == 0 else [*good, *[USELESS] * 3]
     launch("twice", "--spend", times=2)
     openrouter.plan = [ALL_GOOD]
     launch("reinforced", "--spend")
     done = _done(desk, "reinforced")
     assert done["report"] == OTHER
     assert "ReportError" in done["problem"]
+    assert done["missing"] == ["second reading"]
     assert done["cost"] == pytest.approx(openrouter.bill)  # what failed was paid too
 
 
 # T5.20
-def test_if_one_reading_lost_its_second_look_it_is_told(
-    openrouter: Imitation, launch: Launch, desk: Path
+@pytest.mark.parametrize(
+    ("first", "second", "missing"),
+    [
+        ([LOST], [OTHER, NO_MORE], ["second reading"]),
+        ([ONE, LOST], [OTHER, NO_MORE], ["second look at the contradictions"]),
+        ([ONE, NO_MORE], [OTHER, LOST], ["second look at the contradictions"]),
+        ([ONE, LOST], [OTHER, LOST], ["contradictions"]),
+        ([OTHER, LOST], [LOST], ["contradictions", "second reading"]),
+        ([ONE, NO_MORE], [OTHER, NO_MORE], []),
+    ],
+)
+def test_the_person_is_told_what_was_not_looked_at_twice(
+    first: list[Any],
+    second: list[Any],
+    missing: list[str],
+    openrouter: Imitation,
+    launch: Launch,
+    desk: Path,
 ) -> None:
-    openrouter.plan = [_says(ONE), USELESS, USELESS, _says(OTHER), NO_MORE]
+    for said in (*first, *second):
+        openrouter.plan += said if said is LOST else [said if TEXT in said else _says(said)]
     launch("twice", "--spend", times=2)
     openrouter.plan = [ALL_GOOD]
     launch("reinforced", "--spend")
     done = _done(desk, "reinforced")
     assert done["report"] == OTHER
-    assert "contradictions" in done["problem"]
+    assert done["missing"] == missing
+    assert all(name in done["problem"] for name in missing if name == "contradictions")
 
 
 # T5.20
@@ -247,7 +267,7 @@ def test_if_its_reviewer_fails_all_the_warnings_stay_and_it_is_told(
 ) -> None:
     openrouter.plan = [*READINGS]
     launch("twice", "--spend", times=2)
-    openrouter.plan = [USELESS, USELESS]
+    openrouter.plan = [USELESS] * 3
     launch("reinforced", "--spend")
     done = _done(desk, "reinforced")
     assert done["report"]["risks"] == [FIRST, SECOND]
@@ -261,13 +281,13 @@ def test_if_both_readings_failed_no_company_gets_an_advice(
 ) -> None:
     """An empty report asks for nothing, and "bid" would come out of it."""
     more = ("--companies", cases(PRACTICE_ONE), "--spend")
-    openrouter.plan = [USELESS] * 4
+    openrouter.plan = [USELESS] * 6
     launch("twice", *more, times=2, tenders=(PRACTICE_ONE,))
     launch("reinforced", *more, tenders=(PRACTICE_ONE,))
     done = _done(desk, "reinforced", PRACTICE_ONE)
     assert done["problem"].startswith("ReportError")
     assert done["companies"] == {COMPANY: {"advice": {}}}
-    assert len(openrouter.questions) == 4
+    assert len(openrouter.questions) == 6
 
 
 # T5.20

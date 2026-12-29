@@ -75,7 +75,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-069](#e-069-the-no-of-a-box-refused-good-answers-of-the-judge) | 2026-12-27 | The "no" of a box refused good answers of the judge | Solved before the exam |
 | [E-070](#e-070-some-documents-had-been-corrected-by-the-buyer) | 2026-12-28 | Some documents had been corrected by the buyer | Solved before the tie-break |
 | [E-071](#e-071-the-name-of-a-standard-stopped-the-program-of-the-marks) | 2026-12-28 | The name of a standard stopped the program of the marks | Solved |
-| [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are, and not corrected yet |
+| [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are. Corrected afterwards (D-105) |
 | [E-073](#e-073-the-cost-of-the-tie-break-was-told-too-low) | 2026-12-28 | The cost of the tie-break was told too low | Solved, with two permissions more |
 
 ## E-001. Old document links are refused
@@ -679,7 +679,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it changed.** Those two tenders had 28 of the 834 requirements, and the team lost all of them. The conclusion is the same without them ([section 13](evaluation.md#13-the-tie-break)).
 - **The readings stopped by themselves,** because a fourth fault in the same round is taken for a problem of the provider. It was not one, so the same order went on with what was missing.
 - **What was done.** Nothing in the agents, because they were frozen. The faults count, as they would in real use.
-- **What is left.** The version that stays also depends on well-formed answers. How to avoid it has to be decided before it is used.
+- **What was found afterwards.** In 18184140 the reinforced agent made its report with only one reading, and the person was not told. Only a technical note said it.
+- **What changes (2026-12-29).** A bad answer has a third chance, and the report says what was lost (D-105). The figures of the tie-break stay as they were measured.
 
 ## E-073. The cost of the tie-break was told too low
 
