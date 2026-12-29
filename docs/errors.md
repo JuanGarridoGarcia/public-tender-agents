@@ -75,8 +75,11 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 | [E-069](#e-069-the-no-of-a-box-refused-good-answers-of-the-judge) | 2026-12-27 | The "no" of a box refused good answers of the judge | Solved before the exam |
 | [E-070](#e-070-some-documents-had-been-corrected-by-the-buyer) | 2026-12-28 | Some documents had been corrected by the buyer | Solved before the tie-break |
 | [E-071](#e-071-the-name-of-a-standard-stopped-the-program-of-the-marks) | 2026-12-28 | The name of a standard stopped the program of the marks | Solved |
-| [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are, and not corrected yet |
+| [E-072](#e-072-two-reports-of-the-team-came-out-empty) | 2026-12-28 | Two reports of the team came out empty | Counted as they are. Corrected afterwards (D-105) |
 | [E-073](#e-073-the-cost-of-the-tie-break-was-told-too-low) | 2026-12-28 | The cost of the tie-break was told too low | Solved, with two permissions more |
+| [E-074](#e-074-the-judge-could-accept-a-sentence-without-its-no) | 2026-12-29 | The judge could accept a sentence without its "no" | Solved. No answer depended on it |
+| [E-075](#e-075-a-small-pdf-could-stop-the-whole-system) | 2026-12-29 | A small PDF could stop the whole system | Solved (D-107), no real document does it |
+| [E-076](#e-076-the-cost-of-the-attacks-was-told-too-low) | 2026-12-29 | The cost of the attacks was told too low | Found before spending |
 
 ## E-001. Old document links are refused
 
@@ -643,7 +646,7 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **How it was found.** Juan asked if the judge should get instructions before answering again. Looking for what to tell it, the 83 sentences were compared with their pages. Claude had just told him that one of them was not on its page, and it was.
 - **What was done.** For the judge, a "no" that ends something does not count: one with a sign after it, or one that follows a box or a full stop and has a new sentence behind. 21 of the 83 are accepted now. The "no" of "NO SE EXIGE SEGURO" and of "poder no adjudicador" still count.
 - **How it was checked.** With the 3,926 places of the documents already measured where a sentence follows a "no". It accepts 203, and in a sample of about 50 all are boxes or ends of a sentence.
-- **What is left.** The agents have the same check, and it was not changed, because they are frozen until the exam. It is the same for the three systems. A sentence of theirs just after a box can be told as badly quoted.
+- **What was left.** The agents have the same check, and it was not changed, because they were frozen until the exam. It was the same for the three systems. It was corrected after it (D-106).
 
 ## E-070. Some documents had been corrected by the buyer
 
@@ -679,7 +682,8 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What it changed.** Those two tenders had 28 of the 834 requirements, and the team lost all of them. The conclusion is the same without them ([section 13](evaluation.md#13-the-tie-break)).
 - **The readings stopped by themselves,** because a fourth fault in the same round is taken for a problem of the provider. It was not one, so the same order went on with what was missing.
 - **What was done.** Nothing in the agents, because they were frozen. The faults count, as they would in real use.
-- **What is left.** The version that stays also depends on well-formed answers. How to avoid it has to be decided before it is used.
+- **What was found afterwards.** In 18184140 the reinforced agent made its report with only one reading, and the person was not told. Only a technical note said it.
+- **What changes (2026-12-29).** A bad answer has a third chance, and the report says what was lost (D-105). The figures of the tie-break stay as they were measured.
 
 ## E-073. The cost of the tie-break was told too low
 
@@ -688,3 +692,26 @@ One entry per error: what failed, why, how it was solved, and what changed so th
 - **What stopped it from being worse.** The limits. Each part stopped by itself when it got to its own, and nothing was spent over what Juan had approved.
 - **Another mistake.** To save money for the two rivals, the judge was stopped while it worked, and 1,558 answers already paid, about 1.07 $, were not written in its results. They were recovered from the recordings without paying again.
 - **What changes.** A cost is calculated with a small real sample of the same tenders before asking for permission, and it includes the second round of the judge.
+
+## E-074. The judge could accept a sentence without its "no"
+
+- **What happened.** The correction of E-069 had two holes. "MODIFICACIONES PREVISTAS. No Procede" let "Procede" be quoted without its "no", and the same with "No Aplica" and "I.V.A. no Incluido", which are in real tenders. And the "no" of a box was taken out of the page before comparing, so with "Seguro: NO. Garantía definitiva: SÍ" the sentence "Seguro: Garantía definitiva: SÍ" was accepted.
+- **Why.** E-069 was checked with a sample of about 50 of the 203 places that it accepted, and these were not in it.
+- **How it was found.** Before giving the same rule to the agents, every place of the documents where the rule sees a box and a verb comes after it was looked at.
+- **What was done.** Those words do not start a new sentence after a "no". And nothing is taken out of the page any more: the "no" of a box only changes where a sentence can start.
+- **What it changed.** Nothing. The 12,915 answers of the judge in the rehearsal, the exam and the tie-break were checked again: every one that was accepted still is. Four that were left as doubts would be accepted now, because their sentence has the "no" of its box inside. Those doubts were already closed in the order of D-103, so the published figures stay.
+
+## E-075. A small PDF could stop the whole system
+
+- **What happened.** 71 PDF files were made up to attack the reader (step 5.6). Three were too much for it. One of 736 bytes, with a drawing that contains itself, and one of 70 KB, with 20 million letters, closed the whole program. One of 131 KB, with 3 million lines, was still being read after 70 seconds, when it was stopped.
+- **Why.** The library that opens the files is not written in Python. When it fails, there is no error that the program can catch.
+- **What was right.** The other 68 were read or gave a normal error: 60 real documents with bytes changed or cut, a giant sheet, a giant picture, and files that say that they have a billion pages. One of 5,000 pages was read in 30 seconds, but without any limit.
+- **What it changed.** Nothing. No real document does this, and nobody can send documents to the system yet.
+- **What was done.** Each document is opened in a process of its own, with limits (D-107, T5.26). The 542 real documents can still be read.
+
+## E-076. The cost of the attacks was told too low
+
+- **What happened.** Juan was told that the attacks against the model cost about 0.35 $ in two rounds. One round costs about 0.30 $.
+- **Why.** The price of each report was the one of an older version of the agent, which thinks less.
+- **How it was found.** By adding up what the same four tenders cost with the version that is attacked, before asking for permission. Nothing had been spent.
+- **What changes.** The maximum, 0.60 $, is the same. The cost is always taken from recordings of the same version and the same tenders.

@@ -28,10 +28,10 @@ from typing import Any
 from evaluation.companies import Case, read_cases
 from evaluation.keys import KEYS
 from evaluation.reinforced import PAIRS, read_reinforced
+from tender_agents.apart import pages_of
 from tender_agents.budget import Budget, LimitReachedError, RoundLimitError
 from tender_agents.company import advice, always, compare
 from tender_agents.model import Model, ModelError
-from tender_agents.pdf import pages_of
 from tender_agents.recordings import Recordings
 from tender_agents.report import Documents, Report, ReportError
 from tender_agents.settings import Settings, read_settings
@@ -94,7 +94,7 @@ def run(
             report = done_by_all.report
             extra = {"dropped": done_by_all.dropped, "missing": done_by_all.missing}
         elif job.way == REINFORCED:
-            checked = read_reinforced(trace, documents, [one["report"] for one in before])
+            checked = read_reinforced(trace, documents, before)
             report = checked.report
             extra = {"dropped": checked.dropped, "missing": checked.missing}
         else:

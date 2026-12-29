@@ -18,8 +18,9 @@ import pytest
 from evaluation import companies, run, score
 from evaluation.companies import made_by, practice, read_cases, read_excluded, rehearsal
 from evaluation.keys import KEYS, KINDS, REHEARSAL, line_problems, read_key
+from tender_agents.apart import pages_of
 from tender_agents.company import BID, NOT_ENOUGH, PLAN, PURPOSE
-from tender_agents.pdf import pages_of, read_pages
+from tender_agents.pdf import read_pages
 from tender_agents.quotes import pieces
 from tender_agents.settings import read_settings
 from tender_agents.single import MOST_TURNS, WAYS, groups, prompt, read_tender
@@ -392,9 +393,9 @@ def test_a_run_that_was_cut_goes_on_without_paying_again(
 # T4.19
 def test_each_repetition_is_asked_again(openrouter: Imitation, launch: Launch, desk: Path) -> None:
     """If the first answer was used three times, there would be no noise to measure."""
-    openrouter.plan = [GOOD, USELESS, USELESS, GOOD]
+    openrouter.plan = [GOOD, *[USELESS] * 3, GOOD]
     launch("whole", "--spend", times=3)
-    assert len(openrouter.questions) == 4
+    assert len(openrouter.questions) == 5
     assert [bool(_done(desk, "whole", time=n)["problem"]) for n in (1, 2, 3)] == [
         False,
         True,
@@ -406,7 +407,7 @@ def test_each_repetition_is_asked_again(openrouter: Imitation, launch: Launch, d
 def test_when_too_many_runs_fail_everything_stops(openrouter: Imitation, launch: Launch) -> None:
     openrouter.always = {"primeintellect/flex": USELESS}
     assert launch("whole", "--spend", tenders=(TENDER, OTHER), times=5) == 1
-    assert len(openrouter.questions) == 2 * (run.MOST_FAILURES + 1)
+    assert len(openrouter.questions) == 3 * (run.MOST_FAILURES + 1)
 
 
 # T4.20
@@ -420,23 +421,47 @@ def test_when_too_many_runs_fail_everything_stops(openrouter: Imitation, launch:
         (GOOD | {FINISH: "length"}, "maximum length"),
     ],
 )
-def test_a_useless_answer_has_one_more_chance_and_then_counts_as_zero(
+def test_a_useless_answer_has_two_more_chances_and_then_counts_as_zero(
     answer: dict[str, Any], why: str, openrouter: Imitation, launch: Launch, desk: Path
 ) -> None:
-    openrouter.plan = [answer, GOOD, answer, answer]
-    assert launch("whole", "--spend", times=2) == 0
-    assert _done(desk, "whole")["problem"] == ""
-    failed = _done(desk, "whole", time=2)
+    openrouter.plan = [answer, GOOD, answer, answer, GOOD, answer, answer, answer]
+    assert launch("whole", "--spend", times=3) == 0
+    assert len(openrouter.questions) == 8  # the last time it is asked three times, and not four
+    assert [_done(desk, "whole", time=time)["problem"] for time in (1, 2)] == ["", ""]
+    before, failed = openrouter.bill, _done(desk, "whole", time=3)
     assert why in failed["problem"]
-    assert failed["cost"] == pytest.approx(openrouter.bill / 2)
-    again = openrouter.questions[1]["messages"]
+    paid = sum(_done(desk, "whole", time=time)["cost"] for time in (1, 2, 3))
+    assert paid == pytest.approx(before)
+    first, again, last = (one["messages"] for one in openrouter.questions[2:5])
+    assert again[:-2] == last[:-1] == first
     assert again[-2] == {"role": "assistant", "content": answer[TEXT]}
-    assert why in again[-1]["content"]  # it is told what was wrong
+    for told in (again[-1], last[-1]):  # it is told what was wrong
+        assert told["role"] == "user"
+        assert why in told["content"]
     # The one that failed is in the mean.
     order = [str(desk / "work/runs"), str(desk / "pdf"), "--keys", str(desk / "keys")]
     score.main([*order, "--verdicts", str(desk / "none.json")])
     summary = json.loads((desk / "work/runs/whole.score.json").read_text())
-    assert (summary["runs"], summary["marks"]["recall"]["mark"]) == (2, 0.5)
+    assert summary["runs"] == 3
+    assert summary["marks"]["recall"]["mark"] == pytest.approx(2 / 3, abs=0.001)
+
+
+# T4.20
+def test_without_money_for_the_last_chance_the_answer_is_what_is_lost(
+    openrouter: Imitation, launch: Launch, desk: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    settings = replace(read_settings(), report_calls=2)
+    monkeypatch.setattr(run, "read_settings", lambda: settings)
+    openrouter.plan = [USELESS, USELESS]
+    assert launch("whole", "--spend") == 0
+    assert "not JSON" in _done(desk, "whole")["problem"]
+    # If the money of all the runs is over, nothing is lost: it goes on another day.
+    settings = replace(settings, report_calls=40)
+    openrouter.plan = [USELESS, USELESS, 402]
+    assert launch("whole", "--spend", tenders=(OTHER,)) == 1
+    enough = openrouter.bill + 0.001
+    assert launch("whole", "--spend", tenders=(OTHER,), limit=enough) == 1
+    assert not (desk / f"work/runs/whole/{OTHER}.1.json").exists()
 
 
 # T4.20
@@ -471,10 +496,10 @@ def test_an_answer_that_arrives_where_the_model_thinks_is_not_lost(
 def test_a_draft_among_the_thoughts_is_never_an_answer(
     answer: dict[str, Any], openrouter: Imitation, launch: Launch, desk: Path
 ) -> None:
-    openrouter.plan = [{TEXT: None} | answer, USELESS]
+    openrouter.plan = [{TEXT: None} | answer, USELESS, USELESS]
     launch("whole", "--spend")
     assert "not JSON" in _done(desk, "whole")["problem"]
-    assert len(openrouter.questions) == 2
+    assert len(openrouter.questions) == 3
 
 
 # T4.20
@@ -496,13 +521,13 @@ def test_a_group_that_fails_does_not_lose_the_others_and_is_told(
     openrouter: Imitation, launch: Launch, desk: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     _answer_notes(openrouter)
-    openrouter.plan = [{}, USELESS, USELESS]
+    openrouter.plan = [{}, *[USELESS] * 3]
     launch("groups", "--spend")
     done = _done(desk, "groups")
     assert done["report"]["requirements"] == KEY["requirements"]
     assert "lost" in done["problem"]
     assert "'administrative': [12, 13" in capsys.readouterr().out
-    openrouter.plan = [USELESS] * 8
+    openrouter.plan = [USELESS] * 12
     launch("groups", "--spend", tenders=(OTHER,))
     assert "no group" in _done(desk, "groups", OTHER)["problem"]
 
@@ -842,12 +867,12 @@ def test_the_second_look_only_adds_what_is_new_and_has_two_values_and_a_place(
         pytest.param({TEXT: '{"contradictions": []}', FINISH: "length"}, id="cut"),
     ],
 )
-def test_if_the_second_look_fails_twice_the_first_report_stays(
+def test_if_the_second_look_fails_three_times_the_first_report_stays(
     bad: dict[str, Any], openrouter: Imitation, launch: Launch, desk: Path
 ) -> None:
-    openrouter.plan = [GOOD, bad, bad]
+    openrouter.plan = [GOOD, bad, bad, bad]
     assert launch("twice", "--spend") == 0
-    assert len(openrouter.questions) == 3  # it is not asked for ever
+    assert len(openrouter.questions) == 4  # it is not asked for ever
     if bad is GOOD:  # it is told what was missing
         assert "contradictions" in openrouter.questions[-1]["messages"][-1]["content"]
     done = _done(desk, "twice")
@@ -858,6 +883,26 @@ def test_if_the_second_look_fails_twice_the_first_report_stays(
     launch("twice", "--spend", tenders=(OTHER,))
     done = _done(desk, "twice", OTHER)
     assert (len(done["report"]["risks"]), done["problem"]) == (1, "")
+
+
+# T4.30
+def test_without_money_for_the_second_look_the_first_report_stays(
+    openrouter: Imitation, launch: Launch, desk: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    settings = replace(read_settings(), report_calls=1)
+    monkeypatch.setattr(run, "read_settings", lambda: settings)
+    openrouter.plan = [GOOD]
+    assert launch("twice", "--spend") == 0
+    done = _done(desk, "twice")
+    assert done["report"] == json.loads(GOOD[TEXT])
+    assert "contradictions" in done["problem"]
+    # If the money of all the runs is over, the run is not done, and it goes on another day.
+    settings = replace(settings, report_calls=40)
+    openrouter.plan = [GOOD, 402]
+    assert launch("twice", "--spend", tenders=(OTHER,)) == 1
+    enough = openrouter.bill + 0.001
+    assert launch("twice", "--spend", tenders=(OTHER,), limit=enough) == 1
+    assert not (desk / f"work/runs/twice/{OTHER}.1.json").exists()
 
 
 TWO_VERSIONS = (KEYS.parents[1] / "tests/fixtures/two_versions.txt").read_text(encoding="utf-8")
@@ -1012,7 +1057,7 @@ def test_if_the_company_fails_the_report_that_was_paid_stays(
     if failure == "limit":
         settings = replace(read_settings(), report_calls=1)
         monkeypatch.setattr(run, "read_settings", lambda: settings)
-    openrouter.plan = [GOOD, USELESS, USELESS]
+    openrouter.plan = [GOOD, *[USELESS] * 3]
     launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
     done = _done(desk, "whole", PRACTICE_ONE)
     assert done["report"] == KEY | {"absent": ABSENT}
@@ -1020,7 +1065,7 @@ def test_if_the_company_fails_the_report_that_was_paid_stays(
     advised = [one["advice"] for one in done["companies"].values()]
     # The company that waits for its advice is told, so it does not leave the figures (D-077).
     assert advised == [{} if failure == "limit" else {"": NOT_ENOUGH}]
-    assert len(openrouter.questions) == (1 if failure == "limit" else 3)
+    assert len(openrouter.questions) == (1 if failure == "limit" else 4)
 
 
 # T4.34
@@ -1048,12 +1093,12 @@ def test_a_tender_that_could_not_be_read_has_no_advice(
     openrouter: Imitation, launch: Launch, desk: Path, cases: Callable[..., str]
 ) -> None:
     """An empty report asks for nothing, and "bid" would come out of it."""
-    openrouter.plan = [USELESS, USELESS]
+    openrouter.plan = [USELESS] * 3
     launch("whole", "--companies", cases(PRACTICE_ONE), "--spend", tenders=(PRACTICE_ONE,))
     done = _done(desk, "whole", PRACTICE_ONE)
     assert done["problem"].startswith("ReportError")
     assert [one["advice"] for one in done["companies"].values()] == [{}]
-    assert len(openrouter.questions) == 2
+    assert len(openrouter.questions) == 3
 
 
 def _groups() -> dict[str, str]:

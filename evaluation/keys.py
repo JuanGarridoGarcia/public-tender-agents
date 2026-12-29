@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from tender_agents.pdf import pages_of
+from tender_agents.apart import pages_of
 from tender_agents.quotes import is_on_page, pieces
 
 KEYS = Path(__file__).parent / "keys"

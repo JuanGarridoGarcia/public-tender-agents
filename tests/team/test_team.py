@@ -76,9 +76,9 @@ def test_without_some_agents_the_report_says_what_nobody_did(
     assert done.report.lists["requirements"] == SAID["access"]["requirements"]
     assert done.report.absent == ["team"]
     assert done.dropped == []
-    # Who fails is asked again once, and nobody else is. Without warnings there is no review.
+    # Who fails is asked again twice, and nobody else is. Without warnings there is no review.
     working = {*READERS, *(["review"] if kept else [])}
-    assert agents.asked == {name: 2 if name in useless else 1 for name in working}
+    assert agents.asked == {name: 3 if name in useless else 1 for name in working}
 
 
 # T5.8
@@ -121,7 +121,7 @@ def test_without_the_reader_of_the_access_there_is_no_report(
     agents = Agents(openrouter, access=USELESS)
     with pytest.raises(ReportError, match="requirements"):
         read_as_team(desk(), DOCUMENTS)
-    assert agents.asked == {"access": 2, "money": 1, "general": 1, "contradictions": 1}
+    assert agents.asked == {"access": 3, "money": 1, "general": 1, "contradictions": 1}
 
 
 # T5.8
@@ -229,6 +229,19 @@ def test_a_warning_is_only_thrown_out_with_a_sentence_of_the_tender(
         assert one["dropped"]["why"] == "It is the value"
         assert one["dropped"]["proof"] == FIRST["where"][0]
     assert done.missing == []
+
+
+# T5.10
+@pytest.mark.parametrize(
+    ("printed", "dropped"), [("☐ SI ☒ NO Se paga una vez", 1), ("No Se paga una vez", 0)]
+)
+def test_the_reviewer_can_prove_it_with_the_sentence_after_a_box(
+    openrouter: Imitation, desk: Callable[..., Trace], printed: str, dropped: int
+) -> None:
+    documents = DOCUMENTS | {"technical": [printed]}
+    proof = _wrong(quote="Se paga una vez", document="technical")
+    Agents(openrouter, review={"checked": [proof]})
+    assert len(read_as_team(desk(), documents).dropped) == dropped
 
 
 # T5.10

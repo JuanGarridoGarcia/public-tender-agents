@@ -112,6 +112,9 @@ A decision is never deleted or rewritten. When one changes, a new decision repla
 | [D-102](#d-102-the-exam-is-opened-by-a-program-only-once) | 2026-12-27 | 5.5 | The exam is opened by a program, only once | Active |
 | [D-103](#d-103-who-settles-the-doubts-that-the-judge-leaves-open-in-the-exam) | 2026-12-27 | 5.5 | Who settles the doubts that the judge leaves open in the exam | Active |
 | [D-104](#d-104-the-reinforced-agent-stays) | 2026-12-29 | 5.5 | The reinforced agent stays | Active |
+| [D-105](#d-105-a-third-chance-and-the-report-says-what-was-lost) | 2026-12-29 | 5.5 | A third chance, and the report says what was lost | Active |
+| [D-106](#d-106-the-system-knows-the-boxes-of-a-form) | 2026-12-29 | 5.5 | The system knows the boxes of a form | Active |
+| [D-107](#d-107-each-pdf-is-opened-in-a-process-of-its-own) | 2026-12-29 | 5.6 | Each PDF is opened in a process of its own | Active |
 
 ## D-001. Topic: Spanish public tenders
 
@@ -1188,7 +1191,7 @@ What came out, after checking every doubt in the documents:
 - **Alternatives.** Staying with `low` (D-063), which costs less than half and takes a third of the time.
 - **Why.** The serious risks go from 65.3 % to 75.9 %, and the rule of D-072 accepts it. The requirements are a tie, 92.3 % and 94.0 %.
 - **What it costs.** 0.010 $ for each tender and not 0.0043 $, and 122 seconds and not 41. The maximum is 0.03 $ (D-020).
-- **The limit of a report does not change.** It is still 0.10 $ (D-019). With longer answers, the longest tender fits 9 calls on the worst day, and before it fitted 10. The agent makes two, or four if both are asked again. When the team makes more calls, this has to be looked at again.
+- **The limit of a report does not change.** It is still 0.10 $ (D-019). With longer answers, the longest tender fits 9 calls on the worst day, and before it fitted 10. The agent makes two, or four if both are asked again (six with the third chance of D-105). When the team makes more calls, this has to be looked at again.
 - **What it does to the final question.** The team of agents will have a stronger rival.
 
 ## D-074. Two figures say in how many tenders a company can trust the report
@@ -1492,7 +1495,7 @@ Conditions:
 
 2026-12-27 · Step 5.2 · Active
 
-- **What failing is.** An agent gives an answer that cannot be read, and another one when it is asked again. In the last measure of step 4.3, 3 of the 120 first answers were cut because they reached the longest answer allowed, and the three were good the second time.
+- **What failing is.** An agent gives an answer that cannot be read, and another one when it is asked again. Since D-105 it has a third chance. In the last measure of step 4.3, 3 of the 120 first answers were cut because they reached the longest answer allowed, and the three were good the second time.
 - **Decision.** It depends on who fails:
   - **Access**: there is no report. An empty list of requirements would look like a tender that asks for nothing, and the company could be told to bid.
   - **Money or contradictions**: the report goes on, and `missing` says what nobody has looked for.
@@ -1637,3 +1640,42 @@ Conditions:
 - **What stays from the team.** Its code, its tests and its measures stay in the repository. The reviewer is the one that the reinforced agent uses.
 - **What is left.** The reinforced agent was built as a rival, so it lives in `evaluation/`, and it has to move to the system before phase F6. The reports that come out empty (E-072) and the boxes marked with a "no" (E-069) are not corrected yet.
 - **What it costs.** Nothing, and nothing has to be measured again.
+
+## D-105. A third chance, and the report says what was lost
+
+2026-12-29 · Step 5.5 · Active. It closes E-072, and it completes D-094
+
+- **Decision.** Juan chose it. If the model writes its answer badly twice, it is asked a third time. If it fails again, the report says what is missing, and the person has to answer that before approving it (D-096).
+- **How the third chance works.** It starts from the original question, with the reason why the answers could not be used, and without the bad answers. The second chance shows the model its own answer, and in 19035005 it copied the same mistake.
+- **What the person is told.** "second reading": one of the two readings could not be used, so nobody read the tender twice. "second look at the contradictions": only one of the two readings looked for them apart. "contradictions": neither did. Before this, the reinforced agent used the other reading and only a technical note said it.
+- **If there is no money.** A report has the same limit, 0.10 $. If the third chance does not fit, the answer is lost as if there were none. If the money ends in the second look for contradictions, the first report stays, and before it was lost although it was paid. If the money of the whole round ends, everything stops and goes on another day, as always.
+- **How often it happens.** In the tie-break, 30 reports of the team or of the single agent had some bad answer. They were made again with their recorded answers, for free. 27 give the same as before, and three get to the third chance: two of the team, and one of the 228 readings that the reinforced agent joins. Of its 114 reports, one would have the warning, and none of the 60 of the exam.
+- **What is not known.** If the third answer will be good. It was not asked to the model, because one case would prove nothing. That is why the warning is there.
+- **Alternatives.** A program that repairs the answer: it could change what the model said. Asking the provider to force the shape of the answer: it changes every answer, so everything would have to be measured again. Only the warning, without a third chance.
+- **What it costs.** Less than 0.01 $ for a reading, and only when two answers are bad. Nothing has to be measured again.
+
+## D-106. The system knows the boxes of a form
+
+2026-12-29 · Step 5.5 · Active. It closes what was left of E-069
+
+- **Decision.** Juan chose it. A sentence that starts just after the "no" of a box is accepted by the agents, by the reviewer and in the approval of the person, as the judge already did. The program of the marks does not change.
+- **Example.** 19965168 says "Habilitación empresarial o profesional. ☒ SI ☐ NO Se exigirá certificado expedido por ESRI". The agent quoted the requirement well, and the program said that its sentence was not on the page.
+- **Why.** In the 114 reports of the tie-break, the reinforced agent has 234 sentences that are told as not found, and 40 of them, in 15 tenders, only because of a box. A person who sees too many false warnings stops reading them.
+- **What it changes in the reports.** 179 reports of the reinforced agent were made again with their recorded answers, for free. 175 are the same. In two, of the same exam tender, one page is corrected. In 17501967 the reviewer can take out a false contradiction, because its proof is just after a box. The other one, of the rehearsal, cannot be made again because its question changed with E-068.
+- **Why the marks stay as they were.** Changing the rule after seeing the exam would be choosing the figure. With the new rule the good citations of the reinforced agent would go up some 0.4 points. The marks are a little lower than they should be, with the same rule for the three systems.
+- **Alternatives.** Leaving it: one of each six warnings of a sentence not found would be false. Calculating the published figures again too: see above.
+- **What it does not cover.** A form with a shape that nobody has seen. Its sentence is told as not found, which is the safe mistake.
+- **What it costs.** Nothing, and nothing has to be measured again.
+
+## D-107. Each PDF is opened in a process of its own
+
+2026-12-29 · Step 5.6 · Active. It closes E-075
+
+- **Decision.** Juan chose it. The system opens each document in a separate process, with limits and without the keys. If something goes wrong there, only that process ends. The system says that the document cannot be read, and goes on.
+- **Example.** A file of 736 bytes, made for this test, has a drawing that contains itself. Opening it fills the memory and closes the whole program, with the reports of everybody else inside.
+- **The limits.** 1,000 pages, 3 million letters, 3 GB of memory, and one minute plus ten seconds for each page, up to 30 minutes.
+- **Where they come from.** The 542 documents of the project. The largest one has 245 pages, the longest one 0.7 million letters, and none needs 0.4 GB. The slowest one is 184 pages without their text, and it takes 140 seconds in a machine that does nothing else. With a maximum of 10 minutes and the machine busy, that document was left out, so the maximum is higher.
+- **The keys.** The process receives only the few variables that it needs to start, and not a list of what is forbidden. So a new key stays out too.
+- **Alternatives.** Looking only at the size before opening: the most harmful file is the smallest one. Leaving it for phase F6: the fault would stay open until then.
+- **What it does not cover.** A file that takes control of its process. It would have the same permissions as the system in that machine. In phase F6, the documents have to be read in a function of AWS without keys or permissions.
+- **What it costs.** Some tenths of a second for each document. No money, and nothing has to be measured again: the text that the agents get is the same.

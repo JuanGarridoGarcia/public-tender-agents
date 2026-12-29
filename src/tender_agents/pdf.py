@@ -189,24 +189,6 @@ def read_pages(path: Path) -> list[str]:
     return [page.text for page in read_document(path)]
 
 
-# The development tenders were downloaded for the audit, with the short Spanish names.
-DOCUMENTS = {
-    "administrative": ("administrative.pdf", "pcap.pdf"),
-    "technical": ("technical.pdf", "ppt.pdf"),
-}
-
-
-def pages_of(folder: Path) -> dict[str, list[str]]:
-    """The two documents of a tender, page by page."""
-    pages = {}
-    for name, files in DOCUMENTS.items():
-        found = [folder / file for file in files if (folder / file).exists()]
-        if len(found) != 1:
-            raise FileNotFoundError(f"{folder}: it needs one of {files}, and it has {len(found)}")
-        pages[name] = read_pages(found[0])
-    return pages
-
-
 if __name__ == "__main__":
     for page in read_document(Path(sys.argv[1])):
         marks = " UNREAD" * page.unread + " RECOGNISED" * page.recognised

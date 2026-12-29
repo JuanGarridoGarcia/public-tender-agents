@@ -24,7 +24,7 @@ from evaluation.score import (
     stability,
     with_tie_break,
 )
-from tender_agents.pdf import DOCUMENTS, pages_of
+from tender_agents.apart import DOCUMENTS, pages_of
 from tests.documents.pages import ANNOUNCEMENT
 
 REAL = {path.stem: read_key(path) for path in sorted(KEYS.glob("*.json"))}

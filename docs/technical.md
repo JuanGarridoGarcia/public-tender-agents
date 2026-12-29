@@ -220,6 +220,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/frameworks.py` | Adds ten framework agreements to the list, in groups of their own (D-028) |
 | `src/tender_agents/documents.py` | Downloads that list with the limits of D-008 |
 | `src/tender_agents/pdf.py` | Reads a document page by page and marks what it cannot read (D-027) |
+| `src/tender_agents/apart.py` | Opens each document in a process of its own, with limits and without the keys (D-107). The system reads the tenders through it |
 | `src/tender_agents/ocr.py` | Reads the letters of a page from its picture (D-052) |
 | `src/tender_agents/alphabet.py` | Puts back the accented letters of the documents that do not say their alphabet (E-031) |
 | `audit/documents.py` | Compares every page with a second reader, `pdftotext` |
@@ -229,7 +230,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 - **The register.** It has a line for each request, also for the failed ones. The limits of each day and of the total are counted with it, so they hold when the program starts again. Two programs cannot download at the same time.
 - **Three failures in a row.** Everything stops, also the next time. A person looks at what happened and then uses `--after-stop`.
 - **The fingerprint.** The platform publishes the SHA-1 of each document. A file with another one is not saved, and a document that is already in the folder is not asked for again. The register adds its SHA-256.
-- **A page.** `read_document` gives its number, its text and its three marks, `unread`, `recognised` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text.
+- **A page.** `read_document` gives its number, its text and its three marks, `unread`, `recognised` and `pictures`. A file that is not a PDF, or is damaged, gives a `DocumentError` and never an empty text. So does one that passes the limits of `apart.py`, or that makes the reader fail.
 - **What is not seen.** The stamps of electronic signatures are not part of the text. A table drawn with lines and letters as shapes, on a page that has more text than table, has no mark.
 
 ## 10. The answer keys
@@ -242,7 +243,7 @@ What the model is for, how much it misses in each kind of tender and where it sh
 | `evaluation/opened/` | The 134 keys that have judged, published when nobody could use them any more. Its README says how to check their seals. They are not used to improve the agents |
 | `evaluation/exam_excluded.txt` | The fingerprint of the list of excluded companies of the test. The list is published after the final exam (D-084) |
 | `evaluation/keys.py` | Checks that each sentence of a key is on its page and that its data are in the sentences |
-| `src/tender_agents/quotes.py` | Says if a page has a sentence |
+| `src/tender_agents/quotes.py` | Says if a page has a sentence. The system also accepts one just after the "no" of a box (D-106), and the marks do not |
 | `evaluation/compare.py` | Pairs the lines of two lists of the same tender, and says which ones agree, differ or are only in one |
 | `evaluation/readers.py` | A paid reader looks for what is missing in a key (D-056). **It spends money** |
 | `evaluation/readers/` | The model, the price and the brakes of the reader, and what it is asked |
@@ -300,7 +301,7 @@ The four lists have the same format as the keys, and `absent` has the kinds of r
 
 - **Nothing is paid twice.** A run that is finished is not repeated. One that was cut goes on with the answers that it had already paid.
 - **It stops** when the limit of all the runs is reached, when the provider does not answer, or when more than three runs fail.
-- **A useless answer has one more chance.** Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
+- **A useless answer has two more chances (D-105).** The last one starts from the original question, without the bad answers in front. Then the run is an empty report with its reason, and it counts as zero. It does not disappear from the mean.
 - **What the agent did** is in `FOLDER/runs/<way>/traces/`: the pages, the tokens and the cost of each step, without the text of the tender. The answers of the model are in `FOLDER/answers`, out of the repository.
 - **The tenders of the exam are refused.** Only the ones with a key in the repository can be used, or the ones of `evaluation/practice.txt` and `evaluation/excluded.json` with `--companies` (D-078, D-084).
 - **The business figures** come out with `python -m evaluation.business FOLDER/runs/<way> --checked FILE`. FILE says, for each company, if a person found the advice right. With `--excluded` and the folder of the excluded companies, it also says one by one which ones were helped.

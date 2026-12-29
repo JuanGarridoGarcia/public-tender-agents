@@ -6,8 +6,8 @@ from typing import Any
 import pytest
 
 from evaluation.keys import KEYS, KINDS, read_key
+from tender_agents.apart import DOCUMENTS
 from tender_agents.citations import on_their_pages
-from tender_agents.pdf import DOCUMENTS
 from tender_agents.quotes import is_on_page
 from tender_agents.report import Documents, Report
 
@@ -17,7 +17,7 @@ ON_TWO = "El contratista entregará el informe final"
 PAGES = {
     "administrative": [
         "Página 1. Presupuesto base de licitación: 135.840 euros",
-        "Página 1. La garantía definitiva será del 5 % del precio",
+        "Página 1. La garantía definitiva será del 5 %. ☒ SI ☐ NO Se exigirá certificado",
         f"Página 2. {ON_TWO}. No se admiten variantes en la oferta",
         f"Página 3. {ON_TWO}. El pago será único y al terminar",
     ],
@@ -88,6 +88,7 @@ def test_each_sentence_of_the_real_keys_goes_back_to_its_page(wrong: str) -> Non
         pytest.param("la garantía definitiva será del 5 %", 1, 2, id="the printed number (E-043)"),
         pytest.param("El pago será único y al terminar", 0, 4, id="zero, and it is on the last"),
         pytest.param("No se admiten variantes en la oferta", -1, 3, id="less than zero"),
+        pytest.param("Se exigirá certificado", 1, 2, id="after a box (E-069)"),
     ],
 )
 def test_a_wrong_number_is_changed_for_the_one_of_the_page(
@@ -103,6 +104,7 @@ def test_a_wrong_number_is_changed_for_the_one_of_the_page(
     ("quote", "page", "document"),
     [
         pytest.param("La garantía definitiva será del 5 %", 2, "administrative", id="right"),
+        pytest.param("Se exigirá certificado", 2, "administrative", id="right, after a box"),
         pytest.param("Presupuesto base de licitación", 1, "administrative", id="on the first"),
         pytest.param("El pago será único y al terminar", 4, "administrative", id="on the last"),
         pytest.param(ON_TWO, 4, "administrative", id="right, and also on the page before"),

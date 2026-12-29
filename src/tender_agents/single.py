@@ -10,6 +10,7 @@ from collections.abc import Callable
 from importlib.resources import files
 from typing import Any
 
+from tender_agents.budget import LimitReachedError, RoundLimitError
 from tender_agents.citations import on_their_pages
 from tender_agents.model import Answer, Message
 from tender_agents.quotes import pieces
@@ -43,13 +44,24 @@ def _asked(task: str, question: str) -> list[Message]:
 def _whole[T](
     trace: Trace, name: str, messages: list[Message], answer: Answer, read: Callable[[str], T]
 ) -> T:
-    """What the answer says. If it cannot be read, the model has one more chance."""
+    """What the answer says. If it cannot be read, the model has two more chances (D-105)."""
     try:
         return _read(trace, answer, read)
     except ReportError as error:
         again = f"That answer cannot be used: {error}. Write it again, whole and shorter."
-        messages = [*messages, answer.message, {"role": "user", "content": again}]
-        return _read(trace, trace.ask(f"{name}, again", messages), read)
+        told = [*messages, answer.message, {"role": "user", "content": again}]
+    try:
+        return _read(trace, trace.ask(f"{name}, again", told), read)
+    except ReportError as error:
+        # From the start: with its own answer in front, it can copy the same mistake (E-072).
+        last = f"Two answers could not be used: {error}. Write one JSON object, whole and shorter."
+        try:
+            answer = trace.ask(f"{name}, last", [*messages, {"role": "user", "content": last}])
+        except RoundLimitError:
+            raise
+        except LimitReachedError:  # what is lost is the answer, as if there were no third chance
+            raise error from None
+    return _read(trace, answer, read)
 
 
 def asked_twice[T](
@@ -135,7 +147,9 @@ def read_twice(trace: Trace, documents: Documents) -> Report:
     name = "contradictions"
     try:
         found = _whole(trace, name, messages, trace.ask(name, messages), read_contradictions)
-    except ReportError as error:  # the first report is still good
+    except RoundLimitError:
+        raise
+    except (ReportError, LimitReachedError) as error:  # the first report is still good
         trace.note("lost look", lost=name, why=str(error))
         return report
     new = add_contradictions(report.lists["risks"], found.lists["risks"])
